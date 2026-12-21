@@ -1,0 +1,5 @@
+Self-checks: exhaustive small modular sets and 2000 realized starts passed.
+Independent explicit-power oracle: 500 random residue systems passed.
+Worked examples x=774 and x=1040 passed.
+Unmodified upstream verifier 10000001 10005000 [('Pell', 270), ('local', 3841), ('single', 889), ('tuple_fundamental_outside_prime', 351), ('tuple_rank_mod_excluded', 240), ('tuple_square_pair', 3)]
+All checks passed.
