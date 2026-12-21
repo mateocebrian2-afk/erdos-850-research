@@ -41,3 +41,7 @@ An exploratory run of the existing valuation/congruence search on 1001<=M<=5000 
 Public repository: https://github.com/mateocebrian2-afk/erdos-850-research . All 16 published files were checked against their local Git blob hashes. The proof and certificate were submitted using immutable commit `dd7efab957e50fb8a85b7c67a5b3277d2cc19d45` on 2026-12-21 to Erdős Problem a Day, as a partial result. The site confirmed receipt and placed it in the review queue (submission reference TGD4HR). No acceptance or external mathematical verdict has been issued. If published by the catalog, the submission page will be https://erdosproblemaday.com/submission/tgd4hr .
 
 The second analytic theorem was submitted on 2026-12-21 as a distinct follow-up partial result, linked to immutable commit `bdf9e8b407dd685497d0d0a1847e45fc4e3a4f07`. Receipt: 2YUMTT, review pending. If published by the catalog, it will appear at https://erdosproblemaday.com/submission/2yumtt . No external verdict or acceptance has been received.
+
+
+### External submission receipt
+- 2026-12-21: submitted the simultaneous-square theorem as a distinct partial result to Erdős Problem a Day using immutable proof commit `33b424b086b2cbf700b4dea6bd0cb826a9c777`. Receipt **HSFEDJ**; site confirmed the result is in the queue, with verdict usually within a few days. If published: https://erdosproblemaday.com/submission/hsfedj . No verdict, acceptance, novelty confirmation or reward yet.
