@@ -2,7 +2,7 @@
 Date: 2026-12-21
 
 ## Status
-The eighth result excludes all smaller starts through ten million without bounding the partner. Adversarial AI review passed. External review and priority assessment are pending. The general question is open.
+The eighth result excludes all smaller starts through ten million without bounding the partner. The ninth result bounds pair radicals and the radical of the common difference independently of either height. Adversarial AI review passed. External review and priority assessment are pending. The general question is open.
 
 ## Selection and literature
 The catalogs consulted were https://erdosproblemaday.com/ and https://github.com/teorth/erdosproblems. Several candidate problems were deprioritized because of recent claimed or established results (including 506, 993, 617, 647 and 677); no claim is made here about their final status. Problem 850 was chosen because of a specific extendable computational theorem and transparent exact certificates.
@@ -91,3 +91,15 @@ See SMALLER_START_BOUND.md and RELATED_WORK.md. The latter pins seven GitHub pro
 The first complete pass with 100,000 steps per continued fraction left x = 5,052,646 and 5,683,064 undecided. Both fail the prime support test on the fundamental coefficient with a larger budget. A fresh complete pass with a final 500,000-step fallback covered 100 consecutive blocks of 100,000 starts, with 1,149,856 parity triples tested and zero unresolved. The reviewer checked the arguments, code, totals and contiguous log, reran crosscheck.py and carried out independent tests. The auxiliary tests alone do not prove the theorem.
 
 Next step. Replace the smaller-start limit by a bound on the radical of a pair product. For a reduced coordinate ratio a/b, odd primes of the complementary two positions must divide a-b. Enumerate the Pell centers with small radical and examine every pair with identical ordered supports.
+
+## Ninth result, 21 December 2026
+
+We considered increasing the x threshold, returning to two divisible coordinates, and bounding reduced coordinate differences. We chose the last route because it works with nonintegral ratios too. For (y+i)/(x+i)=a/b in lowest terms, the other positions force their combined radical to divide rad(2(a-b)). This changes the search space from starts to Pell coefficients. Directly constructing the lifted Pell solution can require very large integers. Computing only the prime valuations on the required support suffices to reconstruct every admissible center. The direct computation on the smaller range remains as a check.
+
+See PAIR_RADICAL_BOUND.md, pair_radicals.py and pairs.log. With R at most 100,000 the pilot found 1,499 centers and 27 matching pairs. The full bound R at most 2,000,000 gives 7,159 centers, 33 matches and 43 failed extensions. The test in check_pairs.py agrees with direct continued fractions for 2,217 coefficients at R at most 1,000. The full calculation implies rad(a-b) > 1,000,000 at all three positions and lcm(rad(x),rad(x+1),rad(x+2)) > 2,000,000,000. Compare the elementary lower bound 2,310 in the abstract of [Chowdhury](https://github.com/saajidchowdhury/erdos-850/blob/6a8d9b11e92fa9b4fd4666a0f19117096a27a1bf/paper.tex). This compares explicit statements and does not claim a literature record. Neither finite enumeration relies on the other numerical result.
+
+Blocker and next step. Increasing N alone leaves all larger radicals open. For a structural advance, group each pair by its two ordered supports and study when two different squarefree parts can give the same ordered split. First classify the repeats in pairs.log by whether both starts are even and whether their ratio is a square. Seek an obstruction in the cases with an odd endpoint by combining the pair congruences with the missing coordinate. The famous two-term examples and (4,16) show why endpoint matching alone cannot finish the argument.
+
+Adversarial AI review of the ninth manuscript, enumeration and corollaries found no outstanding objection. The reviewer independently checked the count of squarefree D by Möbius inversion and factored the 33 repeats and their 43 extensions. The smaller comparison also passed. Human review and priority confirmation remain pending.
+
+The first classification of pairs.log gives all 23 gap-two matches with even starts. Ten have square first ratio, four have square second ratio and nine have neither. Nine of ten adjacent matches have even starts. The odd adjacent example is (75,1215). To reproduce, for each record with starts z,s and gap g, test whether z*s and (z+g)*(s+g) are perfect squares with integer square roots. The next open target is a structural restriction on odd gap-two matches above the radical bound. This observed pattern supplies no proof beyond the enumerated range.

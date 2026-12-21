@@ -1,6 +1,8 @@
 # Research on Erdős problem 850
 
-**Latest smaller-start theorem.** Every solution must have x > 10,000,000, with no bound assumed on y. See [proof and reproduction](SMALLER_START_BOUND.md), [verifier](verify_smaller.py), [complete log](verified.log) and [comparison with seven other projects](RELATED_WORK.md). The general question and external assessment remain open.
+**Pair radicals and reduced differences.** Each of the three pair products must have radical above 2,000,000. The least common multiple of the three coordinate radicals must exceed 2,000,000,000. See [the theorem](PAIR_RADICAL_BOUND.md), [enumerator](pair_radicals.py) and [list of all repeated pairs under the bound](pairs.log). This result applies without a size restriction on either start.
+
+**Smaller-start theorem.** Every solution must have x > 10,000,000, with no bound assumed on y. See [proof and reproduction](SMALLER_START_BOUND.md), [verifier](verify_smaller.py), [complete log](verified.log) and [comparison with seven other projects](RELATED_WORK.md). The general question and external assessment remain open.
 
 **Computer-assisted partial result (21 December 2026).** For positive integers x<y with equal radicals at three consecutive coordinates, assume x+i divides y+i for i=0,1,2. Write M=(y-x)/lcm(x,x+1,x+2). The certificate excludes every integer M from 301 through 1000. This extends the interval reported by Chowdhury (through 300) in this branch only. It is not a solution of the general open problem.
 
