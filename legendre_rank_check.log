@@ -1,0 +1,31 @@
+Independent exhaustive small congruence systems checked: 400
+Pell Y-coordinate index pairs checked: 121275
+adjacent_pair_needed_for_uniqueness 26273
+all_three_composite_support 72189
+all_three_composite_support_unique 57236
+any_pair_unique 75764
+endpoint_only_unique 49491
+even_starts_unique 34059
+extra_mod8_improves_min_dimension 0
+lift_improves_min_dimension 13992
+lifted_all_three_composite_support_unique 65911
+lifted_any_pair_unique 88196
+min_dimension_0 75764
+min_dimension_1 20242
+min_dimension_2 3868
+min_dimension_3 126
+odd_starts_unique 41705
+total 100000
+First examples with >=2 distinct primes per coordinate, endpoint dimension positive, and an adjacent pair dimension zero:
+(68, ((2, 17), (3, 23), (2, 5, 7)), (0, 1, 1))
+(84, ((2, 3, 7), (5, 17), (2, 43)), (1, 1, 0))
+(94, ((2, 47), (5, 19), (2, 3)), (0, 1, 1))
+(118, ((2, 59), (7, 17), (2, 3, 5)), (0, 1, 1))
+(142, ((2, 71), (11, 13), (2, 3)), (0, 1, 1))
+(182, ((2, 7, 13), (3, 61), (2, 23)), (1, 1, 0))
+(184, ((2, 23), (5, 37), (2, 3, 31)), (0, 1, 1))
+(188, ((2, 47), (3, 7), (2, 5, 19)), (0, 1, 1))
+(208, ((2, 13), (11, 19), (2, 3, 5, 7)), (0, 1, 1))
+(246, ((2, 3, 41), (13, 19), (2, 31)), (1, 1, 0))
+Certified example: 114 supports ((2, 3, 19), (5, 23), (2, 29)) basic dimensions (2, 1, 1) lifted dimensions (1, 1, 0)
+Certified example: 100000000000000 supports ((2, 5), (29, 101, 281, 121499449), (2, 3, 89, 251, 746079353)) basic dimensions (0, 0, 0) lifted dimensions (0, 0, 0)
