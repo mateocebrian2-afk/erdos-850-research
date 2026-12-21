@@ -103,3 +103,7 @@ Blocker and next step. Increasing N alone leaves all larger radicals open. For a
 Adversarial AI review of the ninth manuscript, enumeration and corollaries found no outstanding objection. The reviewer independently checked the count of squarefree D by Möbius inversion and factored the 33 repeats and their 43 extensions. The smaller comparison also passed. Human review and priority confirmation remain pending.
 
 The first classification of pairs.log gives all 23 gap-two matches with even starts. Ten have square first ratio, four have square second ratio and nine have neither. Nine of ten adjacent matches have even starts. The odd adjacent example is (75,1215). To reproduce, for each record with starts z,s and gap g, test whether z*s and (z+g)*(s+g) are perfect squares with integer square roots. The next open target is a structural restriction on odd gap-two matches above the radical bound. This observed pattern supplies no proof beyond the enumerated range.
+
+### Combined submission receipt, 21 December 2026
+
+Erdős Problem a Day acknowledged receipt **69gwfg** for the two computer-assisted partial results at commit [c5d2bcc](https://github.com/mateocebrian2-afk/erdos-850-research/tree/c5d2bcc82bff660430d83e46fa527ba665357d10). This submission includes the smaller-start theorem, pair-radical theorem, comparison and full code. The site confirmed the submission is queued for an email-only verdict. The manuscripts and code are public on GitHub. No acceptance, independent human review or claim of priority is implied.
