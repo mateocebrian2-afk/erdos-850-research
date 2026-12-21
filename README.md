@@ -36,3 +36,7 @@ The search scripts provide reproducible discovery steps: run `bash rebuild.sh` (
 
 ## Two-divisibility prime-power obstruction (21 December 2026)
 For any two divisible coordinates i,j, define k=(y-x)/lcm(x+i,x+j). Then **omega(k)>=2**. The new adjacent-coordinate case does not require the third coordinate to divide and is proved using elementary valuations, congruences, LTE, and exact small cases. The nonadjacent case follows from earlier known reductions and is also proved independently in this write-up. See [TWO_DIVISIBILITY_THEOREM.md](TWO_DIVISIBILITY_THEOREM.md) and [two_divisibility_experiment.py](two_divisibility_experiment.py). Adversarial AI review passed; external review and novelty confirmation pending.
+
+
+## Even two-prime multipliers (21 December 2026)
+For any two divisible coordinates, k=(y-x)/lcm(x+i,x+j) cannot be **2p or 2p^2 for an odd prime p**. The theorem also gives necessary restrictions on the surviving configurations with k=2p^a, including p^(d-a)<=12p^a+1 for the genuinely nondivisible adjacent case. See [EVEN_TWO_PRIME_MULTIPLIERS.md](EVEN_TWO_PRIME_MULTIPLIERS.md) and [even_two_prime_check.py](even_two_prime_check.py). Adversarial AI review passed; external review and novelty confirmation pending.
