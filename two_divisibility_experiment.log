@@ -1,0 +1,9 @@
+Exact final candidate rows (k,t,c,sign,P,required):
+3 4 2 -1 57 81
+3 4 2 1 93 81
+3 4 4 -1 1089 81
+3 4 4 1 1233 81
+3 6 4 -1 1089 729
+3 6 4 1 1233 729
+Illustrative search: k<= 100000, 2<=c<= 60
+Odd prime-power k values: 9684; (k,c) passing condition (2): 166; signed tests: 332; hits: 0
