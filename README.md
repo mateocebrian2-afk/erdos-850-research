@@ -10,7 +10,7 @@ For every coordinatewise-divisible solution, **omega(g+2M) >= 3**, where g=gcd(x
 
 ## Simultaneous-square obstruction (21 December 2026)
 
-If both endpoint quotients are squares, then **omega(M) >= 3** and **rad(c0 c2) < N/8** for N=1+2M/g. This is a separate analytic result, useful to rule out support patterns even with three distinct prime factors of the endpoint parameter. See [SQUARE_ENDPOINT_THEOREM.md](SQUARE_ENDPOINT_THEOREM.md). [square_pattern_experiment.py](square_pattern_experiment.py) illustrates the criterion on finite ranges; the proof does not depend on computation. Adversarial AI review passed; human review pending.
+**Historical result, superseded by the Pell square-class obstruction below.** If both endpoint quotients are squares, then **omega(M) >= 3** and **rad(c0 c2) < N/8** for N=1+2M/g. The newer result shows the hypothesis itself is impossible. See [SQUARE_ENDPOINT_THEOREM.md](SQUARE_ENDPOINT_THEOREM.md). [square_pattern_experiment.py](square_pattern_experiment.py) illustrates the criterion on finite ranges; the proof does not depend on computation. Adversarial AI review passed; human review pending.
 
 ## Review and reproduction
 
@@ -40,3 +40,6 @@ For any two divisible coordinates i,j, define k=(y-x)/lcm(x+i,x+j). Then **omega
 
 ## Even two-prime multipliers (21 December 2026)
 For any two divisible coordinates, k=(y-x)/lcm(x+i,x+j) cannot be **2p or 2p^2 for an odd prime p**. The theorem also gives necessary restrictions on the surviving configurations with k=2p^a, including p^(d-a)<=12p^a+1 for the genuinely nondivisible adjacent case. See [EVEN_TWO_PRIME_MULTIPLIERS.md](EVEN_TWO_PRIME_MULTIPLIERS.md) and [even_two_prime_check.py](even_two_prime_check.py). Adversarial AI review passed; external review and novelty confirmation pending.
+
+## Unconditional Pell square-class obstruction (21 December 2026)
+For any 2<=m<n, if (m²-1)(n²-1) is a square then rad(n) does not divide rad(m). Applying this to m=x+1,n=y+1 excludes every #850 pair with x(x+2)y(y+2) square, without requiring any coordinatewise divisibility. In particular both endpoint quotients cannot be rational squares. This supersedes HSFEDJ. For fixed center radical R_C and combined endpoint radical R_E, there are at most 2^omega(R_E)-1 possible centers, improved to 2^(omega(R_E)-1) for even centers when there are any. See [PELL_SQUARECLASS_THEOREM.md](PELL_SQUARECLASS_THEOREM.md) and [pell_squareclass_check.py](pell_squareclass_check.py). The underlying Pell separation is a classical consequence of primitive-divisor theory; the manuscript credits Faye–Luca and Carmichael and gives an elementary proof. Application-specific novelty has not been established externally. The complete manuscript and counting corollary passed adversarial AI review. The general problem remains open.
