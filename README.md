@@ -1,8 +1,12 @@
-# A finite multiplier exclusion for Erdős problem 850
+# Research on Erdős problem 850
 
 **Computer-assisted partial result (21 December 2026).** For positive integers x<y with equal radicals at three consecutive coordinates, assume x+i divides y+i for i=0,1,2. Write M=(y-x)/lcm(x,x+1,x+2). The certificate excludes every integer M from 301 through 1000. This extends the interval reported by Chowdhury (through 300) in this branch only. It is not a solution of the general open problem.
 
 Project initiated and directed by Mateo Cebrian Fraile; mathematical research, implementation and first adversarial review were performed using ChatGPT and an AI subagent. No human peer review or acceptance by the catalog is claimed.
+
+## New analytic result (21 December 2026)
+
+For every coordinatewise-divisible solution, **omega(g+2M) >= 3**, where g=gcd(x,x+2) and omega counts distinct prime factors. This rules out the entire two-prime case without bounding M, extending Chowdhury's earlier one-prime exclusion and two-prime shape reduction. See [TWO_PRIME_THEOREM.md](TWO_PRIME_THEOREM.md) for the self-contained proof. AI adversarial review found no unresolved objections and supplied a simplification; external review is pending. The general problem remains open. The optional `two_prime_experiment.py` gives illustrative counts only and is not part of the proof.
 
 ## Review and reproduction
 
