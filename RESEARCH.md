@@ -35,3 +35,5 @@ Analyze the three-prime endpoint case, where one endpoint quotient must be a pri
 
 ## Publication status
 Public repository: https://github.com/mateocebrian2-afk/erdos-850-research . All 16 published files were checked against their local Git blob hashes. The proof and certificate were submitted using immutable commit `dd7efab957e50fb8a85b7c67a5b3277d2cc19d45` on 2026-12-21 to Erdős Problem a Day, as a partial result. The site confirmed receipt and placed it in the review queue (submission reference TGD4HR). No acceptance or external mathematical verdict has been issued. If published by the catalog, the submission page will be https://erdosproblemaday.com/submission/tgd4hr .
+
+The second analytic theorem was submitted on 2026-12-21 as a distinct follow-up partial result, linked to immutable commit `bdf9e8b407dd685497d0d0a1847e45fc4e3a4f07`. Receipt: 2YUMTT, review pending. If published by the catalog, it will appear at https://erdosproblemaday.com/submission/2yumtt . No external verdict or acceptance has been received.
