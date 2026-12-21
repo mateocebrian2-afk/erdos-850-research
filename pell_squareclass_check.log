@@ -1,0 +1,3 @@
+Integer Chebyshev bases 2..100; 1 <= r < s <= 50: 121,275 pairs passed.
+Odd indices k <= 101, primes dividing each base: 8,721 valuation checks passed.
+No counterexample in these finite tests (illustration, not proof).
