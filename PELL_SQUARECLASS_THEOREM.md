@@ -1,5 +1,7 @@
 # A Pell square-class obstruction for Erdős problem 850
 
+**Priority update (21 December 2026):** The follow-up [PAIRWISE_SUPPORT_RANK.md](PAIRWISE_SUPPORT_RANK.md) identifies Størmer's 1897 theorem as an additional exact classical antecedent for the squareclass approach: fixed radical and squarefree part of the product of any two coordinates already imply uniqueness, without requiring the third radical. The new manuscript credits Størmer and develops a separate support-rank criterion. No claim of novelty for the classical squareclass separation is made.
+
 21 December 2026 — partial result; external review and application-specific
 novelty confirmation pending.
 
