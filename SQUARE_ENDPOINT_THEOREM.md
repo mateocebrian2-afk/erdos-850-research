@@ -1,5 +1,7 @@
 # A simultaneous-square obstruction for Erdős problem 850
 
+**Update (21 December 2026):** superseded by [PELL_SQUARECLASS_THEOREM.md](PELL_SQUARECLASS_THEOREM.md). The stronger theorem shows that two rational-square endpoint quotients are impossible, even without any coordinatewise divisibility assumption. The conditional bounds below are retained for the historical record and are now vacuous under the full #850 hypotheses.
+
 Analytic partial theorem, 21 December 2026. A distinct follow-up to the finite multiplier result (submission TGD4HR) and the uniform endpoint two-prime obstruction (submission 2YUMTT).
 
 ## Statement
