@@ -1,0 +1,37 @@
+Uniform even-t check: (p,a,t,u,sign,P,required)
+3 1 6 8 -1 4473 729
+3 1 6 8 1 4761 729
+3 1 8 8 -1 4473 6561
+3 1 8 8 1 4761 6561
+3 1 8 32 -1 73185 6561
+3 1 8 32 1 74337 6561
+3 1 10 32 -1 73185 59049
+3 1 10 32 1 74337 59049
+3 2 10 8 -1 41049 59049
+3 2 10 8 1 41913 59049
+11 1 6 32 -1 989153 1771561
+11 1 6 32 1 993377 1771561
+13 1 6 64 -1 5532865 4826809
+13 1 6 64 1 5542849 4826809
+Uniform odd-t check: 3 -1 255 243
+Uniform odd-t check: 3 1 327 243
+Uniform odd-t check: 5 -1 3085 3125
+Uniform odd-t check: 5 1 3325 3125
+Remaining power-of-two tests:
+adj a1 critical 3 4 -1 52030
+adj a1 critical 3 4 1 53002
+adj a2 d5 3 5 -1 470962
+adj a2 d5 3 5 1 473878
+adj a2 d5 5 5 -1 78106376
+adj a2 d5 5 5 1 78143876
+adj a2 d5 7 5 -1 2259701494
+adj a2 d5 7 5 1 2259903178
+adj a2 d5 11 5 -1 207498431834
+adj a2 d5 11 5 1 207500364446
+adj a2 d1 5 1 -1 856
+adj a2 d1 13 1 -1 16576
+adj a2 d1 29 1 -1 190096
+adj a2 d1 37 1 -1 397048
+nonadj a2 d1 5 1 0 496
+nonadj a2 d1 13 1 0 8776
+All exact checks passed.
