@@ -2,7 +2,7 @@
 Date: 2026-12-21
 
 ## Status
-Computer-assisted partial theorem verified by two exact checkers, including an adversarial AI subagent. No mathematical objections remain from that review. External human review pending. The general question is open.
+The eighth result excludes all smaller starts through ten million without bounding the partner. Adversarial AI review passed. External review and priority assessment are pending. The general question is open.
 
 ## Selection and literature
 The catalogs consulted were https://erdosproblemaday.com/ and https://github.com/teorth/erdosproblems. Several candidate problems were deprioritized because of recent claimed or established results (including 506, 993, 617, 647 and 677); no claim is made here about their final status. Problem 850 was chosen because of a specific extendable computational theorem and transparent exact certificates.
@@ -83,3 +83,11 @@ Blocker: positive-dimensional images remain (11,804 starts in the sample); no ar
 
 ### Seventh submission receipt
 - 2026-12-21: submitted the fixed-support pairwise rank criterion and 2-primary lifted sieve, immutable commit `6ad600a184bd7e7a6fac508462632c986c982a33`, to Erdős Problem a Day as a partial result. Receipt **7QE6ZS**; site confirmed the result is in the queue and a confirmation email is on its way. If published: https://erdosproblemaday.com/submission/7qe6zs . Clearly credited Størmer's classical theorem, generic modular sieve techniques and AI authorship; asked for application-specific novelty review. External verdict and acceptance pending.
+
+## Eighth result, 21 December 2026
+
+See SMALLER_START_BOUND.md and RELATED_WORK.md. The latter pins seven GitHub projects, including the prime-power exclusion from OMEGA-850, the finite-height computations of Wang and Chowdhury, and a counterexample to an endpoint-only inference. We use no previous numerical bound. The positive-dimensional cases left by the seventh test suggested enumerating all distinct parity differences and exploiting Størmer on every pair. Direct continued fractions for the larger coefficient left 1,629 of the first 100,000 undecided at a 2,000-step limit. Working first with the squarefree coefficient and lifting by the exact least Pell index proved more effective.
+
+The first complete pass with 100,000 steps per continued fraction left x = 5,052,646 and 5,683,064 undecided. Both fail the prime support test on the fundamental coefficient with a larger budget. A fresh complete pass with a final 500,000-step fallback covered 100 consecutive blocks of 100,000 starts, with 1,149,856 parity triples tested and zero unresolved. The reviewer checked the arguments, code, totals and contiguous log, reran crosscheck.py and carried out independent tests. The auxiliary tests alone do not prove the theorem.
+
+Next step. Replace the smaller-start limit by a bound on the radical of a pair product. For a reduced coordinate ratio a/b, odd primes of the complementary two positions must divide a-b. Enumerate the Pell centers with small radical and examine every pair with identical ordered supports.

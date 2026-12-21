@@ -1,5 +1,7 @@
 # Research on Erdős problem 850
 
+**Latest smaller-start theorem.** Every solution must have x > 10,000,000, with no bound assumed on y. See [proof and reproduction](SMALLER_START_BOUND.md), [verifier](verify_smaller.py), [complete log](verified.log) and [comparison with seven other projects](RELATED_WORK.md). The general question and external assessment remain open.
+
 **Computer-assisted partial result (21 December 2026).** For positive integers x<y with equal radicals at three consecutive coordinates, assume x+i divides y+i for i=0,1,2. Write M=(y-x)/lcm(x,x+1,x+2). The certificate excludes every integer M from 301 through 1000. This extends the interval reported by Chowdhury (through 300) in this branch only. It is not a solution of the general open problem.
 
 Project initiated and directed by Mateo Cebrian Fraile; mathematical research, implementation and first adversarial review were performed using ChatGPT and an AI subagent. No human peer review or acceptance by the catalog is claimed.
