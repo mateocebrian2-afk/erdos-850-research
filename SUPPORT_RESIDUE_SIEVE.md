@@ -230,5 +230,5 @@ before public submission.
    structural target). The present sieve does not prove their absence.
 4. Only after independent review, update the upstream README and decide
    whether to submit this as an incremental partial result or combine
-   it with later work. No submission or public repository write has
-   been made.
+   it with later work. No external catalog submission has been made; this contribution is in
+   a separate review branch.
