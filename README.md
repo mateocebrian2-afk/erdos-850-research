@@ -8,6 +8,10 @@ Project initiated and directed by Mateo Cebrian Fraile; mathematical research, i
 
 For every coordinatewise-divisible solution, **omega(g+2M) >= 3**, where g=gcd(x,x+2) and omega counts distinct prime factors. This rules out the entire two-prime case without bounding M, extending Chowdhury's earlier one-prime exclusion and two-prime shape reduction. See [TWO_PRIME_THEOREM.md](TWO_PRIME_THEOREM.md) for the self-contained proof. AI adversarial review found no unresolved objections and supplied a simplification; external review is pending. The general problem remains open. The optional `two_prime_experiment.py` gives illustrative counts only and is not part of the proof.
 
+## Simultaneous-square obstruction (21 December 2026)
+
+If both endpoint quotients are squares, then **omega(M) >= 3** and **rad(c0 c2) < N/8** for N=1+2M/g. This is a separate analytic result, useful to rule out support patterns even with three distinct prime factors of the endpoint parameter. See [SQUARE_ENDPOINT_THEOREM.md](SQUARE_ENDPOINT_THEOREM.md). [square_pattern_experiment.py](square_pattern_experiment.py) illustrates the criterion on finite ranges; the proof does not depend on computation. Adversarial AI review passed; human review pending.
+
 ## Review and reproduction
 
 Python 3.8+; only the standard library is required. From this directory, without Python's optimization flag:
