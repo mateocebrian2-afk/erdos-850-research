@@ -1,0 +1,10 @@
+Range 1 100000
+fixed_candidates 2385
+fixed_starts 1799
+linked_candidates 213
+linked_starts 186
+rank_candidates 617
+rank_starts 537
+unlinked_candidates 581
+unlinked_starts 505
+Examples passing all unlinked moduli and failing linkage [(224, ((2, 7), (3, 5), (2, 113)), (14, 15, 1), 241), (798, ((2, 3, 7, 19), (17, 47), (2, 5)), (38, 1, 2), 29), (1704, ((2, 3, 71), (5, 11, 31), (2, 853)), (6, 1, 1706), 13), (1840, ((2, 5, 23), (7, 263), (2, 3, 307)), (10, 1841, 2), 41), (2744, ((2, 7), (3, 5, 61), (2, 1373)), (14, 15, 1), 17)]

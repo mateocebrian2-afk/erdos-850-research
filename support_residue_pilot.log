@@ -1,0 +1,54 @@
+Self-checks: exhaustive small modular sets and 2000 realized starts passed.
+Range 1 100000
+baseline_candidates 7815
+baseline_local_unique 67502
+baseline_local_unresolved 4687
+candidate_excluded_joint 1066
+candidate_excluded_power 974
+candidate_excluded_prime 3390
+candidate_survives 2385
+modulus_11 5
+modulus_120 139
+modulus_1260 356
+modulus_128 36
+modulus_13 594
+modulus_168 118
+modulus_17 382
+modulus_19 119
+modulus_23 1
+modulus_240 365
+modulus_25 9
+modulus_29 264
+modulus_31 375
+modulus_32 813
+modulus_360 88
+modulus_37 159
+modulus_41 332
+modulus_43 157
+modulus_49 1
+modulus_5 213
+modulus_53 11
+modulus_61 138
+modulus_64 105
+modulus_7 27
+modulus_71 2
+modulus_73 175
+modulus_89 233
+modulus_9 10
+modulus_97 203
+new_local_unique 2888
+new_local_unresolved 1799
+single_support 27811
+starts 100000
+New modular uniqueness examples:
+(144, ((2, 3), (5, 29), (2, 73)), 1, [((6, 1, 146), ('prime', 73))])
+(386, ((2, 193), (3, 43), (2, 97)), 1, [((2, 3, 1), ('prime', 97))])
+(552, ((2, 3, 23), (7, 79), (2, 277)), 1, [((6, 553, 2), ('prime', 31))])
+(560, ((2, 5, 7), (3, 11, 17), (2, 281)), 1, [((2, 1, 562), ('prime', 31))])
+(679, ((7, 97), (2, 5, 17), (3, 227)), 1, [((679, 2, 1), ('prime', 97))])
+(710, ((2, 5, 71), (3, 79), (2, 89)), 1, [((71, 1, 178), ('prime', 31))])
+(734, ((2, 367), (3, 5, 7), (2, 23)), 1, [((734, 7, 1), ('power', 64))])
+(774, ((2, 3, 43), (5, 31), (2, 97)), 1, [((6, 1, 194), ('prime', 13))])
+(962, ((2, 13, 37), (3, 107), (2, 241)), 1, [((2, 3, 241), ('prime', 37))])
+(1040, ((2, 5, 13), (3, 347), (2, 521)), 3, [((26, 1, 1042), ('power', 32)), ((5, 1, 1042), ('joint', 360)), ((2, 1, 1042), ('power', 32))])
+End.
