@@ -1,0 +1,14 @@
+Independent affine solver: 700 brute-force systems passed.
+Independent affine image: 350 brute-force systems passed.
+2,000 realized triples retained.
+Range 1 100000
+excluded_linked_prime 393
+excluded_new_prime 11
+excluded_support_joint 1768
+fixed_surviving_candidates 2385
+fixed_unresolved_starts 1799
+linked_surviving_candidates 213
+linked_unresolved_starts 186
+new_unique_starts 1613
+starts 100000
+Examples {'support_joint': (216, ((2, 3), (7, 31), (2, 109)), (6, 7, 2), None), 'linked_prime': (224, ((2, 7), (3, 5), (2, 113)), (14, 15, 1), 241), 'new_prime': (3864, ((2, 3, 7, 23), (5, 773), (2, 1933)), (14, 1, 3866), 181)}
