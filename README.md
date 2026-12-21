@@ -32,3 +32,7 @@ The search scripts provide reproducible discovery steps: run `bash rebuild.sh` (
 - verify.py, adversarial_verify.py: exact checking code.
 - verification.log, adversarial_verification.log: checked outputs.
 - search.py, partition.py, valuation.py, strengthen.py, kernel.py, finalize.py, composite.py, rebuild.sh: search and generation.
+
+
+## Two-divisibility prime-power obstruction (21 December 2026)
+For any two divisible coordinates i,j, define k=(y-x)/lcm(x+i,x+j). Then **omega(k)>=2**. The new adjacent-coordinate case does not require the third coordinate to divide and is proved using elementary valuations, congruences, LTE, and exact small cases. The nonadjacent case follows from earlier known reductions and is also proved independently in this write-up. See [TWO_DIVISIBILITY_THEOREM.md](TWO_DIVISIBILITY_THEOREM.md) and [two_divisibility_experiment.py](two_divisibility_experiment.py). Adversarial AI review passed; external review and novelty confirmation pending.
