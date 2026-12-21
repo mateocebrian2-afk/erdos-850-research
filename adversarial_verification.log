@@ -1,0 +1,7 @@
+composite verified 827 2 ((2, 23), (5, 11), (3,)) 791
+composite verified 827 2 ((3,), (5, 11), (2, 23)) 791
+composite verified 857 2 ((2, 11), (3, 5, 19), (13,)) 553
+composite verified 857 2 ((2, 13), (3, 5, 19), (11,)) 1037
+composite verified 857 2 ((11,), (3, 5, 19), (2, 13)) 1037
+composite verified 857 2 ((13,), (3, 5, 19), (2, 11)) 553
+SUCCESS independent direct subgroup verification Counter({'valuation': 1776, 'simple': 728, 'order': 370, 'kernel': 96, 'power': 12, 'composite': 6})

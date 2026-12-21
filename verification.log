@@ -1,0 +1,4 @@
+Checked exact certificate categories: {'valuation': 1776, 'mod': 728, 'strong_mod': 466, 'power': 12, 'composite': 6}
+Unresolved patterns: []
+Unresolved multipliers: []
+PASS: all multipliers 301..1000 excluded in the coordinatewise-divisible branch.
