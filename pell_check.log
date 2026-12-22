@@ -1,0 +1,9 @@
+Odd-index identities and progression checks passed
+Core limit 1000000
+Direct agreement through 1000000 tagged starts 2703
+A count 1107 b > 1 126 max (y, core, b) (46598617437123, 386165, 10985)
+B count 1058 b > 1 67 max (y, core, b) (239986169471167, 849583, 16807)
+C count 750 b > 1 49 max (y, core, b) (12141494448, 103201, 343)
+Distinct starts 2912 tagged starts 2915
+First successful test [('13', 5), ('17', 1), ('41', 1), ('5', 2895), ('mod 8', 9), ('order 25', 1)]
+Certified 2912
