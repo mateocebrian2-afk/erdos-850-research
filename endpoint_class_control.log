@@ -1,0 +1,3 @@
+Genuine starts 10000
+Exact Pell-index square quotients 2420
+Baseline canonical split screen [('budget', 22), ('exclude', 1904), ('possible', 5864), ('square_pair', 25)] examples {'exclude': (144, ((2, 3), (5, 29), (2, 73)), (6, 1, 146))}
