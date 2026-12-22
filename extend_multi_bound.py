@@ -1,0 +1,78 @@
+"""Reproduce the full-problem interval exclusion with the simultaneous sieve.
+Run without -O, on a platform supporting multiprocessing fork.
+"""
+import argparse
+from collections import Counter
+import multiprocessing as mp
+import multi_linked as m
+import support_residue_sieve as s
+import verify_smaller as v
+
+def block(ab):
+    lo,hi=ab
+    c=Counter()
+    for x in range(lo,hi+1):
+        c["starts"]+=1
+        S=tuple(v.support(x+i,spf) for i in range(3))
+        if min(map(len,S))<2:
+            c["single_support"]+=1;continue
+        base=list(v.candidates(x,S,spf))
+        c["baseline_candidates"]+=len(base)
+        if not base:
+            c["baseline_unique"]+=1;continue
+        fixed=[F for F in base if s.first_failure(S,F) is None]
+        c["fixed_candidates"]+=len(fixed)
+        if not fixed:
+            c["fixed_unique"]+=1;continue
+        remain=[]
+        for F in fixed:
+            reason,rows,choices=m.prepare(x,S,F,spf)
+            if reason:
+                c["exclude_"+reason]+=1;continue
+            c["single_candidates"]+=1
+            r,n=m.search(rows,choices)
+            if r=="inconsistent":
+                c["exclude_multi"]+=1
+            else:
+                c["multi_"+r]+=1
+                remain.append(F)
+        c["multi_candidates"]+=len(remain)
+        if not remain:
+            c["multi_unique"]+=1;continue
+        fail=False
+        for F in remain:
+            for limit in (1500,12000,100000,500000):
+                t=v.eliminate(S,F,limit)
+                if t!="budget":break
+            c["pell_"+t]+=1
+            if t=="budget":
+                print("UNRESOLVED",x,S,F,flush=True)
+                fail=True
+        c["unresolved" if fail else "pell_unique"]+=1
+    assert c["starts"]==sum(c[k] for k in ("single_support","baseline_unique","fixed_unique","multi_unique","pell_unique","unresolved"))
+    assert c["fixed_candidates"]==c["single_candidates"]+sum(c["exclude_"+k] for k in ("support_joint","new_prime","linked_prime"))
+    assert c["single_candidates"]==c["multi_candidates"]+c["exclude_multi"]
+    assert c["multi_candidates"]==c["multi_possible"]+c["multi_budget"]==sum(c["pell_"+k] for k in ("fundamental_outside_prime","rank_mod_excluded","square_pair","budget"))
+    return lo,hi,c
+
+if __name__=="__main__":
+    assert __debug__
+    p=argparse.ArgumentParser()
+    p.add_argument("--lo",type=int,default=12000001)
+    p.add_argument("--hi",type=int,default=13000000)
+    p.add_argument("--workers",type=int,default=7)
+    p.add_argument("--block-size",type=int,default=100000)
+    a=p.parse_args()
+    assert 1<=a.lo<=a.hi and a.workers>0 and a.block_size>0
+    spf=v.sieve(a.hi+2)
+    tasks=[(lo,min(lo+a.block_size-1,a.hi)) for lo in range(a.lo,a.hi+1,a.block_size)]
+    totals=Counter();last=a.lo-1
+    with mp.get_context("fork").Pool(a.workers) as pool:
+        for lo,hi,c in pool.imap(block,tasks):
+            assert lo==last+1 and c["starts"]==hi-lo+1
+            last=hi;totals.update(c)
+            print(lo,hi,sorted(c.items()),flush=True)
+    assert last==a.hi and totals["starts"]==a.hi-a.lo+1
+    print("TOTALS",sorted(totals.items()),flush=True)
+    assert totals["unresolved"]==0
+    print("Verified",a.lo,a.hi,"without a partner height cutoff.",flush=True)

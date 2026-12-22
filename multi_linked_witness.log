@@ -1,0 +1,8 @@
+moduli (17,) period 16 signature sizes (8, 4, 4) target sizes (1,) compatible 1
+moduli (193,) period 64 signature sizes (32, 32, 16) target sizes (13,) compatible 13
+moduli (97,) period 32 signature sizes (16, 16, 16) target sizes (14,) compatible 14
+moduli (17, 193) period 64 signature sizes (256, 128, 64) target sizes (1, 13) compatible 13
+moduli (17, 97) period 32 signature sizes (128, 64, 32) target sizes (1, 14) compatible 9
+moduli (193, 97) period 64 signature sizes (256, 256, 256) target sizes (13, 14) compatible 39
+moduli (17, 193, 97) period 64 signature sizes (512, 256, 512) target sizes (1, 13, 14) compatible 0
+Strict three-prime obstruction confirmed using modular powers only.
