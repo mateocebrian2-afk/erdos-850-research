@@ -2,7 +2,7 @@
 Date: 2026-12-21
 
 ## Status
-The fifteenth result excludes all smaller starts through thirty million without bounding the partner (earlier: ten million in the eighth result). The ninth result bounds pair radicals and the radical of the common difference independently of either height. Adversarial AI review passed. External review and priority assessment are pending. The general question is open.
+The seventeenth result excludes all smaller starts through fifty million without bounding the partner (earlier: ten million in the eighth result). The ninth result bounds pair radicals and the radical of the common difference independently of either height. Adversarial AI review passed. External review and priority assessment are pending. The general question is open.
 
 ## Selection and literature
 The catalogs consulted were https://erdosproblemaday.com/ and https://github.com/teorth/erdosproblems. Several candidate problems were deprioritized because of recent claimed or established results (including 506, 993, 617, 647 and 677); no claim is made here about their final status. Problem 850 was chosen because of a specific extendable computational theorem and transparent exact certificates.
@@ -224,3 +224,7 @@ Next: raise the global squarefree-product cutoff above 5M with `quartic_squarefr
 `quartic_squarefree.py --max-D 20000000 --block-size 100000 --workers 4` (about 55 minutes; the first block, with b up to 10M for small d, dominates) enumerates by Bennett's Theorem 2.2 all 2,042 positive starts with D(t)<=20M, across 2,022 distinct D; greatest start 76,069,501,248 (D=14,066,106). Totals: 12,158,574 squarefree d, 89,027,742 pairs (b,d), 2,813 exact Pell tests. `quartic_anchor_check.py` excludes all 2,042 as anchors (727 single-prime coordinates, 1,240 parity-unique, 75 by final Pell tests on 96 candidates). New `quartic_audit_20m.py` reuses the reviewed audit functions: block accounting and direct checks of every point, 5M list equal to the D<=5M subset, independent divisor-pair count, and direct subset enumeration agreeing at all 1,315 multi-prime anchors. Thus **D(x),D(y)>20,000,000** for every solution. Not independently reviewed.
 
 Next: pass the 20M cutoff to the interval pipeline (it is a stronger valid filter) and extend beyond x>30M.
+
+## Seventeenth result: smaller-start extension to 50 million, 22 December 2026
+
+`extend_middle_reconstruct.py --bound 20000000 --workers 4` (new option; only the audited cutoffs 5M and 20M are accepted) on 30,000,001–50,000,000, twenty runs of 1,000,000 starts in ten contiguous blocks each. Every run ends with `Verified ... squarefree cutoff 20000000 without a partner height cutoff` and zero `UNRESOLVED`. Totals over 20,000,000 starts: 3,344,187 single-prime coordinates; 2,537,337 baseline candidates; 270,928 removed by D>20M; 683,701 fixed-sieve survivors; 291,404 survive the middle stage (6 removed by exact reconstruction to the anchor); 268,702 removed by single-prime linked sieves (207,890 support_joint, 1,470 new_prime, 59,342 linked_prime) and the remaining 22,702 by the joint sieve. No candidate reached the final Pell stage. Hence **x>50,000,000**, with no bound on y. Log: `middle_reconstruct_30_50M.log`. Not independently rerun; no external review.
