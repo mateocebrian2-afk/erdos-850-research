@@ -1,0 +1,67 @@
+q 13 17 23 37 41 43 53 61 67 71 73 89 97 101 103 109 113 127 131 137 149 151 157 163 173 181 191 193 197 199 211 223 229 233 239 241 251 257 269 277 281 293 307 311 313 317 331 521
+Q 2286211667837358617551667258425562919096108025540258887837020697156099551276930784609566111603020212721
+20002925 patterns 256 starts 5 20002925
+  a 0 markers (19963, 1, 2)
+  a 1 markers (19963, 1, 0)
+  a 2 markers (19963, 1, 0)
+20012283 patterns 64 starts 3 20012283
+  a 0 markers (4002457, 2, 1)
+  a 1 markers (5003071, 1, 0)
+  a 2 markers (4002457, 2, 1)
+20018408 patterns 256 starts 2 8 20018408
+  a 0 markers (5, 2, 1) (29, 2, 1)
+  a 1 markers (5, 2, 0) (29, 2, 0)
+  a 2 markers (5, 2, 0) (29, 2, 0)
+20020608 patterns 256 starts 6 48 20020608
+  a 0 markers (5, 2, 1) (1931, 0, 1)
+  a 1 markers (5, 2, 0) (1931, 0, 2)
+  a 2 markers (5, 2, 0) (1931, 0, 1)
+20045767 patterns 256 starts 1 7 20045767
+  a 0 markers (7, 0, 1) (1279, 0, 2)
+  a 1 markers (7, 0, 2) (1279, 0, 2)
+  a 2 markers (7, 0, 1) (6681923, 2, 0)
+20047111 patterns 256 starts 1 7 20047111
+  a 0 markers (7, 0, 1) (31, 0, 1)
+  a 1 markers (7, 0, 2) (31, 0, 2)
+  a 2 markers (7, 0, 1) (31, 0, 1)
+20049134 patterns 512 starts 2 14 20049134
+  a 0 markers (5, 1, 2) (4723, 1, 2)
+  a 1 markers (5, 1, 0) (283, 1, 0)
+  a 2 markers (5, 1, 0) (283, 1, 0)
+20061848 patterns 128 starts 2 8 20061848
+  a 0 markers (5, 2, 1) (401237, 2, 1)
+  a 1 markers (5, 2, 0) (401237, 2, 0)
+  a 2 markers (5, 2, 0) (401237, 2, 0)
+20067607 patterns 128 starts 1 7 20067607
+  a 0 markers (7, 0, 1) (11, 1, 2)
+  a 1 markers (7, 0, 2) (11, 1, 0)
+  a 2 markers (7, 0, 1) (11, 1, 0)
+20070968 patterns 128 starts 2 8 20070968
+  a 0 markers (5, 2, 1) (2007097, 2, 1)
+  a 1 markers (5, 2, 0) (2007097, 2, 0)
+  a 2 markers (5, 2, 0) (2007097, 2, 0)
+20076248 patterns 128 starts 2 8 20076248
+  a 0 markers (5, 2, 1) (16061, 2, 1)
+  a 1 markers (5, 2, 0) (16061, 2, 0)
+  a 2 markers (5, 2, 0) (16061, 2, 0)
+20083928 patterns 128 starts 2 8 20083928
+  a 0 markers (5, 2, 1) (2510491, 0, 1)
+  a 1 markers (5, 2, 0) (2008393, 2, 0)
+  a 2 markers (5, 2, 0) (2008393, 2, 0)
+20084406 patterns 512 starts 6 20084406
+  a 0 markers (19, 0, 2)
+  a 1 markers (19, 0, 2)
+  a 2 markers (79, 1, 0)
+20095831 patterns 64 starts 1 7 20095831
+  a 0 markers (7, 0, 1) (2511979, 1, 2)
+  a 1 markers (7, 0, 2) (2511979, 1, 0)
+  a 2 markers (7, 0, 1) (2511979, 1, 0)
+20097027 patterns 256 starts 27 20097027
+  a 0 markers (487, 2, 1)
+  a 1 markers (487, 2, 0)
+  a 2 markers (487, 2, 0)
+21821191 patterns 512 starts 1 7 21821191
+  a 0 markers (7, 0, 1) (271, 0, 1)
+  a 1 markers (7, 0, 2) (139, 2, 0)
+  a 2 markers (7, 0, 1) (139, 2, 0)
+patterns 3840 classes 44 marker checks 84
