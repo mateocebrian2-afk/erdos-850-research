@@ -1,0 +1,16 @@
+Shapes 42 coefficient rows 48932
+After foreign tests at W: 19392 [(900, 9276), (1764, 460), (1800, 4392), (3528, 88), (4356, 4258), (4900, 542), (6084, 36), (6300, 340)]
+After 3 19230
+After 5 17686
+After 7 4518
+After 11 3400
+After 13 832
+After 19 298
+After 17 294
+After 31 62
+After 37 44
+After 43 38
+After 61 24
+After 73 2
+Last rows [(2, (2, 3, 5), (4, 9, 25), (19, 13, 1)), (2, (5, 3, 2), (25, 9, 4), (1, 13, 19))]
+No rows left for V <= 1000
