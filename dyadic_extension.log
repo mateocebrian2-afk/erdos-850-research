@@ -1,0 +1,111 @@
+s 3 gain sign -1 pairs 1218094
+period 6 states 1979575
+period 12 states 1140978
+period 24 states 684096
+period 120 states 597908
+period 360 states 509618
+period 720 states 246057
+period 5040 states 160835
+period 10080 states 98425
+period 110880 states 7837
+period 1441440 states 434
+period 4324320 states 451
+period 73513440 states 0
+period 1396755360 states 0
+s 3 gain sign 1 pairs 1218094
+period 6 states 2131616
+period 12 states 760501
+period 24 states 526137
+period 120 states 114503
+period 360 states 69526
+period 720 states 35986
+period 5040 states 2813
+period 10080 states 1891
+period 110880 states 7
+period 1441440 states 0
+period 4324320 states 0
+period 73513440 states 0
+period 1396755360 states 0
+s 4 gain sign -1 pairs 1218094
+period 6 states 1370602
+period 12 states 1369197
+period 24 states 1004547
+period 120 states 886367
+period 360 states 611421
+period 720 states 317923
+period 5040 states 24693
+period 10080 states 14066
+period 110880 states 1045
+period 1441440 states 1
+period 4324320 states 1
+period 73513440 states 1
+period 1396755360 states 1
+residue 1 1 12 equal exponents
+s 4 loss sign -1 pairs 228442
+period 6 states 456884
+period 12 states 228442
+period 24 states 140352
+period 120 states 112618
+period 360 states 57859
+period 720 states 26719
+period 5040 states 3024
+period 10080 states 1028
+period 110880 states 175
+period 1441440 states 54
+period 4324320 states 36
+period 73513440 states 26
+period 1396755360 states 5
+residue 976 37 1059194222 excluded modulo 4993
+residue 1424 233 889279022 excluded modulo 4993
+residue 2144 743 107085662 excluded modulo 4561
+residue 2824 919 408973826 excluded modulo 7393
+residue 2848 991 1029604382 excluded modulo 7393
+s 4 gain sign 1 pairs 1218094
+period 6 states 2436086
+period 12 states 1825567
+period 24 states 1278242
+period 120 states 303661
+period 360 states 117158
+period 720 states 63049
+period 5040 states 3771
+period 10080 states 2202
+period 110880 states 1390
+period 1441440 states 8
+period 4324320 states 8
+period 73513440 states 6
+period 1396755360 states 2
+residue 1 1 12 equal exponents
+residue 6 1 1396755356 order modulo 17
+s 5 gain sign -1 pairs 1218094
+period 6 states 1675035
+period 12 states 1141000
+period 24 states 1173953
+period 120 states 293690
+period 360 states 164250
+period 720 states 77176
+period 5040 states 31586
+period 10080 states 19123
+period 110880 states 1531
+period 1441440 states 4
+period 4324320 states 5
+period 73513440 states 1
+period 1396755360 states 1
+residue 1 1 1396755356 equal exponents
+s 5 gain sign 1 pairs 1218094
+period 6 states 2283915
+period 12 states 1140805
+period 24 states 755360
+period 120 states 572503
+period 360 states 387596
+period 720 states 184025
+period 5040 states 15829
+period 10080 states 9792
+period 110880 states 8161
+period 1441440 states 7438
+period 4324320 states 7653
+period 73513440 states 427
+period 1396755360 states 4
+residue 2073 1 955674720 support on 31
+residue 2473 1 1249728480 support on 31
+residue 2615 1 1102701600 support on 31
+residue 2885 1 1029188160 support on 31
