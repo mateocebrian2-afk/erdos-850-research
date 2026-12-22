@@ -2,7 +2,7 @@
 Date: 2026-12-21
 
 ## Status
-The eighth result excludes all smaller starts through ten million without bounding the partner. The ninth result bounds pair radicals and the radical of the common difference independently of either height. Adversarial AI review passed. External review and priority assessment are pending. The general question is open.
+The seventeenth result excludes all smaller starts through fifty million without bounding the partner (earlier: ten million in the eighth result). The ninth result bounds pair radicals and the radical of the common difference independently of either height. Adversarial AI review passed. External review and priority assessment are pending. The general question is open.
 
 ## Selection and literature
 The catalogs consulted were https://erdosproblemaday.com/ and https://github.com/teorth/erdosproblems. Several candidate problems were deprioritized because of recent claimed or established results (including 506, 993, 617, 647 and 677); no claim is made here about their final status. Problem 850 was chosen because of a specific extendable computational theorem and transparent exact certificates.
@@ -196,3 +196,35 @@ Next: replace parity-triple searching by candidate endpoint-squarefree d searchi
 ### Submission receipt — 22 December 2026
 
 Erdős Problem a Day confirmed receipt **q5pdtn** for [commit 564dd01](https://github.com/mateocebrian2-afk/erdos-850-research/tree/564dd01eb2a889319d9d345bbf78d47f5e2372f7), supplement to pd93h5. Submitted as a partial result: synchronized Pell ranks, unbounded exact fibre recovery for fixed (d,R), canonical endpoint classes, the rank bound and the smaller-start exclusion through 16M. The form credits prior published theorems and Luis Cebrian Fraile's earlier contributions, discloses AI review and its limits, and confirms an email-only review queue; no public posting consent, external verdict, priority determination or human peer review is claimed.
+
+## Contributed inverse-generation and cubic-ratio methods (PRs 3–9), 22 December 2026
+
+Seven contributions prepared with ChatGPT at the request of Luis Cebrian Fraile were merged after the fourteenth result. None changes the smaller-start cutoff or the squarefree-product cutoff; each is a partial result pending external review, with no priority claim. Summary in merge order:
+
+- **INVERSE_RANK_CLOSURE.md (PR 3).** For T_k with k=2^a u, u odd, the ranks of central primes are exactly {2^a v : v | u}. Ordered prime supports can therefore be generated from a pool by trying only rank-closed index sets.
+- **ENDPOINT_RANK_POOLS.md (PR 4).** The analogous complete rank theorem for the second Pell component U_k (a Lehmer/Størmer-type primitive-divisor argument, credited) gives an inverse endpoint enumeration. For the pool of primes through 31: 474 of 2,047 parameters survive, 591 centers, all 29 positive extensions fail. Consequence: in any collision at least two of the three positions have a prime divisor above 31.
+- **AFFINE_ENDPOINTS.md (PR 5).** Mandatory center primes and external residues become affine F_2 constraints on the squarefree endpoint product; only solution masks are enumerated. A forced-side lemma and Dirichlet construction give infinite families of pools with no gap-two pair at any height.
+- **CUBIC_RATIO.md (PR 6).** With U/V=m^3/n reduced, rad(m^2-1) divides U-V, and every prime of V forces v_p(|b-a|)=2v_p(m). Reduced fractions a/b of (n-m)/(m^3-m) with no even positive valuation in |b-a| and b<=2,000,001a are excluded by the pair-radical bound, outside the coordinatewise-divisible branch.
+- **CUBIC_RESIDUES.md (PR 7).** Joint residue test for both centers modulo squarefree Q; a uniform modulo-55 obstruction excludes 16 residue classes of U/V when all pool primes are powers of 2 mod 55, with two infinite families showing strict gain over the separate tests at 5 and 11.
+- **CUBIC_POWERS.md (PR 8).** Extension to prime-power moduli (support conditions on rad(Q) only), the ternary family Q=(3^d-1)/2, and a negative result: no fixed finite prime set S makes this residue test complete, since infinitely many reduced ratios pass at every modulus supported on S.
+- **ENDPOINT_PARITY.md (PR 9).** Keep the two endpoint parity vectors separately, with internal Legendre conditions between them. A simplex-code construction gives pools of size 2^k where the affine test leaves 2^k classes and this test leaves one. On starts 1–100,000 it reduces 23,310 further starts to a single endpoint class.
+
+**Reproduction check, 22 December 2026.** All seven control scripts (`inverse_controls.py`, `endpoint_controls.py`, `affine_controls.py`, `cubic_ratio_controls.py`, `cubic_residue_controls.py`, `cubic_power_controls.py`, `endpoint_parity_controls.py`) pass with assertions enabled on Python 3.13. The recorded `inverse_supports.log`, `endpoint_pool.log`, `affine_endpoints.log` and `endpoint_parity.log` (the latter produced by `endpoint_parity_controls.py`) are reproduced byte for byte. This checks the software, not the proofs.
+
+**Open thread.** PRs 8 and 9 show that fixed local tests leave (0,0) witnesses; the documented next target is to couple local assignments with actual center valuations or Pell ranks (MIDDLE_RANK_RECONSTRUCTION.md), which fix center parity from local data.
+
+## Fifteenth result: smaller-start extension to 30 million, 22 December 2026
+
+The fourteenth-result pipeline (`extend_middle_reconstruct.py`, unchanged; squarefree cutoff 5,000,000; Python 3.13, 4 workers) was run on 16,000,001–30,000,000 in fourteen runs of 1,000,000 starts, each in ten contiguous blocks of 100,000 checked by the script's internal accounting assertions. Every run ends with `Verified ... without a partner height cutoff` and zero `UNRESOLVED`. Totals over the 14,000,000 starts: 2,416,365 have a single-prime coordinate; 1,737,731 baseline parity candidates; 159,241 removed by the D>5M cutoff; 470,744 fixed-sieve survivors; 171,733 survive the middle stage (3 removed by exact reconstruction to the anchor); 158,110 removed by the single-prime linked sieves (121,287 support_joint, 831 new_prime, 35,992 linked_prime) and the remaining 13,623 by the joint sieve. No candidate reached the final Pell stage. Hence **x>30,000,000**, with no bound on y. About two minutes per million starts. The log is `middle_reconstruct_16_30M.log` (the fourteen run outputs concatenated in order). Not independently rerun; no external review.
+
+Next: raise the global squarefree-product cutoff above 5M with `quartic_squarefree.py` and `quartic_anchor_check.py`, which strengthens both the height-free D bound and the interval filter.
+
+## Sixteenth result: squarefree-product cutoff 20 million, 22 December 2026
+
+`quartic_squarefree.py --max-D 20000000 --block-size 100000 --workers 4` (about 55 minutes; the first block, with b up to 10M for small d, dominates) enumerates by Bennett's Theorem 2.2 all 2,042 positive starts with D(t)<=20M, across 2,022 distinct D; greatest start 76,069,501,248 (D=14,066,106). Totals: 12,158,574 squarefree d, 89,027,742 pairs (b,d), 2,813 exact Pell tests. `quartic_anchor_check.py` excludes all 2,042 as anchors (727 single-prime coordinates, 1,240 parity-unique, 75 by final Pell tests on 96 candidates). New `quartic_audit_20m.py` reuses the reviewed audit functions: block accounting and direct checks of every point, 5M list equal to the D<=5M subset, independent divisor-pair count, and direct subset enumeration agreeing at all 1,315 multi-prime anchors. Thus **D(x),D(y)>20,000,000** for every solution. Not independently reviewed.
+
+Next: pass the 20M cutoff to the interval pipeline (it is a stronger valid filter) and extend beyond x>30M.
+
+## Seventeenth result: smaller-start extension to 50 million, 22 December 2026
+
+`extend_middle_reconstruct.py --bound 20000000 --workers 4` (new option; only the audited cutoffs 5M and 20M are accepted) on 30,000,001–50,000,000, twenty runs of 1,000,000 starts in ten contiguous blocks each. Every run ends with `Verified ... squarefree cutoff 20000000 without a partner height cutoff` and zero `UNRESOLVED`. Totals over 20,000,000 starts: 3,344,187 single-prime coordinates; 2,537,337 baseline candidates; 270,928 removed by D>20M; 683,701 fixed-sieve survivors; 291,404 survive the middle stage (6 removed by exact reconstruction to the anchor); 268,702 removed by single-prime linked sieves (207,890 support_joint, 1,470 new_prime, 59,342 linked_prime) and the remaining 22,702 by the joint sieve. No candidate reached the final Pell stage. Hence **x>50,000,000**, with no bound on y. Log: `middle_reconstruct_30_50M.log`. Not independently rerun; no external review.

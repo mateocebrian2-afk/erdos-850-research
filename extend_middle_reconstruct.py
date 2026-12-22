@@ -86,8 +86,11 @@ if __name__=="__main__":
     p.add_argument("--hi",type=int,default=16000000)
     p.add_argument("--workers",type=int,default=7)
     p.add_argument("--block-size",type=int,default=100000)
+    p.add_argument("--bound",type=int,default=5000000,help="squarefree-product cutoff; needs the matching quartic enumeration and anchor check")
     a=p.parse_args()
     assert 1<=a.lo<=a.hi and a.workers>0 and a.block_size>0
+    assert a.bound in (5000000,20000000), "only the audited cutoffs are allowed"
+    BOUND=a.bound
     spf=v.sieve(a.hi+2)
     tasks=[(lo,min(lo+a.block_size-1,a.hi)) for lo in range(a.lo,a.hi+1,a.block_size)]
     totals=Counter();last=a.lo-1
