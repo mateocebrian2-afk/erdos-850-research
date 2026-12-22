@@ -1,0 +1,5 @@
+quartic_5m.log 50 blocks 1238 distinct starts
+quartic_20m.log 200 blocks 2042 distinct starts
+quartic_5m.log equals the D<=5M subset of quartic_20m.log.
+Independent squarefree marking and divisor-pair count agree.
+Direct subset enumeration: 1315 anchors, 96 candidates at 75 anchors.
