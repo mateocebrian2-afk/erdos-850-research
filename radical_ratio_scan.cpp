@@ -10,7 +10,7 @@
 //   log(R(n)/n) = log((n+1)(n+2)) - w(n)-w(n+1)-w(n+2) - [n even] log 2.
 // Every n with this estimate below log(C)+EPS is FLAGGED and decided exactly by
 // trial division in 64/128-bit integers (EPS=1e-3 dominates the float error,
-// which is < 1e-5 here). Output: all n with R(n) < C n, exactly.
+// which is < 2.5e-4 here: 3 accumulators, <=40 float additions each, sums <28). Output: all n with R(n) < C n, exactly.
 //
 // Build: g++ -O3 -march=native -fopenmp -o radical_ratio_scan radical_ratio_scan.cpp
 // Run:   ./radical_ratio_scan X [C=5]

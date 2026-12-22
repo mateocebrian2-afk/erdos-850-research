@@ -30,7 +30,7 @@ with a segmented sieve over the prime powers $p^k$, $k\ge2$, $p\le\sqrt{X+2}$. T
 
 $$\log\frac{R(n)}{n}=\log\big((n+1)(n+2)\big)-w(n)-w(n+1)-w(n+2)-[2\mid n]\log2 .$$
 
-Here the $\log 2$ term corrects for the shared factor 2 of $n$ and $n+2$. Any $n$ whose estimate is below $\log C+10^{-3}$ is flagged and decided exactly: its radicals are computed by trial division and compared in 128-bit integers. The single-precision accumulation error is below $10^{-5}$, two orders of magnitude inside the margin. The program also recomputes the estimate exactly at about 10,000 evenly spaced unflagged $n$ and aborts on any deviation above $10^{-4}$.
+Here the $\log 2$ term corrects for the shared factor 2 of $n$ and $n+2$. Any $n$ whose estimate is below $\log C+10^{-3}$ is flagged and decided exactly: its radicals are computed by trial division and compared in 128-bit integers. The single-precision accumulation error is below $2.5\cdot10^{-4}$: each of the three accumulators takes at most about 40 additions, with partial sums below 28 and relative rounding $6\cdot10^{-8}$ per step. That is safely inside the margin; the exact sample audit can only cause a false abort, never a false pass. The program also recomputes the estimate exactly at about 10,000 evenly spaced unflagged $n$ and aborts on any deviation above $10^{-4}$.
 
 | $X$ | $C$ | flagged | $n$ with $R(n)<Cn$ | $R(n)<n$ | time (4 cores) |
 | ---: | ---: | ---: | --- | ---: | ---: |
