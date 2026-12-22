@@ -1,0 +1,7 @@
+v 0 joint saving >= 1/2 single saving > 857/5000
+v 1/1000 joint saving >= 983/2000 single saving > 1629857/10000000
+Local weighted identities passed
+Barrier members through 1000000 8
+Starts by number of singular matrices (0,1,2,3) 25010 46841 23565 4584
+Additional starts certified by the middle row at 5 4122
+Certified after the extra row 75973
