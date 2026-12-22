@@ -1,0 +1,5 @@
+X=10000000000 C=6 primes_used=9592 segments=4769 flagged=5 sampled_exact=9999
+n<=X with R(n)<6*n: 2 8 48
+count=3; among flagged n>=3, min R(n)/n=3.750000000 at n=8
+count R(n)<n: 0
+RESULT: R(n)>=n for all 1<=n<=10000000000
