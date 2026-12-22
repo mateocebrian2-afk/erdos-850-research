@@ -1,0 +1,11 @@
+B () columns 11 rank 0 units 2047 centers 591 exact []
+B (2,) columns 10 rank 1 units 512 centers 109 exact [2, 4, 8, 16, 32, 64]
+B (3,) columns 10 rank 1 units 512 centers 95 exact [3, 9, 27]
+B (2, 3) columns 9 rank 2 units 128 centers 23 exact [6, 12, 18, 24, 144, 324]
+B (7, 59, 181, 3583) columns 10 rank 4 units 64 centers 1 exact [267839999]
+B (251, 383, 7703) columns 11 rank 3 units 256 centers 1 exact [740512499]
+B (1861, 1731659) columns 11 rank 2 units 512 centers 1 exact [3222617399]
+P (2, 7, 29, 31) B (3, 5, 13, 23) external () rank 4 parameters 1 centers [(13455, 14, 3)]
+P (3, 5, 13, 29) B (2, 7, 11, 71) external () rank 4 parameters 1 centers [(10934, 195, 3)]
+P (2, 11, 41, 47, 59, 97) B () external (3, 43) rank 2 parameters 16 centers [(3, 2, 1)]
+forced left (17239, 48281, 31721) no parameters
