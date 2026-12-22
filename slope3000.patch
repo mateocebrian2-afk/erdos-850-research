@@ -1,0 +1,27 @@
+--- audit_slope.cpp
++++ slope3000.cpp
+@@ -12,6 +12,6 @@
+ using Tri=array<int,3>;
+ using Key=array<int,4>;
+-vector<int> divs[1001],sf[1001],pr[1001],powers[1001];
+-int rad[1001];
++vector<int> divs[3001],sf[3001],pr[3001],powers[3001];
++int rad[3001];
+ map<Key,vector<int>> cache;
+ long long fractions,assigned,nrows,single_pass,pell_pass,survivors;
+@@ -142,6 +142,6 @@
+ int main(int argc,char**argv){
+     int bound=argc>1?stoi(argv[1]):1000;
+-    assert(3<=bound && bound<=1000);
+-    for(int n=1;n<=1000;n++){
++    assert(3<=bound && bound<=3000);
++    for(int n=1;n<=3000;n++){
+         rad[n]=1;
+         for(int d=1;d<=n;d++)if(n%d==0){
+@@ -156,5 +156,5 @@
+         sf[n]=divs[rad[n]];
+     }
+-    for(int b=1;b<=bound-2;b++){
++    for(int b=stoi(argv[2]);b<=bound-2;b+=stoi(argv[3])){
+         if(b%50==0)cache.clear();
+         for(int a=1;2*a+b<=bound;a++){
