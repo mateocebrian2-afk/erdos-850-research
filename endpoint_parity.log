@@ -1,0 +1,6 @@
+2187 pool pairs matched direct enumeration
+Simplex example: 8 affine classes, 1 remaining, both ratios excluded
+Strict example 16000204 (3, 5, 13, 23, 67, 71, 3461, 3467) (2, 11, 19, 19139) 256006528041615
+Strict example 16000431 (2, 5, 7, 19, 73, 103, 503, 3181) (3, 29, 353, 521) 16000862011610
+100000 centers, (affine singleton, new singleton) [((False, False), 71675), ((False, True), 23310), ((True, True), 5015)]
+First strict examples [(12, (11, 13), (2, 3), 143), (21, (2, 5, 11), (3, 7), 110)]
