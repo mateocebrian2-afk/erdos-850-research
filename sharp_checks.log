@@ -1,0 +1,13 @@
+Ordinary pair savings 14/25 3/5 67/100 117/200
+Local simultaneous sieve identity passed
+Primitive residue counts checked for primes from 5 to 101
+Positive primitive pairs in [1,300]^2 with odd norm 36562
+Modulus 3 matching starts [0] twice-square last [0]
+Modulus 5 matching starts [1, 2] twice-square last [1]
+Modulus 7 matching starts [1, 2, 3, 4] twice-square last [2]
+Affine parity projection checked on 512 systems
+Lower construction through 1000000 count 8 first five [399399, 495159, 547239, 617799, 695079]
+Progression 0 <= t <= 999 last x 748874087592
+Positions with ordinary witnesses (0,1,2,3) 34 776 187 3
+Certified by Section 5 810
+Survivors after lifts and external tests []
