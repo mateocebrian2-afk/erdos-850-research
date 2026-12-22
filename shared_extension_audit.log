@@ -1,0 +1,5 @@
+shared_extension.log 20 blocks: 16000001 17000000
+shared_extension_20m.log 60 blocks: 17000001 20000000
+Combined [('baseline_candidates', 491728), ('baseline_unique', 3054567), ('exclude_linked_prime', 9570), ('exclude_multi', 3568), ('exclude_new_prime', 230), ('exclude_support_joint', 31808), ('fixed_candidates', 132001), ('fixed_unique', 145782), ('middle_budget', 45176), ('middle_middle_endpoint_index', 14869), ('middle_middle_no_rank', 37217), ('middle_middle_parity_rank_coverage', 8067), ('middle_middle_rank_incompatible', 15802), ('middle_middle_square_index', 5092), ('middle_middle_valuation_parity', 5678), ('middle_reconstructed_anchor', 2), ('middle_square_pair', 98), ('middle_surviving', 45176), ('middle_unique', 58294), ('multi_candidates', 0), ('multi_unique', 33746), ('partner_quartic_excluded', 47109), ('partner_quartic_unique', 7878), ('single_candidates', 3568), ('single_support', 699733), ('starts', 4000000)]
+Anchor 19154512 d 5417 index 684090 nonsquare quotient 67730361504
+Anchor 19419123 d 15 index 1213695 nonsquare quotient 25140158461825

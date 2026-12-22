@@ -247,3 +247,15 @@ Next: the fourth-power corollary should be coupled to the Pell structure of y+1=
 ### Eighteenth submission receipt, 22 December 2026
 
 Erdős Problem a Day confirmed receipt **v9g8re** for [commit 2400c47](https://github.com/mateocebrian2-afk/erdos-850-research/tree/2400c47abbea09bffafe8967fe5a98f2a9a47ea3), signed Mateo Cebrián Fraile. Submitted as a partial result: the proof closing Arana's gap H1 (fourth-power-free class), y>10^12, D(x),D(y)>10^8 and x>10^8, crediting Arana, Bennett and Størmer. Public posting consent was given this time, so if published it appears at https://erdosproblemaday.com/submission/v9g8re and is read by mathmining.xyz. No verdict yet.
+
+## Nineteenth step: the Pell form of the excess (a barrier), and integration of the shared-endpoint branch, 22 December 2026
+
+**Excess identity and its Pell form.** See PELL_EXCESS_BARRIER.md. For every n, R(n)^3 E(n) = N A(n), where E is the product of p^(e-3) over primes of exponent e>=4 in N=n(n+1)(n+2), and A is the product of p^2 over exponent-1 primes times p over exponent-2 primes. So in any solution E(y) > A(y), which sharpens the fourth-power corollary (E>1).
+
+Let k be the Pell index of the larger start y. With the classical Chebyshev factorisations (T_k-1=(T_1-1)H^2 and T_k+1=(T_1+1)G^2 for odd k; T_k-1=2dU_m^2 and T_k+1=2T_m^2 for k=2m), the condition becomes a square excess in the remaining sequence terms:
+- odd k: xi(H) xi(G) xi(T_k) > y/(2T_1), which is at least about y^(2/3) when k>=3;
+- even k: xi(U_m) xi(T_m) xi(T_k) > y/(2 sqrt d), which is at least sqrt(y/2).
+
+By the rank-of-apparition law, everything beyond k^2 must come from Wieferich-type primes, meaning q^2 already divides the term at the rank of q. Unconditional control of such primes is abc-hard; compare Shorey–Tijdeman's conditional result. This route therefore stops here, with one precise conditional statement: if primitive parts are squarefree away from primes dividing the index, only k=1 survives. pell_excess_check.py checks the factorisations and the implication on random small cases.
+
+**Shared-endpoint branch merged.** Luis Cebrian Fraile's branch `research/shared-endpoints-20m` (SHARED_ENDPOINTS.md, LOCAL_TRIPLE_BARRIER.md, LOCAL_TRIPLE_EXAMPLE.md, MIXED_CHARACTERS.md, ONE_INTERNAL.md) is now merged. Its controls shared_controls.py, local_triple_check.py, mixed_controls.py, one_internal.py and mixed_certificates.py were rerun and reproduce their logs byte for byte. Its interval bounds (20M, 22M) are superseded by x>100M. Its local-limitation theorems agree with the barrier above: purely local tests cannot finish the problem.
