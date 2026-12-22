@@ -2,7 +2,7 @@
 Date: 2026-12-21
 
 ## Status
-The eighth result excludes all smaller starts through ten million without bounding the partner. The ninth result bounds pair radicals and the radical of the common difference independently of either height. Adversarial AI review passed. External review and priority assessment are pending. The general question is open.
+The fifteenth result excludes all smaller starts through thirty million without bounding the partner (earlier: ten million in the eighth result). The ninth result bounds pair radicals and the radical of the common difference independently of either height. Adversarial AI review passed. External review and priority assessment are pending. The general question is open.
 
 ## Selection and literature
 The catalogs consulted were https://erdosproblemaday.com/ and https://github.com/teorth/erdosproblems. Several candidate problems were deprioritized because of recent claimed or established results (including 506, 993, 617, 647 and 677); no claim is made here about their final status. Problem 850 was chosen because of a specific extendable computational theorem and transparent exact certificates.
@@ -212,3 +212,9 @@ Seven contributions prepared with ChatGPT at the request of Luis Cebrian Fraile 
 **Reproduction check, 22 December 2026.** All seven control scripts (`inverse_controls.py`, `endpoint_controls.py`, `affine_controls.py`, `cubic_ratio_controls.py`, `cubic_residue_controls.py`, `cubic_power_controls.py`, `endpoint_parity_controls.py`) pass with assertions enabled on Python 3.13. The recorded `inverse_supports.log`, `endpoint_pool.log`, `affine_endpoints.log` and `endpoint_parity.log` (the latter produced by `endpoint_parity_controls.py`) are reproduced byte for byte. This checks the software, not the proofs.
 
 **Open thread.** PRs 8 and 9 show that fixed local tests leave (0,0) witnesses; the documented next target is to couple local assignments with actual center valuations or Pell ranks (MIDDLE_RANK_RECONSTRUCTION.md), which fix center parity from local data.
+
+## Fifteenth result: smaller-start extension to 30 million, 22 December 2026
+
+The fourteenth-result pipeline (`extend_middle_reconstruct.py`, unchanged; squarefree cutoff 5,000,000; Python 3.13, 4 workers) was run on 16,000,001–30,000,000 in fourteen runs of 1,000,000 starts, each in ten contiguous blocks of 100,000 checked by the script's internal accounting assertions. Every run ends with `Verified ... without a partner height cutoff` and zero `UNRESOLVED`. Totals over the 14,000,000 starts: 2,416,365 have a single-prime coordinate; 1,737,731 baseline parity candidates; 159,241 removed by the D>5M cutoff; 470,744 fixed-sieve survivors; 171,733 survive the middle stage (3 removed by exact reconstruction to the anchor); 157,279 removed by the single-prime linked sieves (121,287 support_joint, 831 new_prime, 35,992 linked_prime) and the remaining 13,623 by the joint sieve. No candidate reached the final Pell stage. Hence **x>30,000,000**, with no bound on y. About two minutes per million starts. The log is `middle_reconstruct_16_30M.log` (the fourteen run outputs concatenated in order). Not independently rerun; no external review.
+
+Next: raise the global squarefree-product cutoff above 5M with `quartic_squarefree.py` and `quartic_anchor_check.py`, which strengthens both the height-free D bound and the interval filter.
