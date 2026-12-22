@@ -1,0 +1,13 @@
+414 degree 2 single 1 joint 2 1
+414 degree 3 single 4 joint 6 1
+414 degree 5 single 2 joint 30 1
+414 degree 7 single 2 joint 210 1
+414 modulo 23 121
+414 after 67 2
+414 after 89 0
+starts 1654 by first excluding degree [(2, 936), (3, 19), (5, 1), (6, 695), (7, 1), (30, 1), (66, 1)]
+after degree six (start, degree, final prime) [(414, 66, 89), (6654, 5, 241), (27848, 7, 113), (67711, 30, 11)]
+large 10000000000000000003180 single counts 1 8 last prime 31
+large 10000000000000000003718 single counts 1 104 last prime 37
+large 10000000000000000003980 single counts 1 4 last prime 13
+Direct recheck passed for all exclusions.
