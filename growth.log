@@ -1,0 +1,12 @@
+r 1 compared 13714 excluded 8808
+r 3 compared 13714 excluded 9748
+r 5 compared 13714 excluded 9550
+r 9 compared 13714 excluded 9746
+ordered endpoint matches 17 ratios 51 unit checks 105
+shared local classes 4 modulus 20736 both ratios excluded
+ratio 785683815122704 785366378823321 mandatory (2, 3, 1789, 3917, 3113821) PR 9 classes 4 growth pairs 0
+shared ordered masks [(9, 0), (17, 6)]
+ratio 317436299387 4 mandatory (2, 317436299387) PR 9 classes 16 growth pairs 0
+shared ordered masks [(9, 0), (17, 6)]
+ratio 2131127 12 mandatory (2, 3, 2131127) PR 9 classes 2 growth pairs 0
+shared ordered masks [(1, 2), (1, 6)]
