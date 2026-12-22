@@ -1,0 +1,5 @@
+quartic_100k.log 10 blocks 294 distinct starts
+quartic_1m.log 50 blocks 688 distinct starts
+quartic_5m.log 50 blocks 1238 distinct starts
+Independent squarefree marking and divisor-pair count agree.
+Direct subset enumeration: 739 anchors, 50 candidates at 38 anchors.
