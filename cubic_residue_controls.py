@@ -56,7 +56,7 @@ def check():
     # Keep a genuine relaxed positive pair, including a non-unit center.
     assert (3, 81 % 39) in pairs(1, 3, 39)
     assert (3, 81 % 55) not in pairs(1, 3, 55)
-    for q in (1, 4, 9):
+    for q in (0, 1):
         try:
             pairs(1, 2, q)
         except ValueError:
