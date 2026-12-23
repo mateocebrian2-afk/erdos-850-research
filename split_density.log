@@ -1,0 +1,7 @@
+local controls (0, 1, 2) A B C j k 2638 2641 335 2788 4248
+local controls (1, 2, 0) A B C j k 2638 2641 335 2788 3859
+local controls (0, 2, 1) A B C j k 2638 2641 335 2788 3995
+nonnegative expansions 36
+ordinary pairs through 5000 337
+exponent checks passed
+limit, basic, split tested, removed, remaining 100000 28149 12041 6687 21462
