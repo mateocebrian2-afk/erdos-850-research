@@ -350,3 +350,20 @@ Erdős Problem a Day confirmed receipt **5ytjnk** for [commit c8dc4cb](https://g
 **Consequence for strategy.** Proposition 2 of the corrected note says exactly what an unconditional proof must do: exclude quality above 2 for $(y(y+2),1,(y+1)^2)$ among the $y$ that have a partner, using the partner in an essential way. The two-term problem stops at quality 1, which abc allows, and that problem has infinitely many solutions.
 
 **Numerics.** `abc_quality.py` ([log](abc_quality.log)): the highest quality for $n\le10^7$ is 1.4557 at $n=48$; $\min R(n)/n=22.82$ over $243\le n\le10^7$, agreeing with PARTNER_HEIGHT_SCAN.md.
+
+## Twentieth step: effective finiteness from the Lean-checked abc inequality, 23 December 2026
+
+**What changed outside the project.** On 7 December 2026 L. Alpöge published 41 Lean statements, including the abc inequality over $\mathbb Q$ with an explicit constant (`AbcInequalityRationals`: $c\le\operatorname{tow}_3(12n+90)\operatorname{rad}(abc)^{1+1/(n+1)}$). The proofs (Alpöge, an anonymous collaborator and Claude) followed on 12 December. A. V. Sutherland's verification reports that every independent checker passes. OpenAI released an independent proof with a weaker explicit constant on 11 December. Neither proof has been refereed by humans. The project had not taken this into account.
+
+**Three directions considered.**
+1. Record the consequence for #850: an explicit bound for every pair, and a Lean bridge from the published statement. Certain and quick. The implication from abc is classical, and the finiteness had already been noted (Prizmic's Zenodo list, "850 (partial)"; the Erdős Problem a Day working report). It changes the status of every asymptotic result here.
+2. Shrink the bound until a computation can close the gap. This would settle #850 negatively. It needs an abc constant $K\le(2\cdot10^{12})^{1-\varepsilon}$ for some $\varepsilon<1$. The published constants are towers of height 3 (Alpöge et al.) and 6 (OpenAI). The Hexagon preprint's specialised extraction still gives $\log y<2^{31\,403\,743}$, and it relies on an unproved comparison. Not plausible with present tools.
+3. Continue the density line (verify SPLIT_DENSITY.md and SHARP_RANK.md). Given direction 1, it improves only a statement that finiteness already supersedes.
+
+Direction 1 was chosen.
+
+**Result.** EFFECTIVE_FINITENESS.md: if $x<y$ and $P(y+i)\subseteq P(x+i)$ for $i=0,1,2$, then $y+1<2^{2^{2^{102}+1}}$. The choice $n=1$ is optimal for this triple. The Lean bridge `lean/Erdos850AbcBridge.lean` takes the published statement as a hypothesis. It proves the bound, the finiteness of the set of pairs, and that the Formal Conjectures statement `Erdos850.erdos_850` is equivalent to a search below the bound. It compiles against the proofs' Mathlib (`d13f23b`, Lean v4.34.1, built from source) with no `sorry` and only the three standard axioms; see lean/Erdos850AbcBridge.log and lean/README.md.
+
+**Consequences.** #850 is effectively finite, but existence remains open. The density theorems are superseded as asymptotic statements; they remain the only results that do not depend on the new proofs. The search bounds and branch exclusions are unaffected, and they are still the only nonexistence results. The submitted density theorem v2 (receipt 5ytjnk) is still correct. A note to the reviewers that finiteness now follows from the new abc proofs may be appropriate. That decision is Mateo's; nothing was sent.
+
+**Next.** Settling #850 now requires either an explicit abc-type inequality for the single family $(n(n+2),1,(n+1)^2)$ with a constant small enough for computation, or a structural argument that excludes small solutions. Neither is in sight.

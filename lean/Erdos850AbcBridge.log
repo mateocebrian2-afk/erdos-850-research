@@ -1,0 +1,8 @@
+$ lake env lean Erdos850AbcBridge.lean   # Lean 4.34.1, Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+'Erdos850AbcBridge.lt_bound_of_abc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850AbcBridge.erdos_850_pairs_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850AbcBridge.erdos_850_iff_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850AbcBridge.tower_sq_eq' depends on axioms: [propext]
+exit status: 0
+
+bcfa6b6a309cf031d5f902a6e132d39014ff61afd2f6916be8862b608e1cc72b  Erdos850AbcBridge.lean

@@ -33,6 +33,8 @@ The largest known quality of any abc triple is $1.6299$, for $2+3^{10}\cdot109=2
 
 This is the classical argument. Lebowitz-Lockard (arXiv:2507.09899) attributes it to Langevin; we have not checked Langevin's paper.
 
+**Update.** abc with an explicit constant now has a Lean proof that passes every independent checker (Alpöge, an anonymous collaborator and Claude; released 12 December 2026). It has not yet been refereed by humans. Corollary 3 therefore holds with the explicit bound $y+1<2^{2^{2^{102}+1}}$; see [EFFECTIVE_FINITENESS.md](EFFECTIVE_FINITENESS.md). Corollary 4 remains conditional, because the proved constants are towers of 2.
+
 **Corollary 4 (an inequality with no known exception gives none).** If $c<\operatorname{rad}(abc)^2$ for every coprime triple, then #850 has no solution. Every known triple satisfies this inequality, since none has quality above 1.63.
 
 Shorey and Tijdeman (arXiv:1612.05438, Theorem 9.1) obtain the full negative answer from Baker's explicit form of abc. Corollary 4 needs only a much weaker explicit statement, exponent 2 with constant 1. We have not checked whether this weaker statement is stated in the literature with this application.
