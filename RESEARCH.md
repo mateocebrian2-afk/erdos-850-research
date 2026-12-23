@@ -266,7 +266,7 @@ By the rank-of-apparition law, everything beyond k^2 must come from Wieferich-ty
 
 ## Density theorem: almost every start has no partner, 23 December 2026
 
-**State of the repository at this point.** `main` holds PRs 1–16 (results up to the fourteenth, plus Luis Cebrian Fraile's contributions, including DENSITY_RANK.md, JOINT_RANK.md, SHARP_RANK.md and SQUARE_PELL.md). A parallel line on the branches `claude/beautiful-ritchie-9k5yt9`, `claude/funny-bohr-xspg2g` and `research/unit-growth` holds results fifteen to nineteen (x>140M, D>10^8, y>2·10^12, the fourth-power-free theorem, the Pell excess barrier) and Luis's later unit-growth work. Neither line is merged into the other. Erdős Problem a Day has published one verdict for this project: **PARTIAL** for v9g8re (AI referee seat; https://erdosproblemaday.com/submission/v9g8re). The fourth-power-free 0,6 (mod 8) step was singled out as new as far as the reviewer could see.
+**State of the repository at this point.** When this result was written, `main` (PRs 1–16) and a parallel line (branches `claude/*` and `research/unit-growth`) had not been merged. Both have since been merged; see "Unification of the two lines" below. Erdős Problem a Day has published one verdict for this project: **PARTIAL** for v9g8re (AI referee seat). The fourth-power-free 0,6 (mod 8) step was singled out as new as far as that reviewer could see.
 
 **Choice of this step.** The documented barrier (PELL_EXCESS_BARRIER.md on the parallel line) shows that the exponential-Diophantine route to a full solution reaches Wieferich-type questions that are abc-hard. Further interval extensions add little. The analytic density results DENSITY_RANK.md and SHARP_RANK.md had never been verified independently or submitted. We therefore rewrote the density statement with a complete written proof. It has been reviewed once, by an AI reviewer, and by no human.
 
@@ -294,3 +294,14 @@ The second round confirmed the new Lemma 1.0 line by line and found no new mathe
 ### Density theorem submission receipt, 23 December 2026
 
 Erdős Problem a Day confirmed receipt **cg6wez** for [commit 799eb3c](https://github.com/mateocebrian2-afk/erdos-850-research/tree/799eb3cb33f49ee6765c8fabd8c76cf32d56ccf3) (PR #17), signed Mateo Cebrian Fraile, with public-posting consent. It was submitted as a verified partial result: the density theorem, with the method credited to DENSITY_RANK.md (Luis Cebrian Fraile with ChatGPT), Lebowitz-Lockard cited for both-bounded pairs, and the AI-only review disclosed. A confirmation goes by email; the verdict usually follows within a few days. If published: https://erdosproblemaday.com/submission/cg6wez . No verdict yet.
+
+
+## Unification of the two lines, 23 December 2026
+
+Branch `research/unify` merges `research/density-theorem` (main plus PR 17), `research/unit-growth` and `claude/funny-bohr-xspg2g`. The last three funny-bohr commits (y>2·10^12, the abc note ABC_CONDITIONAL_ANALYSIS.md, the smooth-triple search) were not yet in unit-growth. Conflicts arose only in README.md and RESEARCH.md, where both sides had appended text; both texts are kept. Every Python file compiles. Combined headline bounds at this point: x>140,000,000 and y>2·10^12, both with no bound on the other start; D(x),D(y)>10^8; the density theorem.
+
+The following manuscripts are in the repository but had no entry in this log. They are listed for navigation only, and their claims have not been re-reviewed in this session:
+- Luis Cebrian Fraile's PRs 10–16 on `main`: GROWTH_SCREEN.md, EXPONENT_WINDOWS.md, SUPPORT_TRANSFER.md, DENSITY_RANK.md, JOINT_RANK.md, SHARP_RANK.md, SQUARE_PELL.md.
+- The `research/unit-growth` commits: UNIT_GROWTH.md, EXPONENT_SYNC.md, THREE_ENDPOINT_PRIMES.md, CUBIC_SPACING.md, RATIONAL_SLOPE.md, PELL_TRANSFER.md, RECIPROCITY.md, FOUR_CLOSURE.md, DYADIC_EXTENSION.md, THUE_RANK.md, JOINT_DEGREES.md, NINTH_POWER.md, ODD_POWERS.md and DEGREE_13.md. Their README entries summarize them.
+
+Next: independent verification of SHARP_RANK.md (two-failure density exponent 3−√6).
