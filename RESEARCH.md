@@ -308,7 +308,7 @@ Next: independent verification of SHARP_RANK.md (two-failure density exponent 3�
 
 ## Density theorem, version 2: exponent 1/2, 23 December 2026
 
-**Turning point.** Only after submitting version 1 (cg6wez, exponent 0.0411) did we read JOINT_RANK.md carefully. It already contained a much stronger unverified claim: O(X (log log X)^7/√log X), from weighting starts by the number of small primes at each failing position. That note had never been checked or submitted. Version 1 was therefore a step backwards relative to material already in the repository. Lesson recorded: read *every* note in the project before choosing a result to submit.
+**Turning point.** Only after submitting version 1 (cg6wez, exponent 0.0411) did we read JOINT_RANK.md carefully. It already contained a much stronger unverified claim: O(X (log log X)^7/√log X), from weighting starts by the number of small primes at each failing position. That note had never been checked or submitted. A stronger but unverified claim was thus already in the repository and was overlooked. Version 1 is correct but weaker. Lesson recorded: read *every* note in the project before choosing a result to submit.
 
 **Result.** DENSITY_THEOREM.md now proves N(X) ≪ X(log log X)^8/(log X)^{1/2}. The bound also covers the partner-free event "two of the three tests E_t hold". A single test fails for ≪ X(log log X)^8 (log X)^{−(3−2√2)} starts. The proof keeps Section 1 of version 1 (Størmer for non-squarefree D, separation, the Legendre test) and Lemma 2.2. It adds:
 - Lemma 2.0, few small primes;

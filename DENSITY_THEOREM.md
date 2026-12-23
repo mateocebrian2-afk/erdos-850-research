@@ -527,11 +527,12 @@ $O(X(\log\log X)^7/\sqrt{\log X})$. It had not been independently checked
 or submitted. The present note is a complete rewrite of that proof. It
 proves Størmer's theorem for non-squarefree $D$ (Lemma 1.0), the
 weighted sieve with explicit parameters (Lemma 2.1), an explicit
-Kronecker-symbol bound (Lemma 2.2), and the second-moment bound for
-$L$-values (Lemma 2.4). The reduction from a partner to two failing tests
-(Section 1), the separate count of special witnesses (Lemma 4.2) and
-the second-moment argument (Lemma 2.4) are already in JOINT_RANK.md;
-here they are rewritten with explicit parameters. Mertens' theorems, Chebyshev's bound, Pólya–Vinogradov and
+Kronecker-symbol bound (Lemma 2.2), and full details of the
+second-moment bound for $L$-values (Lemma 2.4). The reduction from a partner to two failing tests (Section 1) is
+sketched in JOINT_RANK.md, which cites PAIRWISE_SUPPORT_RANK.md for
+Størmer. The separate count of special witnesses (Lemma 4.2) and the
+second-moment argument (Lemma 2.4) are also there; here they are
+rewritten with explicit parameters. Mertens' theorems, Chebyshev's bound, Pólya–Vinogradov and
 the structure of Pell solutions are cited. Størmer's theorem and its
 use for equal squareclasses are classical; see
 [PAIRWISE_SUPPORT_RANK.md](PAIRWISE_SUPPORT_RANK.md).
