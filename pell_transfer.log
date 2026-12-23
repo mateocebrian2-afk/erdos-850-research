@@ -1,0 +1,9 @@
+Lifting and congruence checks passed for 30 prime powers.
+Core limit 10000000 direct tags through limit 8557
+Tagged starts 9221 distinct starts 9217
+A 3502 b>1 396 max (y,D,b) (159363659140623, 6067385, 5125)
+B 3350 b>1 210 max (y,D,b) (239986169471167, 849583, 16807)
+C 2369 b>1 149 max (y,D,b) (1111922228766, 9451183, 343)
+[('comparisons', 2231), ('minimal', 8466), ('nonminimal', 755)]
+No smaller match with a square quotient at the designated term.
+All partners Counter({'local': 6367, 'singleton': 2245, 'Pell': 605})

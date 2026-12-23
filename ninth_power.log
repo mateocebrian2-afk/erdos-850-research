@@ -1,0 +1,9 @@
+Three polynomial identities verified over Q(m,r).
+Integer-coefficient estimates verified with rational intervals.
+Numerical controls on arbitrary pairs: 41674
+b = 1 minimum N from m > 140000000: 1378
+b = 2 minimum N from m > 140000000: 274
+b = 3 minimum N from m > 140000000: 107
+b = 10 minimum N from m > 140000000: 7
+b = 22 minimum N from m > 140000000: 2
+b = 23 minimum N from m > 140000000: 1

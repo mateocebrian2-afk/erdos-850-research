@@ -1,0 +1,5 @@
+quartic_100m.log 3639 points checked directly
+quartic_20m.log 200 blocks 2042 distinct starts
+quartic_20m.log equals the D<=20M subset.
+Moebius count of squarefree d>1 agrees: 60792693
+Direct subset enumeration: 2496 anchors, 205 candidates at 148 anchors.

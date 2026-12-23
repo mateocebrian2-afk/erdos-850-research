@@ -1,0 +1,9 @@
+X=1000000000000 C=20 primes_used=78498 segments=476838 flagged=14 sampled_exact=9999
+n<=X with R(n)<20*n: 1 2 3 4 6 7 8 14 16 24 25 48 80 242
+count=14; among flagged n>=3, min R(n)/n=3.750000000 at n=8
+count R(n)<n: 0
+RESULT: R(n)>=n for all 1<=n<=1000000000000
+
+real	79m43.423s
+user	186m31.558s
+sys	0m0.592s

@@ -1,0 +1,20 @@
+Exact decompositions checked over the rationals.
+q in (Fraction(999, 1000), Fraction(1001, 1000))
+H scaled in (7500, 8300)
+V alpha in (150, 160)
+V beta in (1670000000, 1690000000)
+M alpha in (9500000, 9600000)
+M beta in (30000000, 31000000)
+z*Y in (-7600000, -7300000)
+z*J corrected in (-974000, -970000)
+z*I in (-189000, -180000)
+K error in (-50000000, 50000000)
+G error in (-100, 100)
+E error in (-1, 1)
+E size in (-4000000000, 4000000000)
+A size in (Fraction(-1, 2), Fraction(1, 2))
+A alpha in (340339, 340341)
+A beta in (-1195195, -1195193)
+U scaled in (-30000, -15000)
+All range endpoints and strict integer margins checked.
+Numerical controls on pairs: 50682

@@ -1,0 +1,17 @@
+H9 polynomial part 72*m**4 + m**2*(324 - 90*r) + 110*r**2 - 600*r + 492
+    m^2 times remainder in (300, 514) for r <= 1/20
+X9 polynomial part 4*m**6 + 190*m**4 - 482*m**2 - 4*r**3 - 286*r**2 - 8018
+    m^2 times remainder in (-11600, -10000) for r <= 1/20
+H11 polynomial part 110*m**6 + m**4*(770 - 132*r) + m**2*(156*r**2 - 1254*r + 1694) - 182*r**3 + 1898*r**2 - 4224*r + 2024
+    m^2 times remainder in (1900, 2100) for r <= 1/100
+E11 polynomial part 22*m**6 + m**4*(1342 - 12*r) + m**2*(5962 - 1674*r) + 14*r**3 + 2002*r**2 - 10992*r + 9592
+    m^2 times remainder in (9800, 10300) for r <= 1/100
+B11 polynomial part 8*m**8 + 646*m**6 - 2720*m**4 + m**2*(-8*r**3 - 910*r**2 - 87596) + 24*r**4 + 2068*r**3 + 1274*r**2 + 120120*r - 188488
+    m^2 times remainder in (-210211, -210209) for r <= 1/10000000
+D11 polynomial part 6*m**10 - 108*m**8 - 2770*m**6 + m**4*(6008 - 6*r**3) + m**2*(18*r**4 + 96*r**3 + 4368*r**2 + 114314) - 36*r**5 - 270*r**4 - 10136*r**3 + 1664*r**2 - 168168*r + 184400
+    m^2 times remainder in (190805, 190807) for r <= 1/10000000
+Pairs checked at both degrees: 41038
+degree 9 unrestricted gcd through b = 165
+degree 9 coprime through b = 591
+degree 11 unrestricted gcd through b = 4
+degree 11 coprime through b = 5
