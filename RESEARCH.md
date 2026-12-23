@@ -338,3 +338,7 @@ A second round confirmed the fixes and verified that the two-test statement hold
 AI-only review (same model family); no human review.
 
 **Next.** Report version 2 to Erdős Problem a Day as a supplement superseding cg6wez. Then verify SHARP_RANK.md Section 3, which would raise 1/2 to 3−√6; it is the limit of the two-test method. Beyond that, new information is needed, such as the 2-adic and Pell structure of the larger partner, to go past (log X)^{0.551}.
+
+### Density theorem v2 submission receipt, 23 December 2026
+
+Erdős Problem a Day confirmed receipt **5ytjnk** for [commit c8dc4cb](https://github.com/mateocebrian2-afk/erdos-850-research/tree/c8dc4cb8b9b1726d3d22ae2f10191e67f3929f39) (PR #19), signed Mateo Cebrian Fraile, with public-posting consent. It was submitted as a supplement that explicitly supersedes cg6wez (exponent 0.0411 → 1/2). It credits JOINT_RANK.md (Luis Cebrian Fraile with ChatGPT) and Lebowitz-Lockard, and discloses the AI-only review. If published: https://erdosproblemaday.com/submission/5ytjnk . No verdict yet.
