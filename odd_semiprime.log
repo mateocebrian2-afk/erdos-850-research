@@ -1,0 +1,4 @@
+Limit 100000000 distinct products 14424896 orientations 28849792
+Residues, valuations, empty pool: 26438959 1569095 775206
+First obstruction by auxiliary prime: [(3, 20092), (5, 21509), (7, 11484), (11, 7143), (13, 4613), (17, 833), (19, 490), (23, 58), (29, 201), (31, 48), (37, 23), (41, 20), (43, 7), (53, 3), (61, 6), (71, 2)]
+Survivors 0
