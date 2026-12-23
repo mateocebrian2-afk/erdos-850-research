@@ -333,6 +333,8 @@ Next: independent verification of SHARP_RANK.md (two-failure density exponent 3�
 - Remark 1 states the two-test bound; the SHARP_RANK limit is attributed to the "two tests fail" event only.
 - The numerics wording is softened.
 
+A second round confirmed the fixes and verified that the two-test statement holds. It raised four MINOR points: a README paragraph (Degree 13) lost in an edit, the wording "step backwards" about version 1, and two inconsistencies in the credits. All four were fixed in commit a7bbed8. **No objection remains open.**
+
 AI-only review (same model family); no human review.
 
 **Next.** Report version 2 to Erdős Problem a Day as a supplement superseding cg6wez. Then verify SHARP_RANK.md Section 3, which would raise 1/2 to 3−√6; it is the limit of the two-test method. Beyond that, new information is needed, such as the 2-adic and Pell structure of the larger partner, to go past (log X)^{0.551}.
