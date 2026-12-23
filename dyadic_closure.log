@@ -1,0 +1,9 @@
+pairs 264810 triples 457397 max_s 154 max_bits 5378 below_bound 2502 direct 2502 survivors 0
+s=2 gain rows 349954 exact_three 0 exact_other 1 survivors 0
+loss b 1..2999 pairs 1124250 rows 5972253 max_s 332 max_bits 6362 direct 334 survivors 0
+gain b 101..2001 pairs 1356126 rows 1074338 max_s 130 max_bits 400 direct 0 survivors 0
+gain b 21..99 pairs 116500 rows 2120756 max_s 164 max_bits 920 direct 0 survivors 0
+gain b 9..19 pairs 17889 rows 2457838 max_s 209 max_bits 1786 direct 0 survivors 0
+gain b 5..7 pairs 5991 rows 1965334 max_s 266 max_bits 2968 direct 4 survivors 0
+gain b 3..3 pairs 2999 rows 1269700 max_s 312 max_bits 4660 direct 121 survivors 0
+gain b 1..1 pairs 2999 rows 1874768 max_s 478 max_bits 12988 direct 0 survivors 0
