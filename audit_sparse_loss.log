@@ -1,0 +1,8 @@
+Expansion coefficients checked through order 10: 6853
+Residue progression lengths: 101541
+Dimension inequalities on S=1.00,1.01,...,100.00: 9901
+Position and weight checks: 35775
+Power comparisons (including nontrivial ties): 2916 ties: 30
+Eligible-prime rectangle tests: 330
+Dyadic weight identities: 5151
+All assertions passed. Finite checks only.
