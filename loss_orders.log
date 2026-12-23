@@ -1,0 +1,15 @@
+bound 1000000000000
+p
+bases 39319 pools with c>=4 and >=2 odd primes 35766 parity assignments tested 8920330 unresolved 0
+M 4 tested 226142
+M 12 tested 8314
+M 36 tested 7344
+M 72 tested 3721
+M 360 tested 370
+q
+bases 39311 pools with c>=4 and >=2 odd primes 17897 parity assignments tested 4482476 unresolved 0
+M 4 tested 114273
+M 12 tested 790
+M 36 tested 609
+M 72 tested 352
+M 360 tested 2
