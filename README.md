@@ -82,6 +82,8 @@ For any full match write $(y-x)/(x(x+1)(x+2))=a/b$ in lowest terms. The [initial
 
 Project initiated and directed by Mateo Cebrian Fraile; mathematical research, implementation and first adversarial review were performed using ChatGPT and an AI subagent. No human peer review or acceptance by the catalog is claimed.
 
+**Six-block bound and conditional application (23 December 2026).** A [weighted decomposition](SIX_BLOCKS.md) retains the optimal fraction $1867575/2069689$ of the logarithmic repeated part for arbitrary integers with six distinct indices including 1 and sum at most 35. Under the comparison and polynomial tests of [Hexagon 2612.05329v1](https://hexagonmath.org/pdf/2612.05329v1), this gives a radical exponent of 1.0163 at the same cutoff. [Exact certificate](six_blocks.py) · [log](six_blocks.log). The external comparison has not been independently established here.
+
 ## New analytic result (21 December 2026)
 
 For every coordinatewise-divisible solution, **omega(g+2M) >= 3**, where g=gcd(x,x+2) and omega counts distinct prime factors. This rules out the entire two-prime case without bounding M, extending Chowdhury's earlier one-prime exclusion and two-prime shape reduction. See [TWO_PRIME_THEOREM.md](TWO_PRIME_THEOREM.md) for the self-contained proof. AI adversarial review found no unresolved objections and supplied a simplification; external review is pending. The general problem remains open. The optional `two_prime_experiment.py` gives illustrative counts only and is not part of the proof.
