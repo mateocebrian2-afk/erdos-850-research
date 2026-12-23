@@ -223,3 +223,7 @@ The second round confirmed the new Lemma 1.0 line by line and found no new mathe
 **Failed/limited directions recorded.** The split exponent is limited by the harmonic sum over cofactors (Section 4) and by W·2^{−k} against the profile sum (Section 5). The weighted geometric mean A^{1−θ}B^θ with θ=1−log₂(1/ln2) improves δ only from 0.04113 to 0.04126; this is noted in the manuscript but not adopted. Using the *second* failing position, as SHARP_RANK.md proposes with 3−√6, would give a much better exponent, but that note is long, relies on JOINT_RANK's exceptional-character machinery and is unverified.
 
 **Next concrete step.** Verify SHARP_RANK.md Section 3 (two regular witnesses) independently, since it is the route to δ≈0.55. Separately, merge the two repository lines so that `main` reflects results fifteen to nineteen.
+
+### Density theorem submission receipt, 23 December 2026
+
+Erdős Problem a Day confirmed receipt **cg6wez** for [commit 799eb3c](https://github.com/mateocebrian2-afk/erdos-850-research/tree/799eb3cb33f49ee6765c8fabd8c76cf32d56ccf3) (PR #17), signed Mateo Cebrian Fraile, with public-posting consent. It was submitted as a verified partial result: the density theorem, with the method credited to DENSITY_RANK.md (Luis Cebrian Fraile with ChatGPT), Lebowitz-Lockard cited for both-bounded pairs, and the AI-only review disclosed. A confirmation goes by email; the verdict usually follows within a few days. If published: https://erdosproblemaday.com/submission/cg6wez . No verdict yet.
