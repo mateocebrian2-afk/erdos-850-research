@@ -342,3 +342,11 @@ AI-only review (same model family); no human review.
 ### Density theorem v2 submission receipt, 23 December 2026
 
 Erdős Problem a Day confirmed receipt **5ytjnk** for [commit c8dc4cb](https://github.com/mateocebrian2-afk/erdos-850-research/tree/c8dc4cb8b9b1726d3d22ae2f10191e67f3929f39) (PR #19), signed Mateo Cebrian Fraile, with public-posting consent. It was submitted as a supplement that explicitly supersedes cg6wez (exponent 0.0411 → 1/2). It credits JOINT_RANK.md (Luis Cebrian Fraile with ChatGPT) and Lebowitz-Lockard, and discloses the AI-only review. If published: https://erdosproblemaday.com/submission/5ytjnk . No verdict yet.
+
+## Correction: abc does settle finiteness, 23 December 2026
+
+**Error found.** ABC_CONDITIONAL_ANALYSIS.md (commit f3a3bd9, on the funny-bohr line, merged in the unification) claimed that abc gives no finiteness and that $R(n)<n$ is not excluded by abc. This is false, and it contradicted the literature paragraph of DENSITY_THEOREM.md (Langevin). The note applied abc only to $(x+i,d,y+i)$. The triple $(y(y+2),1,(y+1)^2)$ has radical $R(y)\le d<y$, so any solution gives an abc triple of quality above 2. abc then bounds $y$, and the inequality $c<\operatorname{rad}(abc)^2$, which holds for every known triple (record quality 1.6299), excludes all solutions. The note has been rewritten. As far as we can tell, the false claim was not used in any submission or proof (SUBMISSION_NEXT.md and the submission receipts in this log do not mention it).
+
+**Consequence for strategy.** Proposition 2 of the corrected note says exactly what an unconditional proof must do: exclude quality above 2 for $(y(y+2),1,(y+1)^2)$ among the $y$ that have a partner, using the partner in an essential way. The two-term problem stops at quality 1, which abc allows, and that problem has infinitely many solutions.
+
+**Numerics.** `abc_quality.py` ([log](abc_quality.log)): the highest quality for $n\le10^7$ is 1.4557 at $n=48$; $\min R(n)/n=22.82$ over $243\le n\le10^7$, agreeing with PARTNER_HEIGHT_SCAN.md.
