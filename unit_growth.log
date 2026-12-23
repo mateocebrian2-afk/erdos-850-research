@@ -1,0 +1,8 @@
+r 1 {'total': 13714, 'PR10': 8808, 'units': 9942, 'coupled': 13008} survive 706
+r 3 {'total': 13714, 'PR10': 9748, 'units': 10404, 'coupled': 12851} survive 863
+r 5 {'total': 13714, 'PR10': 9550, 'units': 10332, 'coupled': 12946} survive 768
+r 9 {'total': 13714, 'PR10': 9746, 'units': 10402, 'coupled': 12848} survive 866
+real matches 17 ratios 51 growth pairs 69 retained for caps 0, 100 and 200000
+22756 1 shared yes PR10 [(5, 41), (37, 41), (41, 5), (41, 37)] units [] coupled []
+1159 4 shared yes PR10 [(5, 7), (5, 11), (7, 11), (11, 5)] units [(5, 7), (5, 11), (7, 11), (11, 5)] coupled []
+family D 2445592218637537102139519 PR10 pairs 16 units 0, lifts mod 20736 OK

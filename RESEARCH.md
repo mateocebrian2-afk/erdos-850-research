@@ -2,7 +2,7 @@
 Date: 2026-12-21
 
 ## Status
-The eighth result excludes all smaller starts through ten million without bounding the partner. The ninth result bounds pair radicals and the radical of the common difference independently of either height. Adversarial AI review passed. External review and priority assessment are pending. The general question is open.
+The seventeenth result excludes all smaller starts through fifty million without bounding the partner (earlier: ten million in the eighth result). The ninth result bounds pair radicals and the radical of the common difference independently of either height. Adversarial AI review passed. External review and priority assessment are pending. The general question is open.
 
 ## Selection and literature
 The catalogs consulted were https://erdosproblemaday.com/ and https://github.com/teorth/erdosproblems. Several candidate problems were deprioritized because of recent claimed or established results (including 506, 993, 617, 647 and 677); no claim is made here about their final status. Problem 850 was chosen because of a specific extendable computational theorem and transparent exact certificates.
@@ -196,3 +196,112 @@ Next: replace parity-triple searching by candidate endpoint-squarefree d searchi
 ### Submission receipt — 22 December 2026
 
 Erdős Problem a Day confirmed receipt **q5pdtn** for [commit 564dd01](https://github.com/mateocebrian2-afk/erdos-850-research/tree/564dd01eb2a889319d9d345bbf78d47f5e2372f7), supplement to pd93h5. Submitted as a partial result: synchronized Pell ranks, unbounded exact fibre recovery for fixed (d,R), canonical endpoint classes, the rank bound and the smaller-start exclusion through 16M. The form credits prior published theorems and Luis Cebrian Fraile's earlier contributions, discloses AI review and its limits, and confirms an email-only review queue; no public posting consent, external verdict, priority determination or human peer review is claimed.
+
+## Contributed inverse-generation and cubic-ratio methods (PRs 3–9), 22 December 2026
+
+Seven contributions prepared with ChatGPT at the request of Luis Cebrian Fraile were merged after the fourteenth result. None changes the smaller-start cutoff or the squarefree-product cutoff; each is a partial result pending external review, with no priority claim. Summary in merge order:
+
+- **INVERSE_RANK_CLOSURE.md (PR 3).** For T_k with k=2^a u, u odd, the ranks of central primes are exactly {2^a v : v | u}. Ordered prime supports can therefore be generated from a pool by trying only rank-closed index sets.
+- **ENDPOINT_RANK_POOLS.md (PR 4).** The analogous complete rank theorem for the second Pell component U_k (a Lehmer/Størmer-type primitive-divisor argument, credited) gives an inverse endpoint enumeration. For the pool of primes through 31: 474 of 2,047 parameters survive, 591 centers, all 29 positive extensions fail. Consequence: in any collision at least two of the three positions have a prime divisor above 31.
+- **AFFINE_ENDPOINTS.md (PR 5).** Mandatory center primes and external residues become affine F_2 constraints on the squarefree endpoint product; only solution masks are enumerated. A forced-side lemma and Dirichlet construction give infinite families of pools with no gap-two pair at any height.
+- **CUBIC_RATIO.md (PR 6).** With U/V=m^3/n reduced, rad(m^2-1) divides U-V, and every prime of V forces v_p(|b-a|)=2v_p(m). Reduced fractions a/b of (n-m)/(m^3-m) with no even positive valuation in |b-a| and b<=2,000,001a are excluded by the pair-radical bound, outside the coordinatewise-divisible branch.
+- **CUBIC_RESIDUES.md (PR 7).** Joint residue test for both centers modulo squarefree Q; a uniform modulo-55 obstruction excludes 16 residue classes of U/V when all pool primes are powers of 2 mod 55, with two infinite families showing strict gain over the separate tests at 5 and 11.
+- **CUBIC_POWERS.md (PR 8).** Extension to prime-power moduli (support conditions on rad(Q) only), the ternary family Q=(3^d-1)/2, and a negative result: no fixed finite prime set S makes this residue test complete, since infinitely many reduced ratios pass at every modulus supported on S.
+- **ENDPOINT_PARITY.md (PR 9).** Keep the two endpoint parity vectors separately, with internal Legendre conditions between them. A simplex-code construction gives pools of size 2^k where the affine test leaves 2^k classes and this test leaves one. On starts 1–100,000 it reduces 23,310 further starts to a single endpoint class.
+
+**Reproduction check, 22 December 2026.** All seven control scripts (`inverse_controls.py`, `endpoint_controls.py`, `affine_controls.py`, `cubic_ratio_controls.py`, `cubic_residue_controls.py`, `cubic_power_controls.py`, `endpoint_parity_controls.py`) pass with assertions enabled on Python 3.13. The recorded `inverse_supports.log`, `endpoint_pool.log`, `affine_endpoints.log` and `endpoint_parity.log` (the latter produced by `endpoint_parity_controls.py`) are reproduced byte for byte. This checks the software, not the proofs.
+
+**Open thread.** PRs 8 and 9 show that fixed local tests leave (0,0) witnesses; the documented next target is to couple local assignments with actual center valuations or Pell ranks (MIDDLE_RANK_RECONSTRUCTION.md), which fix center parity from local data.
+
+## Fifteenth result: smaller-start extension to 30 million, 22 December 2026
+
+The fourteenth-result pipeline (`extend_middle_reconstruct.py`, unchanged; squarefree cutoff 5,000,000; Python 3.13, 4 workers) was run on 16,000,001–30,000,000 in fourteen runs of 1,000,000 starts, each in ten contiguous blocks of 100,000 checked by the script's internal accounting assertions. Every run ends with `Verified ... without a partner height cutoff` and zero `UNRESOLVED`. Totals over the 14,000,000 starts: 2,416,365 have a single-prime coordinate; 1,737,731 baseline parity candidates; 159,241 removed by the D>5M cutoff; 470,744 fixed-sieve survivors; 171,733 survive the middle stage (3 removed by exact reconstruction to the anchor); 158,110 removed by the single-prime linked sieves (121,287 support_joint, 831 new_prime, 35,992 linked_prime) and the remaining 13,623 by the joint sieve. No candidate reached the final Pell stage. Hence **x>30,000,000**, with no bound on y. About two minutes per million starts. The log is `middle_reconstruct_16_30M.log` (the fourteen run outputs concatenated in order). Not independently rerun; no external review.
+
+Next: raise the global squarefree-product cutoff above 5M with `quartic_squarefree.py` and `quartic_anchor_check.py`, which strengthens both the height-free D bound and the interval filter.
+
+## Sixteenth result: squarefree-product cutoff 20 million, 22 December 2026
+
+`quartic_squarefree.py --max-D 20000000 --block-size 100000 --workers 4` (about 55 minutes; the first block, with b up to 10M for small d, dominates) enumerates by Bennett's Theorem 2.2 all 2,042 positive starts with D(t)<=20M, across 2,022 distinct D; greatest start 76,069,501,248 (D=14,066,106). Totals: 12,158,574 squarefree d, 89,027,742 pairs (b,d), 2,813 exact Pell tests. `quartic_anchor_check.py` excludes all 2,042 as anchors (727 single-prime coordinates, 1,240 parity-unique, 75 by final Pell tests on 96 candidates). New `quartic_audit_20m.py` reuses the reviewed audit functions: block accounting and direct checks of every point, 5M list equal to the D<=5M subset, independent divisor-pair count, and direct subset enumeration agreeing at all 1,315 multi-prime anchors. Thus **D(x),D(y)>20,000,000** for every solution. Not independently reviewed.
+
+Next: pass the 20M cutoff to the interval pipeline (it is a stronger valid filter) and extend beyond x>30M.
+
+## Seventeenth result: smaller-start extension to 50 million, 22 December 2026
+
+`extend_middle_reconstruct.py --bound 20000000 --workers 4` (new option; only the audited cutoffs 5M and 20M are accepted) on 30,000,001–50,000,000, twenty runs of 1,000,000 starts in ten contiguous blocks each. Every run ends with `Verified ... squarefree cutoff 20000000 without a partner height cutoff` and zero `UNRESOLVED`. Totals over 20,000,000 starts: 3,344,187 single-prime coordinates; 2,537,337 baseline candidates; 270,928 removed by D>20M; 683,701 fixed-sieve survivors; 291,404 survive the middle stage (6 removed by exact reconstruction to the anchor); 268,702 removed by single-prime linked sieves (207,890 support_joint, 1,470 new_prime, 59,342 linked_prime) and the remaining 22,702 by the joint sieve. No candidate reached the final Pell stage. Hence **x>50,000,000**, with no bound on y. Log: `middle_reconstruct_30_50M.log`. Not independently rerun; no external review.
+
+
+## Eighteenth result: Arana's criterion, y > 10^12, the fourth-power-free class, D > 10^8 and x > 10^8, 22 December 2026
+
+**Merged earlier work.** This session first merged the unmerged branch `claude/beautiful-ritchie-9k5yt9` (results fifteen to seventeen: x>50M, D>20M). The branch `research/shared-endpoints-20m` (Luis Cebrian Fraile's shared-endpoint work) was not merged; its interval claims (to 22M) are superseded, and its structural content remains to be reviewed.
+
+**Squarefree-product cutoff 10^8.** `bennett_enum.cpp` reproduces the Bennett enumeration without building Pell powers. For each squarefree d it stores the continued-fraction quotients and reduces the fundamental unit modulo whatever is needed: the rank primes p<=N/d and two test moduli built from primes up to 89. It discards a pair (b,d) only when alpha(b) provably does not exist, or when X/b is provably a non-square. Squarefree b are generated by depth-first search over ranked primes of equal 2-adic rank valuation. `bennett_finish.py` decides every survivor exactly with the reviewed Python routines and asserts that the C++ alpha agrees. At N=10^6 and 2*10^7 the output is identical, point for point, to the independent Python lists. At N=10^8: 60,792,693 squarefree d (equal to the Moebius count), 3,771 exact tests, 3,639 starts with 3,618 distinct D, and greatest start 76,069,501,248. `quartic_anchor_check.py` excludes all of them as anchors (1,143 singleton, 2,348 parity-unique, 148 by Pell, 0 unresolved). Hence D(x),D(y)>10^8. QUARTIC_100M.md.
+
+**x>100,000,000.** `extend_middle_reconstruct.py` was run unchanged on 50,000,001–100,000,000 in 50 runs of ten blocks: 50–88M with cutoff 20M, and 88–100M with cutoff 10^8 once that was audited. Totals: 8,080,711 single-prime coordinates; 6,458,787 baseline candidates; 629,581 removed by the D cutoff; 1,780,367 fixed-sieve survivors; 861,600 survive the middle stage (2 reconstructed to the anchor); 794,427 removed by the single-prime linked sieves and the remaining 67,173 by the joint sieve. No final Pell work and zero unresolved.
+
+**x>140,000,000.** The same unchanged `extend_middle_reconstruct.py` (cutoff D>10^8) was run on 100,000,001–140,000,000 in 40 runs of one million starts each; every run ended with "Verified ... without a partner height cutoff" and zero UNRESOLVED (middle_reconstruct_100_140M.log). Totals over the 40,000,000 starts: 6,299,940 single-prime coordinates; 5,239,716 baseline candidates; 1,435,335 fixed-sieve candidates; 761,529 survive the middle stage (7 reconstructed to the anchor); no final Pell work. Together with the earlier intervals, x>140,000,000. A probe of the 'budget' cases (raising the continued-fraction limit from 1500 to 20000) decided most of them but changed no bound, so it was not adopted.
+
+**y>2·10^12.** `radical_ratio_scan` with the new optional LO argument was run on 10^12+1 ≤ n ≤ 2·10^12 (radical_ratio_1e12_2e12.log): no n is flagged with R(n)<20n, 5,000 sampled exact audits agree with the float estimate, and R(n)≥n throughout. With the earlier scan, R(n)≥n for all n≤2·10^12, so every solution has y>2·10^12. (The 'min ratio' line in that log is a cosmetic artefact of an empty flagged set.)
+
+**Arana's repository (commit c134372) checked.** His self-tests pass. We checked by hand Lemma 1 (corrected), Lemma B, Theorem 2 and the density. The reduction R(y) | y-x, so R(y)<y, bounds the larger start, which complements all of our smaller-start bounds. `radical_ratio_scan.cpp` uses a different method (log-weights over prime powers, every flagged n decided exactly by trial division, and an exact audit of about 10^4 sampled estimates). It reproduces his 10^10 list {2,8,48} of n with R(n)<6n, and reaches 10^12 in 80 minutes on 4 cores: R(n)<20n only for n in {1,2,3,4,6,7,8,14,16,24,25,48,80,242}, and never R(n)<n. Hence y>10^12, and y>=21x whenever x<=10^12. PARTNER_HEIGHT_SCAN.md.
+
+**Closing Arana's gap H1.** For fourth-power-free m=ab^2c^3 we have rad(m)^3 = m a^2 b. When n is 0 or 6 mod 8, a factor K = prod a^2 b >= 2 recovers the lost 2^{1/3}. K=1 would force two positive cubes to differ by 1 (8w+1 or 8w-1 a cube with w a cube). Hence R(n)>n for every n with n,n+1,n+2 fourth-power-free, a set of density 0.7774, and in any #850 solution some y+i is divisible by a prime fourth power. FOURTH_POWER_FREE_THEOREM.md, checked numerically to 10^6 (minimum K=75).
+
+Next: the fourth-power corollary should be coupled to the Pell structure of y+1=T_k(d_y). For example, decide whether p^4 | y+1 forces a rank condition, and whether p^4 | y or y+2 forces anything on the canonical endpoint classes. Pushing the R(n) scan beyond 10^12 needs only CPU time (roughly linear). Hercher's two-term classification bound (1.4*10^12, cited by Arana) has not been re-derived here. No human review; the unrestricted problem remains open.
+
+### Eighteenth submission receipt, 22 December 2026
+
+Erdős Problem a Day confirmed receipt **v9g8re** for [commit 2400c47](https://github.com/mateocebrian2-afk/erdos-850-research/tree/2400c47abbea09bffafe8967fe5a98f2a9a47ea3), signed Mateo Cebrián Fraile. Submitted as a partial result: the proof closing Arana's gap H1 (fourth-power-free class), y>10^12, D(x),D(y)>10^8 and x>10^8, crediting Arana, Bennett and Størmer. Public posting consent was given this time, so if published it appears at https://erdosproblemaday.com/submission/v9g8re and is read by mathmining.xyz. No verdict yet.
+
+## Nineteenth step: the Pell form of the excess (a barrier), and integration of the shared-endpoint branch, 22 December 2026
+
+**Excess identity and its Pell form.** See PELL_EXCESS_BARRIER.md. For every n, R(n)^3 E(n) = N A(n), where E is the product of p^(e-3) over primes of exponent e>=4 in N=n(n+1)(n+2), and A is the product of p^2 over exponent-1 primes times p over exponent-2 primes. So in any solution E(y) > A(y), which sharpens the fourth-power corollary (E>1).
+
+Let k be the Pell index of the larger start y. With the classical Chebyshev factorisations (T_k-1=(T_1-1)H^2 and T_k+1=(T_1+1)G^2 for odd k; T_k-1=2dU_m^2 and T_k+1=2T_m^2 for k=2m), the condition becomes a square excess in the remaining sequence terms:
+- odd k: xi(H) xi(G) xi(T_k) > y/(2T_1), which is at least about y^(2/3) when k>=3;
+- even k: xi(U_m) xi(T_m) xi(T_k) > y/(2 sqrt d), which is at least sqrt(y/2).
+
+By the rank-of-apparition law, everything beyond k^2 must come from Wieferich-type primes, meaning q^2 already divides the term at the rank of q. Unconditional control of such primes is abc-hard; compare Shorey–Tijdeman's conditional result. This route therefore stops here, with one precise conditional statement: if primitive parts are squarefree away from primes dividing the index, only k=1 survives. pell_excess_check.py checks the factorisations and the implication on random small cases.
+
+**Shared-endpoint branch merged.** Luis Cebrian Fraile's branch `research/shared-endpoints-20m` (SHARED_ENDPOINTS.md, LOCAL_TRIPLE_BARRIER.md, LOCAL_TRIPLE_EXAMPLE.md, MIXED_CHARACTERS.md, ONE_INTERNAL.md) is now merged. Its controls shared_controls.py, local_triple_check.py, mixed_controls.py, one_internal.py and mixed_certificates.py were rerun and reproduce their logs byte for byte. Its interval bounds (20M, 22M) are superseded by x>100M. Its local-limitation theorems agree with the barrier above: purely local tests cannot finish the problem.
+
+## Density theorem: almost every start has no partner, 23 December 2026
+
+**State of the repository at this point.** When this result was written, `main` (PRs 1–16) and a parallel line (branches `claude/*` and `research/unit-growth`) had not been merged. Both have since been merged; see "Unification of the two lines" below. Erdős Problem a Day has published one verdict for this project: **PARTIAL** for v9g8re (AI referee seat). The fourth-power-free 0,6 (mod 8) step was singled out as new as far as that reviewer could see.
+
+**Choice of this step.** The documented barrier (PELL_EXCESS_BARRIER.md on the parallel line) shows that the exponential-Diophantine route to a full solution reaches Wieferich-type questions that are abc-hard. Further interval extensions add little. The analytic density results DENSITY_RANK.md and SHARP_RANK.md had never been verified independently or submitted. We therefore rewrote the density statement with a complete written proof. It has been reviewed once, by an AI reviewer, and by no human.
+
+**Result.** DENSITY_THEOREM.md proves that #{x≤X : x has a partner of any size} ≪_ε X (log X)^{-δ+ε}, with δ=(3−2√2)/(7−2√2)=0.04112… > 1/25. The ingredients are Størmer's theorem (with a full proof for non-squarefree D), pairwise distinct squareclasses, the Legendre test E_i, Brun's pure sieve, an explicit Kronecker-character bound, and DENSITY_RANK's geometric-mean step with an optimized split point. The theorem is unconditional and puts no height bound on the partner. It does not show that the exceptional set is finite.
+
+**Numerics (evidence only).** `density/criterion_scan.c` (log `density/criterion_scan.log`) and `density/brute_check.py`. The proportion of x≤X failing at least two positions, a necessary condition for a partner, is 0.2815 at 10^6, 0.2769 at 10^7 and 0.2737 at 3·10^7: a slow decrease after a peak at 10^5–10^6.
+
+**Literature found.** Lebowitz-Lockard, arXiv:2507.09899, was not previously cited in this project. Its Theorem 6 (unconditional) counts pairs with *both* members ≤Y by Y^{1/3+o(1)} for k=3; its Theorem 2 is conditional on its Conjecture 1. With Y=X^{3−η}, it already gives a power saving for starts x≤X whose partner is at most X^{3−η}. Our theorem is new only for starts whose partners all exceed X^{3−o(1)}, plus the partner-free test E_i. Its saving is only logarithmic.
+
+**Adversarial review.** A fresh subagent, not told our verdict, checked every lemma and section. It reproduced the numerics with its own Jacobi-symbol code, tested Lemmas 1.1 and 1.2 on the 9 adjacent two-term pairs and the 21 pairs agreeing at positions 0 and 2 below 10^6, Lemma 3.1 on 131,325 random witnesses, and Størmer on the powers ε^n with 2≤n≤6 for all nonsquare D<1500. Its scripts and logs are archived in density/review/. It found **no error affecting the validity of the proof**. One side remark, the ±1 form of Størmer, was false, and thresholds were left unstated. First-round objections, all addressed:
+1. Størmer cited only for squarefree D, and the ±1 remark was wrong → Lemma 1.0 now has a full proof for any nonsquare D.
+2. Unstated thresholds → X≥X_0(a) is stated explicitly.
+3. Wording in Lemma 3.1 and Section 5(B) (residues coprime to D; absorbing e^{−W}) → fixed.
+4. The credit claimed a "single position" reduction that DENSITY_RANK already had → reworded.
+5. (SERIOUS for literature and priority, not mathematics.) Missing citation of Lebowitz-Lockard; Zhang link unverifiable → the former cited, the latter removed.
+6. A dangling reference to RESEARCH.md → this section.
+7. Numerics wording (complement of 71,851; same-project script; checkpoints only at powers of ten) → clarified.
+
+The second round confirmed the new Lemma 1.0 line by line and found no new mathematical error. It raised one more SERIOUS literature point: the first rewrite said Lebowitz-Lockard covers no large partners, which is false up to height X^{3−o(1)}. The literature paragraph now says exactly what is new. Four MINOR wording and record points were also raised: overstatements in this record, the weighted-mean exponent, credits, and the archived scripts. All were fixed. A third pass confirmed these fixes and raised three MINOR wording points: the saving is a power saving only for fixed η; "no mathematical error" was too strong; and the review is by a separate Claude subagent, not an independent one. All three were applied. **No objection remains open.** The review is AI-only, by the same model family; human review is still needed.
+
+**Failed/limited directions recorded.** The split exponent is limited by the harmonic sum over cofactors (Section 4) and by W·2^{−k} against the profile sum (Section 5). The weighted geometric mean A^{1−θ}B^θ with θ=1−log₂(1/ln2) improves δ only from 0.04113 to 0.04126; this is noted in the manuscript but not adopted. Using the *second* failing position, as SHARP_RANK.md proposes with 3−√6, would give a much better exponent, but that note is long, relies on JOINT_RANK's exceptional-character machinery and is unverified.
+
+**Next concrete step.** Verify SHARP_RANK.md Section 3 (two regular witnesses) independently, since it is the route to δ≈0.55. Separately, merge the two repository lines so that `main` reflects results fifteen to nineteen.
+
+### Density theorem submission receipt, 23 December 2026
+
+Erdős Problem a Day confirmed receipt **cg6wez** for [commit 799eb3c](https://github.com/mateocebrian2-afk/erdos-850-research/tree/799eb3cb33f49ee6765c8fabd8c76cf32d56ccf3) (PR #17), signed Mateo Cebrian Fraile, with public-posting consent. It was submitted as a verified partial result: the density theorem, with the method credited to DENSITY_RANK.md (Luis Cebrian Fraile with ChatGPT), Lebowitz-Lockard cited for both-bounded pairs, and the AI-only review disclosed. A confirmation goes by email; the verdict usually follows within a few days. If published: https://erdosproblemaday.com/submission/cg6wez . No verdict yet.
+
+
+## Unification of the two lines, 23 December 2026
+
+Branch `research/unify` merges `research/density-theorem` (main plus PR 17), `research/unit-growth` and `claude/funny-bohr-xspg2g`. The last three funny-bohr commits (y>2·10^12, the abc note ABC_CONDITIONAL_ANALYSIS.md, the smooth-triple search) were not yet in unit-growth. Conflicts arose only in README.md and RESEARCH.md, where both sides had appended text; both texts are kept. Every Python file compiles. Combined headline bounds at this point: x>140,000,000 and y>2·10^12, both with no bound on the other start; D(x),D(y)>10^8; the density theorem.
+
+The following manuscripts are in the repository but had no entry in this log. They are listed for navigation only, and their claims have not been re-reviewed in this session:
+- Luis Cebrian Fraile's PRs 10–16 on `main`: GROWTH_SCREEN.md, EXPONENT_WINDOWS.md, SUPPORT_TRANSFER.md, DENSITY_RANK.md, JOINT_RANK.md, SHARP_RANK.md, SQUARE_PELL.md.
+- The `research/unit-growth` commits: UNIT_GROWTH.md, EXPONENT_SYNC.md, THREE_ENDPOINT_PRIMES.md, CUBIC_SPACING.md, RATIONAL_SLOPE.md, PELL_TRANSFER.md, RECIPROCITY.md, FOUR_CLOSURE.md, DYADIC_EXTENSION.md, THUE_RANK.md, JOINT_DEGREES.md, NINTH_POWER.md, ODD_POWERS.md and DEGREE_13.md. Their README entries summarize them.
+
+Next: independent verification of SHARP_RANK.md (two-failure density exponent 3−√6).

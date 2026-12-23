@@ -1,0 +1,14 @@
+Starts 1 through 100000
+singleton 28325 max (classes, first x) (1, 1)
+union excludes 7698 max (classes, first x) (6, 7070)
+ordered only 3181 max (classes, first x) (7, 1638)
+residues only 12912 max (classes, first x) (18, 36762)
+survives 47884 max (classes, first x) (255, 99528)
+Cumulative exclusions: 28325 36023 39204 52116
+Starts 16000001 through 16010000
+singleton 2623 max (classes, first x) (1, 16000004)
+union excludes 755 max (classes, first x) (5, 16002204)
+ordered only 281 max (classes, first x) (6, 16003007)
+residues only 1035 max (classes, first x) (12, 16000131)
+survives 5306 max (classes, first x) (512, 16007878)
+Cumulative exclusions: 2623 3378 3659 4694

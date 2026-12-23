@@ -1,0 +1,12 @@
+1 100000 [('Pell', 4687), ('local', 67502), ('single', 27811), ('tuple_fundamental_outside_prime', 1799), ('tuple_rank_mod_excluded', 5919), ('tuple_square_pair', 97)]
+100001 200000 [('Pell', 5349), ('local', 70334), ('single', 24317), ('tuple_fundamental_outside_prime', 3043), ('tuple_rank_mod_excluded', 6119), ('tuple_square_pair', 102)]
+200001 300000 [('Pell', 5482), ('local', 71261), ('single', 23257), ('tuple_fundamental_outside_prime', 3499), ('tuple_rank_mod_excluded', 6087), ('tuple_square_pair', 100)]
+300001 400000 [('Pell', 5484), ('local', 71686), ('single', 22830), ('tuple_fundamental_outside_prime', 3647), ('tuple_rank_mod_excluded', 5903), ('tuple_square_pair', 107)]
+400001 500000 [('Pell', 5568), ('local', 72125), ('single', 22307), ('tuple_fundamental_outside_prime', 4063), ('tuple_rank_mod_excluded', 5990), ('tuple_square_pair', 82)]
+500001 600000 [('Pell', 5638), ('local', 72416), ('single', 21946), ('tuple_fundamental_outside_prime', 4269), ('tuple_rank_mod_excluded', 6031), ('tuple_square_pair', 95)]
+600001 700000 [('Pell', 5656), ('local', 72715), ('single', 21629), ('tuple_fundamental_outside_prime', 4268), ('tuple_rank_mod_excluded', 5839), ('tuple_square_pair', 102)]
+700001 800000 [('Pell', 5710), ('local', 72743), ('single', 21547), ('tuple_fundamental_outside_prime', 4240), ('tuple_rank_mod_excluded', 5868), ('tuple_square_pair', 85)]
+800001 900000 [('Pell', 5680), ('local', 73032), ('single', 21288), ('tuple_fundamental_outside_prime', 4628), ('tuple_rank_mod_excluded', 5906), ('tuple_square_pair', 112)]
+900001 1000000 [('Pell', 5816), ('local', 73184), ('single', 21000), ('tuple_fundamental_outside_prime', 4734), ('tuple_rank_mod_excluded', 5855), ('tuple_square_pair', 104)]
+Totals [('Pell', 55070), ('local', 716998), ('single', 227932), ('tuple_fundamental_outside_prime', 38190), ('tuple_rank_mod_excluded', 59517), ('tuple_square_pair', 986)]
+Verified all starts 1 through 1000000 with no upper bound on the partner.

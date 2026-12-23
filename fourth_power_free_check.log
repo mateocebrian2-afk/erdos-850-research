@@ -1,0 +1,1 @@
+n <= 1000000 : class A size 777373 ; R(n)>n throughout; min K in cases 0,6 mod 8 = 75

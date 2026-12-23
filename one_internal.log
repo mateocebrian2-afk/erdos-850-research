@@ -1,0 +1,36 @@
+Short certificates, one per candidate
+20002925 t 5 F (5, 6, 7) order 3 internal (19963,) external (13, 19)
+20012283 t 3 F (3, 1, 5) order 3 internal (4002457,) external (13, 19)
+20018408 t 8 F (2, 1, 10) order 5 internal (2502301,) external (11, 41)
+20020608 t 48 F (3, 1, 2) order 3 internal (2860087,) external (13, 19, 31)
+20045767 t 7 F (7, 2, 1) order 3 internal (1279,) external (13,)
+20047111 t 7 F (7, 2, 1) order 3 internal (31,) external (13, 19, 37, 61)
+20049134 t 14 F (14, 15, 1) order 3 internal (283,) external (13, 19, 37)
+20061848 t 8 F (2, 1, 10) order 3 internal (2507731,) external (7, 19)
+20067607 t 7 F (7, 2, 1) order 3 internal (20731,) external (13,)
+20070968 t 8 F (2, 1, 10) order 3 internal (2007097,) external (19,)
+20076248 t 8 F (2, 1, 10) order 3 internal (2509531,) external (7, 19)
+20083928 t 8 F (2, 1, 10) order 3 internal (2008393,) external (19,)
+20084406 t 6 F (6, 7, 2) order 3 internal (19,) external (13, 37, 61)
+20095831 t 7 F (7, 2, 1) order 3 internal (2511979,) external (13, 19)
+20097027 t 27 F (3, 7, 29) order 3 internal (487,) external (19,)
+21821191 t 7 F (7, 2, 1) order 3 internal (11503,) external (19,)
+All missing primes, each used separately at depth one
+20002925 t 5 base [19963, 408223] lift [800117, 167] divisibility (i, power) [(0, 25), (2, 49)]
+20012283 t 3 base [5003071, 4002457] lift [2223587] divisibility (i, power) [(0, 9)]
+20018408 t 8 base [2502301, 29] lift [6672803, 69029] divisibility (i, power) []
+20020608 t 48 base [1931, 2860087, 2002061] lift [] divisibility (i, power) [(0, 32), (0, 9)]
+20045767 t 7 base [1279, 6681923] lift [2239, 1019, 2459] divisibility (i, power) []
+20047111 t 7 base [31, 92383, 523] lift [1583, 4259] divisibility (i, power) []
+20049134 t 14 base [204583, 283, 4723, 1253071] lift [] divisibility (i, power) [(0, 49)]
+20061848 t 8 base [2507731, 6687283, 401237] lift [] divisibility (i, power) [(2, 25)]
+20067607 t 7 base [409543, 11, 20731, 6689203] lift [] divisibility (i, power) [(0, 49)]
+20070968 t 8 base [2508871, 2007097] lift [6690323] divisibility (i, power) []
+20076248 t 8 base [2509531, 6692083, 16061] lift [] divisibility (i, power) [(2, 25)]
+20083928 t 8 base [2510491, 2008393] lift [6694643] divisibility (i, power) []
+20084406 t 6 base [19, 176179, 79, 36319, 2510551] lift [] divisibility (i, power) []
+20095831 t 7 base [2511979, 6698611] lift [410119] divisibility (i, power) [(0, 49)]
+20097027 t 27 base [717751, 487] lift [2233003, 1423] divisibility (i, power) []
+21821191 t 7 base [271, 11503, 739, 3691, 139, 17443] lift [] divisibility (i, power) []
+Verified 62 choices across 16 cases. 47 at exponent modulus 60060 and 15 with lifts.
+Additional sharp thresholds for divisibility: 10
