@@ -1,0 +1,6 @@
+counts [(130, 28), (170, 49)]
+max H 44608933
+precision 32 verified for all tuples
+precision checks per implementation 833
+maximum precision 11152250
+all rows agree
