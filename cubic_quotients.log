@@ -1,0 +1,6 @@
+W < 680, both enumerations agree on 16294 tuples
+counts by W: [(130, 95), (170, 164), (260, 382), (290, 478), (340, 655), (370, 778), (390, 766), (410, 957), (442, 1147), (510, 1312), (520, 1531), (530, 1601), (580, 1914), (610, 2120), (650, 2394)]
+certificates using two nonzero coordinates: 15447
+largest upper bound: 131/66 at (W,T,R,a,b) = (170, 66, 2, 5, 1) relation (2, 0)
+smallest certified margin: 1/66
+No use of the external cubic inequality in this computation.
