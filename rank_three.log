@@ -1,0 +1,14 @@
+bound 1000000 candidates 54848 assignments 105166
+period 2 before auxiliary tests 17427
+period 4 before auxiliary tests 17838
+period 12 before auxiliary tests 115398
+period 36 before auxiliary tests 715275
+period 72 before auxiliary tests 371001
+period 360 before auxiliary tests 42270191
+period 720 before auxiliary tests 604468
+period 1440 before auxiliary tests 1433416
+period 4320 before auxiliary tests 28379757
+period 21600 before auxiliary tests 11687350
+period 43200 before auxiliary tests 2704
+period 302400 before auxiliary tests 0
+unresolved 0
