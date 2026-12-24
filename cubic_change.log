@@ -1,0 +1,10 @@
+cubic_change
+parameters, integral, two supports, three supports: 1939 8209 32 0
+audit_cubic_change
+parameters, integral, two supports, three supports: 1939 8209 32 0
+pure_change
+two supports (Xj,Yj,Xi,Yi): 252 32256 254 32258
+parameters, N tests, roots, two supports, three supports: 49234 2781829 39 1 0
+audit_pure_change
+two supports (Xj,Yj,Xi,Yi): 252 32256 254 32258
+parameters, roots, two supports, three supports: 49234 39 1 0

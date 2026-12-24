@@ -424,3 +424,13 @@ The bound is effective for every fixed set of changing primes, whatever the unch
 **Result** ([FOUR_CHANGES.md](FOUR_CHANGES.md)). If exactly four primes change, the largest exceeds 1000; the previous bound was 47. Placements with two pure ratios fall under PR 39. In every other placement, 2 changes at both endpoints, and the exact sieve of CHANGING_SIEVE excludes them at every height. That covers 762,355 sets and 14,484,745 placements, with two independent implementations giving identical counts. One set, $\{2,5,137,647\}$, survived the standard periods, because $136$ and $646$ share the factor 17 while 15840 does not contain it. A fixed rule extends the chain of periods by the missing small factors of $p-1$, and that set dies at $15840\cdot17$.
 
 **Conclusion.** Any match whose changing primes are all at most 1000 has at least five of them. Like every exclusion so far, this concerns a bounded range of prime sets and gives no bound on $|S|$. A proof of nonexistence still needs a uniform argument.
+
+## Twenty-fourth step: two integral ratios with arbitrary bases, 24 December 2026
+
+**Question.** Can the bounds on the bases in PR 39 be replaced by restrictions on the exponents that hold for all primes?
+
+**Result** ([CUBIC_CHANGE.md](CUBIC_CHANGE.md)). If two positions have integer ratios, at each of them $Y_j\nmid X_j^4$. For a pure prime-power ratio $p^a$ at such a position, $3a\ge11\nu_p(X_j)$. The other integer ratio may be composite. The third ratio need not be integral.
+
+The proof chooses a divisor $Q$ of the lower entry from the prime exponents of $\gcd(R_j,X_j^3)$. Factoring the difference of the two ratios gives an identity with an integer coefficient. Its vanishing cases are excluded directly. Bounding the nonzero coefficient leaves a small search. A second congruence and a valuation argument sharpen the prime-power case. Four programs agree in pairs ([output](cubic_change.log)). In the second search only $(252,254)$ going to $(32256,32258)$ passes both positions. The middle loses 11.
+
+**Limit.** This does not exclude both ratios when the exponent increases are large compared with the lower exponents. The proof and programs await independent review.
