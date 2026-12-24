@@ -1,0 +1,9 @@
+n <= 10000000: the five highest qualities
+  n =        48  R(n)/n =     4.375  quality = 1.4557
+  n =      4374  R(n)/n =    26.262  quality = 1.4391
+  n =      1024  R(n)/n =    22.822  quality = 1.3783
+  n =    167040  R(n)/n =   301.839  quality = 1.3561
+  n =     57120  R(n)/n =   194.188  quality = 1.3504
+min R(n)/n over 243 <= n <= 10000000: 22.822 at n = 1024
+max quality over 243 <= n <= 10000000: 1.4391
+n with quality > 2: 0

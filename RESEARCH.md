@@ -1,8 +1,14 @@
 # Research log: Erdős problem 850
-Date: 2026-12-21
+Date: 2026-12-21 (status updated 2026-12-24)
 
-## Status
-The seventeenth result excludes all smaller starts through fifty million without bounding the partner (earlier: ten million in the eighth result). The ninth result bounds pair radicals and the radical of the common difference independently of either height. Adversarial AI review passed. External review and priority assessment are pending. The general question is open.
+## Status (24 December 2026)
+**Open: whether any pair exists.** What is known, by kind:
+- **Effective finiteness for all pairs.** Every pair has $y+1<2^{2^{2^{102}+1}}$ ([EFFECTIVE_FINITENESS.md](EFFECTIVE_FINITENESS.md), with a compiled Lean bridge). This depends on the Lean-checked abc of Alpöge, an anonymous collaborator and Claude, not yet refereed. Smaller effective bounds hold in sub-families. All are proposed and pending review, except where marked: the two-prime loss case ([FINITE_LOSS.md](FINITE_LOSS.md), [SHORT_RUNGE.md](SHORT_RUNGE.md)); odd centers of multiplicative rank two ([CENTER_RANK_TWO.md](CENTER_RANK_TWO.md)); any fixed set of primes whose exponents change ([CHANGING_PRIMES.md](CHANGING_PRIMES.md), reviewed 24 December, twenty-first step). None of these bounds is within reach of computation.
+- **Nonexistence, unconditional.** No pair with $y\le2\cdot10^{12}$. No pair with smaller start $x\le1.4\cdot10^8$, whatever the partner. The README lists the branch exclusions: coordinatewise-divisible multipliers $M\le1000$; $\omega(g+2M)\ge3$; prime-power coordinates; and others. These are the only statements that no pair exists in a region.
+- **Nonexistence, conditional.** All pairs, under Baker's explicit abc (Shorey–Tijdeman) or under $c<\operatorname{rad}(abc)^2$ ([ABC_CONDITIONAL_ANALYSIS.md](ABC_CONDITIONAL_ANALYSIS.md)). Odd endpoint multipliers on exactly two primes, under Ju's unestablished cubic inequality ([CUBIC_QUOTIENTS.md](CUBIC_QUOTIENTS.md) with PR 25).
+- **Asymptotic.** The density theorems ([DENSITY_THEOREM.md](DENSITY_THEOREM.md) and successors) are superseded by finiteness. They remain the only global results that do not depend on the new abc proofs.
+
+External review and priority assessment are pending throughout. [RELATED_WORK.md](RELATED_WORK.md) lists outside work and inputs.
 
 ## Selection and literature
 The catalogs consulted were https://erdosproblemaday.com/ and https://github.com/teorth/erdosproblems. Several candidate problems were deprioritized because of recent claimed or established results (including 506, 993, 617, 647 and 677); no claim is made here about their final status. Problem 850 was chosen because of a specific extendable computational theorem and transparent exact certificates.
@@ -342,3 +348,55 @@ AI-only review (same model family); no human review.
 ### Density theorem v2 submission receipt, 23 December 2026
 
 Erdős Problem a Day confirmed receipt **5ytjnk** for [commit c8dc4cb](https://github.com/mateocebrian2-afk/erdos-850-research/tree/c8dc4cb8b9b1726d3d22ae2f10191e67f3929f39) (PR #19), signed Mateo Cebrian Fraile, with public-posting consent. It was submitted as a supplement that explicitly supersedes cg6wez (exponent 0.0411 → 1/2). It credits JOINT_RANK.md (Luis Cebrian Fraile with ChatGPT) and Lebowitz-Lockard, and discloses the AI-only review. If published: https://erdosproblemaday.com/submission/5ytjnk . No verdict yet.
+
+## Correction: abc does settle finiteness, 23 December 2026
+
+**Error found.** ABC_CONDITIONAL_ANALYSIS.md (commit f3a3bd9, on the funny-bohr line, merged in the unification) claimed that abc gives no finiteness and that $R(n)<n$ is not excluded by abc. This is false, and it contradicted the literature paragraph of DENSITY_THEOREM.md (Langevin). The note applied abc only to $(x+i,d,y+i)$. The triple $(y(y+2),1,(y+1)^2)$ has radical $R(y)\le d<y$, so any solution gives an abc triple of quality above 2. abc then bounds $y$, and the inequality $c<\operatorname{rad}(abc)^2$, which holds for every known triple (record quality 1.6299), excludes all solutions. The note has been rewritten. As far as we can tell, the false claim was not used in any submission or proof (SUBMISSION_NEXT.md and the submission receipts in this log do not mention it).
+
+**Consequence for strategy.** Proposition 2 of the corrected note says exactly what an unconditional proof must do: exclude quality above 2 for $(y(y+2),1,(y+1)^2)$ among the $y$ that have a partner, using the partner in an essential way. The two-term problem stops at quality 1, which abc allows, and that problem has infinitely many solutions.
+
+**Numerics.** `abc_quality.py` ([log](abc_quality.log)): the highest quality for $n\le10^7$ is 1.4557 at $n=48$; $\min R(n)/n=22.82$ over $243\le n\le10^7$, agreeing with PARTNER_HEIGHT_SCAN.md.
+
+## Twentieth step: effective finiteness from the Lean-checked abc inequality, 23 December 2026
+
+**What changed outside the project.** On 7 December 2026 L. Alpöge published 41 Lean statements, including the abc inequality over $\mathbb Q$ with an explicit constant (`AbcInequalityRationals`: $c\le\operatorname{tow}_3(12n+90)\operatorname{rad}(abc)^{1+1/(n+1)}$). The proofs (Alpöge, an anonymous collaborator and Claude) followed on 12 December. A. V. Sutherland's verification reports that every independent checker passes. OpenAI released an independent proof with a weaker explicit constant on 11 December. Neither proof has been refereed by humans. The project had not taken this into account.
+
+**Three directions considered.**
+1. Record the consequence for #850: an explicit bound for every pair, and a Lean bridge from the published statement. Certain and quick. The implication from abc is classical, and the finiteness had already been noted (Prizmic's Zenodo list, "850 (partial)"; the Erdős Problem a Day working report). It changes the status of every asymptotic result here.
+2. Shrink the bound until a computation can close the gap. This would settle #850 negatively. It needs an abc constant $K\le(2\cdot10^{12})^{1-\varepsilon}$ for some $\varepsilon<1$. The published constants are towers of height 3 (Alpöge et al.) and 6 (OpenAI). The Hexagon preprint's specialised extraction still gives $\log y<2^{31\,403\,743}$, and it relies on an unproved comparison. Not plausible with present tools.
+3. Continue the density line (verify SPLIT_DENSITY.md and SHARP_RANK.md). Given direction 1, it improves only a statement that finiteness already supersedes.
+
+Direction 1 was chosen.
+
+**Result.** EFFECTIVE_FINITENESS.md: if $x<y$ and $P(y+i)\subseteq P(x+i)$ for $i=0,1,2$, then $y+1<2^{2^{2^{102}+1}}$. The choice $n=1$ is optimal for this triple. The Lean bridge `lean/Erdos850AbcBridge.lean` takes the published statement as a hypothesis. It proves the bound, the finiteness of the set of pairs, and that the Formal Conjectures statement `Erdos850.erdos_850` is equivalent to a search below the bound. It compiles against the proofs' Mathlib (`d13f23b`, Lean v4.34.1, built from source) with no `sorry` and only the three standard axioms; see lean/Erdos850AbcBridge.log and lean/README.md.
+
+**Consequences.** #850 is effectively finite, but existence remains open. The density theorems are superseded as asymptotic statements; they remain the only results that do not depend on the new proofs. The search bounds and branch exclusions are unaffected, and they are still the only nonexistence results. The submitted density theorem v2 (receipt 5ytjnk) is still correct. A note to the reviewers that finiteness now follows from the new abc proofs may be appropriate. That decision is Mateo's; nothing was sent.
+
+**Next.** Settling #850 now requires either an explicit abc-type inequality for the single family $(n(n+2),1,(n+1)^2)$ with a constant small enough for computation, or a structural argument that excludes small solutions. Neither is in sight.
+
+## Twenty-first step: review of PRs 30–34 and of outside work, 24 December 2026
+
+**Integration.** The branch with the abc correction and EFFECTIVE_FINITENESS.md was rebased onto main after PRs 30–34. The only conflict, in the README, was resolved by keeping both sets of entries.
+
+**CHANGING_PRIMES.md: checked; no error found.** Each step was rederived:
+- the identities $Y_iX_j-Y_jX_i=(j-i)(y-x)$ and $rX_j/X_i-1=(j-i)/Y_i$, with both forms nonzero;
+- the two upper bounds $6/(x+2)$ and $6/(y+2)$;
+- the use of Matveev's bound in degree one (Luca–Oyono, Theorem 2), with $n=f$ or $f+1$ terms, $A_p=\log p$, an extra rational of height at most $L$, and exponents at most $3H$; the constant $C$ dominates the one needed;
+- the combination $H<\log6+(\log6+F)F\le4F^2$;
+- the explicit inversion $z<6C\log(ez)\Rightarrow z<12C\log(12eC)$, by monotonicity of $z/\log(ez)$;
+- the asymptotics, using $f!\le$ primorial, AM–GM on $\sum\log\log p$, and the maximum of $t\log(U/t)$;
+- the count $P_{01}P_{02}P_{12}\le2P^2$ for matches (an odd prime changes at one position and so enters at most two ratios).
+
+The bound is effective for every fixed set of changing primes, whatever the unchanged parts.
+
+**CUBIC_QUOTIENTS.md: dependency.** Its exclusion needs the constant-free inequality (J) $c<\operatorname{rad}(abc)^3$. The Lean-checked statements give (J) only with a huge additive constant: for $F=\mathbb Q$, `SlopeTwoExplicit` with $t=0$ reads $\log c\le3\log\operatorname{rad}(abc)+2^{4096^{864}}$. With the reduction (1) of that note, this bounds the loss case effectively, by $\log m<66\cdot2^{4096^{864}}$. It does not exclude the case, and FINITE_LOSS.md already gives a far smaller bound. (J) itself rests on an external spectral input outside its formalization. The license of its certificate repository excludes Anthropic and Claude, so that repository was not used. The conditional status of the exclusion stands.
+
+**Not reviewed in this step:** FINITE_LOSS.md, SHORT_RUNGE.md, MULTIPLICITIES.md and CENTER_RANK_TWO.md. Their conclusions are effective bounds in sub-families, which global finiteness already gives qualitatively; their value is in the smaller numbers. Their lifting computations exclude parameter ranges and would be the part worth auditing first.
+
+**Outside work.** See the new section of RELATED_WORK.md. Nothing found settles the problem or gives a constant small enough for computation. Three items are new to the project:
+- Althöfer–Müller (arXiv:2612.20200), on the same quality-above-2 triple;
+- the Laishram–Shorey consequence $c<\operatorname{rad}^{7/4}$ of Baker's conjecture;
+- Subburam–Thangadurai, already covered by the prime-power theorem.
+
+**Where this leaves the problem.** Every tool now available is either local, and blocked by the barrier notes, or effective with bounds far beyond computation. A proof of nonexistence for an infinite family therefore needs a second stage after Baker's method that does not enumerate starts. The natural candidate is CHANGING_PRIMES with lattice reduction: for a fixed set $S$ of changing primes, the pure $S$-unit form $\log(r_0r_2/r_1^2)$, with $r_i=(y+i)/(x+i)$, has size below $1/(x(x+2))$. A first estimate, by hand and not computed, suggests that reduction stops near $x\le e^{150}$ for $|S|=3$. Below that, the start is not determined by $S$ alone. Finding that missing step is the open research question for the next stage.
+
