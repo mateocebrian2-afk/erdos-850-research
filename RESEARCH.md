@@ -400,3 +400,17 @@ The bound is effective for every fixed set of changing primes, whatever the unch
 
 **Where this leaves the problem.** Every tool now available is either local, and blocked by the barrier notes, or effective with bounds far beyond computation. A proof of nonexistence for an infinite family therefore needs a second stage after Baker's method that does not enumerate starts. The natural candidate is CHANGING_PRIMES with lattice reduction: for a fixed set $S$ of changing primes, the pure $S$-unit form $\log(r_0r_2/r_1^2)$, with $r_i=(y+i)/(x+i)$, has size below $1/(x(x+2))$. A first estimate, by hand and not computed, suggests that reduction stops near $x\le e^{150}$ for $|S|=3$. Below that, the start is not determined by $S$ alone. Finding that missing step is the open research question for the next stage.
 
+## Twenty-second step: lattice reduction for fixed changing primes (a quantified negative result), 24 December 2026
+
+**Goal.** The twenty-first step named the fixed-changing-set route as the candidate for nonexistence in an infinite family. Here its first stage was computed rather than estimated.
+
+**Method.** The pure $S$-unit form $\log(r_0r_2/r_1^2)$ is positive and below $1/(x(x+2))$. It was reduced with exact LLL, starting from CHANGING_PRIMES' explicit bound, and iterated with that note's Matveev comparison. Lemma 1 of the new note shows that at least three primes change. A short argument shows that no pure form is more precise than $1/x^2$.
+
+**Result** (LATTICE_REDUCTION.md, [log](lattice_reduction.log)):
+* three primes up to 13: $x<6.2\cdot10^{18}$ and $\log(y+2)<3.5\cdot10^{17}$;
+* four primes up to 13: $x<1.1\cdot10^{32}$ and $\log(y+2)<8.7\cdot10^{19}$.
+
+**Checks** ([log](lattice_reduction_check.log)): brute force on small instances, and an independent recomputation from the reduced basis. The recomputation checks unimodularity exactly and uses $\min_j\|b_j^*\|$ in 600-digit arithmetic, so it does not trust the LLL routine.
+
+**Conclusion.** Every bound on $x$ exceeds the verified start bound $1.4\cdot10^8$ by a factor of about $3\cdot10^9$ or more. Closing the gap would need a second-stage constant about $10^6$ times smaller than Matveev's, or a start search to about $10^{18}$. The route therefore gives no exclusion with present tools, and it is set aside. Nonexistence for an infinite family needs control of $\log(X_j/X_i)$ uniformly in $x$; no candidate is known.
+
