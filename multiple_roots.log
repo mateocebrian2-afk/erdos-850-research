@@ -1,0 +1,4 @@
+Local rows 82 comparisons 492 maximum branches 16
+Band at 3^M (18, 1, 1, 1, 37) ('B', {5: [], 13: []})
+Band at 3^M (2, 37, 7, 3, 1) ('A', {5: [], 13: []})
+Band at 3^M (22, 1, 1, 1, 729) ('B', {5: [], 13: [], 17: []})

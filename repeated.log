@@ -1,0 +1,12 @@
+Two distinct primes 1 mod 4 in [650,680]: [650, 680]
+SHA256 c8db4dd53bbeea04054ffb6962916e39e680db275d5dd11f4b8c9afd529e4e75
+SHA256 ad49f8c9f197f516471f41c5c7119e711a633b9a50fc31c73c8f9f03a676b386
+SHA256 ad49f8c9f197f516471f41c5c7119e711a633b9a50fc31c73c8f9f03a676b386
+(g,c) (0, 0) tuples 676 checks 6984
+(g,c) (0, 1) tuples 135 checks 1386
+(g,c) (1, 0) tuples 134 checks 1395
+Total tuples 945
+Maximum H 12354174
+Maximum precision 3088560
+Checks per implementation 9765
+All tuples excluded
