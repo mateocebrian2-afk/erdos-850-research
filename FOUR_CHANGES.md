@@ -77,7 +77,7 @@ The primary program takes about half an hour of processor time and the audit abo
 
 ## 5. Limits
 
-* Four changing primes with one prime above 1000 remain open. So do five or more primes beyond the ranges of CHANGING_SIEVE (five primes up to 23, six or seven up to 17, product up to 100000).
+* Four changing primes with one prime above 1000 remain open. So do five or more primes beyond the ranges of CHANGING_SIEVE (five primes up to 23, six or seven up to 17) and of [PRODUCT_CHANGES.md](PRODUCT_CHANGES.md) (product up to $10^6$).
 * Nothing here shows that a fixed list of periods disposes of every set. Larger primes have larger $p-1$, and the extension rule only covers factors up to 23.
 * Case (a) inherits the review status of PR 39 and of the smaller-start computation.
 
