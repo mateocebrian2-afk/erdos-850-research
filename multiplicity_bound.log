@@ -1,0 +1,23 @@
+Monotone tail certified from 524288
+Primes congruent to 1 mod 4 below cutoff: 21658
+Positive upper contributions: 17916
+Sum bounded by 7392507518 / 1000000
+Final contradiction and derivative certified from log W = 190000
+Two-prime product contradiction certified from log W = 90
+nu_2(h) >= 1 log(W/product of excess primes) < 5386
+nu_2(h) >= 2 log(W/product of excess primes) < 2743
+nu_2(h) >= 3 log(W/product of excess primes) < 1460
+nu_2(h) >= 4 log(W/product of excess primes) < 828
+nu_2(h) >= 5 log(W/product of excess primes) < 506
+nu_2(h) >= 6 log(W/product of excess primes) < 332
+nu_2(h) >= 7 log(W/product of excess primes) < 247
+nu_2(h) >= 8 log(W/product of excess primes) < 209
+nu_2(h) >= 9 log(W/product of excess primes) < 192
+nu_2(h) >= 10 log(W/product of excess primes) < 180
+nu_2(h) >= 11 log(W/product of excess primes) < 177
+nu_2(h) >= 12 log(W/product of excess primes) < 175
+nu_2(h) >= 13 log(W/product of excess primes) < 174
+nu_2(h) >= 14 log(W/product of excess primes) < 174
+nu_2(h) >= 15 log(W/product of excess primes) < 174
+nu_2(h) >= 16 log(W/product of excess primes) < 173
+Two excess primes: log(W/product) < 71, nu_5(W) <= 44
