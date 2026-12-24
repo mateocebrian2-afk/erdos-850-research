@@ -1,0 +1,5 @@
+normalized row determinants checked: 50048
+first-order congruences checked (loss, gain): 100776 153816
+scaled series coefficients checked: 49896
+rational controls for the final cutoff passed
+two cross-ratio identities and support inclusion checked: 33525
