@@ -22,6 +22,10 @@ Thus even for arbitrary bases, two prime-power ratios must both have exponents a
 
 The proof uses elementary arithmetic and two short finite checks. It uses no earlier height calculation, abc or logarithmic forms.
 
+**Correction (25 December 2026).** The first version omitted $e$ in the definition of $n$ on the left of (2) and in one restatement of $mK$ in Section 6. Equations (3) and (5), both implementations of the signed search, and the reported counts already use the correct orientation. For example $X_j=252$, $Y_j=32256$, $i=j+2$ give $e=-1$, $Q=4$, $M=2$, $m=63$, $K=1$, $n=-31$ and $mK=32+31$.
+
+[QUARTER_CHANGE.md](QUARTER_CHANGE.md) and [STRICT_CHANGE.md](STRICT_CHANGE.md) improve the prime-power bound to $4a>15v$ using only Sections 1–4 below.
+
 ## 1. Choosing a divisor of the lower entry
 
 Let $F=R/M=\gcd(R,X_j^3)$. Every prime of $R$ divides $X_j$, so $F>1$. Set
@@ -38,9 +42,9 @@ $$
 $$
 The last identity gives $Q\mid h(U-1)$ because $X_i=mQ-eh$. Since $Q\mid R$, there is an integer $K\ge0$ with $B=KQ/h+e$. This scaling also works for even $Q$ at gap two.
 
-Expanding (1) gives
+Expanding (1) gives $mKQ+eh(m-K)=h^2R/Q$. With the sign chosen so that $n>0$ means $K>m$, this reads
 $$
- n=mK-h^2MQ/d=\frac{h(K-m)}{Q}. \tag{2}
+ n=e(mK-h^2MQ/d)=\frac{h(K-m)}{Q}. \tag{2}
 $$
 Both $dn$ and $sn$ are integers. In general $n$ need not be integral.
 
@@ -148,7 +152,7 @@ For odd $p$, $w+2h^4t$ is a unit by the first congruence and the unit properties
 $$
  N\le h^3M Q/(Q-h)\le16M
 $$
-by $NQ/h=|K-m|\le mK=h^2M Q+n$. Above $32M$ use the sharper bounds just proved. For each positive $N$ with $NQ/h$ integral and each sign $c=e\,\mathrm{sgn}(n)$, solve
+by $NQ/h=|K-m|\le mK=h^2M Q+e n$. Above $32M$ use the sharper bounds just proved. For each positive $N$ with $NQ/h$ integral and each sign $c=e\,\mathrm{sgn}(n)$, solve
 $$
  l(l+NQ/h)=h^2 M Q+cN.
 $$
