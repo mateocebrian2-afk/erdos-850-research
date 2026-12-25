@@ -1,0 +1,5 @@
+bits 315 polynomials 10 intervals 5 upper bound 977 / 1000
+bits 918 polynomials 66 intervals 33 upper bound 978 / 1000
+bits 1344 polynomials 100 intervals 50 upper bound 977 / 1000
+bits 12000 polynomials 100 intervals 50 upper bound 1 / 1000
+bits 315 polynomials 36 intervals 18 upper bound 987 / 1000
