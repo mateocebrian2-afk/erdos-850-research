@@ -462,3 +462,13 @@ Earlier results leave 51 sets with largest prime 23: sixteen of six primes, twen
 **Correction and controls.** The sign in the first note's equation (2) and its restatement in Section 6 has been corrected. The original signed searches already used the right orientation. All four earlier programs reproduced their output. A second derivation of the $3a\ge11v$ bound has 23,912 parameter pairs and recovers the same sole pair of positions, sending $(252,254)$ to $(32256,32258)$. The middle loses 11. In the additional range two implementations find nine positive roots, none matching at both positions. A direct scan through $p^v\le4096$ checks the proposed stronger result without the auxiliary equations. See [outputs](quarter_change.log).
 
 **The boundary.** At $4a=15v$ the parameter $E$ in the new proof is one, so the step bounding the base prime by $E$ no longer applies. [STRICT_CHANGE.md](STRICT_CHANGE.md) treats this family separately. The integer $h^{15}D-wN^4$ cannot vanish. A size bound forces $N<2048$ for large $D$, and every remaining possibility gives a polynomial of degree at most five. Two root calculations give no admissible integer roots. This sharpens the result to $4a>15v$. Larger increases and unrestricted nonintegral ratios remain open. Independent review is pending.
+
+## Thirtieth step: a unit-distance divisor descent, 25 December 2026
+
+**Question.** Can a pure ratio $p^a$ with another integral ratio satisfy $a<4v$?
+
+**Result** ([UNIT_GAP.md](UNIT_GAP.md)). For adjacent positions the answer is no. If $v=\nu_p(X)$ and $3v<a<4v$, then $X-e\mid p^a-1$ with $e=\pm1$ forces $p=2$, $v=3$, $a=11$, $X=24$ or 88. The two candidates fail support equality. The smaller exponents are excluded separately. No finite computation is required.
+
+The signed difference of the factors gives a quadratic form of value $\pm N$. Minimizing the absolute second coordinate under two integral transformations forces $N=1$. The resulting recurrence has parameter $D+2$ with $D=p^{4v-a}$. Its only relevant pure power of $p$ occurs at $D=2$. A [direct divisor enumeration](check_unit_gap.py) through $p^v\le16384$ found both predicted rows and no matching triple.
+
+**Remaining cases.** The proof for two even endpoints gives the same bound at odd primes and loses one unit of the initial valuation at 2. At two odd endpoints the normalization is unavailable. The two adjacent powers may also both lie above their thresholds. The unrestricted problem remains open.
