@@ -1,0 +1,5 @@
+bits 168 center 0 polynomials 18 intervals 9 upper bound 990 / 1000
+bits 168 center 3 polynomials 29 intervals 16 upper bound 990 / 1000
+bits 1000 center 0 polynomials 10 intervals 5 upper bound 965 / 1000
+bits 1000 center 3 polynomials 16 intervals 8 upper bound 983 / 1000
+All four joint certificates verified

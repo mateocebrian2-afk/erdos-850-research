@@ -556,3 +556,9 @@ The [exact checker](check_seven.py) verifies 133 polynomial entries across 67 in
 [MULTIPLICITY_GAP.md](MULTIPLICITY_GAP.md) uses weighted vanishing at the remaining position, first in the lower entry and the gap, then in the two entries themselves. For $\Lambda\le8$, the excess products $A/\gcd(A,B^3)$ and $B/\gcd(B,A^{16})$ must exceed $A^{1/100}$ and $B^{1/20}$, respectively. Their prime supports are disjoint. The ten certificates cover 142 intervals with 284 polynomial entries. The finite computations in SEVEN.md and THIRD_SUPPORT.md were repeated with matching logs.
 
 [MULTIPLICITY_POLYGON.md](MULTIPLICITY_POLYGON.md) adds a polygon of local monomial conditions to the two selected prime orders. It gives proposed effective finiteness for every fixed cutoff below $32/3$ under $A\mid B^3$, or below $17$ under $B\mid A^{16}$. The curve argument from THIRD_LIMIT.md is a dependency of this second result only. Both notes await independent review.
+
+## 25 December 2026 — A strict bound of 29/4 and simultaneous local orders
+
+[QUARTER_BOUND.md](QUARTER_BOUND.md) uses the exclusion through 7 to force a degree of at least 29 in the next interval. Three small primes separate the two auxiliary polynomials in each of 49 intervals. The height cutoffs are 609 bits for odd bases and 2500 bits for one even base. Neither search left any candidate. The proposed conclusion is $\Lambda>29/4$ for every match with two prime-power ratios.
+
+[JOINT_CHANGES.md](JOINT_CHANGES.md) treats the two directions of multiplicity change on one polynomial. For $\Lambda\le8$, the product of the excesses beyond factors 4 and 20 must exceed $P^{1/100}$. The 38 intervals use 73 polynomial entries. Separately, under both divisibility bounds, the proposed multiplicity polygon estimate gives effective finiteness for each fixed cutoff below $808/47$. The four new logs were reproduced. Both arguments await independent mathematical review.
