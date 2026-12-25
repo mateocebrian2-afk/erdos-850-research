@@ -472,3 +472,11 @@ Earlier results leave 51 sets with largest prime 23: sixteen of six primes, twen
 The signed difference of the factors gives a quadratic form of value $\pm N$. Minimizing the absolute second coordinate under two integral transformations forces $N=1$. The resulting recurrence has parameter $D+2$ with $D=p^{4v-a}$. Its only relevant pure power of $p$ occurs at $D=2$. A [direct divisor enumeration](check_unit_gap.py) through $p^v\le16384$ found both predicted rows and no matching triple.
 
 **Remaining cases.** The proof for two even endpoints gives the same bound at odd primes and loses one unit of the initial valuation at 2. At two odd endpoints the normalization is unavailable. The two adjacent powers may also both lie above their thresholds. The unrestricted problem remains open.
+
+## Thirty-first step: controlling the denominators at odd endpoints, 25 December 2026
+
+**Question.** How much of the unit-gap descent survives for two odd endpoints? The rational transformation introduces a denominator of four at each step. After scaling both coordinates by $4^k$, they have the same fixed valuation at 2. In particular neither vanishes. At the first minimum the product of two small scaled coordinates bounds $D=p^{4v-a}$, while the length of the descent gives a lower bound for $M=p^{a-3v}$.
+
+**Result.** [The proof](ODD_DESCENT.md) gives a square-root bound for the deficit at odd endpoints and the computer-assisted inequality $10a>39v$ at any position with a pure ratio and another integral ratio. The discriminant and product searches enumerate 4,657,158 parameter pairs with no positive root. The remaining even-endpoint check at 2 uses 740 verified factor lists. Four pairs pass both endpoints and fail at the middle.
+
+**Two pure powers.** [The corollaries](TWO_POWER_DEFICIT.md) give the full $4v$ threshold at even endpoints as well as adjacent positions. A deficit at odd endpoints forces the order of the other base modulo $p$ to stay unchanged modulo $p^v$. A congruence modulo $p^{2v}$ rules out squares, and an integer estimate rules out the order multiplier three. The other exponent must therefore equal that order, be odd and divide $(p-1)/2$. It remains to exclude this case and to handle two ratios above their thresholds. Independent review is pending.
