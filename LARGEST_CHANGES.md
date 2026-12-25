@@ -77,8 +77,29 @@ do
 done
 ~~~
 
-## 5. Limits
+## 5. Toward 29: the sets with largest prime 23
 
-Raising the bound to 29 needs the 51 sets with largest prime 23 that earlier results leave. They are sixteen of six primes, twenty-six of seven, eight of eight, and the nine primes up to 23.
+**Proposed partial result.** If $\max S=23$, then $S=\{2,3,5,7,11,13,17,19,23\}$. So $\max S\ge29$ except possibly for that single set of nine primes, which is still running.
+
+As in Section 1, CHANGING_SIEVE and PRODUCT_CHANGES leave 51 sets with largest prime 23. Their list is [sets_23.txt](sets_23.txt), plus the nine primes up to 23. Fifty of them are excluded by the same sieve with the same chain of periods:
+
+| Primes | Sets | Placements | Largest path count at one period | Unresolved |
+|---:|---:|---:|---:|---:|
+| 6 | 16 | 9,273 | 11,188 | 0 |
+| 7 | 26 | 59,591 | 3,511,956 | 0 |
+| 8 | 8 | 60,781 | 44,270,748 | 0 |
+
+The full counts are in [set_sieve_23.log](set_sieve_23.log), one line per set, printed identically by both programs. The primary program took about 2.4 hours of processor time in total, of which 2.1 hours went to the eight sets of eight primes. The slowest, $\{2,3,5,11,13,17,19,23\}$, took 37 minutes. Reproduce with
+
+~~~sh
+for src in set_sieve audit_set_sieve
+do
+  g++ -std=c++17 -O3 "$src.cpp" -o "/tmp/$src" || exit 1
+  while read -r s; do "/tmp/$src" -m 2,2,3,5,3,2,2,2,11 $s || exit 1; done < sets_23.txt > "/tmp/$src.23.log"
+  diff -u set_sieve_23.log "/tmp/$src.23.log" || exit 1
+done
+~~~
+
+**The nine primes up to 23.** That set has 24,455 placements. With the same chain, the primary program finished 24,434 of them. It ran the first 18,452 without a limit (the slowest took about four minutes). It then scanned the rest with a budget of two minutes per placement and deferred whatever exceeded it. No placement survived, but these runs are not audited. The 21 deferred placements all have the prime 2 alone at one endpoint, so $R_0=2^a$ or $R_2=2^a$ is a pure power of 2, with four to six primes beside 2 at the other endpoint. One of them, $E_0=\{2,3,5,13,19\}$, $E_1=\{7,11,17,23\}$, $E_2=\{2\}$, was still running after twenty minutes alone. The whole set had run for more than seven hours. Closing it probably needs a different enumeration for this shape, or about a day of processor time.
 
 Claude (Anthropic) derived, programmed and checked this note with automated tests only. It has not had human review, and no priority claim is made.
