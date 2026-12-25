@@ -1,5 +1,5 @@
 name = "Erdos850AbcBridge"
-defaultTargets = ["Erdos850AbcBridge"]
+defaultTargets = ["Erdos850AbcBridge", "Erdos850Formal"]
 
 [[require]]
 name = "mathlib"
@@ -8,3 +8,12 @@ rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"
 
 [[lean_lib]]
 name = "Erdos850AbcBridge"
+
+# The sieve program. It uses only core Lean and is compiled to native code, so that the
+# `native_decide` in `Erdos850Formal.Main` runs it at full speed.
+[[lean_lib]]
+name = "Erdos850Sieve"
+precompileModules = true
+
+[[lean_lib]]
+name = "Erdos850Formal"

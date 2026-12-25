@@ -1,4 +1,11 @@
-# Lean bridge: explicit abc ⟹ effective finiteness for Erdős #850
+# Lean files for Erdős #850
+
+This Lake project (Lean 4.34.1, Mathlib `d13f23b723b8a846827a245b89c10fc7d3f11612`) has three libraries:
+
+* `Erdos850Formal` with `Erdos850Sieve`: a proof that every match has a changing prime of at least 29 (`Erdos850.erdos850_changing_prime_ge_29`), with Størmer's theorem and the congruence sieve formalised. See [../FORMAL_VERIFICATION.md](../FORMAL_VERIFICATION.md). Build with `lake build Erdos850Formal`; the `native_decide` in `Erdos850Formal/Main.lean` runs for about 50 minutes on two cores. The build output, including `#print axioms`, is in [Erdos850Formal.log](Erdos850Formal.log).
+* `Erdos850AbcBridge`: the bridge from the explicit abc inequality to effective finiteness, described below.
+
+## Lean bridge: explicit abc ⟹ effective finiteness
 
 `Erdos850AbcBridge.lean` takes the published statement `AbcInequalityRationals.Statement` (L. Alpöge, 7 December 2026) as a hypothesis. From it the file proves:
 
