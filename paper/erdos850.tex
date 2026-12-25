@@ -1,0 +1,377 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{caption}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem*{maintheorem}{Theorem A}
+\newtheorem*{theoremB}{Theorem B}
+\newtheorem*{theoremC}{Theorem C}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\rad}{\operatorname{rad}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\lcm}{\operatorname{lcm}}
+\newcommand{\Fl}{\mathbb{F}_\ell}
+\newcommand{\note}[1]{\texttt{#1}}
+\emergencystretch=3em
+
+\begin{document}
+
+\title[The changing primes in Erd\H{o}s Problem 850]{The primes whose exponents change in Erd\H{o}s Problem 850: an exact congruence sieve, pinned primes, and the bounds $\max S\ge29$ and $\prod_{p\in S}p>10^6$}
+
+\author{Mateo Cebri\'an Fraile}
+\date{25 December 2026}
+
+\begin{abstract}
+Erd\H{o}s Problem 850 asks whether there are distinct positive integers $x<y$ such that $x+i$ and $y+i$ have the same prime divisors for $i=0,1,2$. We do not settle the question. For such a pair let $S$ be the set of primes $p$ whose exponent in $y+i$ differs from its exponent in $x+i$ for some $i$. We prove, with computer assistance and with no bound on $x$, $y$ or the exponents, that every pair has $|S|\ge3$, $\max S\ge29$ and $\prod_{p\in S}p>10^6$; that $|S|=3$ forces $\max S>10^5$; and, using the known bound $x>1.4\cdot10^8$, that $|S|=4$ forces $\max S>1000$.
+
+The method is an exact sieve on the residues of the unknown exponents modulo a chain of periods. It rests on the observation that the numbers $(y+i)/(x+i)-1$ have reciprocals in arithmetic progression. We describe the sieve with full proofs of the necessary conditions it imposes, together with two devices that make the larger cases feasible. The first is the order of the periods: running through $60,180,360,720$ instead of $60,120,240,720$ turns a computation that did not finish into one that takes minutes. The second is new. If some offset has a single changing prime $p$, its ratio $p^e$ is congruent to $1$ modulo many primes outside $S$, at every height, and at each such prime one of the other two ratios must then be $1$. We also record that every pair satisfies $y+1<2^{2^{2^{102}+1}}$, by a two-line argument from the machine-checked explicit abc inequality of Alp\"oge et al., which has not yet been refereed. Every computation was done twice, by separately written implementations with identical output. No human has reviewed the proofs.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+Write $\rad(n)$ for the product of the distinct primes dividing $n$. Problem 850 in Bloom's collection \cite{Bloom}, also called the Erd\H{o}s--Woods conjecture, asks whether there exist positive integers $x<y$ with
+\begin{equation}\label{eq:problem}
+\rad(x+i)=\rad(y+i)\qquad(i=0,1,2).
+\end{equation}
+We call such a pair a \emph{match}. For two offsets $i=0,1$ there are infinitely many solutions, for instance $x=2(2^r-1)$, $y=x(x+2)$, and the sporadic pair $(75,1215)$. Bloom's page records the problem as open and adds that it cannot be resolved by a finite computation.
+
+\subsection*{Prior work}
+To our knowledge, the following was known before the work reported here.
+\begin{itemize}[leftmargin=*]
+\item Hercher \cite{Hercher} excluded all matches with $y\le1.4\cdot10^{12}$ by computation.
+\item Chowdhury \cite{Chowdhury} reported larger computations and theoretical restrictions, including the multiplicatively dependent cases and the exclusion of coordinatewise-divisible multipliers $M\le300$.
+\item Arana \cite{Arana} observed that $\rad(y(y+1)(y+2))$ divides $y-x$ in any match, so that $\rad(y(y+1)(y+2))<y$, and searched for such $y$.
+\item Lebowitz-Lockard \cite{LL} gave a power saving for the number of starts $x\le X$ having a partner $y<X^{3-\eta}$.
+\end{itemize}
+
+\subsection*{Results}
+For a match put $X_i=x+i$, $Y_i=y+i$ and $D=y-x$. The ratios $R_i=Y_i/X_i$ are rationals larger than $1$, supported on the primes of $X_i$. Let
+\[
+E_i=\{p:\ \nu_p(Y_i)\ne\nu_p(X_i)\},\qquad S=E_0\cup E_1\cup E_2 ,
+\]
+so that $R_i=\prod_{p\in E_i}p^{e_{ip}}$ with nonzero integers $e_{ip}=\nu_p(Y_i)-\nu_p(X_i)$. The primes of $X_i$ outside $E_i$ may be arbitrarily large and occur to any power; they play no role below.
+
+\begin{maintheorem}[computer-assisted]
+Every match satisfies
+\[
+|S|\ge3,\qquad \max S\ge29,\qquad \prod_{p\in S}p>10^6 .
+\]
+If $|S|=3$ then $\max S>10^5$. If $|S|=4$ then $\max S>1000$.
+\end{maintheorem}
+
+The bound $|S|\ge3$ is elementary (Lemma~\ref{lem:basic}). The statements for $\max S$, for the product and for $|S|=3$ use no bound on $x$, $y$ or the exponents, no abc inequality and no divisibility of one triple by the other. The statement for $|S|=4$ uses the computational bound $x>1.4\cdot10^8$ of \S\ref{sec:further} through Proposition~\ref{prop:twopure}. Table~\ref{tab:history} shows how the bounds grew.
+
+\begin{table}[ht]
+\centering
+\caption{Successive bounds in this project (December 2026). Each was proved by two implementations with identical counts.}\label{tab:history}
+\begin{tabular}{lll}
+\toprule
+Statement & Bound & Where \\
+\midrule
+$\max S$ & $\ge19$, then $\ge23$, then $\ge29$ & \S\ref{sec:small}, \S\ref{sec:largest} \\
+$\prod_{p\in S}p$ & $>10^5$, then $>10^6$ & \S\ref{sec:small}, \S\ref{sec:product} \\
+$\max S$ when $|S|=3$ & $>251$, then $>10^5$ & \S\ref{sec:small}, \S\ref{sec:three} \\
+$\max S$ when $|S|=4$ & $>47$, then $>1000$ & \S\ref{sec:small}, \S\ref{sec:four} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The main tool is an exact sieve on the residues of the exponents $e_{ip}$ modulo a chain of periods $M_1\mid M_2\mid\cdots$ (\S\ref{sec:sieve}). It uses the identity
+\begin{equation}\label{eq:ap}
+2R_0R_2-R_0R_1-R_1R_2-R_0-R_2+2R_1=0,
+\end{equation}
+which says that $1/(R_i-1)=X_i/D$ are in arithmetic progression. Two further ingredients are new here. The first is the choice of chain: running through $60,180,360,720$ brings in the strongest auxiliary primes before the number of residue classes multiplies (Remark~\ref{rem:chain}). The second is the following test, which closed the last case of $\max S\ge29$.
+
+\begin{theoremB}[pinned primes; Proposition~\ref{prop:pinned}]
+Suppose $E_j=\{p\}$ for some offset $j$, and let $L$ be the least common multiple of $\ord_q(p)$ over the odd primes $q\in S\setminus\{p\}$. For every prime $\ell\notin S$ with $p^L\equiv1\pmod\ell$, at least one of the other two ratios is congruent to $1$ modulo $\ell$.
+\end{theoremB}
+
+Finally we record a consequence of the recently announced, machine-checked explicit abc inequality \cite{Alpoge,Sutherland}.
+
+\begin{theoremC}[conditional on the correctness of a machine-checked proof; Theorem~\ref{thm:finite}]
+Every match has $y+1<2^{2^{2^{102}+1}}$.
+\end{theoremC}
+
+This makes the problem a finite search, but one far beyond computation. The existence question remains open.
+
+\subsection*{What is not claimed}
+Theorem~A concerns bounded ranges of prime sets and gives no bound on $|S|$, which is what a proof of nonexistence by these means would need (\S\ref{sec:limits}). Theorem~C depends on proofs that no human referee has yet read. All results here, and all statements in the repository \cite{Repo}, are proposed for review.
+
+\subsection*{Organization}
+\S\ref{sec:setup} collects elementary facts. \S\ref{sec:sieve} describes the sieve and proves that its tests are necessary. \S\ref{sec:pinned} proves Theorem~B, and \S\ref{sec:twopure} explains the treatment of two pure ratios. \S\ref{sec:results} proves Theorem~A, and \S\ref{sec:finite} proves Theorem~C. \S\ref{sec:further} lists other results in the repository, \S\ref{sec:limits} discusses limits, and the paper ends with a statement on the use of AI.
+
+\section{Elementary facts}\label{sec:setup}
+
+\begin{lemma}\label{lem:basic}
+In a match:
+\begin{enumerate}[label=(\roman*)]
+\item every $p\in S$ divides $D$, and every prime dividing some $X_iY_i$ divides $D$;
+\item an odd prime lies in at most one $E_i$, and $2$ lies in two of them only if they are $E_0$ and $E_2$, with changes of opposite signs;
+\item each $E_i$ contains a prime with positive change, and $|S|\ge3$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) If $p\mid Y_i$ then $p\mid X_i$ by \eqref{eq:problem}, so $p\mid Y_i-X_i=D$. (ii) A prime $p\in E_i\cap E_j$ divides $X_i$ and $X_j$, hence $p\mid j-i\in\{1,2\}$, so $p=2$ and $\{i,j\}=\{0,2\}$. Then $x$ is even and one of $X_0,X_2$ is $2\bmod4$; the same holds for $Y_0,Y_2$. If $2$ increased at both endpoints, the endpoint $Y_k$ with $\nu_2(Y_k)=1$ would have $\nu_2(X_k)=0$, impossible since $X_k$ is even. Symmetrically $2$ cannot decrease at both. (iii) $R_i>1$ needs a positive change. An odd prime supplies one positive change, and $2$ at most one by (ii), so three offsets need three primes.
+\end{proof}
+
+\begin{lemma}\label{lem:ap}
+The numbers $1/(R_i-1)$ are $X_i/D$, hence in arithmetic progression with difference $1/D$, and \eqref{eq:ap} holds. In particular $X_i=(j-i)(R_j-1)/(R_i-R_j)$ for $i\ne j$.
+\end{lemma}
+
+\begin{proof}
+$R_i-1=(Y_i-X_i)/X_i=D/X_i$. Clearing denominators in $\frac1{R_0-1}+\frac1{R_2-1}=\frac2{R_1-1}$ gives \eqref{eq:ap}. The last formula follows from $X_j-X_i=j-i$.
+\end{proof}
+
+\begin{lemma}[\note{PAIRWISE\_SUPPORT\_RANK.md}, \note{THUE\_RANK.md} in \cite{Repo}]\label{lem:rank}
+At most one $R_i$ is the square of a rational. More generally, with $g_i=\gcd_{p\in E_i}|e_{ip}|$, the integers $g_0,g_1,g_2$ are pairwise coprime.
+\end{lemma}
+
+\begin{proof}[Sketch]
+If $R_i$ and $R_j$ are squares, then $X_iX_j$, multiplied by $4$ when $j-i=1$, has the form $u^2-1$, and $Y_iY_j$ (times 4) the form $v^2-1$, with the same support and the same exponent parities. Writing $u^2-1=da^2$ and $v^2-1=db^2$ with every prime of $ab$ dividing $d$ contradicts the uniqueness part of St\o rmer's theorem \cite{Klazar}, since $u<v$. For odd prime degrees the note uses results of Bennett, Pink and R\'abai.
+\end{proof}
+
+\section{The congruence sieve}\label{sec:sieve}
+
+\subsection{Residues at a period}
+Fix a \emph{placement}: a choice of disjoint sets $E_0,E_1,E_2$ with union $S$, except that $2$ may lie in both $E_0$ and $E_2$. Let $M$ be an even integer. Each exponent $e_{ip}$ is represented by a digit $d_{ip}\in[0,M)$ with $d_{ip}\equiv e_{ip}\pmod M$; the digit $0$ stands for any nonzero multiple of $M$. Put $s_i=\prod_{p\in E_i}p^{d_{ip}}$. For any modulus $m$ coprime to the primes of $E_i$,
+\begin{equation}\label{eq:Mpower}
+R_i\equiv s_i\cdot u_i^M\pmod m\qquad\text{for some unit }u_i,
+\end{equation}
+since $R_i/s_i=\prod_p p^{e_{ip}-d_{ip}}$ and every $e_{ip}-d_{ip}$ is a multiple of $M$.
+
+\begin{proposition}\label{prop:tests}
+A match with this placement and digits satisfies the following.
+\begin{enumerate}[label=\textup{(T\arabic*)}]
+\item\label{T:changing} For odd $p\in E_i$ and $j\ne i$: $s_j^{(p-1)/\gcd(p-1,M)}\equiv1\pmod p$.
+\item\label{T:square} If $p\in E_i$ is odd and $p(p-1)\mid M$, then for $\{j,k\}=\{0,1,2\}\setminus\{i\}$: $(j-i)(s_j-1)\equiv(k-i)(s_k-1)\pmod{p^2}$.
+\item\label{T:two} If $2\in S$ changes at an endpoint and not in $E_1$, then $s_1\equiv3\pmod4$ when $2$ changes at both endpoints and $s_1\equiv1\pmod4$ otherwise.
+\item\label{T:parity} At most one of the three digit vectors has all digits even.
+\item\label{T:outside} For an odd prime $\ell\notin S$ with $\ell-1\mid M$: the residues $s_i\bmod\ell$ satisfy \eqref{eq:ap}, and no two of them are equal unless both are $1$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\ref{T:changing} The prime $p$ divides $X_i$ and $D$ but not $X_j$ (Lemma~\ref{lem:basic}), so $R_j=1+D/X_j\equiv1\pmod p$. By \eqref{eq:Mpower}, $s_j$ is an $M$-th power residue modulo $p$, which is the stated condition.
+
+\ref{T:square} The unit group modulo $p^2$ has order $p(p-1)\mid M$, so \eqref{eq:Mpower} gives $s_j\equiv R_j\pmod{p^2}$, and likewise for $k$. From $X_j(R_j-1)=D=X_k(R_k-1)$ and $X_j=X_i+(j-i)$, with $p\mid X_i$ and $p\mid R_j-1$, we get $X_j(R_j-1)\equiv(j-i)(R_j-1)\pmod{p^2}$, and the same for $k$.
+
+\ref{T:two} If $2$ changes at an endpoint, $x$ is even and the centres are odd. If it changes at both endpoints, the endpoint with $2$-adic valuation $1$ differs between the two triples, so $D=Y_0-X_0\equiv2\pmod4$; if at one endpoint only, it is the same, and $D\equiv0\pmod4$. Then $R_1=1+D/X_1\equiv 3$ or $1\pmod 4$. Odd units to an even power are $1$ modulo $4$, so $s_1\equiv R_1\pmod4$.
+
+\ref{T:parity} Digits and exponents have the same parity since $M$ is even, so this is Lemma~\ref{lem:rank}.
+
+\ref{T:outside} Here $s_i\equiv R_i\pmod\ell$ exactly, since $\ell-1\mid M$. Identity \eqref{eq:ap} holds in $\mathbb{Z}_{(\ell)}$. If $R_i\equiv R_j\not\equiv1$, then $0=X_i(R_i-1)-X_j(R_j-1)=(X_i-X_j)(R_i-1)+X_j(R_i-R_j)\equiv(i-j)(R_i-1)\pmod\ell$, a contradiction as $\ell\ge3>|i-j|$.
+\end{proof}
+
+\subsection{Lifting}
+Let $M_1\mid M_2\mid\cdots\mid M_k$ be even periods. A \emph{path} at level $t$ is a placement together with digit vectors modulo $M_t$ that pass all tests of Proposition~\ref{prop:tests} for $M_t$. Its children at level $t+1$ are the digit vectors modulo $M_{t+1}$ that reduce to it modulo $M_t$, which are again filtered. A test with exact residues (\ref{T:square}, \ref{T:outside}) is applied at the first period where it qualifies, and \ref{T:changing}--\ref{T:parity} at every period.
+
+\begin{proposition}\label{prop:sound}
+If a match exists with a given placement, then for every chain of even periods it yields a path at every level. Hence if no path survives the last level for any placement of $S$, then no match has this set of changing primes.
+\end{proposition}
+
+\begin{proof}
+The true exponents reduce to digit vectors at every level, each passing every test by Proposition~\ref{prop:tests}, and each reducing to the previous one.
+\end{proof}
+
+Sign patterns, such as the positive change required in each $E_i$, are not imposed; this only enlarges the search. A chain that fails to empty all paths proves nothing, and the set is then reported as unresolved.
+
+\begin{remark}[Chains]\label{rem:chain}
+The \emph{standard chain} is $2,4,12,60,120,240,720,1440,15840$. When some $p-1$ ($p\in S$ odd) contains more factors $\ell\in\{2,3,5,7,11,13,17,19,23\}$ than $15840=2^5\cdot3^2\cdot5\cdot11$ does, up to three further periods $15840\,\ell$, $15840\,\ell\ell'$, \dots\ are appended by a fixed rule. For instance $\{2,5,137,647\}$ survives $15840$ because $136=2^3\cdot17$ and $646=2\cdot17\cdot19$, and dies at $15840\cdot17$.
+
+The \emph{modified chain} $2,4,12,60,180,360,720,1440,15840$ was decisive for large sets. In the standard chain, the periods $120$ and $240$ bring in only the outside primes $41$ and $241$, while $37$, $73$ and $181$ wait until $720$; meanwhile the number of paths multiplies. The modified chain brings in $37$ and $181$ at $180$, and $41$ and $73$ at $360$. For the eight primes up to $19$ the standard chain did not finish, one placement running for half an hour; the modified chain disposes of the whole set in about seven and a half minutes. An early factor $7$ or $11$, tried in several positions, made matters worse.
+\end{remark}
+
+\subsection{Implementation}
+For each path, the candidate children at each offset are enumerated and filtered by \ref{T:changing}--\ref{T:two}. The three candidate lists are then joined. At the first outside prime $\ell$ of the period, \eqref{eq:ap} is linear in each residue, so the residues at two offsets determine the third unless a degenerate case occurs; one list is sorted by its residue at $\ell$, and the pairs from the other two are looked up. All remaining tests are then checked on each triple. Residues modulo odd primes are computed through discrete logarithms in the primary programs, and by repeated squaring in the audits, which also replace the identity at outside primes by the equivalent progression of reciprocals of $s_i-1$.
+
+\section{Pinned primes}\label{sec:pinned}
+
+\begin{proposition}\label{prop:pinned}
+Suppose that $E_j=\{p\}$ for some offset $j$, so that $R_j=p^{e}$. Let $L=\lcm\{\ord_q(p): q\in S\setminus\{p\},\ q\text{ odd}\}$. Then $L\mid e$, and for every prime $\ell\notin S$ with $p^L\equiv1\pmod\ell$ and $\{a,b\}=\{0,1,2\}\setminus\{j\}$,
+\[
+R_a\equiv1\pmod\ell\qquad\text{or}\qquad R_b\equiv1\pmod\ell .
+\]
+Consequently, at any even period $M$, at least one of $s_a,s_b$ is an $M$-th power residue modulo $\ell$, that is, $s^{(\ell-1)/\gcd(M,\ell-1)}\equiv1\pmod\ell$.
+\end{proposition}
+
+\begin{proof}
+For odd $q\in S\setminus\{p\}$ we have $q\notin E_j$, so $p^e=R_j\equiv1\pmod q$ as in the proof of \ref{T:changing}; hence $\ord_q(p)\mid e$ and $L\mid e$. For $\ell$ as stated, $R_j=p^e\equiv1\pmod\ell$, while $R_a,R_b$ are $\ell$-adic units since $\ell\notin S$. Substituting $R_j=1$ in \eqref{eq:ap} gives $-(R_a-1)(R_b-1)$ when $j$ is an endpoint and $2(R_0-1)(R_2-1)$ when $j=1$, and both must vanish modulo $\ell$. The last statement follows from \eqref{eq:Mpower}.
+\end{proof}
+
+The point is that the condition holds at every period, whether or not $\ell-1$ divides $M$, and for many primes $\ell$ at once. For $S=\{2,3,5,\dots,23\}$ and $R_j=2^a$ one finds $L=\lcm(2,4,3,10,12,8,18,11)=3960$, and the pinned primes include $31$, $37$, $41$, $61$, $73$, $89$, $151$, $181$, $241$, $331$, and many more. At the period $12$, for example, each of $37,61,73,181,241$ rejects a random pair of candidates with probability about $5/6$. Our programs take, for each offset with a single changing prime, the $64$ smallest pinned primes below $5000$. On $\{2,3,7,11,13,17,19\}$ the paths then die at the period $4$ instead of $60$. On the nine primes up to $23$, where $21$ placements with a pure ratio $2^a$ had not finished after many hours, the whole set dies in about four minutes.
+
+The analogue for an offset with two or more changing primes is much weaker. The ratios in the subgroup they generate that are $1$ modulo every other changing prime form a lattice of full rank, and a prime $\ell$ is pinned only if all of it is $1$ modulo $\ell$. For $E_j=\{11,23\}$ inside the ten primes up to $29$ there are only two such $\ell$ below $5000$.
+
+\section{Two pure ratios}\label{sec:twopure}
+
+The following is the main result of the note \note{TWO\_PURE\_RATIOS.md} of \cite{Repo}, which states that it was produced with OpenAI's Codex. We summarize its method, which complements the sieve: it uses sizes, not congruences.
+
+\begin{proposition}\label{prop:twopure}
+Suppose that two offsets carry pure ratios $p^a$ and $q^b$ with distinct primes $p<q$ and $a,b\ge1$. If $x>1.4\cdot10^8$, then neither $p,q\le10^4$ (both odd) nor $p=2$, $q\le10^6$ is possible, whatever the third ratio. With the start bound of \S\ref{sec:further}, these cases are excluded for every match.
+\end{proposition}
+
+\begin{proof}[Method]
+Let $h\in\{1,2\}$ be the distance between the two offsets, $X$ the smaller of the two lower entries, $U>V$ the two ratios, and $\delta=\log(U/V)$. From $U/V=1+h(Y-X)/(X(Y+h))$ one gets $0<\delta<h/X$, and Lemma~\ref{lem:ap} gives $X=h(V-1)/(U-V)$. Matveev's theorem bounds the exponents. For fixed $(p,q)$, all pairs $(a,b)$ with $|a\log p-b\log q|$ this small lie near the continued-fraction convergents of $\log q/\log p$ and are enumerated. The \emph{integrality test} decides each pair without enumerating starts:
+\[
+\frac{4X}{h}+2=\frac4\delta+\frac\delta3+O(\delta^3)-\frac{4}{V(e^\delta-1)}
+\]
+must be an integer, and the last term is below $2^{-118}$ in the reported runs. The order conditions $\ord_q(p)\mid a$ and $\ord_p(q)\mid b$ and the pairwise coprimality of Lemma~\ref{lem:rank} prune the lattice of exponents. Both implementations in the repository were rerun for this paper and reproduce the committed logs.
+\end{proof}
+
+In the language of the repository's twenty-first step, this is a second stage after Baker's method that does not enumerate starts. It needs a two-term linear form, hence two pure ratios. With one pure ratio the form has three or more terms, and lattice reduction stops far above any start bound (\note{LATTICE\_REDUCTION.md}).
+
+\section{Proof of Theorem A}\label{sec:results}
+
+By Lemma~\ref{lem:basic}, $|S|\ge3$. Each remaining statement reduces to a finite list of prime sets, each disposed of by Proposition~\ref{prop:sound}. All counts below were produced by two implementations, which print identical output. ``Paths'' are counted after each period, so they may grow from one period to the next.
+
+\subsection{Small sets}\label{sec:small}
+The note \note{CHANGING\_SIEVE.md} runs the sieve with the standard chain over every placement of the sets in Table~\ref{tab:small}, and over all squarefree $P\le10^5$ with at least three prime factors. Nothing survives. Hence $\prod_{p\in S}p>10^5$ and $\max S\ge19$.
+
+\begin{table}[ht]
+\centering
+\caption{Sets excluded at every height in \note{CHANGING\_SIEVE.md}.}\label{tab:small}
+\begin{tabular}{rrrr}
+\toprule
+$|S|$ & Every prime at most & Sets & Placements \\
+\midrule
+3 & 251 & 24{,}804 & 155{,}714 \\
+4 & 47 & 1{,}365 & 56{,}056 \\
+5 & 23 & 126 & 23{,}450 \\
+6 & 17 & 7 & 5{,}046 \\
+7 & 17 & 1 & 2{,}471 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Three changing primes}\label{sec:three}
+This is \note{THREE\_CHANGES.md}, which states that it was produced with Codex. With $|S|=3$, each prime supplies exactly one positive change. So either the ratios are $p^{a},q^{b},r^{c}$ in some order (\emph{pure}), or, up to reflection, $2^a,q^b,r^c/2^d$ (\emph{mixed}). In the pure case, \ref{T:changing} at the other two primes gives $L_p=\lcm(\ord_q(p),\ord_r(p))\mid a$, and similarly for $q,r$. By Lemma~\ref{lem:rank}, $L_p,L_q,L_r$ are pairwise coprime. At the largest prime, the two smaller ones must have coprime orders, which cuts the $1.47\cdot10^{11}$ triples of primes below $10^5$ to $1.36\cdot10^7$, and the three conditions leave $16$. These and the $16{,}362$ mixed candidates are emptied by lifting, by the period $12$ and $720$ respectively. Hence $|S|=3$ forces $\max S>10^5$.
+
+\subsection{Four changing primes}\label{sec:four}
+Let $|S|=4$ with all primes at most $1000$. If $2$ changes at most once, the four primes fill the offsets as $2+1+1$, and the two singletons carry pure ratios of distinct primes. Proposition~\ref{prop:twopure} excludes these. Otherwise $2$ changes at both endpoints, $S=\{2,q,r,s\}$, and each odd prime has one of $3^3-2^3=19$ placements with the centre nonempty. The sieve with the standard chain and its extension excludes all $762{,}355$ sets and $14{,}484{,}745$ placements (\note{FOUR\_CHANGES.md}). One set, $\{2,5,137,647\}$, needed the extension by $17$ (Remark~\ref{rem:chain}). Hence $|S|=4$ forces $\max S>1000$.
+
+\subsection{The product}\label{sec:product}
+All $319{,}560$ squarefree $P\le10^6$ with at least three prime factors, in all $10{,}811{,}198$ placements, are excluded by the standard chain with its extension (\note{PRODUCT\_CHANGES.md}). At $10^5$ both implementations reproduce the counts of \S\ref{sec:small} row by row. Table~\ref{tab:product} summarizes. Hence $\prod_{p\in S}p>10^6$.
+
+\begin{table}[ht]
+\centering
+\caption{The product computation: sets by size, placements, and paths after the periods $60$, $120$ and $15840$. Sixteen four-prime paths reach $15840$ and die at the first extension.}\label{tab:product}
+\begin{tabular}{rrrrrr}
+\toprule
+$|S|$ & Sets & Placements & After 60 & After 120 & After 15840 \\
+\midrule
+3 & 206{,}964 & 1{,}672{,}569 & 171{,}104 & 201{,}616 & 0 \\
+4 & 92{,}966 & 4{,}460{,}784 & 4{,}239{,}216 & 9{,}333{,}160 & 16 \\
+5 & 18{,}387 & 3{,}740{,}720 & 23{,}378{,}208 & 161{,}397{,}752 & 0 \\
+6 & 1{,}235 & 917{,}357 & 18{,}563{,}092 & 87{,}812{,}904 & 0 \\
+7 & 8 & 19{,}768 & 1{,}300{,}216 & 10{,}089{,}888 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{The largest changing prime}\label{sec:largest}
+Suppose $\max S=19$. Sets with three, four or five primes are excluded by Table~\ref{tab:small}, and sets with product at most $10^6$ by \S\ref{sec:product}. Of the $120$ sets $T\cup\{19\}$ with $T\subseteq\{2,3,5,7,11,13,17\}$ and $|T|\ge2$, six remain:
+\begin{gather*}
+\{5,7,11,13,17,19\},\quad \{2,3,5,11,13,17,19\},\quad \{2,3,7,11,13,17,19\},\\
+\{2,5,7,11,13,17,19\},\quad \{3,5,7,11,13,17,19\},
+\end{gather*}
+and the eight primes up to $19$. Suppose next $\max S=23$. The same reduction leaves $51$ sets: $16$ of six primes, $26$ of seven, $8$ of eight, and the nine primes up to $23$. All $57$ sets are excluded with the modified chain, the nine-prime set with the pinned primes of \S\ref{sec:pinned} as well (\note{LARGEST\_CHANGES.md}). Table~\ref{tab:largest} summarizes. Hence $\max S\ge29$.
+
+\begin{table}[ht]
+\centering
+\caption{The sets with largest prime $19$ or $23$ that earlier results leave. ``Peak'' is the largest number of paths after any single period.}\label{tab:largest}
+\begin{tabular}{lrrrl}
+\toprule
+Sets & Number & Placements & Peak & Test \\
+\midrule
+largest prime 19, six or seven primes & 5 & 9{,}759 & 212{,}400 & sieve \\
+the primes up to 19 & 1 & 7{,}855 & 12{,}460{,}572 & sieve \\
+largest prime 23, six primes & 16 & 9{,}273 & 11{,}188 & sieve \\
+largest prime 23, seven primes & 26 & 59{,}591 & 3{,}511{,}956 & sieve \\
+largest prime 23, eight primes & 8 & 60{,}781 & 44{,}270{,}748 & sieve \\
+the primes up to 23 & 1 & 24{,}455 & 3{,}026{,}320 & sieve, pinned \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Verification}
+Each computation was done by a primary program and an audit written separately. The audits differ in the factorization of candidates, in how residues are computed (repeated squaring rather than tables of logarithms), in the form of the outside-prime test (progressions of reciprocals), in the enumeration of placements, and, for the pinned primes, in the computation of orders and the residue test. They share the mathematics, so matching counts check the implementations, not the arguments. In every case the two programs print identical counts, period by period. As controls, both reproduce rows of earlier committed logs: the seven-prime row of Table~\ref{tab:small}, and the product rows at $10^5$. All programs, logs and reproduction commands are in \cite{Repo}. The largest runs took about an hour (product, primary), two hours (product, audit) and $2.4$ hours (sets with largest prime $23$, primary) of processor time.
+
+\section{Finiteness under the explicit abc inequality}\label{sec:finite}
+
+The statement \texttt{AbcInequalityRationals.Statement}, published by L.~Alp\"oge on 7 December 2026 \cite{Alpoge}, says that for all $n\ge0$ and all coprime positive integers $a,b$ with $a+b=c$,
+\begin{equation}\label{eq:abc}
+c\le\operatorname{tow}_3(12n+90)\cdot\rad(abc)^{1+\frac1{n+1}},\qquad \operatorname{tow}_0(t)=t,\ \operatorname{tow}_{h+1}(t)=2^{\operatorname{tow}_h(t)} .
+\end{equation}
+Its Lean proof, by Alp\"oge, an anonymous collaborator and Claude, passes the independent checkers reported on Sutherland's verification page \cite{Sutherland}. As of this writing it has not been refereed by humans.
+
+\begin{theorem}\label{thm:finite}
+Assume \eqref{eq:abc}. Let $x<y$ be positive integers such that every prime factor of $y+i$ divides $x+i$ for $i=0,1,2$; in particular, any match. Then $y+1<2^{2^{2^{102}+1}}$.
+\end{theorem}
+
+\begin{proof}
+As in Lemma~\ref{lem:basic}(i), $R:=\rad(y(y+1)(y+2))$ divides $y-x$, so $R<y+1$. Apply \eqref{eq:abc} with $n=1$ to $a=y(y+2)$, $b=1$, $c=(y+1)^2$, which are coprime with $\rad(abc)=R$. With $K=\operatorname{tow}_3(102)=2^{2^{2^{102}}}$ this gives $(y+1)^2\le KR^{3/2}<K(y+1)^{3/2}$, so $y+1<K^2$.
+\end{proof}
+
+The choice $n=1$ is optimal for this triple. The third offset is essential: with two offsets one only has the triple $(y,1,y+1)$, of quality just above $1$, and the two-term problem indeed has infinitely many solutions. A Lean file deriving Theorem~\ref{thm:finite} from the published Lean statement, with no \texttt{sorry} and only the standard axioms, is in \cite{Repo} (\note{lean/Erdos850AbcBridge.lean}). The bound is far beyond any computation. Closing the problem this way would need an abc constant below $(2\cdot10^{12})^{1-\varepsilon}$ for some $\varepsilon<1$.
+
+\section{Further results in the repository}\label{sec:further}
+
+The repository \cite{Repo} contains many further notes, most of them computer-assisted, some produced with Claude and some with Codex. We list those used above or of independent interest, without reproducing them here.
+\begin{itemize}[leftmargin=*]
+\item \textbf{Height.} $\rad(n(n+1)(n+2))\ge n$ for all $n\le2\cdot10^{12}$, so every match has $y>2\cdot10^{12}$. This extends Arana's scan with an independent sieve (\note{PARTNER\_HEIGHT\_SCAN.md}).
+\item \textbf{Smaller start.} No match has $x\le1.4\cdot10^8$, whatever the partner. This combines an interval pipeline with a global cutoff on squarefree parts. It is used only in \S\ref{sec:four}, through Proposition~\ref{prop:twopure}.
+\item \textbf{Density.} The number of $x\le X$ having a partner of any size is $\ll X(\log\log X)^8(\log X)^{-1/2}$ (\note{DENSITY\_THEOREM.md}).
+\item \textbf{Branch results.} The case where each $X_i$ divides $Y_i$ is excluded for multipliers $M\le1000$, extending Chowdhury's $M\le300$. In that case $\omega(g+2M)\ge3$ (\note{TWO\_PRIME\_THEOREM.md}), and simultaneous square endpoint quotients force $\omega(M)\ge3$ (\note{SQUARE\_ENDPOINT\_THEOREM.md}). In any match some $y+i$ is divisible by a fourth power (\note{FOURTH\_POWER\_FREE\_THEOREM.md}).
+\item \textbf{Changing primes, asymptotically.} For a fixed set $S$ the matches are effectively finite by Matveev's theorem, and $\prod_{p\in S}p$ must tend to infinity with $y$ (\note{CHANGING\_PRIMES.md}). There are at most $B^{1/3+o(1)}$ matches with $\prod_{p\in S}p\le B$ and few changing primes (\note{COUNT\_CHANGES.md}). These bounds are far beyond computation.
+\end{itemize}
+
+\section{Limits}\label{sec:limits}
+
+Theorem~A excludes bounded families of prime sets. A proof of nonexistence by the sieve would need a bound on $|S|$, or on its primes, in terms of nothing. The asymptotic results above go the other way: they show that $\prod_{p\in S}p$ must grow with $y$, and abc-type inputs such as Theorem~C bound $y$ only astronomically.
+
+The cost of the sieve also grows quickly. Raising $\max S\ge29$ to $31$ needs the $199$ sets with largest prime $29$ that earlier results leave, including the ten primes up to $29$. A first run excluded $175$ of them, without audit. The ten-prime set produced placements that took minutes each; they have no pure ratio, so Theorem~B does not apply. The cases closed here were opened by better orderings and new tests, not by more time, and further progress likely needs the same.
+
+\section*{Statement on the use of AI}
+All mathematics, code, computations and text in the repository \cite{Repo} were produced by AI models in sessions directed by the author. Two systems were used: Claude (Anthropic) and ChatGPT with Codex (OpenAI). The notes \note{THREE\_CHANGES.md}, \note{TWO\_PURE\_RATIOS.md} and \note{COUNT\_CHANGES.md} state that they were produced with Codex. The notes \note{FOUR\_CHANGES.md}, \note{PRODUCT\_CHANGES.md}, \note{LARGEST\_CHANGES.md}, \note{EFFECTIVE\_FINITENESS.md} and the Lean bridge were produced with Claude, as were the pinned-prime test and the modified chain. \note{CHANGING\_SIEVE.md} does not name its producer. This paper was written by Claude. The proofs were checked by automated means and by other sessions of the same models. No human mathematician has reviewed them. No priority is claimed for any result that may appear elsewhere.
+
+\begin{thebibliography}{99}
+
+\bibitem{Alpoge} L.~Alp\"oge, an anonymous collaborator and Claude, \emph{Statements and proofs, including} \texttt{AbcInequalityRationals}, statements published 7 December 2026; readable edition at \url{https://github.com/AndrewVSutherland/alpoge-anon-claude}.
+
+\bibitem{Arana} J.~A.~Arana, \emph{erdos850-criterion}, \url{https://github.com/aranaalejandro/erdos850-criterion}.
+
+\bibitem{Bloom} T.~F.~Bloom, \emph{Erd\H{o}s Problem \#850}, \url{https://www.erdosproblems.com/850}.
+
+\bibitem{Chowdhury} S.~Chowdhury, \emph{erdos-850}, \url{https://github.com/saajidchowdhury/erdos-850}.
+
+\bibitem{Hercher} C.~Hercher, arXiv:2506.01099, \url{https://arxiv.org/abs/2506.01099}.
+
+\bibitem{Klazar} M.~Klazar, \emph{On St\o rmer's theorem}, \url{https://kam.mff.cuni.cz/~klazar/stormer.pdf}.
+
+\bibitem{LL} N.~Lebowitz-Lockard, arXiv:2507.09899, \url{https://arxiv.org/abs/2507.09899}.
+
+\bibitem{Repo} M.~Cebri\'an Fraile, \emph{erdos-850-research}, \url{https://github.com/mateocebrian2-afk/erdos-850-research}. Notes, programs and logs cited by file name.
+
+\bibitem{Sutherland} A.~V.~Sutherland, \emph{Verification of the Alp\"oge--anonymous--Claude Lean proofs}, \url{https://math.mit.edu/~drew/alpoge-anon-claude/}.
+
+\end{thebibliography}
+
+\end{document}
