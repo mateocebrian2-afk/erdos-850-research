@@ -1,0 +1,4 @@
+bits 368 center 0 polynomials 16 intervals 8 upper bound 984 / 1000
+bits 368 center 3 polynomials 20 intervals 10 upper bound 977 / 1000
+bits 2500 center 0 polynomials 14 intervals 7 upper bound 964 / 1000
+bits 2500 center 3 polynomials 16 intervals 8 upper bound 944 / 1000
