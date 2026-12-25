@@ -1,0 +1,29 @@
+$ python3 reduced_difference_pool.py 37
+pool (2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37) product 7420738134810
+counts [('parity_patterns', 93420), ('squarefree', 4095), ('viable', 653)] centers 799 largest 9447152318
+repeated adjacent 6 repeated gap two 17
+repeat list [(1, 2, 8), (1, 6, 48), (1, 14, 224), (1, 30, 960), (1, 62, 3968), (1, 75, 1215), (2, 4, 16), (2, 10, 160), (2, 12, 54), (2, 12, 96), (2, 18, 48), (2, 22, 484), (2, 28, 448), (2, 40, 250), (2, 54, 96), (2, 60, 1920), (2, 78, 1248), (2, 124, 7936), (2, 150, 720), (2, 150, 2430), (2, 544, 9826), (2, 720, 2430), (2, 4350, 167040)]
+matches []
+
+$ python3 reduced_difference_pool.py 43 --audit --lehmer-audit
+audit 3 centers 5 direct Pell and brute agree
+audit 5 centers 13 direct Pell and brute agree
+audit 7 centers 29 direct Pell and brute agree
+audit 11 centers 49 direct Pell and brute agree
+support tests 39601 passed
+Lehmer audit: identical complete center sets 1404
+pool (2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43) product 13082761331670030
+counts [('parity_patterns', 512788), ('squarefree', 16383), ('viable', 1185)] centers 1404 largest 842277599279
+repeated adjacent 6 repeated gap two 17
+repeat list [(1, 2, 8), (1, 6, 48), (1, 14, 224), (1, 30, 960), (1, 62, 3968), (1, 75, 1215), (2, 4, 16), (2, 10, 160), (2, 12, 54), (2, 12, 96), (2, 18, 48), (2, 22, 484), (2, 28, 448), (2, 40, 250), (2, 54, 96), (2, 60, 1920), (2, 78, 1248), (2, 124, 7936), (2, 150, 720), (2, 150, 2430), (2, 544, 9826), (2, 720, 2430), (2, 4350, 167040)]
+matches []
+
+$ python3 reduced_difference_pool.py 47
+pool (2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47) product 614889782588491410
+counts [('parity_patterns', 1189520), ('squarefree', 32767), ('viable', 1578)] centers 1837 largest 2218993446251
+repeated adjacent 6 repeated gap two 17
+repeat list [(1, 2, 8), (1, 6, 48), (1, 14, 224), (1, 30, 960), (1, 62, 3968), (1, 75, 1215), (2, 4, 16), (2, 10, 160), (2, 12, 54), (2, 12, 96), (2, 18, 48), (2, 22, 484), (2, 28, 448), (2, 40, 250), (2, 54, 96), (2, 60, 1920), (2, 78, 1248), (2, 124, 7936), (2, 150, 720), (2, 150, 2430), (2, 544, 9826), (2, 720, 2430), (2, 4350, 167040)]
+matches []
+
+$ python3 quotient_unit_controls.py
+pairs 44850 degenerate 299 all assertions passed
