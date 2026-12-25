@@ -1,0 +1,5 @@
+bits 36 rows 23562 tests 145440 divisions 140822 survivors 0
+bits 60 rows 4074 tests 77549 divisions 30894 survivors 0
+bits 132 rows 350218 tests 11850599 divisions 2671051 survivors 0
+bits 360 rows 106481 tests 18731989 divisions 650584 survivors 0
+bits 480 rows 479 tests 6600483 divisions 717 survivors 0

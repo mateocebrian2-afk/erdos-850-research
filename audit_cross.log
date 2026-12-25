@@ -1,0 +1,5 @@
+bits 36 rows 23562 root intervals 47687 tests 19 survivors 0
+bits 60 rows 4074 root intervals 16859 tests 61 survivors 0
+bits 132 rows 350218 root intervals 2188898 tests 5097 survivors 0
+bits 360 rows 106481 root intervals 2295909 tests 39001 survivors 0
+bits 480 rows 479 root intervals 72771 tests 55043 survivors 0
