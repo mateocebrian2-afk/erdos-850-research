@@ -1,5 +1,7 @@
 # Research on Erdős problem 850
 
+**Exact orders and a strict bound above 269/35, 25 December 2026.** For two prime-power ratios, the [proposed argument](FULL_ORDERS.md) gives $\Lambda>269/35$. Through $\Lambda\le31/4$ both degrees are prime to 6 and $\operatorname{ord}_p(q)=b$, $\operatorname{ord}_q(p)=a$. A degree divisible by 5 requires $0.36578<t<0.63111$. See the [polynomial checks](check_full_orders.log) and [finite search](full_order_tail.log). Independent review is pending.
+
 **Odd degrees and a strict bound above 192/25, 25 December 2026.** For two prime-power ratios, the [proposed argument](CYCLOTOMIC_BOUND.md) gives $\Lambda>192/25=7.68$. Both degrees must be odd whenever $\Lambda\le31/4$. The [cyclotomic certificates](check_cyclotomic.log) treat all even degrees in this range and close the last case at $23/3$. The [large-size checks](check_strict_bound.log) and [finite searches](strict_tail.log) cover the next two ranges. Independent review is pending.
 
 **A single degree pair at equality in the 23/3 bound, 25 December 2026.** Under the earlier hypotheses on two prime-power ratios, the [proposed argument](SECANT_BOUND.md) reduces $\Lambda=23/3$ to $(a,b,v,w)=(23,15,3,2)$. The [finite checks](secant_cases.log) and [128 polynomial intervals](check_secant.log) force $2^{920}\le P<2^{1332}$ and $0.44<t<0.495$ or $0.505<t<0.55$. The [next argument](CYCLOTOMIC_BOUND.md) excludes this case. Independent review is pending.
