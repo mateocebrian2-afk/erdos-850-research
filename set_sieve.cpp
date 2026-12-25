@@ -2,7 +2,7 @@
 // with the period extension of FOUR_CHANGES.md. Compared with product_changes.cpp, the three tables
 // are joined through the first outside prime of each period: the progression identity fixes the
 // centre residue from the two endpoint residues (unless both are 1), and the centre table is sorted.
-// Usage: set_sieve [-m k1,k2,...] p1 p2 ... (the primes of one set). With -m the periods are the
+// Usage: set_sieve [-P] [-m k1,k2,...] p1 p2 ... (the primes of one set). With -m the periods are the
 // running products k1, k1k2, ... instead of the standard chain, and no extension is appended. Compile with C++17, no external dependencies.
 #include <algorithm>
 #include <string>
@@ -50,7 +50,16 @@ struct Counts {
 struct Candidate {
     List digits, value;
     bool square;
+    uint64_t mask[3]={0,0,0};    // pinned-prime power-residue bits, one word per pure offset
 };
+// Pinned primes (option -P). If offset j carries a single changing prime p (a pure ratio p^e),
+// then R_j = 1 mod q for every odd changing q outside E_j, so L = lcm ord_q(p) divides e. For every
+// prime l outside S with p^L = 1 mod l, R_j = 1 mod l exactly, and the progression identity reduces
+// to (R_a-1)(R_b-1) = 0 mod l for the other offsets a,b. At period M this requires s_a or s_b to be
+// an M-th power residue modulo l, for every such l, whether or not l-1 divides M.
+constexpr int PINMAX=5000;       // pinned primes are taken below this bound
+constexpr int MAXPIN=64;         // and at most 64 of them per pure offset
+bool pinned_on=false;
 struct Sieve {
     Counts stats;
     List S;
@@ -120,7 +129,14 @@ struct Sieve {
                     k/=m/step;
                     if(e%2) r.square=false;
                 }
-                if(possible(j,m,r.digits,r.value,l)) table[j].push_back(move(r));
+                if(!possible(j,m,r.digits,r.value,l)) continue;
+                for(int pj=0;pj<3;++pj) if(pj!=j) for(size_t k=0;k<pin[pj].size();++k) {
+                    int q=pin[pj][k];
+                    int64_t t=0;
+                    for(size_t h=0;h<r.digits.size();++h) t+=int64_t(r.digits[h])*lg[q][base[j][h]%q];
+                    if(t%(q-1)%gcd(m,q-1)==0) r.mask[pj]|=uint64_t(1)<<k;
+                }
+                table[j].push_back(move(r));
             }
             if(table[j].empty()) return false;
         }
@@ -131,6 +147,7 @@ struct Sieve {
         if(aux[l].empty()) {
             for(const auto& a:table[0]) for(const auto& b:T1) for(const auto& c:table[2]) {
                 if(a.square+b.square+c.square>1) continue;
+                if(pinned_on && !pinok(a,b,c)) continue;
                 if(!compatible(l,a.value,b.value,c.value)) continue;
                 ++stats.lifted[l];
                 if(visit(l+1,{a.digits,b.digits,c.digits})) return true;
@@ -154,12 +171,42 @@ struct Sieve {
             for(size_t t=lo;t<hi;++t) {
                 const auto& b=T1[order[t].second];
                 if(a.square+b.square+c.square>1) continue;
+                if(pinned_on && !pinok(a,b,c)) continue;
                 if(!compatible(l,a.value,b.value,c.value)) continue;
                 ++stats.lifted[l];
                 if(visit(l+1,{a.digits,b.digits,c.digits})) return true;
             }
         }
         return false;
+    }
+    List pin[3];                 // pinned primes for each pure offset (empty if not pure)
+    static int order(int64_t p,int q) {
+        int k=1;
+        for(int64_t v=p%q;v!=1;v=v*(p%q)%q) ++k;
+        return k;
+    }
+    void pins() {
+        for(int j=0;j<3;++j) {
+            pin[j].clear();
+            if(!pinned_on || base[j].size()!=1) continue;
+            int p=base[j][0];
+            int64_t L=1;
+            for(int q:S) if(q>2 && q!=p) L=L/gcd(L,int64_t(order(p,q)))*order(p,q);
+            for(int l:primes) {
+                if(l<3 || l>PINMAX || int(pin[j].size())>=MAXPIN) continue;
+                if(count(S.begin(),S.end(),l)) continue;
+                if(power(p,int(L%(l-1)),l)==1) pin[j].push_back(l);
+            }
+        }
+    }
+    bool pinok(const Candidate& a,const Candidate& b,const Candidate& c) const {
+        const Candidate* t[3]={&a,&b,&c};
+        for(int j=0;j<3;++j) if(!pin[j].empty()) {
+            int u=(j+1)%3, v=(j+2)%3;
+            uint64_t full = pin[j].size()==64 ? ~uint64_t(0) : ((uint64_t(1)<<pin[j].size())-1);
+            if((t[u]->mask[j]|t[v]->mask[j])!=full) return false;
+        }
+        return true;
     }
     void assign(size_t i) {
         if(i<S.size()) {
@@ -173,6 +220,7 @@ struct Sieve {
         for(int j=0;j<3;++j) if(base[j].empty()) return;
         State initial;
         for(int j=0;j<3;++j) initial[j].resize(base[j].size());
+        pins();
         ++stats.assignments;
         if(visit(0,initial)) {
             ++stats.survivors;
@@ -222,6 +270,7 @@ int main(int argc,char** argv) {
     List set, chain;
     for(int i=1;i<argc;++i) {
         string a=argv[i];
+        if(a=="-P") { pinned_on=true; continue; }
         if(a=="-m" && i+1<argc) {
             string c=argv[++i];
             for(size_t pos=0;pos<c.size();) {
@@ -233,7 +282,7 @@ int main(int argc,char** argv) {
         } else set.push_back(atoi(argv[i]));
     }
     sort(set.begin(),set.end());
-    const int top=max(set.back(),AUX);
+    const int top=max({set.back(),AUX,PINMAX});
     lg.resize(top+1); pw.resize(top+1);
     vector<bool> ok(top+1,true);
     for(int p=2;p<=top;++p) if(ok[p]) {

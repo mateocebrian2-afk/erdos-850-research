@@ -1,7 +1,7 @@
 // Second implementation for LARGEST_CHANGES.md, adapted from audit_product_changes.cpp: one set of
 // changing primes, all placements, the period extension of FOUR_CHANGES.md. The tables are joined
 // through the first external prime, where the reciprocals of s-1 form a progression (0 marking s=1).
-// Usage: audit_set_sieve [-m k1,k2,...] p1 p2 ... (the primes of one set); -m as in set_sieve.cpp.
+// Usage: audit_set_sieve [-P] [-m k1,k2,...] p1 p2 ... (the primes of one set); -m as in set_sieve.cpp.
 #include <algorithm>
 #include <sstream>
 #include <string>
@@ -83,10 +83,38 @@ struct Group {
 struct Choice {
     V e,reciprocal,slopes;
     bool sq;
+    unsigned long long bits[3]={0,0,0};   // pinned-prime power-residue bits per pure column
 };
+// Option -P, the pinned primes of set_sieve.cpp. A column with one changing prime p has R = p^e with
+// L | e, where L is the lcm of the orders of p modulo the other odd changing primes. Then R = 1 modulo
+// every prime l outside P with p^L = 1 mod l, and one of the two other ratios is 1 modulo l.
+bool pinned=false;
+I powmod(I b,I e,I m){ I r=1; b%=m; for(;e;e>>=1){ if(e&1) r=r*b%m; b=b*b%m; } return r; }
 using Triple=array<V,3>;
 struct Audit {
     V P, periods;
+    V pin[3];
+    // order of p modulo q: the least divisor d of q-1 with p^d = 1
+    static I ord(I p,int q){ I best=q-1; for(int d=1;d*d<=q-1;++d) if((q-1)%d==0){ if(powmod(p,d,q)==1) best=min<I>(best,d); if(powmod(p,(q-1)/d,q)==1) best=min<I>(best,(q-1)/d);} return best; }
+    bool pinsOk(const Choice& x,const Choice& y,const Choice& z)const{
+        const Choice* c[3]={&x,&y,&z};
+        for(int j=0;j<3;++j) if(!pin[j].empty()){
+            unsigned long long full = pin[j].size()==64 ? ~0ULL : ((1ULL<<pin[j].size())-1);
+            if((c[(j+1)%3]->bits[j] | c[(j+2)%3]->bits[j])!=full) return false;
+        }
+        return true;
+    }
+    void setPins(){
+        for(int j=0;j<3;++j){
+            pin[j].clear();
+            if(!pinned || col[j].p.size()!=1) continue;
+            int p=col[j].p[0];
+            I L=1;
+            for(int q:P) if(q>2 && q!=p){ I o=ord(p,q); L=L/gcd(L,o)*o; }
+            for(int l=3;l<=5000 && pin[j].size()<64;++l)
+                if(prime(l) && !count(P.begin(),P.end(),l) && powmod(p,L,l)==1) pin[j].push_back(l);
+        }
+    }
     I extended=0;
     Results total;
     Level stage[depth];
@@ -108,6 +136,11 @@ struct Audit {
         Choice a{digits,{},{},true};
         for(int e:digits) if(e&1) a.sq=false;
         for(int p:stage[l].external) a.reciprocal.push_back(inv[p][g.residue(digits,p,p-1)-1]);
+        for(int pj=0;pj<3;++pj) if(pj!=j) for(size_t k=0;k<pin[pj].size();++k) {
+            int q=pin[pj][k];
+            I r=g.residue(digits,q,q-1);
+            if(powmod(r,(q-1)/gcd(periods[l],q-1),q)==1) a.bits[pj]|=1ULL<<k;
+        }
         for(int p:stage[l].linear) {
             int h=0;
             while(!count(col[h].p.begin(),col[h].p.end(),p)) ++h;
@@ -141,6 +174,7 @@ struct Audit {
         if(stage[l].external.empty()) {
             for(auto& x:options[0]) for(auto& y:options[1]) for(auto& z:options[2]) {
                 if(x.sq+y.sq+z.sq>=2 || !valid(l,x,y,z)) continue;
+                if(pinned && !pinsOk(x,y,z)) continue;
                 ++total.pass[l];
                 descend(l+1,{x.e,y.e,z.e});
             }
@@ -162,6 +196,7 @@ struct Audit {
             for(int k:*cand) {
                 auto& y=options[1][k];
                 if(x.sq+y.sq+z.sq>=2 || !valid(l,x,y,z)) continue;
+                if(pinned && !pinsOk(x,y,z)) continue;
                 ++total.pass[l];
                 descend(l+1,{x.e,y.e,z.e});
             }
@@ -227,6 +262,7 @@ struct Audit {
                 for(int p:P) if(p>2&&!count(col[j].p.begin(),col[j].p.end(),p))
                     col[j].impose(p);
             }
+            setPins();
             descend(0,prev);
         }
     }
@@ -236,6 +272,7 @@ int main(int argc,char** argv){
     Audit a;
     for(int i=1;i<argc;++i) {
         string s=argv[i];
+        if(s=="-P") { pinned=true; continue; }
         if(s=="-m" && i+1<argc) {
             stringstream c(argv[++i]);
             string k;
