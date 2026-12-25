@@ -1,19 +1,23 @@
-# The largest changing prime is 19 only if all eight primes up to 19 change
+# The largest changing prime is at least 23
 
-24 December 2026 · Erdős #850 · Computer-assisted partial result proposed for review
+25 December 2026 · Erdős #850 · Computer-assisted result proposed for review (first version 24 December, with one set open)
 
 Use the notation of [CHANGING_SIEVE.md](CHANGING_SIEVE.md). For positive starts $x<y$ with matching prime sets at each offset $0,1,2$, let $S$ be the set of primes whose exponent differs between $x+i$ and $y+i$ for some $i$. CHANGING_SIEVE proved $\max S\ge19$.
 
-**Proposed result.** If $\max S=19$, then $S=\{2,3,5,7,11,13,17,19\}$. Equivalently, $\max S\ge23$ unless the changing primes are exactly the eight primes up to 19.
+**Proposed result.** Every match has
+$$
+ \boxed{\max S\ge23.}
+$$
+The proof uses no height bound and no abc inequality. Through Section 1 it uses the earlier computations of CHANGING_SIEVE and [PRODUCT_CHANGES.md](PRODUCT_CHANGES.md).
 
-That one set remains open; see Section 3. The proof uses no height bound and no abc inequality. Through Section 1 it uses the earlier computations of CHANGING_SIEVE and [PRODUCT_CHANGES.md](PRODUCT_CHANGES.md).
+The first version of this note left the eight primes up to 19 open. They fall to a different chain of periods, which brings the strongest outside primes in earlier (Section 3).
 
 ## 1. Reduction to six sets
 
-Let $\max S=19$. Then $|S|\ge3$, and:
+Suppose $\max S=19$. Then $|S|\ge3$, and two earlier results apply:
 
-* three, four or five changing primes are excluded by CHANGING_SIEVE, which covers all such sets with largest prime up to 251, 47 and 23 respectively;
-* any set with $\prod_{p\in S}p\le10^6$ is excluded by PRODUCT_CHANGES.
+* CHANGING_SIEVE excludes three, four and five changing primes, since it covers every such set with largest prime up to 251, 47 and 23 respectively;
+* PRODUCT_CHANGES excludes every set with $\prod_{p\in S}p\le10^6$.
 
 A direct check of the 120 sets $T\cup\{19\}$ with $T\subseteq\{2,3,5,7,11,13,17\}$ and $|T|\ge2$ leaves six:
 $$
@@ -23,55 +27,58 @@ $$
 \end{gathered}
 $$
 
-## 2. Five of them are excluded
+## 2. The six sets are excluded
 
-Every placement goes through the exact congruence sieve of CHANGING_SIEVE, with the period extension of [FOUR_CHANGES.md](FOUR_CHANGES.md). (None of these sets triggers an extension.) Paths left after each period:
-
-| Set | Placements | 2 | 4 | 12 | 60 | 120 | 240 | 720 | 1440 |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| $\{5,7,11,13,17,19\}$ | 540 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| $\{2,3,5,11,13,17,19\}$ | 2,471 | 116 | 1,480 | 21,360 | 18,952 | 334,592 | 368,640 | 0 | 0 |
-| $\{2,3,7,11,13,17,19\}$ | 2,471 | 146 | 288 | 7,728 | 212,400 | 1,347,072 | 9,830,400 | 0 | 0 |
-| $\{2,5,7,11,13,17,19\}$ | 2,471 | 14 | 224 | 12,960 | 0 | 0 | 0 | 0 | 0 |
-| $\{3,5,7,11,13,17,19\}$ | 1,806 | 12 | 96 | 864 | 0 | 0 | 0 | 0 | 0 |
-
-The two sets without 2 die by the period 60. The costly sets contain both 2 and 3.
-
-## 3. The open set
-
-For $\{2,3,5,7,11,13,17,19\}$ the sieve completed about 6,000 of its 8,748 placements. It then spent half an hour on the single placement
+Every placement goes through the exact congruence sieve of CHANGING_SIEVE. Each odd prime sits at one offset, and 2 at one offset or at both endpoints, with no offset empty. The tests are those listed in Section 2 of [FOUR_CHANGES.md](FOUR_CHANGES.md). The periods are
 $$
-E_0=\{2,3,7,11,17\},\qquad E_1=\{5,13,19\},\qquad E_2=\{2\}
+2,\ 4,\ 12,\ 60,\ 180,\ 360,\ 720,\ 1440,\ 15840.
 $$
-without finishing, and was stopped. Five exponents are free at one endpoint, so each period multiplies the branches by the fifth power of its factor. Inserting the factor 7 early in the chain, to bring in the outside primes $29,43,71,211,421$, made a smaller test set slower, not faster.
+Paths left after each period:
 
-**A possible handle.** In that placement $R_2=2^a$ is a pure power. So $y+2=2^a(x+2)$, and with $K=2^a-1$,
-$$
-R_1=2^a+\frac{K}{x+1},\qquad R_0=2^a+\frac{2K}{x}.
-$$
-Every changing odd prime divides $K$, so $360\mid a$. Using this structure analytically, rather than as one more congruence, may be the way to finish this set.
+| Set | Placements | 2 | 4 | 12 | 60 | 180 | 360 | 720 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| $\{5,7,11,13,17,19\}$ | 540 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| $\{2,3,5,11,13,17,19\}$ | 2,471 | 116 | 1,480 | 21,360 | 18,952 | 108 | 0 | 0 |
+| $\{2,3,7,11,13,17,19\}$ | 2,471 | 146 | 288 | 7,728 | 212,400 | 0 | 0 | 0 |
+| $\{2,5,7,11,13,17,19\}$ | 2,471 | 14 | 224 | 12,960 | 0 | 0 | 0 | 0 |
+| $\{3,5,7,11,13,17,19\}$ | 1,806 | 12 | 96 | 864 | 0 | 0 | 0 | 0 |
+| $\{2,3,5,7,11,13,17,19\}$ | 7,855 | 140 | 3,504 | 225,936 | 3,335,568 | 12,460,572 | 192 | 0 |
+
+The later periods 1440 and 15840 receive no paths.
+
+## 3. The chain of periods
+
+Any chain of even periods, each dividing the next, gives valid tests. A path survives only if it passes every test applied so far, and lifting cannot undo a failed test. The standard chain of CHANGING_SIEVE runs $60,120,240,720$. At 120 and 240 it brings in only the outside primes 41 and 241. The primes $37,73,181$ arrive at 720, after the paths have multiplied. The chain above instead runs $60,180,360,720$: 37 and 181 enter at 180, and 41 and 73 at 360.
+
+For large sets the difference is decisive.
+
+* With the standard chain, the eight-prime set did not finish. One placement, $E_0=\{2,3,7,11,17\}$, $E_1=\{5,13,19\}$, $E_2=\{2\}$, ran for half an hour.
+* With the new chain that placement dies in 15 seconds, and the whole set takes about seven and a half minutes.
+* $\{2,3,7,11,13,17,19\}$ drops from six and a half minutes to five seconds.
+
+An early factor 7 was tried as well, and it made matters worse.
 
 ## 4. Implementations and reproduction
 
-* [Primary program](set_sieve.cpp). It is `product_changes.cpp` restricted to one set, with a faster join. At the first outside prime $\ell$ of each period, the progression identity fixes the centre residue $v=(u+w-2uw)/(2-u-w)$ from the endpoint residues, unless $u=w=1$. The centre table is sorted by its residue at $\ell$. On a heavy test set this halves the time.
+* [Primary program](set_sieve.cpp). It is `product_changes.cpp` restricted to one set, with a faster join. At the first outside prime $\ell$ of each period, the progression identity fixes the centre residue $v=(u+w-2uw)/(2-u-w)$ from the endpoint residues, unless $u=w=1$. The centre table is sorted by its residue at $\ell$. The option `-m` sets the chain by its successive factors.
 * [Audit](audit_set_sieve.cpp). It is `audit_product_changes.cpp` with its own join. The reciprocals of $s-1$ at the first external prime form a progression, with 0 marking $s=1$. Two nonzero endpoint values force the centre value, exactly one zero forces 0, and two zeros leave it free.
 * [Output](set_sieve.log), one line per set. Both programs print it identically.
-* **Check.** For $\{2,3,5,7,11,13,17\}$ both programs reproduce the seven-prime row of `changing_sieve.log`.
+* **Check.** With the standard chain, both programs reproduce the seven-prime row of `changing_sieve.log` for $\{2,3,5,7,11,13,17\}$.
 
-They share the mathematical argument, so matching counts are not independent review. Run from the repository root with C++17. The slowest set takes about seven minutes per program.
+They share the mathematical argument, so matching counts are not independent review. Run from the repository root with C++17. The eight-prime set takes about eight minutes for the primary program and longer for the audit.
 
 ~~~sh
 for src in set_sieve audit_set_sieve
 do
   g++ -std=c++17 -O3 "$src.cpp" -o "/tmp/$src" || exit 1
-  for s in "5 7 11 13 17 19" "2 3 5 11 13 17 19" "2 3 7 11 13 17 19" "2 5 7 11 13 17 19" "3 5 7 11 13 17 19"
-  do "/tmp/$src" $s || exit 1; done > "/tmp/$src.log"
+  for s in "5 7 11 13 17 19" "2 3 5 11 13 17 19" "2 3 7 11 13 17 19" "2 5 7 11 13 17 19" "3 5 7 11 13 17 19" "2 3 5 7 11 13 17 19"
+  do "/tmp/$src" -m 2,2,3,5,3,2,2,2,11 $s || exit 1; done > "/tmp/$src.log"
   diff -u set_sieve.log "/tmp/$src.log" || exit 1
 done
 ~~~
 
 ## 5. Limits
 
-The bound $\max S\ge23$ is not proved: the eight-prime set is open. Raising the bound further would also need the sets with largest prime 23, which include nine-prime sets.
+Raising the bound to 29 needs the 51 sets with largest prime 23 that earlier results leave. They are sixteen of six primes, twenty-six of seven, eight of eight, and the nine primes up to 23.
 
 Claude (Anthropic) derived, programmed and checked this note with automated tests only. It has not had human review, and no priority claim is made.
