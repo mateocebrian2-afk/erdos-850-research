@@ -586,3 +586,11 @@ The order test is applied in both directions. The first sieve covers 627 pairs w
 **Four pairs at equality in the 23/3 bound, 25 December 2026.** The [proposed argument](EQUALITY_BOUND.md) reduces the earlier list of 54 pairs at $\Lambda=23/3$ to [four possibilities](equality_cases.log) for two prime-power ratios. In decreasing degree order they are $(23,15),(23,22),(30,23),(38,23)$. The maximum must occur at degree 23 with lower valuation 3. The [third-position checks](check_eq_joint.log) give $E_{8,40}>P^{1/10}$ at equality. Independent review is pending. Strict inequality and the general problem remain open.
 
 The [unequal local orders](check_equality.log) exclude 49 of 68 quadruples at the first threshold. The [progression](eq_progression.log) and [ordinary sieve](eq_other.log) extend the lower height bounds on the remaining 19. The other thresholds then eliminate nine and six cases respectively. The third-position condition is additional and is not required for the count.
+
+## A Lean proof of the bound 29, 25 December 2026
+
+**Goal.** Remove the need for human review of $\max S\ge29$. Three things needed a reader: the soundness of each sieve test, Størmer's theorem behind the parity test, and the faithfulness of the C++ programs.
+
+**Parity cannot be dropped.** With the parity test switched off, no set closes, not even $\{2,3,5\}$. The all-zero digits, which stand for exponents divisible by every period, pass every congruence test. So Størmer's theorem had to be formalised. Klazar's proof reduces it to a prime $p$ dividing the exponent of the fundamental solution. Mathlib's Pell library supplies that every positive solution is a power of the fundamental one.
+
+**Result.** [FORMAL_VERIFICATION.md](FORMAL_VERIFICATION.md) and [lean/](lean/) give a Lean 4 proof of $\max S\ge29$ with no `sorry`. The sieve is a Lean program, proved sound, and run by `native_decide` on all 466 sets of at least three primes up to 23, so the result no longer depends on CHANGING_SIEVE or PRODUCT_CHANGES. The same files prove $|S|\ge3$ and that at most one ratio is a square. Only the statement needs a human reader.
