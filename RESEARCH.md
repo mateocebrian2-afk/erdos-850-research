@@ -454,3 +454,29 @@ Earlier results leave 51 sets with largest prime 23: sixteen of six primes, twen
 **A new test.** The 21 placements that blocked the nine primes up to 23 all had a pure ratio $2^a$ at one endpoint. A pure ratio $R_j=p^e$ is pinned. Since $R_j\equiv1$ modulo every other odd changing prime, $L\mid e$ with $L$ the lcm of the orders of $p$ there. So $R_j\equiv1$ modulo every prime $\ell\notin S$ with $p^L\equiv1$. At such $\ell$ the progression identity factors as $(R_a-1)(R_b-1)\equiv0$. At any period $M$ this requires $s_a$ or $s_b$ to be an $M$-th power residue modulo $\ell$, whether or not $\ell-1$ divides $M$. For $2^a$ with all primes up to 23 changing, $L=3960$, and dozens of small primes are pinned. That includes 37, 61, 73, 181 and 241, which the plain sieve only reaches at 180 or later.
 
 **Result.** With the test, the nine-prime set dies in about four minutes, and both implementations agree. Together with the twenty-seventh step this gives $\max S\ge29$ ([LARGEST_CHANGES.md](LARGEST_CHANGES.md)). The next bound needs 199 sets, including the ten primes up to 29, which did not finish in nine minutes even with the test.
+
+## Twenty-ninth step: two integral ratios with arbitrary bases, 25 December 2026
+
+**Results.** At each of two divisible positions $Y_j\nmid X_j^4$. For a ratio $p^a$, write $v=\nu_p(X_j)$. [CUBIC_CHANGE.md](CUBIC_CHANGE.md) gives $3a\ge11v$, and [QUARTER_CHANGE.md](QUARTER_CHANGE.md) improves this to $4a\ge15v$ using only Sections 1–4 of the first note. The other integer ratio may be composite.
+
+**Correction and controls.** The sign in the first note's equation (2) and its restatement in Section 6 has been corrected. The original signed searches already used the right orientation. All four earlier programs reproduced their output. A second derivation of the $3a\ge11v$ bound has 23,912 parameter pairs and recovers the same sole pair of positions, sending $(252,254)$ to $(32256,32258)$. The middle loses 11. In the additional range two implementations find nine positive roots, none matching at both positions. A direct scan through $p^v\le4096$ checks the proposed stronger result without the auxiliary equations. See [outputs](quarter_change.log).
+
+**The boundary.** At $4a=15v$ the parameter $E$ in the new proof is one, so the step bounding the base prime by $E$ no longer applies. [STRICT_CHANGE.md](STRICT_CHANGE.md) treats this family separately. The integer $h^{15}D-wN^4$ cannot vanish. A size bound forces $N<2048$ for large $D$, and every remaining possibility gives a polynomial of degree at most five. Two root calculations give no admissible integer roots. This sharpens the result to $4a>15v$. Larger increases and unrestricted nonintegral ratios remain open. Independent review is pending.
+
+## Thirtieth step: a unit-distance divisor descent, 25 December 2026
+
+**Question.** Can a pure ratio $p^a$ with another integral ratio satisfy $a<4v$?
+
+**Result** ([UNIT_GAP.md](UNIT_GAP.md)). For adjacent positions the answer is no. If $v=\nu_p(X)$ and $3v<a<4v$, then $X-e\mid p^a-1$ with $e=\pm1$ forces $p=2$, $v=3$, $a=11$, $X=24$ or 88. The two candidates fail support equality. The smaller exponents are excluded separately. No finite computation is required.
+
+The signed difference of the factors gives a quadratic form of value $\pm N$. Minimizing the absolute second coordinate under two integral transformations forces $N=1$. The resulting recurrence has parameter $D+2$ with $D=p^{4v-a}$. Its only relevant pure power of $p$ occurs at $D=2$. A [direct divisor enumeration](check_unit_gap.py) through $p^v\le16384$ found both predicted rows and no matching triple.
+
+**Remaining cases.** The proof for two even endpoints gives the same bound at odd primes and loses one unit of the initial valuation at 2. At two odd endpoints the normalization is unavailable. The two adjacent powers may also both lie above their thresholds. The unrestricted problem remains open.
+
+## Thirty-first step: controlling the denominators at odd endpoints, 25 December 2026
+
+**Question.** How much of the unit-gap descent survives for two odd endpoints? The rational transformation introduces a denominator of four at each step. After scaling both coordinates by $4^k$, they have the same fixed valuation at 2. In particular neither vanishes. At the first minimum the product of two small scaled coordinates bounds $D=p^{4v-a}$, while the length of the descent gives a lower bound for $M=p^{a-3v}$.
+
+**Result.** [The proof](ODD_DESCENT.md) gives a square-root bound for the deficit at odd endpoints and the computer-assisted inequality $10a>39v$ at any position with a pure ratio and another integral ratio. The discriminant and product searches enumerate 4,657,158 parameter pairs with no positive root. The remaining even-endpoint check at 2 uses 740 verified factor lists. Four pairs pass both endpoints and fail at the middle.
+
+**Two pure powers.** [The corollaries](TWO_POWER_DEFICIT.md) give the full $4v$ threshold at even endpoints as well as adjacent positions. A deficit at odd endpoints forces the order of the other base modulo $p$ to stay unchanged modulo $p^v$. A congruence modulo $p^{2v}$ rules out squares, and an integer estimate rules out the order multiplier three. The other exponent must therefore equal that order, be odd and divide $(p-1)/2$. It remains to exclude this case and to handle two ratios above their thresholds. Independent review is pending.
