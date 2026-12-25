@@ -1,0 +1,7 @@
+L 8 center 0 polynomials 14 odd/even intervals 6 4 bound below 975 / 1000
+L 8 center 3 polynomials 34 odd/even intervals 12 7 bound below 977 / 1000
+L 9 center 0 polynomials 18 odd/even intervals 6 5 bound below 976 / 1000
+L 9 center 3 polynomials 34 odd/even intervals 12 7 bound below 974 / 1000
+L 10 center 0 polynomials 21 odd/even intervals 7 5 bound below 973 / 1000
+L 10 center 3 polynomials 36 odd/even intervals 13 7 bound below 970 / 1000
+All six certificates verified

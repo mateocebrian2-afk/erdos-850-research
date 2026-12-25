@@ -544,3 +544,9 @@ The signed difference of the factors gives a quadratic form of value $\pm N$. Mi
 The [exact checker](check_seven.py) verifies 133 polynomial entries across 67 intervals. GMP and Python both found zero survivors, with 40,031,060 and 123,938 tests respectively after different filters. All three logs were reproduced.
 
 [ORDER_LIMIT.md](ORDER_LIMIT.md) treats the existence of coprime polynomials separately. Restriction to the two curves gives a sharp threshold $2/(t(1-t))$ for the strict inequality between the sum of orders and the weighted degree times the cutoff. The minimum over $t$ is 8. The proposed argument yields effective finiteness for each fixed upper bound below 8. It gives no complete exclusion of the interval $(7,8)$. Both arguments await independent review.
+
+## 25 December 2026 — Third position in the two-power case
+
+[THIRD_SUPPORT.md](THIRD_SUPPORT.md) adds an ordinary order at $(0,0)$ or $(3,0)$ to the two weighted orders from [SEVEN.md](SEVEN.md). Up to one power of 2 the third gcd divides both the gap and the shifted coordinate. Six certificates cover 91 intervals with 157 polynomial entries. The exact checker and two finite searches were rerun with matching logs. The proposed explicit bounds are $\Lambda>8,9,10$ for a third reduced denominator at most $A^{3/10},A^{1/6},A^{1/20}$, respectively, where $A$ is the third lower entry.
+
+[THIRD_LIMIT.md](THIRD_LIMIT.md) uses a dimension count modulo a fixed curve to justify a single auxiliary polynomial. For bounded normalized exponents it proposes $\alpha+\beta+g^2\le t(1-t)+o(1)$ effectively, using no abc input. At a cutoff of eight the remaining asymptotic regime requires a third gcd of size $A^{o(1)}$. No full exclusion is claimed. Both arguments await independent mathematical review.
