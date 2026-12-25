@@ -1,0 +1,7 @@
+B 168 center 0 M 8 polynomials 32 intervals 16 upper bound 988 / 1000
+B 168 center 3 M 7 polynomials 28 intervals 14 upper bound 987 / 1000
+B 168 center -3 M 7 polynomials 30 intervals 15 upper bound 987 / 1000
+B 210 center 3 M 8 polynomials 58 intervals 29 upper bound 989 / 1000
+B 1000 center 0 M 8 polynomials 20 intervals 10 upper bound 977 / 1000
+B 1000 center 3 M 8 polynomials 30 intervals 15 upper bound 954 / 1000
+All six weighted certificates verified

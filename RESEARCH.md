@@ -550,3 +550,9 @@ The [exact checker](check_seven.py) verifies 133 polynomial entries across 67 in
 [THIRD_SUPPORT.md](THIRD_SUPPORT.md) adds an ordinary order at $(0,0)$ or $(3,0)$ to the two weighted orders from [SEVEN.md](SEVEN.md). Up to one power of 2 the third gcd divides both the gap and the shifted coordinate. Six certificates cover 91 intervals with 157 polynomial entries. The exact checker and two finite searches were rerun with matching logs. The proposed explicit bounds are $\Lambda>8,9,10$ for a third reduced denominator at most $A^{3/10},A^{1/6},A^{1/20}$, respectively, where $A$ is the third lower entry.
 
 [THIRD_LIMIT.md](THIRD_LIMIT.md) uses a dimension count modulo a fixed curve to justify a single auxiliary polynomial. For bounded normalized exponents it proposes $\alpha+\beta+g^2\le t(1-t)+o(1)$ effectively, using no abc input. At a cutoff of eight the remaining asymptotic regime requires a third gcd of size $A^{o(1)}$. No full exclusion is claimed. Both arguments await independent mathematical review.
+
+## 25 December 2026 — Third-position multiplicities in both directions
+
+[MULTIPLICITY_GAP.md](MULTIPLICITY_GAP.md) uses weighted vanishing at the remaining position, first in the lower entry and the gap, then in the two entries themselves. For $\Lambda\le8$, the excess products $A/\gcd(A,B^3)$ and $B/\gcd(B,A^{16})$ must exceed $A^{1/100}$ and $B^{1/20}$, respectively. Their prime supports are disjoint. The ten certificates cover 142 intervals with 284 polynomial entries. The finite computations in SEVEN.md and THIRD_SUPPORT.md were repeated with matching logs.
+
+[MULTIPLICITY_POLYGON.md](MULTIPLICITY_POLYGON.md) adds a polygon of local monomial conditions to the two selected prime orders. It gives proposed effective finiteness for every fixed cutoff below $32/3$ under $A\mid B^3$, or below $17$ under $B\mid A^{16}$. The curve argument from THIRD_LIMIT.md is a dependency of this second result only. Both notes await independent review.
