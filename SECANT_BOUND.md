@@ -16,7 +16,7 @@ In fact $p\ge2^{40}$, $p\equiv1\bmod6$ or $1\bmod10$, and $q\equiv1\bmod46$. For
 $$
  \boxed{0.44<t<0.495\quad\text{or}\quad0.505<t<0.55.}
 $$
-The [third-position inequality](EQUALITY_BOUND.md#4-third-position-multiplicities) $E_{8,40}>P^{1/10}$ also applies. The existence of such a match remains open. All claims about degree pairs here are restricted to equality and two prime-power ratios.
+The [third-position inequality](EQUALITY_BOUND.md#4-third-position-multiplicities) $E_{8,40}>P^{1/10}$ also applies. The subsequent [cyclotomic argument](CYCLOTOMIC_BOUND.md) excludes the remaining case. All claims about degree pairs here are restricted to equality and two prime-power ratios.
 
 ## 1. From four cases to five finite searches
 
