@@ -1,0 +1,10 @@
+M <= 7 excluded at 667 bits 49
+eq_progression pairs 12 filtered 1552504404 exact 47343 survivors 0
+eq_other pairs 7 filtered 701174410 exact 21533 survivors 0
+M <= 22/3 excluded at 1044 bits 9 remaining 10
+M <= 15/2 excluded at 1332 bits 6 remaining 4
+a b v w M inclusive_lower_log2P exclusive_upper_log2P
+23 15 3 2 15/2 782 1332
+23 22 3 3 22/3 782 1044
+30 23 4 3 15/2 1080 1332
+38 23 5 3 38/5 1368 1891
