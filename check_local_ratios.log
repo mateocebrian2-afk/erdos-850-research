@@ -1,0 +1,4 @@
+bits 15000 denominator exponent 1/50000 rows 72 upper bound 32 / 1000
+bits 20000 denominator exponent 1/10000 rows 71 upper bound 32 / 1000
+bits 30000 denominator exponent 1/4000 rows 71 upper bound 63 / 1000
+bits 50000 denominator exponent 1/3000 rows 71 upper bound 8 / 1000
