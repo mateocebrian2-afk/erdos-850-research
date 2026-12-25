@@ -1,5 +1,7 @@
 # Research on Erdős problem 850
 
+**Strict bound above 100/13 and exclusion of fifth powers, 25 December 2026.** Under the two-prime-power hypothesis, the [proposed argument](HUNDRED_BOUND.md) gives $\Lambda>100/13$. For $\Lambda\le31/4$ both degrees must be prime to 30. The [fifth-root certificates](check_fifth.log) cover the remaining window separately in three size ranges. See also the [large-size bound](check_hundred.log) and the [first](hundred_tail.log) and [second](fifth_tail.log) finite searches. Independent review is pending.
+
 **Exact orders and a strict bound above 269/35, 25 December 2026.** For two prime-power ratios, the [proposed argument](FULL_ORDERS.md) gives $\Lambda>269/35$. Through $\Lambda\le31/4$ both degrees are prime to 6 and $\operatorname{ord}_p(q)=b$, $\operatorname{ord}_q(p)=a$. A degree divisible by 5 requires $0.36578<t<0.63111$. See the [polynomial checks](check_full_orders.log) and [finite search](full_order_tail.log). Independent review is pending.
 
 **Odd degrees and a strict bound above 192/25, 25 December 2026.** For two prime-power ratios, the [proposed argument](CYCLOTOMIC_BOUND.md) gives $\Lambda>192/25=7.68$. Both degrees must be odd whenever $\Lambda\le31/4$. The [cyclotomic certificates](check_cyclotomic.log) treat all even degrees in this range and close the last case at $23/3$. The [large-size checks](check_strict_bound.log) and [finite searches](strict_tail.log) cover the next two ranges. Independent review is pending.
