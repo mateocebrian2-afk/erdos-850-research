@@ -1,16 +1,14 @@
-# The largest changing prime is at least 23
+# The largest changing prime is at least 29
 
-25 December 2026 · Erdős #850 · Computer-assisted result proposed for review (first version 24 December, with one set open)
+25 December 2026 · Erdős #850 · Computer-assisted result proposed for review (earlier versions: 24 December with one set open, 25 December with the bound 23)
 
 Use the notation of [CHANGING_SIEVE.md](CHANGING_SIEVE.md). For positive starts $x<y$ with matching prime sets at each offset $0,1,2$, let $S$ be the set of primes whose exponent differs between $x+i$ and $y+i$ for some $i$. CHANGING_SIEVE proved $\max S\ge19$.
 
 **Proposed result.** Every match has
 $$
- \boxed{\max S\ge23.}
+ \boxed{\max S\ge29.}
 $$
-The proof uses no height bound and no abc inequality. Through Section 1 it uses the earlier computations of CHANGING_SIEVE and [PRODUCT_CHANGES.md](PRODUCT_CHANGES.md).
-
-The first version of this note left the eight primes up to 19 open. They fall to a different chain of periods, which brings the strongest outside primes in earlier (Section 3).
+The proof uses no height bound and no abc inequality. It relies on the earlier computations of CHANGING_SIEVE and [PRODUCT_CHANGES.md](PRODUCT_CHANGES.md) to reduce the question to finitely many sets. Sections 1 to 3 treat largest prime 19, Section 5 largest prime 23, and Section 6 gives the new test that closed the last set.
 
 ## 1. Reduction to six sets
 
@@ -60,8 +58,8 @@ An early factor 7 was tried as well, and it made matters worse.
 
 ## 4. Implementations and reproduction
 
-* [Primary program](set_sieve.cpp). It is `product_changes.cpp` restricted to one set, with a faster join. At the first outside prime $\ell$ of each period, the progression identity fixes the centre residue $v=(u+w-2uw)/(2-u-w)$ from the endpoint residues, unless $u=w=1$. The centre table is sorted by its residue at $\ell$. The option `-m` sets the chain by its successive factors.
-* [Audit](audit_set_sieve.cpp). It is `audit_product_changes.cpp` with its own join. The reciprocals of $s-1$ at the first external prime form a progression, with 0 marking $s=1$. Two nonzero endpoint values force the centre value, exactly one zero forces 0, and two zeros leave it free.
+* [Primary program](set_sieve.cpp). It is `product_changes.cpp` restricted to one set, with a faster join. At the first outside prime $\ell$ of each period, the progression identity fixes the centre residue $v=(u+w-2uw)/(2-u-w)$ from the endpoint residues, unless $u=w=1$. The centre table is sorted by its residue at $\ell$. The option `-m` sets the chain by its successive factors, and `-P` adds the pinned-prime test of Section 6.
+* [Audit](audit_set_sieve.cpp). It is `audit_product_changes.cpp` with its own join. The reciprocals of $s-1$ at the first external prime form a progression, with 0 marking $s=1$. Two nonzero endpoint values force the centre value, exactly one zero forces 0, and two zeros leave it free. It takes the same options `-m` and `-P`.
 * [Output](set_sieve.log), one line per set. Both programs print it identically.
 * **Check.** With the standard chain, both programs reproduce the seven-prime row of `changing_sieve.log` for $\{2,3,5,7,11,13,17\}$.
 
@@ -77,9 +75,9 @@ do
 done
 ~~~
 
-## 5. Toward 29: the sets with largest prime 23
+## 5. The sets with largest prime 23
 
-**Proposed partial result.** If $\max S=23$, then $S=\{2,3,5,7,11,13,17,19,23\}$. So $\max S\ge29$ except possibly for that single set of nine primes, which is still running.
+**Result.** No set with largest prime 23 survives.
 
 As in Section 1, CHANGING_SIEVE and PRODUCT_CHANGES leave 51 sets with largest prime 23. Their list is [sets_23.txt](sets_23.txt), plus the nine primes up to 23. Fifty of them are excluded by the same sieve with the same chain of periods:
 
@@ -100,6 +98,46 @@ do
 done
 ~~~
 
-**The nine primes up to 23.** That set has 24,455 placements. With the same chain, the primary program finished 24,434 of them. It ran the first 18,452 without a limit (the slowest took about four minutes). It then scanned the rest with a budget of two minutes per placement and deferred whatever exceeded it. No placement survived, but these runs are not audited. The 21 deferred placements all have the prime 2 alone at one endpoint, so $R_0=2^a$ or $R_2=2^a$ is a pure power of 2, with four to six primes beside 2 at the other endpoint. One of them, $E_0=\{2,3,5,13,19\}$, $E_1=\{7,11,17,23\}$, $E_2=\{2\}$, was still running after twenty minutes alone. The whole set had run for more than seven hours. Closing it probably needs a different enumeration for this shape, or about a day of processor time.
+**The nine primes up to 23.** That set has 24,455 placements. With the chain alone, 21 of them had not finished after many hours. All 21 have the prime 2 alone at one endpoint, a pure ratio $2^a$. With the pinned-prime test of Section 6 (option `-P`), the whole set dies in about four minutes for the primary program and six for the audit. The two counts are identical ([set_sieve_nine.log](set_sieve_nine.log)):
+
+| Set | Placements | 2 | 4 | 12 | 60 | 180 | 360 | 720 | 1440 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| $\{2,3,5,7,11,13,17,19,23\}$ | 24,455 | 40 | 1,664 | 89,856 | 3,026,320 | 1,863,360 | 648,192 | 70,656 | 0 |
+
+So no set with largest prime 23 survives, and $\max S\ge29$.
+
+Reproduce the nine-prime line with
+
+~~~sh
+for src in set_sieve audit_set_sieve
+do
+  g++ -std=c++17 -O3 "$src.cpp" -o "/tmp/$src" || exit 1
+  "/tmp/$src" -P -m 2,2,3,5,3,2,2,2,11 2 3 5 7 11 13 17 19 23 > "/tmp/$src.nine.log" || exit 1
+  diff -u set_sieve_nine.log "/tmp/$src.nine.log" || exit 1
+done
+~~~
+
+## 6. Pinned primes
+
+Suppose an offset $j$ carries a single changing prime $p$, so $R_j=p^e$ is a pure ratio. For every odd changing prime $q\notin E_j$ we have $R_j\equiv1\pmod q$: such a $q$ divides $D$ and not $X_j$. Hence $\operatorname{ord}_q(p)\mid e$, and $L\mid e$ for $L=\operatorname{lcm}_q\operatorname{ord}_q(p)$.
+
+Let $\ell\notin S$ be a prime with $p^L\equiv1\pmod\ell$. Then $R_j\equiv1\pmod\ell$ exactly. With $r_j=1$, the progression identity
+$$
+2r_0r_2-r_0r_1-r_1r_2-r_0-r_2+2r_1=0
+$$
+becomes $-(r_a-1)(r_b-1)\equiv0$ when $j$ is an endpoint, and $2(r_0-1)(r_2-1)\equiv0$ when $j=1$. In both cases, for the other two offsets $a,b$,
+$$
+R_a\equiv1\ \text{ or }\ R_b\equiv1\pmod\ell .
+$$
+
+At a period $M$ the evaluated residue $s_a$ differs from $R_a$ by an $M$-th power of a unit. So $R_a\equiv1$ forces $s_a$ to be an $M$-th power residue, that is $s_a^{(\ell-1)/\gcd(M,\ell-1)}\equiv1\pmod\ell$. The test requires this of $s_a$ or of $s_b$, for every pinned $\ell$. Unlike the outside-prime test, it applies at every period, whether or not $\ell-1$ divides $M$.
+
+For $S=\{2,\dots,23\}$ with $R_j=2^a$ we get $L=3960$, and the pinned primes include $31,37,41,61,73,89,151,181,241,331,\dots$. At period 12, for instance, 37, 61, 73, 181 and 241 each pass a random pair with probability about $1/6$. Both programs take the 64 smallest pinned primes below 5000 for each pure offset. The primary program tests residues through discrete logarithms. The audit computes the order of $p$ by its own divisor search and tests by direct exponentiation.
+
+On $\{2,3,7,11,13,17,19\}$, for example, the paths die at the period 4 instead of 60. With and without `-P`, the two programs agree on the six sets of Section 2. The option is off by default, so the logs of Sections 2 and 5 are reproduced without it.
+
+## 7. Limits
+
+Raising the bound to 31 needs the 199 sets with largest prime 29 that earlier results leave: 70 of six primes, 83 of seven, 36 of eight, 9 of nine and the ten primes up to 29. The ten-prime set did not finish in nine minutes even with `-P`.
 
 Claude (Anthropic) derived, programmed and checked this note with automated tests only. It has not had human review, and no priority claim is made.
