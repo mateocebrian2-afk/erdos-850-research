@@ -9,14 +9,14 @@ if not __debug__:
     raise RuntimeError("Enable assertions")
 
 
-def verify(u,e,v,f,N,loss,start,target):
+def verify(u,e,v,f,N,loss,start,target,prefix='eq'):
     peak=Q()
     end=start
     total=intervals=0
     directory=Path(__file__).parent
-    files=list(directory.glob(f'eq_{N}_{v}_*.json'))
+    files=list(directory.glob(f'{prefix}_{N}_{v}_*.json'))
     for i in range(len(files)):
-        data=json.loads((directory/f'eq_{N}_{v}_{i}.json').read_text())
+        data=json.loads((directory/f'{prefix}_{N}_{v}_{i}.json').read_text())
         assert data['parameters']==[u,e,v,f,N,loss]
         polys=[tuple(map(tuple,p)) for p in data['polynomials']]
         for p in polys:

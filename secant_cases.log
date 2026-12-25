@@ -1,0 +1,9 @@
+a b M K start stop inputs exact close hits
+23 22 22 46 34 46 2096813280890 62390 0 0
+30 23 46 2 36 45 503137156014 15184 1 0
+38 23 46 38 36 42 94115805095 2848 1 0
+23 15 6 46 34 40 180388626432 5526 0 0
+23 15 10 46 34 40 108233175859 3300 0 0
+remaining after the polynomial check at 1596 bits
+a b v w inclusive_lower_log2P exclusive_upper_log2P
+23 15 3 2 920 1332
