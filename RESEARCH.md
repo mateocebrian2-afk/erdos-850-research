@@ -536,3 +536,11 @@ The signed difference of the factors gives a quadratic form of value $\pm N$. Mi
 [The new note](CROSS_ORDERS.md) proposes a self-contained computer-assisted proof that two prime-power ratios require $\max(a/v,b/w)>19/3$. For the gap $h=U-R$ and $z=2X_j/(j-i)-1$ with $j>i$, use parity under $(z,h)\mapsto(-z,-h)$ to impose the same weighted vanishing conditions at both positions. The order can be chosen separately for each polynomial. Divisibility and growth force two evaluations to vanish, while their resultant excludes integer $z\ge2$.
 
 **Checks.** The [certificate](cross_orders.json) contains 52 polynomials used on 32 intervals. The [checker](check_cross.py) verifies both endpoint bounds by exact arithmetic and checks all resultants. The finite searches used 484,814 first rows each, with 37,406,060 GMP tests and 99,221 Python tests after different filters. No candidate survived. The third support excludes gap one separately. All three logs were reproduced. No claim is made for all larger normalized exponents. Independent review is pending.
+
+## 25 December 2026 · A strict bound of 7 and the theoretical threshold
+
+[SEVEN.md](SEVEN.md) proposes $\max(a/v,b/w)>7$ when two positions have prime-power ratios. Different weighted orders at the two points make the mixed $(7,6)$ case tractable. If both normalized exponents exceed 6 but neither exceeds 7, a degree below 13 must be 7. Two seventh powers are ruled out directly by their spacing. This leaves an odd search at height below $2^{273}$ with first degree at least 13, alongside the smaller and even cases in the note.
+
+The [exact checker](check_seven.py) verifies 133 polynomial entries across 67 intervals. GMP and Python both found zero survivors, with 40,031,060 and 123,938 tests respectively after different filters. All three logs were reproduced.
+
+[ORDER_LIMIT.md](ORDER_LIMIT.md) treats the existence of coprime polynomials separately. Restriction to the two curves gives a sharp threshold $2/(t(1-t))$ for the strict inequality between the sum of orders and the weighted degree times the cutoff. The minimum over $t$ is 8. The proposed argument yields effective finiteness for each fixed upper bound below 8. It gives no complete exclusion of the interval $(7,8)$. Both arguments await independent review.
