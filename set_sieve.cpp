@@ -2,8 +2,10 @@
 // with the period extension of FOUR_CHANGES.md. Compared with product_changes.cpp, the three tables
 // are joined through the first outside prime of each period: the progression identity fixes the
 // centre residue from the two endpoint residues (unless both are 1), and the centre table is sorted.
-// Usage: set_sieve p1 p2 ... (the primes of one set). Compile with C++17, no external dependencies.
+// Usage: set_sieve [-m k1,k2,...] p1 p2 ... (the primes of one set). With -m the periods are the
+// running products k1, k1k2, ... instead of the standard chain, and no extension is appended. Compile with C++17, no external dependencies.
 #include <algorithm>
+#include <string>
 #include <array>
 #include <cstdint>
 #include <cstdlib>
@@ -181,11 +183,13 @@ struct Sieve {
     }
     // Periods for a set: the standard list, then up to three factors l (ascending) taken from
     // 2,3,5,7,11,13,17,19,23 whenever some p-1 (p in S odd) has more factors l than 15840 does.
+    List chain;                  // optional multipliers replacing the standard chain
     void periods() {
         M=standard;
+        if(!chain.empty()) { M.clear(); int64_t c=1; for(int k:chain) { c*=k; M.push_back(int(c)); } }
         const int base[]={2,3,5,7,11,13,17,19,23}, have[]={5,2,1,0,1,0,0,0,0};
-        int64_t cur=standard.back();
-        for(int k=0;k<9 && M.size()<size_t(MAXLEVELS);++k) {
+        int64_t cur=M.back();
+        for(int k=0;k<9 && chain.empty() && M.size()<size_t(MAXLEVELS);++k) {
             bool need=false;
             for(int p:S) if(p>2) {
                 int v=0, t=p-1;
@@ -215,8 +219,19 @@ struct Sieve {
     }
 };
 int main(int argc,char** argv) {
-    List set;
-    for(int i=1;i<argc;++i) set.push_back(atoi(argv[i]));
+    List set, chain;
+    for(int i=1;i<argc;++i) {
+        string a=argv[i];
+        if(a=="-m" && i+1<argc) {
+            string c=argv[++i];
+            for(size_t pos=0;pos<c.size();) {
+                size_t e=c.find(',',pos);
+                if(e==string::npos) e=c.size();
+                chain.push_back(stoi(c.substr(pos,e-pos)));
+                pos=e+1;
+            }
+        } else set.push_back(atoi(argv[i]));
+    }
     sort(set.begin(),set.end());
     const int top=max(set.back(),AUX);
     lg.resize(top+1); pw.resize(top+1);
@@ -227,6 +242,7 @@ int main(int argc,char** argv) {
         if(p>2) tables(p);
     }
     Sieve v;
+    v.chain=chain;
     v.run(set);
     const auto& c=v.stats;
     cout<<"set"; for(int p:set) cout<<" "<<p;

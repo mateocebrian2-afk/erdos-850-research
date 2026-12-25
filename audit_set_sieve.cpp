@@ -1,8 +1,9 @@
 // Second implementation for LARGEST_CHANGES.md, adapted from audit_product_changes.cpp: one set of
 // changing primes, all placements, the period extension of FOUR_CHANGES.md. The tables are joined
 // through the first external prime, where the reciprocals of s-1 form a progression (0 marking s=1).
-// Usage: audit_set_sieve p1 p2 ... (the primes of one set).
+// Usage: audit_set_sieve [-m k1,k2,...] p1 p2 ... (the primes of one set); -m as in set_sieve.cpp.
 #include <algorithm>
+#include <sstream>
 #include <string>
 #include <cstdlib>
 #include <array>
@@ -168,8 +169,15 @@ struct Audit {
     }
     // Same rule as four_changes.cpp: append factors l of 2,3,5,7,11,13,17,19,23 (ascending, at most
     // three) whenever some odd p in P has v_l(p-1) larger than v_l(15840).
+    V chain;
     void setPeriods(){
         periods=standard;
+        if(!chain.empty()) {
+            periods.clear();
+            I c=1;
+            for(int k:chain) { c*=k; periods.push_back(int(c)); }
+            return;
+        }
         I cur=standard.back();
         for(int l:{2,3,5,7,11,13,17,19,23}) {
             if(periods.size()>=size_t(depth)) break;
@@ -226,7 +234,14 @@ struct Audit {
 int main(int argc,char** argv){
     init();
     Audit a;
-    for(int i=1;i<argc;++i) a.P.push_back(atoi(argv[i]));
+    for(int i=1;i<argc;++i) {
+        string s=argv[i];
+        if(s=="-m" && i+1<argc) {
+            stringstream c(argv[++i]);
+            string k;
+            while(getline(c,k,',')) a.chain.push_back(stoi(k));
+        } else a.P.push_back(atoi(argv[i]));
+    }
     sort(a.P.begin(),a.P.end());
     a.process();
     auto& r=a.total;
