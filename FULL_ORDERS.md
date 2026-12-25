@@ -16,7 +16,7 @@ Throughout $\Lambda\le31/4$ we also obtain
 $$
 \boxed{\gcd(ab,6)=1,\qquad \operatorname{ord}_p(q)=b,\qquad \operatorname{ord}_q(p)=a.}
 $$
-In particular $p\equiv1\pmod{2b}$ and $q\equiv1\pmod{2a}$. If $5\mid ab$, then $0.36578<t<0.63111$ in the notation below. We have not excluded all fifth powers. These claims concern two prime-power ratios, not all pairs in problem #850.
+In particular $p\equiv1\pmod{2b}$ and $q\equiv1\pmod{2a}$. If $5\mid ab$, then $0.36578<t<0.63111$ in the notation below. The [subsequent argument](HUNDRED_BOUND.md) excludes this remaining window. These claims concern two prime-power ratios, not all pairs in problem #850.
 
 ## 1. Inputs
 
