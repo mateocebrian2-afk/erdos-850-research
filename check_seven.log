@@ -1,0 +1,6 @@
+bits 36 polynomials 4 intervals 2 bound below 260 / 1000
+bits 60 polynomials 8 intervals 4 bound below 438 / 1000
+bits 133 polynomials 42 intervals 21 bound below 969 / 1000
+bits 273 polynomials 43 intervals 22 bound below 973 / 1000
+bits 650 polynomials 36 intervals 18 bound below 969 / 1000
+All five ranges verified
