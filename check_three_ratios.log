@@ -1,0 +1,11 @@
+L 4 alpha 9/10 beta 3/2 bits 27 rows 1 polynomials 2 upper bound 48 / 1000
+L 6 alpha 7/10 beta 7/5 bits 27 rows 3 polynomials 6 upper bound 987 / 1000
+L 8 alpha 1/2 beta 3/2 bits 27 rows 4 polynomials 8 upper bound 988 / 1000
+L 10 alpha 3/10 beta 13/10 bits 27 rows 8 polynomials 16 upper bound 984 / 1000
+L 12 alpha 1/10 beta 1/2 bits 27 rows 6 polynomials 12 upper bound 984 / 1000
+L 12 alpha 1/5 beta 1 bits 50 rows 8 polynomials 16 upper bound 985 / 1000
+L 13 alpha 1/25 beta 1/5 bits 27 rows 9 polynomials 18 upper bound 988 / 1000
+L 14 alpha 1/500 beta 1/100 bits 27 rows 20 polynomials 40 upper bound 988 / 1000
+L 14 alpha 7/100 beta 2/5 bits 64 rows 7 polynomials 14 upper bound 979 / 1000
+L 16 alpha 3/100 beta 1/5 bits 128 rows 8 polynomials 16 upper bound 983 / 1000
+L 18 alpha 1/200 beta 1/25 bits 512 rows 8 polynomials 16 upper bound 932 / 1000
