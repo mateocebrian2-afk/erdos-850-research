@@ -168,3 +168,69 @@ Reviewer: Claude (Anthropic, Claude Opus 5.5). The note was written by OpenAI Co
 **Computation.** `check_primitive_pairs.py` reproduces its log exactly (2 s). My own checks are in [reviews/primitive_pairs](reviews/primitive_pairs/independent_checks.py), with [output](reviews/primitive_pairs/independent_checks.log).
 
 **Not checked.** The proof of Laurent–Mignotte–Nesterenko, which is taken as published. The hypothesis $N-1\ge2^{27}$ for all matches comes from the smaller-start exclusion, reviewed in the previous entry.
+
+## VALUATION_COUNT, 26 December 2026
+
+Reviewer: Claude (Anthropic, Claude Opus 5.5). The note was written by OpenAI Codex (GPT-6).
+
+**Verdict.** No error found in Theorems 1–4 or in the bound (8) of section 7. Section 8 is a correct modification of [PRIMITIVE_BARRIER.md](PRIMITIVE_BARRIER.md), which has not itself been reviewed.
+
+**Counting facts (section 2).**
+
+* Fixed support gives at most $2^w$ partners. Klazar's Størmer theorem needs $D$ nonsquare. The note does not say so, but it is automatic, since $4m(m+1)$ lies strictly between $(2m)^2$ and $(2m+1)^2$.
+* The prescribed-support count: $h!\le T$ gives $h\ll\log X/\log\log X$, and $\binom{J+h}{h}=X^{o(1)}$.
+* Removing a group: $x^b/y^a=U/V$ removes exactly the slope $(a,b)$. Reducing modulo a prime of $x+e$ gives (1). The right side is nonzero when $U\ne V$, because its two terms have different absolute values.
+
+**Theorem 1 (section 3).**
+
+* Many primes. The bound by $z^{-W}\sum(2z)^{\omega}$ is valid. The averaging step uses AM–GM, which the note calls Cauchy–Schwarz. The divisor-sum bound is correct, and so is $\sum_{p\le U}1/p\le e\log(1+\log U)$ via $\log\zeta(1+1/\log U)$. With $W\asymp(L/H)^{1/3}$ the bound (2) follows.
+* Matveev. It is applied to $\prod p^{\nu_p(m+1)-\nu_p(m)}-1=1/m$ with $D=1$, nonzero exponents and $A_i=\log p$. This gives $T\le E=\exp(C_1WH)$ with $C_1$ absolute.
+* Removing one prime:
+  * The smooth case contributes $X^{1/2+o(1)}$.
+  * The congruence (3), $C^s+(-1)^sB\equiv0$ modulo each prime of $n+1$, holds. The case $K=0$ forces $m=n^s$ with $s$ odd, and Zsigmondy at exponent $2s$ leaves only $(2,8)$.
+  * When $K\ne0$, the count $(X/P)(1+E)^{W+1}(1+O(EL^2))^W$ is correct, and $C_2\eta^3<1/4$ closes the argument.
+
+**Weighted estimate (sections 4–5).**
+
+* Inequality (6) holds prime by prime. A prime on the ray $j(a,b)$ has excess at most $w_p$ times the summand of (4) at $(a,b)$.
+* The bound $\prod g_i\le|m-n|\prod(j-i)$ follows by pairing with a maximum.
+* The encoding by $\operatorname{rad}(UV)\le X^{R_i-L_i}$ is sound.
+* The case $U=V$. Primitive divisors at exponent $2t$ (right neighbour) or $t$ (left neighbour) exclude it, except for $H=2$ and the family $t=2$, $H+1=2^j$, which costs $O(\log X)$ choices of $H$.
+* The weight families are correct. For $J=4(k-1)$ the sum is exactly 1 and the exponent is $1/k-1/(8k(k-1))$, which I checked for $k<30$. For general $A$ with $5\le J<40$ the sum is also exactly 1.
+* My own sums over $a,b<300$ reproduce all ten table rows.
+* The formal limit distribution has total mass $1/k$, gcd weight $1/k$, heights 1 and largest group mass $l$.
+
+**Theorem 4 (section 6).**
+
+* The three inequalities on $\theta$. The cubic $3j^3/8+cj^2+15j/2+2$, with $c=13/4$ or 3, agrees with a symbolic computation for each parity. I also checked the three inequalities exactly for $2\le k\le2000$.
+* The first reductions, including slopes with a coordinate above $3/\varepsilon$. The slope bound $R-kE$.
+* The selection count (7). It uses the prescribed-support count for the exponents at each position, and the lcm bound.
+* The crossing case:
+  * $w\le(R-kE)/2$, by comparison with a predecessor position.
+  * The claim $(h+1)c\le z+B-w$. Only $r=h$ contributes, split by $s=1$ and $s\ge2$; the saving of $w$ covers both possibilities for the last exponent.
+  * The final cost bound is $\le E$ exactly when $E\ge\theta$.
+* The non-crossing case, with $C=(h-1)(h-2)/2$ and $1+C-(h-2)\ge0$.
+* The refinement at $k=3$. Every inequality used is an equality at $E=5/19$ and strict above it. Also $B<E$ and $8w\ge1-E$ gives excess at least $1-E$.
+
+**Sections 7–8.**
+
+* The bound (8):
+  * $a+tg_1$ divides a power of $ab+t$.
+  * The divisibility $D^2S_0S_1\mid n(n+1)$, case by case.
+  * $U\ne V$ since $n<m$.
+  * The choice $Z=\sqrt{X/T}$.
+* The abc remark uses $\operatorname{rad}(n(n+1))\le g_0g_1$ and is labelled conditional.
+* In section 8:
+  * The image dimension $\ge2$ leaves room for nonconstant vectors.
+  * Fixing a third exponent to 0 modulo each selected prime before the lift is compatible with it.
+  * The last CRT step makes the vector nonconstant at every prime outside the period.
+  * The rows $(1,1+e_p)$ then give rank four.
+* The citation of Lebowitz-Lockard (Theorems 6 and 9: $x^{1/k+o(1)}$; Section 4 has a different hypothesis) is accurate.
+
+**Computation.**
+
+* `check_valuation_count.py` reproduces its log exactly.
+* My own search finds all length-two matches with both members at most $3\cdot10^6$: the family $2^j-2$ for $j\le10$, and $(75,1215)$. On these ten pairs, in both orders where it applies, the divisibilities (1), (3) and $D^2S_0S_1\mid n(n+1)$ all hold. $K=0$ occurs only at $(2,8)$.
+* Scripts and outputs are in [reviews/valuation_count](reviews/valuation_count/independent_checks.py).
+
+**Not checked.** The proofs of Matveev's, Størmer's and Zsigmondy's theorems, which are taken as published. PRIMITIVE_BARRIER.md, which section 8 modifies.
