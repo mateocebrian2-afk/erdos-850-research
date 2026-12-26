@@ -641,6 +641,12 @@ Allow separate weighted orders at each of the three positions, including one-sid
 
 The argument uses 16 groups and 46 intervals. For two endpoint rises with no falls beyond three the center supplies an integer $c=N^3/M$. Excluding $c=1$ by the matching condition, one obtains $\operatorname{lcm}(N-1,N+1)\mid(c-1)^3$ and $M<2^{1/3}N^{7/3}$. For the adjacent pair the current upper bound is $M<N^{51/20}$. The intervening ranges remain open.
 
+## Three simultaneous rises and the product of their excesses
+
+**Three simultaneous rises, 26 December 2026.** If no lower multiplicity exceeds $5/2$ times the upper one and the smaller start is at least $2^{27}$, the [proposed certificates](THREE_RISES.md) require a rise beyond $11/4$ at each endpoint and beyond three at the center, at three distinct primes. [Verification](check_rises.log) and [second calculation](audit_rises.log). The [product argument](RISE_PRODUCT.md) gives $F_2D_{5/2}^{16/27}>M^{35/27}/24$ for all matches with $M>N\ge3$, where $F_2$ measures rises beyond two and $D_{5/2}$ measures falls beyond $5/2$. It also treats primes outside any fixed finite set. [Algebra checks](check_rise_product.log). Independent mathematical review is pending.
+
+The positional proof treats one choice of position at a time, leaving the other two upper multiplicities unrestricted. The product proof combines two congruences from the common difference before taking absolute values. Both approaches allow all three rises to occur. The fixed-set estimate in Section 4 of RISE_PRODUCT.md uses the earlier proposed multiplicity integral from [PR 79](https://github.com/mateocebrian2-afk/erdos-850-research/pull/79), which targeted a research branch, and the theorem of Bugeaud, Evertse and Győry on the part supported on a fixed set of primes. The explicit estimates are independent of these inputs.
+
 ## Successive central quotients
 
 **Central quotient for two endpoint rises, 26 December 2026.** The [proposed descent](CENTER_DESCENT.md) applies to matches with $M=y+1>N=x+1\ge2^{27}$, no fall beyond three and no central rise beyond three. It gives $11/9<\log_N M<1.964$ and excludes $0.61\le M^3/N^5\le1.64$. The reduced denominator of $M/N$ must exceed one. The proof combines two endpoint divisibilities with the reduced central ratio, the Catalan–Mihăilescu theorem and the integral points on $Y^2=X^3+4$. [Exact checks](check_center_descent.log). Independent review is pending.
