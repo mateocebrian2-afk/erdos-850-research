@@ -1,0 +1,6 @@
+Pairs in box: 100680 position tests: 301990 skipped zero or square cases: 50
+Multiplicity thresholds: 17/7 and 5/2 checked at x = 10^8
+Pell odd powers: 6169
+Counting identities: 6, affine sign tests: 13
+Smaller-member partition tests by case: [8688, 2167, 209]
+All checks passed.
