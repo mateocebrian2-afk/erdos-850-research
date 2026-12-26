@@ -1,0 +1,8 @@
+lo=1 hi=22 e=0 step=+1 canonical=4194302 tests=136 divided=8 survivors=0
+lo=1 hi=22 e=0 step=-1 canonical=4194300 tests=232 divided=14 survivors=0
+lo=22 hi=26 e=12 step=+1 canonical=110772 tests=2 divided=0 survivors=0
+lo=22 hi=26 e=12 step=-1 canonical=110772 tests=4 divided=0 survivors=0
+lo=26 hi=34 e=8 step=+1 canonical=186309 tests=0 divided=0 survivors=0
+lo=26 hi=34 e=8 step=-1 canonical=186300 tests=1 divided=0 survivors=0
+lo=34 hi=56 e=6 step=+1 canonical=1528845 tests=7 divided=0 survivors=0
+lo=34 hi=56 e=6 step=-1 canonical=1527784 tests=2 divided=0 survivors=0

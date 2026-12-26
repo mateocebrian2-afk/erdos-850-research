@@ -641,6 +641,12 @@ Allow separate weighted orders at each of the three positions, including one-sid
 
 The argument uses 16 groups and 46 intervals. For two endpoint rises with no falls beyond three the center supplies an integer $c=N^3/M$. Excluding $c=1$ by the matching condition, one obtains $\operatorname{lcm}(N-1,N+1)\mid(c-1)^3$ and $M<2^{1/3}N^{7/3}$. For the adjacent pair the current upper bound is $M<N^{51/20}$. The intervening ranges remain open.
 
+## Two Taylor conditions and the fifth powers in adjacent entries
+
+**Both endpoints beyond three, 26 December 2026.** Under $2r\le5s$ at every prime occurrence, [the proposed argument](BOTH_ENDPOINTS.md) forces $s>3r$ at three distinct primes, one per position. It combines 83 intervals with an exact sieve using the fifth powers in the two neighbors. If either endpoint has all $3s\le10r$, then [additional estimates](ENDPOINT_ALTERNATIVE.md) require a rise beyond $7/2$ at the center and beyond $16/3$ at the center or the other endpoint. The latter note also gives $F_3D_K^{2/K}>M^{2/K}/26$ for all matches and $K\ge2$ without a fall restriction. [Polynomial checks](check_both_endpoints.log) · [Second calculation](audit_both_endpoints.log) · [Sieve](cube_sieve.log) · [Second sieve](audit_cube_sieve.log). Independent mathematical review is pending.
+
+For an endpoint $x$ with upper partner $y\mid x^3$, charge the loss from the extra Taylor condition at the two neighbors to the product of their maximal fifth-power roots. At moderate heights, large products force a sparse family of simultaneous congruences for $x$. Two sieves checked the same 12,039,384 oriented candidates. The primary computation also treats small centers and the strengthened endpoint bound when $N\le2^{27}$. The case of an endpoint in $(3,10/3]$ at larger heights remains open, as do larger simultaneous rises and unrestricted falls.
+
 ## Lifting both endpoint congruences
 
 **A rise beyond ten thirds at an endpoint, 26 December 2026.** If every lower multiplicity is at most $5/2$ times the upper one, the [proposed divisibility argument](ENDPOINT_LIFT.md) forces $3s>10r$ at some prime of at least one endpoint. The product of the two upper endpoint entries after removing their gcds with the corresponding lower cubes exceeds $N^{4/13}$ for $N\ge32$. Here $N$ is the lower center. The first claim uses a [small finite check](check_endpoint_lift.log) with a [separate direct audit](audit_endpoint_lift.log). Independent mathematical review is pending.
