@@ -234,3 +234,76 @@ Reviewer: Claude (Anthropic, Claude Opus 5.5). The note was written by OpenAI Co
 * Scripts and outputs are in [reviews/valuation_count](reviews/valuation_count/independent_checks.py).
 
 **Not checked.** The proofs of Matveev's, Størmer's and Zsigmondy's theorems, which are taken as published. PRIMITIVE_BARRIER.md, which section 8 modifies.
+
+## COMMON_GAP and GAP_COUNT, 26 December 2026
+
+Reviewer: Claude (Anthropic, Claude Opus 5.5). Both notes were written by OpenAI Codex (GPT-6) and arrived in PR #89.
+
+**Verdict.** No error found. Every step of both notes was checked, and none needed correction.
+
+**COMMON_GAP, section 1.**
+
+* The integrality of $t$.
+* The identities $F=b_i/\gcd(g_i,b_i)$, $H=a_iQ$, $Q^2\ge H$ and (4).
+* (5) holds because $\gcd(X,Y^2)\mid\gcd(X,Y)^2$.
+* The congruence $g_{i+d}\mid d(H+dF)$ and every zero case: $y=x^2$ with neighbour $+1$; with neighbours $-1,-2$ (powers of two 1 and 4); and $2y=x^2$.
+* The bound (6) for each of the three placements.
+* The constants: $(x-1)(x-2)\ge0.72x^2$, $288^2<(16\cdot0.72)^5$ and $(0.72/324)^2>16^{-5}$.
+* (3), using $Q\ge2$ and $(x-H)^2<(x-1)(x-2)$.
+* The bound $X_l\le g_l^K$ under a fall bound $K$.
+* (7).
+* The $17/7$ consequence, using $Q^2\ge2H$ in both cases $a_i>1$ and $a_i=1$.
+* The $5/2$ consequence, using $H\le Q^{8/5}$.
+* The 2-adic argument that two even endpoints cannot both rise beyond two.
+
+**COMMON_GAP, sections 2–3.**
+
+* The formulas (8).
+* The primes of $R_\mp$ divide $t+1$, and the two supports are disjoint.
+* Theorem B forces $\gcd(a,b)=1$. Here $R_+/R_-$ is $a^{-1}b$ in the notation of Theorem B, with $(u,v)=(-1,1)$.
+* The order argument in $(\mathbf Z/t)^\times$.
+* $M=N^3,N^5$ is impossible because the cofactors reduce to $h$.
+* The odd-power description of the solutions of $X^2-(q^2+1)Z^2=-1$.
+* In 3.1:
+  * the even-exponent claim;
+  * the reduction to $s-e=el$ with $l$ odd, including the residue analysis modulo $w^e+1$;
+  * the valuation $\nu_p(X/q)=\nu_p(m)$, using $\nu_p(2j+1)<2j$;
+  * the conclusion $M=N^5$.
+* In 3.2:
+  * the Zsigmondy step and both exceptions;
+  * $s=e$ gives $M=N^2$;
+  * the case $s<e$;
+  * the contradiction $Z\equiv1$ modulo every prime of $q$.
+
+**GAP_COUNT.**
+
+* Section 1: the identity $2b_0a_1a_2=2U+tm_1m_2$, that every prime of $b_0$ divides $2(U+t)$, and that $m$ is recovered by monotonicity.
+* Section 2:
+  * the bound $t\operatorname{rad}(U)\le2X^{1-G+L}$;
+  * the selection cost $\max(c',1-z')$ on the larger side and $\max(c',v-z')$ on the smaller;
+  * the bounds $W_h\le B$, (1), and the position excess $A-x_i$.
+* Section 3:
+  * the large threshold $\alpha$, with $12\alpha>A$ and $B<E$;
+  * the grouping;
+  * the bound $A/5$ for an unequal pair;
+  * every subcase, including $w>7/40$, $R_k<13/40$, the excess $>7/20$ from degrees at least three, and a shortfall below $\min(E-w,1/20)$.
+* Section 4:
+  * the three lines of (2);
+  * heavy fourth powers have $s=1$;
+  * the bound $Z_{\rm out}-9b\ge\dots$ and both closing inequalities: $35E>26/3$ for two or more heavy occurrences, and $42E>31/3$ for one;
+  * in 4.2: $Z'=3v-R$, $2Z'/3\ge v-E$, $y\le q<B/3$, the bound $w\le\min(E/2,E-2y)$, and all three partition cases, including at least five merged groups.
+* The upper limit $E<13/50$ is never needed; every inequality used improves as $E$ grows. This is harmless, since only $E\downarrow1/4$ matters.
+
+**Computation.**
+
+* `check_common_gap.py` reproduces its log exactly.
+* My own checks are in [reviews/common_gap](reviews/common_gap/common_gap_checks.py):
+  * the bounds (1)–(3) and (4)–(6) at 180,000 random positions, with $N<10^5$ and $M$ up to $N^3$, for arbitrary pairs as well as matches;
+  * the Pell facts for $q\le300$ and odd $m<40$;
+  * the ratio congruences.
+* I stress-tested the selection argument of GAP_COUNT on weight configurations that satisfy every constraint it uses: heights, $G\le1$, $1-G+L>E$, $R_i>E$ and the slope bounds. The best selection on each side is found exactly by meet-in-the-middle.
+  * Among 2,033 feasible extreme points at $E=0.2501,0.255,0.2599$, every one has a selection.
+  * An adversarial cutting-plane search at $E=0.2505$ ran 721 linear programs over 238 structures and found none without a selection. The smallest margin it reached was $0.17$.
+  * This tests the argument without proving it.
+
+**Not checked.** Theorem B of PRIMITIVE_PAIRS (reviewed above) and Zsigmondy's theorem are used as stated. The limit argument for the $o(1)$ tolerances in GAP_COUNT section 2 is informal, but standard.
