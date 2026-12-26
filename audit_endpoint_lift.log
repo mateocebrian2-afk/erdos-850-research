@@ -1,0 +1,4 @@
+Passed the center: (3, 9)
+Centers 3 <= N < 262144
+Left candidates: 19792085 passing center: 1
+Survivors: []
