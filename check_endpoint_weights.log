@@ -1,0 +1,20 @@
+Constant checks and 9 polynomial records OK
+27 A 9/2 0 intervals 15 bound <= 9664 / 10000
+27 A 13/2 37/4 intervals 17 bound <= 9831 / 10000
+27 A 7 9 intervals 13 bound <= 8974 / 10000
+27 A 15/2 35/4 intervals 15 bound <= 5572 / 10000
+27 A 8 26/3 intervals 15 bound <= 6772 / 10000
+27 A 42/5 42/5 intervals 16 bound <= 9007 / 10000
+64 A 14/3 0 intervals 9 bound <= 6133 / 10000
+64 A 6 21/2 intervals 10 bound <= 3898 / 10000
+64 A 7 10 intervals 12 bound <= 7880 / 10000
+64 A 8 19/2 intervals 11 bound <= 6011 / 10000
+64 A 26/3 26/3 intervals 11 bound <= 5947 / 10000
+128 A 19/4 0 intervals 7 bound <= 980 / 10000
+128 A 6 11 intervals 8 bound <= 9103 / 10000
+128 A 7 21/2 intervals 8 bound <= 4344 / 10000
+128 A 9 9 intervals 11 bound <= 3173 / 10000
+27 E 24/5 0 intervals 14 bound <= 8993 / 10000
+27 E 6 11 intervals 12 bound <= 8869 / 10000
+27 E 7 10 intervals 8 bound <= 5279 / 10000
+27 E 9 9 intervals 11 bound <= 9320 / 10000
