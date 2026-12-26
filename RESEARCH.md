@@ -668,3 +668,11 @@ The argument uses the proximity of the endpoint quotients, Matveev's estimate an
 The Padé argument compares a rational root of a product or quotient with a fractional power of the shorter step ratio. Using two consecutive orders avoids equality with the approximant outside four small cases. For the cubic classes of a whole triple, the four projective directions all have representatives of the form $1+2/t$. The square case uses common primes of Pell solutions for different choices of positions.
 
 The main unresolved issue is how to exclude matches satisfying all these independence conditions. Neither rank four nor primitivity alone contradicts equality of the three supports.
+
+## 26 December 2026 · Counting after removing common valuation ratios
+
+**Counting matching pairs, 26 December 2026.** The [proposed proof](VALUATION_COUNT.md) gives at most $X^{5/19+o(1)}$ matching ordered pairs of triples with both starts at most $X$, and $X^{3/8+o(1)}$ for two positions. If only one start is bounded by $X$, the count is $\ll X\exp(-c(\log X)^{1/3}(\log\log X)^{2/3})$ for some $c>0$, already for two positions. These bounds use no abc estimate. The note also explains why the earlier local tests can coexist with independent power classes. [Checks](check_valuation_count.py) and [output](check_valuation_count.log). Independent mathematical review is pending.
+
+The identity in Section 2 removes a whole group of primes at one position and restricts the adjacent one. The unrestricted estimate uses Matveev and the removal of one prime. For bounded heights, a weighted inequality controls the size of the remaining radical. Recording selected prime powers by the Chinese remainder theorem yields the sharper exponents in Section 6.
+
+Section 8 adapts the earlier local obstruction to keep the four adjacent ratios independent modulo every prime degree. A global solution still needs to exploit exact consecutiveness beyond these congruences. The counting results permit individual exceptions.
