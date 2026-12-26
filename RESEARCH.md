@@ -641,6 +641,12 @@ Allow separate weighted orders at each of the three positions, including one-sid
 
 The argument uses 16 groups and 46 intervals. For two endpoint rises with no falls beyond three the center supplies an integer $c=N^3/M$. Excluding $c=1$ by the matching condition, one obtains $\operatorname{lcm}(N-1,N+1)\mid(c-1)^3$ and $M<2^{1/3}N^{7/3}$. For the adjacent pair the current upper bound is $M<N^{51/20}$. The intervening ranges remain open.
 
+## Lifting both endpoint congruences
+
+**A rise beyond ten thirds at an endpoint, 26 December 2026.** If every lower multiplicity is at most $5/2$ times the upper one, the [proposed divisibility argument](ENDPOINT_LIFT.md) forces $3s>10r$ at some prime of at least one endpoint. The product of the two upper endpoint entries after removing their gcds with the corresponding lower cubes exceeds $N^{4/13}$ for $N\ge32$. Here $N$ is the lower center. The first claim uses a [small finite check](check_endpoint_lift.log) with a [separate direct audit](audit_endpoint_lift.log). Independent mathematical review is pending.
+
+The proof records $w_i=\gcd(g_i^2,b_i)$ at each endpoint. The linear forms at the two endpoints give the same residue after adding the corresponding quadratic terms. The resulting integer $Z=3t^2(N^2-1)-4A(A+t)$ is divisible by the product of the two $w_i$, the reduced endpoint denominators and $\gcd(3,v)$. The sign of $Z$ separates the two estimates. Which endpoint carries the stronger rise and whether both must do so remain open.
+
 ## Three simultaneous rises and the product of their excesses
 
 **Three simultaneous rises, 26 December 2026.** If no lower multiplicity exceeds $5/2$ times the upper one and the smaller start is at least $2^{27}$, the [proposed certificates](THREE_RISES.md) require a rise beyond $11/4$ at each endpoint and beyond three at the center, at three distinct primes. [Verification](check_rises.log) and [second calculation](audit_rises.log). The [product argument](RISE_PRODUCT.md) gives $F_2D_{5/2}^{16/27}>M^{35/27}/24$ for all matches with $M>N\ge3$, where $F_2$ measures rises beyond two and $D_{5/2}$ measures falls beyond $5/2$. It also treats primes outside any fixed finite set. [Algebra checks](check_rise_product.log). Independent mathematical review is pending.
