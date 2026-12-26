@@ -676,3 +676,11 @@ The main unresolved issue is how to exclude matches satisfying all these indepen
 The identity in Section 2 removes a whole group of primes at one position and restricts the adjacent one. The unrestricted estimate uses Matveev and the removal of one prime. For bounded heights, a weighted inequality controls the size of the remaining radical. Recording selected prime powers by the Chinese remainder theorem yields the sharper exponents in Section 6.
 
 Section 8 adapts the earlier local obstruction to keep the four adjacent ratios independent modulo every prime degree. A global solution still needs to exploit exact consecutiveness beyond these congruences. The counting results permit individual exceptions.
+
+## 26 December 2026 · The common difference and a quarter exponent
+
+**The common gap, 26 December 2026.** The [proposed counting proof](GAP_COUNT.md) gives $A_3(X,X)\le X^{1/4+o(1)}$ for both starts at most $X$, improving the previous $5/19$ exponent. For an [individual match](COMMON_GAP.md) with smaller start at least $10^8$, if no multiplicity falls by a factor above $5/2$, all three positions must have a rise beyond two. If one position has no such rise, a fall beyond $17/7$ occurs at another position. With three integral ratios the gap parameter $t=2(M-N)/(N^3-N)$ must have $\omega(t+1)\ge3$, using the earlier independence and smaller-start results. The notes also treat two families by negative Pell equations. [Checks](check_common_gap.py) and [output](check_common_gap.log). Independent mathematical review is pending.
+
+The counting proof records the normalized difference and the primes of decreasing multiplicity. A fourth-power case requires changing to the smaller member to select the moduli. Neither this estimate nor the individual inequalities assume abc. Section 2 of COMMON_GAP.md uses the earlier proposed independence result. Its extension below the stated height uses the separate smaller-start computation.
+
+The remaining difficulty is to exclude a single pair with all three rises beyond two, or with a sufficiently large fall at another position. The count alone cannot exclude either configuration. The restrictions on the multiplier in Sections 2 and 3 of COMMON_GAP.md do not apply to arbitrary rational ratios.
