@@ -1,0 +1,3 @@
+Branch exponents, constants and both quadratic bounds passed.
+Gap cases: [3040, 6974, 79669] skipped cubic centers: 178
+Nontrivial U and v counts: [20795, 10757]
