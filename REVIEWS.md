@@ -114,3 +114,57 @@ Reviewer: Claude (Anthropic, Claude Opus 5.5). The notes and code are earlier wo
 * Stage 1 of the $10^8$ enumeration (`bennett_enum.cpp`, 33 minutes on 4 cores) was not rerun.
 * Bennett's theorem is taken as published.
 * Only 2 of the 124 runs were repeated.
+
+## PRIMITIVE_PAIRS, 26 December 2026
+
+Reviewer: Claude (Anthropic, Claude Opus 5.5). The note was written by OpenAI Codex (GPT-6).
+
+**Verdict.** No error found in Theorems A, B and C or in the consequences of section 8.
+
+**Theorem A (sections 2–5).** Checked:
+
+* The two-logarithm input (1). It is Laurent–Mignotte–Nesterenko, Corollary 2, with $D=1$. Choosing $b'$ larger than $b_1/h_2+b_2/h_1$ is allowed because the bound is monotone in $b'$.
+* The reduction to $a^jb^\sigma=(A/B)^k$ with $1\le j\le(k-1)/2$. The bounds $1<A/B<a$, $B>n/d$ and $B^k\le(n+d)^jm$, including the case $\sigma=-1$, and the multiplicative independence of $a$ and $A/B$.
+* The constants $1.01$ and $1.1j$, the step to $z<56\max(\cdot)^2$, and $k<25000L<n/250$.
+* Section 3:
+  * The Padé pair is the diagonal $[s/s]$ approximant of $(1+X)^\alpha$. I checked this independently for $\alpha=1/3,2/5,3/7$ and $s\le5$ by solving the linear system.
+  * The operator identity $L_\alpha[fQ]=fL_{-\alpha}[Q]$ holds for any $Q$ (SymPy). The recurrence coefficient is $(h+1)(h-2s)$.
+  * The Wronskian is $-\alpha c_sX^{2s}$, and $c_s=\prod(1-\alpha^2/i^2)$.
+  * The sign and bound (3), which approximate from below.
+  * The denominator $D_s$, cleared by a progression of step $k$ that is coprime to $k$.
+  * The bounds (4); the factor $2\cdot(9/4)^s\le6^s$ absorbs $2\alpha d<2$.
+* Section 4:
+  * Only $\sigma=-1$ can coincide, and then $0<U-V\le d\gcd(U,V)$.
+  * The four-gcd bound, using $\gcd(u^j,v^k)\le\gcd(u,v)^k$ for $j\le k$, $\gcd(n+d,P)\mid P(-d,d)$ and $\gcd(n,Q)\mid Q(0,d)$.
+  * I recomputed all four table rows from my own Padé solution: $l=1,5,2,3$, $h=1,4,7,4$, $w=2,756,162,14000$, $e=1,2,3,4$, with all coefficients of $U-V$ positive.
+* Section 5:
+  * The choice of $r$ and the bound $B\ge B_r$. The bound $|A/B-f|<1/m$, and (6).
+  * The special case $k=3,r=1$. Its bound $<1.35/36+8(1.001)^5/9<1$ holds with margin.
+  * $R_k$ increases with $k$. Every base ratio and every step exceeds one: $n/(16\cdot18^2\cdot27^2)$, $n^2/(16\cdot18^6\cdot27^5)$, $n/129600$, $n/5760$, and $(n/8)^{3}/(2\cdot63^2n^2)$ at $k=7$.
+
+**Theorem B (section 6).** Checked:
+
+* The case $k=2$ reduces to Størmer for $(2n+1)^2-1$ or $(n+1)^2-1$.
+* A sublattice of $\mathbf Z^2$ that is onto modulo every prime is all of $\mathbf Z^2$.
+* For constant ratios, the identity $(su-rv)\log H\log J=\log m\log a-\log n\log b$ and the bound $T>n/5$.
+* The second application of (1), with $b'=3T$ and $\log b<4e^{-T}$, and the final comparison $n/5-2>37(\log n)^4$.
+
+**Theorem C (section 7).** Checked:
+
+* Cube classes:
+  * The four $\mathbf F_3$ lines and their starts $2(Z-1),2Z,Z-1,2(Z^2-1)$.
+  * The list of six possible repeated starts. My own enumeration of all sixteen coincidences gives the same list.
+  * The cases: $M$ coprime to $N$; $M=N^2$, where $N^2+1\equiv2\pmod4$.
+  * The use of Theorem A without supports.
+* Square classes:
+  * Every entry has an odd prime, by primitive divisors at $b\ge28$.
+  * The Pell parametrisation and the gcd lemma, which uses the reduction to $\mathbf F_{p^2}$ and also covers $p\mid D$. I tested it on 832 cases with $D\le30$ and indices up to 8, with no failure.
+  * The shared position; $x+\delta$ is a power of two, and $r=1$ is excluded. This also covers equal solutions, $h=l$.
+  * The identity for $W_\ell$, its growth $|W_\ell(z)|\ge3^{(\ell-1)/2}$, and the congruence $W_\ell(z)\equiv\ell\pmod{\ell^2}$, using $24\mid\ell^2-1$.
+  * The equations $3^s\pm1=2^t$, the exclusion of $9\mid r$, and $T_3(5)=485$.
+
+**Consequences (section 8).** The identity $F(Z)=Z^3v_Z/u_Z$, so $F(N)F(M)$ is not a cube. The two positions with differing ratios. The rank argument: each position contributes the image of its local rows under a fixed linear map, so local rank at most one everywhere gives total rank at most three. Rank at least three for every prime $k$: each odd prime's valuation vanishes on one of the three bases from Theorem B.
+
+**Computation.** `check_primitive_pairs.py` reproduces its log exactly (2 s). My own checks are in [reviews/primitive_pairs](reviews/primitive_pairs/independent_checks.py), with [output](reviews/primitive_pairs/independent_checks.log).
+
+**Not checked.** The proof of Laurent–Mignotte–Nesterenko, which is taken as published. The hypothesis $N-1\ge2^{27}$ for all matches comes from the smaller-start exclusion, reviewed in the previous entry.
