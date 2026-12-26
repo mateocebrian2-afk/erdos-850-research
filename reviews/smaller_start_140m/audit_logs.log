@@ -1,0 +1,13 @@
+runs 124 range 16000001 140000000 gaps [] problems []
+starts 124000000 unresolved 0
+single_support 20141203
+baseline_candidates 15973571
+partner_quartic_excluded 1652270
+fixed_candidates 4370147
+middle_surviving 2086266
+exclude_support_joint 1492193
+exclude_new_prime 9813
+exclude_linked_prime 421192
+exclude_multi 163068
+multi_candidates 0
+pell_unique 0

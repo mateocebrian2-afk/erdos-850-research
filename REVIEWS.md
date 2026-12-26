@@ -37,7 +37,7 @@ Reviewer: Claude (Anthropic, Claude Opus 5.5). The notes were written by OpenAI 
 * The deductions in section 2 for the case used by ENDPOINT_SUPPORT. In the concentrated case the rows for H force a fall beyond five at that position, which rules out one endpoint lacking a rise beyond three when no fall exceeds three.
 * The verifier checks coverage from $t=1$ through $\ell+d+1/1000$. The primary run (32 s) and the cross-check (26 s) reproduce their logs exactly.
 
-**Not checked.** The smaller-start exclusion through 140 million, which all three notes cite. The certificate searches themselves; only their outputs were verified. The other sections and notes in this line.
+**Not checked.** The smaller-start exclusion through 140 million, which all three notes cite (reviewed in a later entry below). The certificate searches themselves; only their outputs were verified. The other sections and notes in this line.
 
 ## SAME_DIRECTION and TWO_SIDED, 26 December 2026
 
@@ -69,5 +69,48 @@ Reviewer: Claude (Anthropic, Claude Opus 5.5). The notes were written by OpenAI 
 * The sharper losses at 2 for FFX and FXF.
 * The verifier's patterns and thresholds match the note, including the marked rows (F and B take the rise threshold $L$, B keeps the fall threshold 3). The main run and the cross-check reproduce their logs exactly.
 
-**Not checked.** As above: the smaller-start exclusion through 140 million, which both notes cite for the application to #850, and the searches that produced the certificates.
+**Not checked.** As above: the smaller-start exclusion through 140 million, which both notes cite for the application to #850 (reviewed in the next entry), and the searches that produced the certificates.
 
+
+## Smaller-start exclusion, 16,000,001 to 140,000,000, 26 December 2026
+
+Reviewer: Claude (Anthropic, Claude Opus 5.5). The notes and code are earlier work in this repository, partly prepared with ChatGPT. This is the exclusion that the three entries above cite but did not check. It covers the driver `extend_middle_reconstruct.py`, the five logs `middle_reconstruct_*M.log`, and the cutoff list `quartic_100m.log` that the driver uses.
+
+**Verdict.** No error found. Two of the 124 million-start runs reproduce their logs exactly. The logs cover the interval with no gap. The list of starts with $D(t)\le10^8$ agrees with a direct sieve for every $t\le10^{11}$. Positive controls on genuine points pass every stage.
+
+**Mathematics.** I read each stage in the code and its note, and checked:
+
+* **Prime-power coordinates** ([SMALLER_START_BOUND.md](SMALLER_START_BOUND.md), §1). The Zsigmondy argument, and its exceptions: $(p,b)=(2,3)$ at positions 0 and 1, and at position 2 both $(2,6)$ and the case $b=2$ with $p+1$ a power of 2. The driver skips exactly the starts with a coordinate of fewer than two primes.
+* **Parity candidates** (§2–3). Put $d'=DC^2$. Every prime of $Z$ lies in $R=\operatorname{rad}(d')$, so Størmer forces the fundamental solution, and the $w_i$ must be distinct. The Legendre rows, the kernel enumeration, $F_i=\operatorname{sf}(\operatorname{sf}(x+i)w_i)$ and the local tests modulo 32, 5, 7, 13 and 17 are necessary conditions. `candidates` implements them as stated.
+* **Partner cutoff.** For a partner $y$, $D(y)=F_0F_1F_2/\gcd(F_0,F_2)^2$. If this is at most the cutoff, $y$ is a listed start, and every listed start is excluded as an anchor in both directions.
+* **Exact residue sets** ([SUPPORT_RESIDUE_SIEVE.md](SUPPORT_RESIDUE_SIEVE.md)). The orbit argument gives every residue, including primes that divide the modulus. The residues depend only on $p$ modulo $m$, which the cache uses.
+* **Middle reconstruction** ([MIDDLE_RANK_RECONSTRUCTION.md](MIDDLE_RANK_RECONSTRUCTION.md)). I checked each step:
+  * The least index. I proved it independently. If $m$ is the least index with $R\mid T_m$, then $k=mj$ with $j$ odd and $T_k=T_j(T_m)$. Here $T_j(X)/X\equiv\pm j\pmod{X^2}$, so every prime of $T_k/T_m$ divides $j$, to at most the same exponent, and $T_k/T_m\le j$. This fails for $j\ge3$.
+  * The exponents $e_p=v_p(T_{r_p})+v_p(k/r_p)$ follow from lifting the exponent; at 2 the cofactor is odd.
+  * Bennett–Walsh gives $k=\alpha(b)$ for $b>1$, and Cohn gives $k\in\{1,2\}$ for $b=1$.
+  * The endpoint index comes from Størmer for $dC^2$, with $C$ the endpoint primes not dividing $d$. It stays valid when a prime of $d$ also divides $U_k$, since Størmer needs only $\operatorname{rad}(Z)\mid\operatorname{rad}(dC^2)$.
+  * The canonical classes: at odd index $T_{2m+1}\mp1=(T_1\mp1)(C_m\pm C_{m-1})^2$, and at even index $2dU_m^2$ and $2T_m^2$.
+  * The exact reconstruction, and the rank routines `rank_p`, `rank_prime` and `rank_combine`, including $p=2$.
+* **Linked sieves** ([LINKED_EXPONENT_SIEVE.md](LINKED_EXPONENT_SIEVE.md), [MULTI_LINKED_SIEVE.md](MULTI_LINKED_SIEVE.md)).
+  * Each exponent difference is $z=w+2u$ with $u$ unrestricted. At an odd support prime $q$ of another coordinate, the ratio $(y+i)/(x+i)$ is $\equiv1\pmod q$.
+  * `two_log` is a homomorphism onto $\mathbf Z/2^k$, since a nonresidue generates the 2-Sylow subgroup.
+  * External primes avoid every support, so the inverses exist.
+  * The affine solver and the coset-image routine are exact, as their brute-force self-checks confirm.
+  * The simultaneous search rejects only an inconsistent system. A search budget never rejects.
+
+**Computation.** The scripts and their outputs are in [reviews/smaller_start_140m](reviews/smaller_start_140m/README.md).
+
+* I reran 139,000,001–140,000,000 with cutoff $10^8$ (281 s, 2 workers, Python 3.12) and 22,000,001–23,000,000 with cutoff $5\cdot10^6$ (371 s). In both runs all ten block lines and the totals are identical to the logs.
+* An audit script checked the five logs. They hold 124 runs covering 16,000,001–140,000,000 with no gap. Every block counts its starts, the totals equal the block sums, and no start is unresolved. No candidate reached the final Pell stage.
+* `quartic_anchor_check.py quartic_100m.log` reproduces `quartic_anchor_100m.log` exactly.
+* A direct C sieve of $D(t)$ for all $t\le10^{11}$ finds exactly the 3,639 listed starts. It uses no Bennett theorem and no continued fractions. Starts beyond $10^{11}$ rest on Bennett's theorem and the enumeration code. The largest listed start is 76,069,501,248.
+* Positive controls:
+  * I took every genuine Pell point $t=T_k-1$ with squarefree $d\le3000$ and $T_k<10^{20}$, at every index, factored with SymPy. All 5,051 pass the middle stage and are reconstructed exactly. A misapplied least-index, valuation, Bennett, endpoint or class step would reject one of them.
+  * I took 3,000 random anchors in 139–140 million, each with its own pattern (partner $y=x$). All pass the residue, linked and simultaneous sieves.
+
+**Not checked.**
+
+* Starts 1–16,000,000 (`verified.log` and six extension logs) were not rerun.
+* Stage 1 of the $10^8$ enumeration (`bennett_enum.cpp`, 33 minutes on 4 cores) was not rerun.
+* Bennett's theorem is taken as published.
+* Only 2 of the 124 runs were repeated.
