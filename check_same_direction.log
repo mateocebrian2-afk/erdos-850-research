@@ -1,0 +1,16 @@
+RRB K 3 L 3 interval 10000 11667 rows 1 resultants 0 upper bound 968 / 1000
+RBR K 3 L 3 interval 10000 11667 rows 1 resultants 0 upper bound 968 / 1000
+RRB K 3 L 3 interval 25500 30010 rows 1 resultants 1 upper bound 567 / 1000
+RHB K 3 L 13/3 interval 11666 25500 rows 6 resultants 5 upper bound 992 / 1000
+RBH K 3 L 13/3 interval 11666 25500 rows 5 resultants 4 upper bound 993 / 1000
+HRB K 3 L 13/3 interval 11666 25500 rows 7 resultants 6 upper bound 994 / 1000
+HHB K 3 L 7 interval 10000 30010 rows 5 resultants 4 upper bound 990 / 1000
+HBH K 3 L 8 interval 10000 30010 rows 4 resultants 3 upper bound 990 / 1000
+FFB K 3 L 13/4 interval 10000 35010 rows 2 resultants 1 upper bound 990 / 1000
+FBF K 3 L 10/3 interval 10000 35010 rows 3 resultants 2 upper bound 992 / 1000
+HHB K 0 L 17/5 interval 10000 30010 rows 2 resultants 1 upper bound 993 / 1000
+HBH K 0 L 17/5 interval 10000 30010 rows 2 resultants 1 upper bound 993 / 1000
+FFX K 3 L 3 interval 16250 30010 rows 1 resultants 1 upper bound 557 / 1000
+FXF K 3 L 3 interval 16900 30010 rows 1 resultants 1 upper bound 730 / 1000
+RFF K 3 L 3 interval 14300 30010 rows 3 resultants 3 upper bound 993 / 1000
+FRF K 3 L 3 interval 13750 30010 rows 2 resultants 2 upper bound 986 / 1000
