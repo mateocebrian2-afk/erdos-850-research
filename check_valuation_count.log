@@ -1,0 +1,18 @@
+k=2 A=1 positive=7 sum=1 exponent=7/16
+k=2 A=3/2 positive=4 sum=1 exponent=3/5
+k=2 A=2 positive=4 sum=1 exponent=11/16
+k=3 A=1 positive=15 sum=1 exponent=5/16
+k=3 A=3/2 positive=11 sum=1 exponent=16/35
+k=3 A=5/3 positive=10 sum=1 exponent=349/693
+k=3 A=2 positive=8 sum=1 exponent=16/27
+k=3 A=5/2 positive=6 sum=1 exponent=5/7
+k=3 A=3 positive=5 sum=1 exponent=4/5
+k=3 A=4 positive=6 sum=1 exponent=6/7
+Formal distributions verified for lengths 2 through 100
+CRT general exponent k=2: 3/8
+CRT general exponent k=3: 4/15
+Refined CRT exponent k=3: 5/19
+Local divisibility tests for the normalized difference: 10000
+Two-position matches with n<m<=200000: [(2, 8), (6, 48), (14, 224), (30, 960), (62, 3968), (75, 1215), (126, 16128), (254, 65024)]
+Neighbor divisibilities checked: 688, zero cases (n,m,q): [(2, 8, 2)]
+All checks passed.
