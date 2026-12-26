@@ -38,3 +38,36 @@ Reviewer: Claude (Anthropic, Claude Opus 5.5). The notes were written by OpenAI 
 * The verifier checks coverage from $t=1$ through $\ell+d+1/1000$. The primary run (32 s) and the cross-check (26 s) reproduce their logs exactly.
 
 **Not checked.** The smaller-start exclusion through 140 million, which all three notes cite. The certificate searches themselves; only their outputs were verified. The other sections and notes in this line.
+
+## SAME_DIRECTION and TWO_SIDED, 26 December 2026
+
+Reviewer: Claude (Anthropic, Claude Opus 5.5). The notes were written by OpenAI Codex (GPT-6). Neither is used by EXTREME_POSITIONS, which is self-contained. SAME_DIRECTION uses the criterion of EXTREME_POSITIONS, section 3, reviewed above.
+
+**Verdict.** No error found.
+
+**[TWO_SIDED.md](TWO_SIDED.md).** Checked:
+
+* The height bound $t<L+d/3$ from $Y_i\le E_{i,L}X_i^L$, which needs no matching.
+* The valuation bound (1), including the primes that divide only one side.
+* The loss at 2 of at most $\min(n,m)$, also when the endpoint with $r=1$ differs from the one with $s=1$.
+* The lower bound $|F(N,M)|\ge2^{-C}N^{3a+3tb-d\max(a,b)}$, and the convexity of the interval test.
+* The two single witnesses, and the resultant step. A common zero makes the resultant vanish even when a leading coefficient does.
+* The deductions in section 1: the factor $33/8$, the fifth power, and the three conditional statements from the rows $(2,7)$, $(3,5)$ and $(4,4)$.
+* In `check_seven.py` I read the resultant routine, which interpolates at $D+1$ points where both leading coefficients survive, with exact Newton differences. I also read the root exclusion and the upward rounding of powers of 2.
+* The verifier requires coverage of $[1,L+d]$ in every row. The main run and the cross-check reproduce their logs exactly.
+
+**[SAME_DIRECTION.md](SAME_DIRECTION.md).** Checked:
+
+* Section 2 ($c=N^3/M$, $\operatorname{lcm}(N-1,N+1)\mid(c-1)^3$, $t<7/3+1/81$).
+* Every deduction in section 3 from the table:
+  * the six placements of $\{H,R,B\}$ through the three rows and their reversals;
+  * the coverage of $[1,3.001]$ for each placement, using the rows for R (H is a special case) and section 2 for the endpoint pair;
+  * the rows forcing rises beyond 7 and 8;
+  * the falls statements through FFB and FBF with the marked thresholds;
+  * the statement with $17/5$;
+  * the four single-position bounds.
+* The sharper losses at 2 for FFX and FXF.
+* The verifier's patterns and thresholds match the note, including the marked rows (F and B take the rise threshold $L$, B keeps the fall threshold 3). The main run and the cross-check reproduce their logs exactly.
+
+**Not checked.** As above: the smaller-start exclusion through 140 million, which both notes cite for the application to #850, and the searches that produced the certificates.
+
