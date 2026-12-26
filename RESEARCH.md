@@ -653,6 +653,14 @@ For $M/N=a/b$ reduced, let $h=N^3/(M b^4)$. An integer $d\ne0$ satisfies $d\sqrt
 
 The argument uses the proximity of the endpoint quotients, Matveev's estimate and an exact enumeration of short vectors. Every residual ratio has only three possible common factors, and a monotone cubic excludes the corresponding center. The [verifier](check_endpoint_support.py) covers 28,478 maximal supports in both runs. The finite exclusion is separate from the asymptotic growth argument.
 
+## Toward 31 with the Lean sieve, 25 December 2026
+
+**Goal.** Raise the Lean bound from 29 to 31. This requires excluding every set of at least three primes up to 29 that contains 29, which is 502 sets, since the product bound is not formalised.
+
+**Run.** The compiled Lean program, with the chain of the bound 29 and pinned primes, closed 466 of the 502 sets within 300 seconds each ([lean_max31_attempt.log](lean_max31_attempt.log)). These are all sets of at most seven primes and ten of eight. The other 36 are 26 sets of eight primes, the nine sets of nine and the ten primes up to 29. A chain with an extra factor 7, which the tests at 29 need because 28 = 4·7, closed $\{2,3,5,7,11,13,23,29\}$ in 521 seconds on a loaded machine. The other eight-prime sets look reachable in a few hours.
+
+**Obstacle.** The ten-prime set is not. One of its hard placements, $\{2,5,13,17,29\}\mid\{11,23\}\mid\{3,7,19\}$, did not finish in 600 seconds, and the earlier C++ run found at least eleven such placements before it was stopped. All of them have an offset with two primes, where the pinned-prime test gives almost nothing (only 37 and 1117 below 5000 for $\{11,23\}$). The bound 31 needs a new test for such offsets, not more computation. The line stops at 29 for now.
+
 ## Endpoint multiplicities at finite heights
 
 **Simultaneous endpoint rises, 26 December 2026.** Under the [central descent assumptions](CENTER_DESCENT.md), the [proposed bounds](ENDPOINT_WEIGHTS.md) require a multiplicity rise beyond $9/2$ at both endpoints and beyond $42/5$ at one. If one endpoint has no rise beyond seven, the other needs a rise beyond nine. For even $N$ the two basic thresholds are $24/5$ and $9$. The proof retains powers of endpoint primes and covers 19 cases with 223 intervals. [Checks](check_endpoint_weights.log) and [audit](audit_endpoint_weights.log). Independent mathematical review is pending.
