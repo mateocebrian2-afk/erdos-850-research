@@ -67,7 +67,7 @@ The build used Lean 4.34.1 and Mathlib `d13f23b` on a machine with two cores. Th
 
 ## What this does not cover
 
-Only $|S|\ge3$, the parity statement and $\max S\ge29$ are formalised. The other results of the paper, $\prod_{p\in S}p>10^6$, $|S|=3\Rightarrow\max S>10^5$ and $|S|=4\Rightarrow\max S>1000$, still rest on the C++ programs, and the last two also on the height bound $x>1.4\cdot10^8$. The existence question of Erdős #850 remains open.
+Only $|S|\ge3$, the parity statement and $\max S\ge29$ are formalised. The other results of the paper, $\prod_{p\in S}p>10^6$, $|S|=3\Rightarrow\max S>10^5$ and $|S|=4\Rightarrow\max S>1000$, still rest on the C++ programs, and the last two also on the height bound $x>1.4\cdot10^8$. Raising the bound to 31 with the same program stalls on the ten primes up to 29 (see RESEARCH.md and [lean_max31_attempt.log](lean_max31_attempt.log)). The existence question of Erdős #850 remains open.
 
 ## Provenance
 
