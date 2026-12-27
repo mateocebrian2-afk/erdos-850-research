@@ -1,0 +1,21 @@
+rational inequalities passed
+residue tests modulo 5 and 16 passed
+rational parametrization evaluations 5520
+finite dimension checks through D=80 passed
+g 6 oriented cases 81442
+g 10 oriented cases 55574
+g 12 oriented cases 81442
+g 14 oriented cases 45994
+g 15 oriented cases 35068
+g 18 oriented cases 81442
+g 20 oriented cases 55574
+g 21 oriented cases 29018
+g 22 oriented cases 37320
+g 24 oriented cases 81442
+g 26 oriented cases 34854
+g 28 oriented cases 45994
+g 33 oriented cases 23546
+g 34 oriented cases 31572
+g 35 oriented cases 19816
+g 36 oriented cases 81442
+total 821540 surviving 0
