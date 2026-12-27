@@ -1,0 +1,8 @@
+z 0 q x 1000 490 695 n 22 prime 17 ratio <= 622925223 / 10^9
+z 0 q x 1000 695 789 n 20 prime 13 ratio <= 191431359 / 10^9
+z 1 q x 1000 490 681 n 12 prime 7 ratio <= 734375880 / 10^9
+z 1 q x 1000 681 736 n 12 prime 23 ratio <= 640685814 / 10^9
+z 1 q x 1000 736 748 n 18 prime 23 ratio <= 809497390 / 10^9
+z 1 q x 1000 748 764 n 16 prime 23 ratio <= 988038164 / 10^9
+z 1 q x 1000 764 789 n 18 prime 41 ratio <= 755886847 / 10^9
+7 records, 28 endpoint bounds, all passed
