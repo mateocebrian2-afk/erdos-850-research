@@ -1,0 +1,13 @@
+b = 3/8 | base = 11/112 | symmetric (xi, bound): (5/6, 5/48) (19/22, 19/176)
+  per order P/2 = 9/784 | joint L = 2, 3, 4: 265/392 677/784 103/98
+b = 3/5 | base = 8/55 | symmetric (xi, bound): (7/9, 7/45) (13/16, 13/80)
+  per order P/2 = 9/484 | joint L = 2, 3, 4: 125/121 1613/1210 988/605
+Stationary points in both branches on rational grids: 3280
+xi = 4/5 | a, H coefficient, T coefficient: 257/945 88462/608175 602/901 | gain: 2/6689925
+C-P = 41/1210 | mu_*^2 = 4/605 | endpoint positive mass per shift = 1/605
+Rectangle and truncated-count identities: OK
+Small-divisor cutoff shift squared = 49/1210 | rho^2 = 4/45 | rho < 4/13: OK
+Cyclotomic products, 6 <= t <= 402, t = 2 mod 4, odd 1 <= r <= 45: 4600
+Unequal ratios: 39200 | order matches: 8021 | p-power lifts: 583
+Nontrivial high-order occurrences, multiplicity > 2: 226 | distinct (sign, order) pairs: 21
+All checks use auxiliary integer data. No analytic input or global match certified.

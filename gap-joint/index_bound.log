@@ -1,0 +1,6 @@
+b = 3/5 | Omega tested = 10 | delta/P = 262/45
+  patterns 42 | direct 2 | box nodes 2660 | largest tree 347
+  all excluded, hence Omega <= 9 | small divisor tau <= 4
+b = 3/8 | Omega tested = 11 | delta/P = 59/9
+  patterns 56 | direct 4 | box nodes 2886 | largest tree 285
+  all excluded, hence Omega <= 10 | small divisor tau <= 5

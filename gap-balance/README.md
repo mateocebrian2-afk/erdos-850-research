@@ -48,12 +48,12 @@ This specifies an exponent on a logarithmic scale. It does not assert that the i
 **Individual version.** Even if we only bound the part of $J(\{-d,\ldots,d\})$ from **one** specified member of the pair, (1) holds with $d$ replaced on its right side by $D_d=\min(d/2,2+b)$, including in $K_d$. For $d=1$, $\xi\le8/11$ this gives $13/128$ or $37/245$ in the two rows. For $d=2$, $\xi\le3/4$ this gives $5/48$ or $7/45$. See (12a).
 
 At $\log Z/H\to c_0$, write $J_{\{h\}}$ for the same product at a single shift, including $k$. We obtain the simultaneous restriction
-$
+$$
 \boxed{\begin{aligned}
 \log J_{\{h\}}(\{-1,0,1\}) &= x^{1-o(1)} &&(h=i,j),\\
 \log J_{\{k\}}(\{-1,0,1\}) &= o(H).
 \end{aligned}}
-$
+$$
 
 **Theorem B.** With the proposed $5/3$ input, it is possible to omit the entire class $w=2r-1$. We obtain the smaller but strict improvement
 $$
@@ -187,28 +187,28 @@ For $K>0$, the minimum of $K(1-v)^2+b I(v)$ on $[0,1]$ is $b(K+b)/(K+2b)$, attai
 ### An estimate at either position separately
 
 For one fixed $h=i$ or $j$, retain only the factors from $Y_h$ in $J(S)$, denoting that product by $J_{\{h\}}(S)$. Use $S=\{-d,\ldots,d\}$ and assume the log of the remaining product after deletion is at most $x^{\xi+o(1)}$. Put
-$
+$$
 D_d=\min(d/2,2+b).
-$
+$$
 We will obtain
-$
+$$
 3\ell-2\tau\ \ge\ (1-v)^2+bI(v)+\frac{D_d}{2}(1-\max(v,\xi)-2\pi)_+^2 .
 \tag{12a}
-$
+$$
 This proves the individual version of (1) with $d$ replaced by $D_d$ on the right, by exactly the same minimization for $\pi=0$.
 
 Write $f$ for the count of primes of $Y_h$ outside $J_{\{h\}}(S)$, normalized as in (10). For each $a=n,m,U,V$ we have
-$
+$$
 \liminf(f(u)+f_a(u))\ge 1-u-\pi\quad (u>\xi).
-$
+$$
 Indeed $a/Y_h$ approximates respectively $\beta=1-\sqrt R$, $1$, $Z\beta^2$, $Z\beta^2$ with relative error at most $\exp(-x+O(H))$. Use $\Delta=\sqrt R\sqrt{Y_iY_j}$, $Y_i,Y_j,m=M+O(1)$ and $\beta\ge1/(2Z)$. The targets are of degree at most two and height $O(H)$. The irrational targets cannot equal the ratios since $Y_iY_j$ is nonsquare, and $m\ne Y_h$. Apply the real argument of (10) to the ratio divided by its target, grouping the inverse target with the low powers. If a retained prime occurs also in $a$, generate its combined power using the same generator. The additional list from $a$ has log radical $O(H)$ by §2 and contributes to the count through $f_a$.
 
 In (8) keep $2\int_s^1(f_n+f_m)$ for $2P$ in the limiting sense, as permitted by the prime cost in §3 and the disjointness of high primes dividing $g$. Use $b\int_0^1(f_U+f_V)$ as before. In addition $L_c+L_Z$ pays $d\int_{\max(v,\xi)}^1 f$ by the same reasoning as in (11). All these integrals are used with fixed positive cutoffs first, on a common subsequence. The product estimate holds along every subsequence, so it bounds the upper limit of the product integral as well.
 
 At each $u>\max(v,\xi)$ put $z_0=1-u$. Along any subsequence realizing the pointwise lower limit of the combined integrand, extract limits of the five counts in $[0,\infty]$. For finite limits let $F$ be the limit of $f(u)$. Each of the two pair sums is at least $\max(z_0,2z_0-2\pi-2F)$ by (7) and the four mixed estimates. The gain over the baseline $(2+b)z_0$ is at least
-$
+$$
 (2+b)(z_0-2\pi-2F)_+ +d F\ \ge\ D_d(z_0-2\pi)_+ .
-$
+$$
 For an infinite count the combined lower bound is automatic. On the other intervals retain the separate baselines in (8)–(9). Applying Fatou to the combined sum gives (12a), using $(1-s)^2\ge(1-v)^2$. In particular, if $\ell=c_0$ and $\pi=0$, the only possibility is $\xi=1$ separately at each position. The third position has the opposite behavior by the [last part of the third-position argument](THIRD.md).
 
 ## 5. Proof of Theorem B and quantitative deletion
