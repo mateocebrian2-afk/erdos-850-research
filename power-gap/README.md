@@ -2,7 +2,7 @@
 
 27 December 2026 · Proposed partial results for public review
 
-Mateo Cebrián Fraile directed the research. OpenAI ChatGPT (Codex, GPT-6) developed the argument and ran the consistency checks. Independent mathematical review is pending.
+Mateo Cebrián Fraile directed the research. OpenAI ChatGPT (Codex, GPT-6) developed the argument and ran the consistency checks. The original submission received [PARTIAL from Erdős Problem a Day](https://erdosproblemaday.com/submission/e299uf). This revision expands the two column counts in §5. The revision awaits review.
 
 ## 1. Statements
 
@@ -194,7 +194,12 @@ $$
 x\mu+y\sigma-re\ge x(\mu-e/2)+(x+2y-2r)e/2.
 $$
 
-Both labels $x$ and $x+2y-2r$ are nonnegative and have capacity $T-r+1$. For fixed $x$, the range is $\max(0,\lceil(2r-x)/2\rceil)\le y\le T-x$. For fixed $x+2y=d$, the range is $\max(0,d-T)\le y\le\lfloor d/2\rfloor$, giving at most $\lfloor T/2\rfloor+1$ choices. The two coefficients in the lower bound are nonnegative and sum to $\mu$. Thus the gain is at least $A_1\mu$ up to bounded error.
+The leading columns are distinct pairs of nonnegative integers satisfying $x+y\le T$ and $x+2y\ge2r$. Both labels $x$ and $x+2y-2r$ have capacity $T-r+1$.
+
+* For a fixed $x$, put $a_x=\max(0,r-\lfloor x/2\rfloor)$. Then $a_x\le y\le T-x$. Since $x+a_x\ge r+\lceil x/2\rceil\ge r$, this gives at most $T-x-a_x+1\le T-r+1$ choices.
+* Fixing the second label fixes $d=x+2y$. Now $x=d-2y$ and $\max(0,d-T)\le y\le\lfloor d/2\rfloor$. For $d\le T$ there are at most $\lfloor T/2\rfloor+1$ choices. For $d>T$ there are $T-\lceil d/2\rceil+1\le\lfloor T/2\rfloor+1$. In both cases $\lfloor T/2\rfloor+1\le T-r+1$ since $T\ge2r$.
+
+Thus on the same $D$ columns each label has sum at least $A_1$. The coefficients $\mu-e/2$ and $e/2$ are nonnegative and sum to $\mu$, so the valuation gain is at least $A_1\mu$ up to bounded error.
 
 For odd primes with a positive maximum, matching and the shifts ensure that every $Q$ away from the chosen position is a unit. At 2, if the maximum exceeds 2, either $\nu_2(nm)>2$ at the chosen $k$ or $\nu_2(X_h)>1$ at the chosen $h$. In the first case one of $n,m$ is a multiple of 4. In the second $X_h$ is a multiple of 4. At any other position the corresponding $Q$ has valuation at most 2. For a maximum zero, or at 2 with maximum at most 2, use the original integral vector, which suffices up to bounded error. This also handles opposite even endpoints with large valuations in different triples.
 

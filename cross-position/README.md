@@ -2,7 +2,7 @@
 
 27 December 2026 · Proposed partial results for public review
 
-Mateo Cebrián Fraile directed the research. OpenAI ChatGPT (Codex, GPT-6) developed the arguments, generated the polynomial certificates and ran the checks. Independent mathematical review is pending. Neither part proves nonexistence.
+Mateo Cebrián Fraile directed the research. OpenAI ChatGPT (Codex, GPT-6) developed the arguments, generated the polynomial certificates and ran the checks. The original submission received [VERIFIED from Erdős Problem a Day](https://erdosproblemaday.com/submission/nhh6cb). The reviewers checked Part A3 using the two supplied verifiers. Neither part proves nonexistence.
 
 Take $M>N\ge3$, $X_i=N+i$, $Y_i=M+i$ for $i=-1,0,1$. Assume matching prime supports term by term. Write $r=\nu_p(X_i)$ and $s=\nu_p(Y_i)$ at each occurrence and put
 $$
@@ -16,7 +16,7 @@ $$
 $$
 This allows unrestricted rises and falls. If $F_i\le M^{1/100}$, even when all three positions have a rise beyond twice the lower exponent, a prime at a different position has $r>3s$. If $F_i=1$ the largest outside ratio $r/s$ exceeds $841/275$.
 
-**Part B.** The [companion proof](PAIR.md) gives an explicit bound for $M$ in terms of **any two** factors $Z=F_iF_j$, without controlling falls anywhere. In particular $Z>315$ for $M\ge2^{64}$ and $Z>(\log M)^A$ for all sufficiently large $M$ for every fixed $A>0$. This persists after discarding all contributions of any one prime chosen separately for each match. Part B does not use Part A or a finite exclusion.
+**Part B.** The [companion proof](PAIR.md) gives an explicit bound for $M$ in terms of **any two** factors $Z=F_iF_j$, without controlling falls anywhere. In particular $Z>315$ for $M\ge2^{64}$ and $Z>(\log M)^A$ for all sufficiently large $M$ for every fixed $A>0$. This persists after discarding all contributions of any one prime chosen separately for each match. The original Part B does not use Part A or a finite exclusion. A [subsequent computer-assisted proof](../quadratic-gap/README.md) improves $315$ to $2^{24}$ for the same range.
 
 ## A1. Growth of the centers
 
