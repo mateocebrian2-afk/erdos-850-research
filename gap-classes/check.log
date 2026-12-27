@@ -1,0 +1,13 @@
+d B A U V* 100*margin
+1 458556 16033940 33278388 68096097 97649092
+2 455672 15845417 32865976 67273070 72542634
+3 452788 15658849 32456088 66459715 47783802
+4 449904 15474248 32048642 65656083 23365078
+neighbors B 100*height 100*cost order 100*margin
+156 312 28522 660 1838
+F_2 block triples 125 injective 31
+F_3 block triples 216 injective 52
+F_5 block triples 512 injective 112
+F_7 block triples 1000 injective 196
+F_11 block triples 2744 injective 436
+exact doubling formula checked on 625 blocks
