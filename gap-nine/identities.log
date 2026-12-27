@@ -1,0 +1,10 @@
+112 (1), 113 (2), 114 (2): both shift pairs and both coordinates OK
+Projective coefficient bounds in units of Z^2 max(|x|,|y|)^2: 32 and 94
+Vieta factor identity, height recurrence and sixth term OK
+degree 3, order 7: exact remainder and denominator degrees OK
+q=3, degree 3: norms < 2^27, positive coefficients 29, negative 0, least positive 282429536481
+q=4, degree 3: norms < 2^32, positive coefficients 38, negative 0, least positive 140737488355328
+q=5, degree 3: norms < 2^33, positive coefficients 48, negative 0, least positive 2384185791015625
+q=6, degree 3: norms < 2^39, positive coefficients 57, negative 0, least positive 2369190669160808448
+degree 5, order 11: exact remainder and denominator degrees OK
+q=6, degree 5: norms < 2^96, positive coefficients 153, negative 0, least positive 36655258485516943116992064205330952899245637632

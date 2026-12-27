@@ -1,0 +1,6 @@
+direct scan 3 <= M < 4096 matched 3590 records
+2 <= D <= 65536 squarefree | 3 <= M < 2^128 | u < 2^129
+fields 39843 | solutions 76790 | records 205345
+distinct centers 201857 | sum of records mod 1000000007 = 846217656
+base 174433 | direct 21535 | power exclusion 9377
+unresolved 0

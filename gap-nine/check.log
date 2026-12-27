@@ -1,0 +1,9 @@
+Bugeaud-Laurent cutoff 10000000 max upper bound 36 slack 1586368
+Bugeaud-Laurent cutoff 1000000 max upper bound 16 slack 133680
+Matveev pair constant < 700405120801
+Matveev square constant < 2381377410721
+coordinates 792 degrees 2739 ordinary weight 1682 rise weight 8295
+infinity cost 74811/25 minimum saving for two selected primes 879/25
+shifts (-2, -1) selected rows 706 ranks mod 1009 for n,m,Pi,Pj [706, 706, 706, 706]
+shifts (1, 2) selected rows 706 ranks mod 1009 for n,m,Pi,Pj [706, 706, 706, 706]
+PASS
