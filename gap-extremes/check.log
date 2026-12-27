@@ -1,0 +1,13 @@
+q 3 linear lower exponent 241/4200 target 1/128
+q 4 linear lower exponent 13/1400 target 1/128
+q 5 linear lower exponent 21/6400 target 1/512
+q 6 linear lower exponent 121/50400 target 1/512
+q 3 sizes [82153358, 80118019] positive coefficients 29 min 282429536481 constant 537569848229184
+q 3 synthetic divisibility and nonvanishing tests 648
+q 4 sizes [2597806848, 2543332416] positive coefficients 38 min 140737488355328 constant 722626433160336276
+q 4 synthetic divisibility and nonvanishing tests 1296
+q 5 sizes [7563049390, 7421068995] positive coefficients 48 min 2384185791015625 constant 7692023689694718990
+q 5 synthetic divisibility and nonvanishing tests 648
+q 6 sizes [337144857536, 331295660944] positive coefficients 57 min 2369190669160808448 constant 18397947688977195694080
+q 6 synthetic divisibility and nonvanishing tests 1296
+pair constants and optimal counting through 80
