@@ -1,0 +1,17 @@
+X=1000000000000 C=20 part 0 of 1 radical bound r<=34199 primes=3653
+hit n=1 R=6 R/n=6.000000
+hit n=2 R=6 R/n=3.000000
+hit n=4 R=30 R/n=7.500000
+hit n=8 R=30 R/n=3.750000
+hit n=7 R=42 R/n=6.000000
+hit n=16 R=102 R/n=6.375000
+hit n=14 R=210 R/n=15.000000
+hit n=6 R=42 R/n=7.000000
+hit n=24 R=390 R/n=16.250000
+hit n=48 R=210 R/n=4.375000
+hit n=80 R=1230 R/n=15.375000
+hit n=3 R=30 R/n=10.000000
+hit n=242 R=4026 R/n=16.636364
+hit n=25 R=390 R/n=15.600000
+squarefree radicals=20793 candidates m=1471152 starts n tested=4413453 neighbour factorisations=2986114 hits=14
+DONE (hits listed above)
