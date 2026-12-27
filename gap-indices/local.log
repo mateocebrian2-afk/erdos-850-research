@@ -1,0 +1,6 @@
+x > 552, L/x < 1/80, local gains > 0.45, 0.90 and 0.19 times x
+dependent bases: L + log(5x) < 0.45 x
+pair fall cutoff 2000000 positive slack 3950792/5
+square endpoint cutoff 2000000 positive slack 212672/5
+retained rise cutoff 1000000 positive slack 675396/5
+PASS
