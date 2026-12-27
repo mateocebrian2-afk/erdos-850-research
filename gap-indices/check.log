@@ -1,0 +1,5 @@
+coordinates 888 finite rows 802 real rows 816
+finite weight 1926 archimedean cost 28142/25 net saving 15193/25
+shifts (-2, -1) finite ranks [802, 802, 802, 802] real ranks [816, 816, 816, 816, 816, 816]
+shifts (1, 2) finite ranks [802, 802, 802, 802] real ranks [816, 816, 816, 816, 816, 816]
+Trace sample and exponent checks PASS
