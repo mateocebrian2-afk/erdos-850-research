@@ -1,0 +1,7 @@
+Individual lower bound 118133/120000 slack 1219/120000 margin at 97 at least 11/120000
+Balance identity on a determining grid 6561
+Old dimensions 792 888 156, minima OK, triangle tests 2457
+Floor tests 79360
+Parity patterns before H tests and after k restriction 128 32
+Group tests with nontrivial and trivial kernels 16882 234
+Reduction of the V exponent OK
