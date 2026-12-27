@@ -130,7 +130,7 @@ $$
 \boxed{\sum_{e\mid d} F(T_e,L_e)\le\delta/P.} \tag{8}
 $$
 
-One refinement is used for the pattern $q^v p$ with distinct primes. Take $d=q^v$ and $d'=q^v p$. Each list of order $q^j$ for $d$ can instead be charged using the two lists of orders $q^j,q^jp$ for $d'$. Raising the residue element for $d'$ to the power $p$ gives the one for $d$, so charges from different $j$ remain disjoint. We may sum the **larger** of the coarse cost and the sum of the two finer costs separately for each $j$. The letter $p$ here denotes the extra prime factor of the index.
+One refinement is used for the pattern $q^v p$ with distinct primes. Take $d=q^v$ and $d'=q^v p$. Each list of order $q^j$ for $d$ can instead be charged using the two lists of orders $q^j,q^jp$ for $d'$. Indeed $\Phi_{q^j}(z^p)=\Phi_{q^j}(z)\Phi_{p q^j}(z)$, including $j=0$, so the coarse factor is exactly the product of those two finer factors after normalization. Raising the residue element for $d'$ to the power $p$ gives the one for $d$, so charges from different $j$ remain disjoint. We may sum the **larger** of the coarse cost and the sum of the two finer costs separately for each $j$. The letter $p$ here denotes the extra prime factor of the index.
 
 [The exact interval proof](index_bound.py) excludes every pattern of 10 selected factors for $b=3/5$ and 11 for $b=3/8$. Here are details for independent reproduction.
 
@@ -206,4 +206,4 @@ python3 gap-joint/check.py | diff -u gap-joint/check.log -
 python3 gap-joint/index_bound.py | diff -u gap-joint/index_bound.log -
 ```
 
-The first script checks constants, integral identities and examples of the cyclotomic factorization and lifting rules. The second certifies the finite exclusion in §4 by exact integer bounds on entire boxes. The analytic estimates and their application require mathematical review. In particular these tests cannot decide whether a match exists.
+The first script checks constants, integral identities and examples of the cyclotomic factorization and lifting rules. The second certifies the finite exclusion in §4 by exact integer bounds on entire boxes. For a second, faster verification of the finite exclusion, run `python3 gap-one/verify.py | diff -u gap-one/verify.log -` from the repository root. See [the simplex argument](../gap-one/README.md#6-reproduction). The analytic estimates and their application require mathematical review. In particular these tests cannot decide whether a match exists.

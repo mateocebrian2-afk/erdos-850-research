@@ -1,0 +1,6 @@
+d <= 1048576 | u < 2^257 or least | prime filter <= 509
+squarefree d 637460 | odd least 489845 | odd terms 1089617 | above bit range 277137 | largest odd bit length 8805
+Pell terms 1311228 | center records 3490458 | sum mod 1000000007 = 616767712
+first two supports agree 65535 4294836225
+first two supports agree 2097151 4398042316801
+distinct centers 3473400 | largest bucket 1330 | candidates 14847063 | middle 14513 | middle and left 2 | matches 0
