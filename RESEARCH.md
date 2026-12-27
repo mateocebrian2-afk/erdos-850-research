@@ -679,6 +679,24 @@ The argument uses the proximity of the endpoint quotients, Matveev's estimate an
 
 **Obstacle.** The ten-prime set is not. One of its hard placements, $\{2,5,13,17,29\}\mid\{11,23\}\mid\{3,7,19\}$, did not finish in 600 seconds, and the earlier C++ run found at least eleven such placements before it was stopped. All of them have an offset with two primes, where the pinned-prime test gives almost nothing (only 37 and 1117 below 5000 for $\{11,23\}$). The bound 31 needs a new test for such offsets, not more computation. The line stops at 29 for now.
 
+## Endpoint multiplicities at finite heights
+
+**Simultaneous endpoint rises, 26 December 2026.** Under the [central descent assumptions](CENTER_DESCENT.md), the [proposed bounds](ENDPOINT_WEIGHTS.md) require a multiplicity rise beyond $9/2$ at both endpoints and beyond $42/5$ at one. If one endpoint has no rise beyond seven, the other needs a rise beyond nine. For even $N$ the two basic thresholds are $24/5$ and $9$. The proof retains powers of endpoint primes and covers 19 cases with 223 intervals. [Checks](check_endpoint_weights.log) and [audit](audit_endpoint_weights.log). Independent mathematical review is pending.
+
+The product of the two integers $\gcd(N+i,M+i)^3/(N+i)$ for $i=\pm1$ divides $4(D-4)^2$. This gives a joint bound involving the reciprocals of $3L_i-1$ for the two maximal rise factors and a lower bound for multiplicities in excess of moving thresholds. The separate divisibility involving $e$ and the small complementary factor give restrictions on $1/\log_2 N$. Recomputing local orders for the [existing coefficients](same_direction.json) gives the finite table. The argument still allows arbitrarily large rises on both sides.
+
+## Concentration at fixed and varying primes
+
+**Concentration of endpoint growth, 26 December 2026.** Under the [endpoint hypotheses](ENDPOINT_WEIGHTS.md) and $\log_N M\to5/3$, the [proposed proof](PRIME_CONCENTRATION.md) bounds the part of $UV$ supported on any fixed finite prime set by $N^{4+o(1)}$, while $UV=N^{8+o(1)}$. Here $U,V$ are the two cubic endpoint quotients. The note also gives explicit inequalities for varying primes and shows that $U/V$ cannot be a proper rational power. [Consistency checks](check_prime_concentration.log). Independent mathematical review is pending.
+
+Use the six integral functions of size $N^{4+o(1)}$ and the slow parameter $D$. Over the field of rational functions in $D$ the dimension grows at most linearly. Including powers of $D$ gives rational bases for the p-adic Subspace Theorem. The fixed-set estimate is ineffective. A separate normalized logarithm estimate shows that if at most two variable primes exceed a fixed rise factor at the endpoints, $\log D\gg(\log N/\log\log N)^{1/3}$, with the implied constant depending on the cutoff. The stronger two-logarithm bound applies only when the reduced fraction itself uses two primes. The case of large varying primes remains open.
+
+## Crossed congruences for the cubic endpoint quotients
+
+**Crossed cubic quotients, 26 December 2026.** Under the [central descent assumptions](CENTER_DESCENT.md), the [proposed congruences](CROSSED_PRIMES.md) reconstruct $N,M,D$ from $U,V$. With exactly two primes in the reduced fraction $U/V$, the odd radical of $UV$ must exceed $2^{34}$. A [primary search](check_crossed_primes.log) and [second implementation](audit_crossed_primes.log) covered 2,893,843,384 prime pairs. The finite exclusion does not cover arbitrary additional primes in the quotients. Independent review is pending.
+
+The identity retains the full upper valuation at odd primes, with an extra power at 3. In the critical regime with one growing exceptional prime per endpoint, each side must separately recover the same $D$ and $N$ even if other bounded rises occur. For the two-prime reduced fraction, the bound on the odd radical implies $M^3/N^5<2^{-32}$ or $M^3/N^5>2^{32}$. The finite proof uses the basic crossed congruences and the two-logarithm estimate of [PRIME_CONCENTRATION.md](PRIME_CONCENTRATION.md). The full reconstruction remains available beyond the search range.
+
 ## 26 December 2026 · Short intervals and four independent ratios
 
 **Independent square and cube classes, 26 December 2026.** The [proposed proof](PRIMITIVE_PAIRS.md) shows that the four adjacent ratios within two matching triples are independent modulo squares and modulo cubes. In particular the product of all six entries cannot be a cube. At least two positions must each have two primes with different ratios of final to initial multiplicity. For arbitrary $m>n\ge2^{27}$ and $d=1,2$ the two ratios $(n+d)/n,(m+d)/m$ are independent modulo rational $k$-th powers for every odd prime $k$. The application to smaller starts uses the previous exclusion. [Exact checks](check_primitive_pairs.log). Independent mathematical review is pending.
