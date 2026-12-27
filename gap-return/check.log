@@ -1,0 +1,14 @@
+Reverse factors, discriminants, parametrization and (10): OK
+Convex certificate: point (67/97,64/97), gradient (0,0), value 795/5044
+Coefficient of log T: 6/13. Older square completion: OK
+Integer identities: 12789 shifted cases, 4263 centered gcd checks
+i=-1, j= 0, degree=2, triples= 13, universal=1, exceptional rational R in (0,1)=0
+i=-1, j= 0, degree=4, triples= 70, universal=0, exceptional rational R in (0,1)=0
+i=-1, j= 0, degree=6, triples=176, universal=0, exceptional rational R in (0,1)=0
+i=-1, j= 1, degree=2, triples= 13, universal=2, exceptional rational R in (0,1)=0
+i=-1, j= 1, degree=4, triples= 70, universal=0, exceptional rational R in (0,1)=0
+i=-1, j= 1, degree=6, triples=176, universal=0, exceptional rational R in (0,1)=0
+i= 0, j= 1, degree=2, triples= 13, universal=1, exceptional rational R in (0,1)=0
+i= 0, j= 1, degree=4, triples= 70, universal=0, exceptional rational R in (0,1)=0
+i= 0, j= 1, degree=6, triples=176, universal=0, exceptional rational R in (0,1)=0
+All 777 disjoint triples checked. Only Q,Li^2,Lj^2 and (k=0) Pm,Pn,Li*Lj.
