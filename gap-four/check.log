@@ -1,0 +1,7 @@
+Minimum 153/416, tangent, residuals 313/1568 and 5/1568,
+neighborhood 1/100000, split bound 21/200, square class 59/392: OK
+Three Laurent parametrizations and both consecutive discriminants: OK
+Consecutive square class 2, both orientations: 196 factorizations
+Pointwise grid: 1231591 admissible cases, 5408 shortfalls
+Two groupings: 100806 shifted cases
+Local divisibility: 16093 cases, 240 at primes of Z, 720 residual overlaps
