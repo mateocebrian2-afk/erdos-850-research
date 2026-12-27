@@ -1,0 +1,20 @@
+Both signed trace discriminants for odd primes through 59: OK
+Quadratic and cubic curve identities and coprimality resultants: OK
+b = 3/8 baseline, eta=1/4, eta=0: 11/112 23/232 25/248
+b = 3/5 baseline, eta=1/4, eta=0: 8/55 17/115 19/125
+Coefficients from the two degree estimates: 3/11 3/8
+Local only: r= 1, k=-1, bits(M)=  98, sign primes=[5, 7, 11, 13], third primes=[17, 19]: OK
+Local only: r= 1, k= 1, bits(M)=  98, sign primes=[5, 7, 11, 13], third primes=[17, 19]: OK
+Local only: r= 3, k=-1, bits(M)= 150, sign primes=[5, 7, 11, 13], third primes=[17, 19]: OK
+Local only: r= 3, k= 1, bits(M)= 152, sign primes=[5, 7, 11, 13], third primes=[17, 19]: OK
+Local only: r= 5, k=-1, bits(M)= 294, sign primes=[7, 11, 13, 17], third primes=[23, 37]: OK
+Local only: r= 5, k= 1, bits(M)= 297, sign primes=[7, 11, 13, 17], third primes=[23, 37]: OK
+Local only: r= 7, k=-1, bits(M)= 381, sign primes=[5, 11, 13, 17], third primes=[19, 23]: OK
+Local only: r= 7, k= 1, bits(M)= 372, sign primes=[5, 11, 13, 17], third primes=[19, 23]: OK
+Local only: r=11, k=-1, bits(M)= 572, sign primes=[5, 7, 13, 17], third primes=[19, 29]: OK
+Local only: r=11, k= 1, bits(M)= 602, sign primes=[5, 7, 13, 17], third primes=[19, 29]: OK
+Local only: r=15, k=-1, bits(M)= 897, sign primes=[7, 11, 13, 17], third primes=[23, 37]: OK
+Local only: r=15, k= 1, bits(M)= 886, sign primes=[7, 11, 13, 17], third primes=[23, 37]: OK
+Local only: r=35, k=-1, bits(M)=2122, sign primes=[11, 13, 17, 19], third primes=[23, 37]: OK
+Local only: r=35, k= 1, bits(M)=2158, sign primes=[11, 13, 17, 19], third primes=[23, 37]: OK
+No global matching claim. Analytic estimates require mathematical review.
