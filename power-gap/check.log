@@ -1,0 +1,7 @@
+Degree and omitted-column sums: 126
+Full-rank translation matrices over Q: 72
+Column capacity checks: 432
+Local valuation sums, including both sides of doubling: 8640
+Ordered 2-adic overlap tests: 94254 including crossed cases: 3983
+Rational specializations: OK
+All finite checks passed.
