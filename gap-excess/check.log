@@ -1,0 +1,8 @@
+Fourth power gap, order losses and lifting margins OK
+Balance polynomial OK, totient threshold 39599/40000
+Excluded odd prime exponents [3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97]
+Index two: columns 4148 conditions <= 312 log coefficient <= -50949/20
+Dimension 2 index caps 15 11
+Dimension 3 index caps 137 81
+Signed lifting examples 1158
+Averaged-row and elimination samples (C>0, C=0) 284 34
