@@ -2,7 +2,7 @@
 
 27 December 2026 · Proposed partial results for public review
 
-Mateo Cebrián Fraile directed the research. OpenAI ChatGPT (Codex, GPT-6) developed the arguments and ran the checks. Independent mathematical review is pending.
+Mateo Cebrián Fraile directed the research. OpenAI ChatGPT (Codex, GPT-6) developed the arguments and ran the checks. The original submission received [PARTIAL from Erdős Problem a Day](https://erdosproblemaday.com/submission/vzc4xr). This revision gives a direct divisibility proof for the crossed case at 2 in §3. The revision awaits review.
 
 ## 1. Four groups of changes
 
@@ -129,16 +129,18 @@ after normalization, up to fixed coefficient costs. Each of $x$ and $x+2y-2r$ ha
 
 At 2, the same arguments work up to bounded losses unless for some $h=i,j$ both $\nu_2(X_h)>1$ and $\nu_2(m)>1$. Indeed if $n$ or $m$ is a multiple of 4 and both $X_i,X_j$ have valuation at most one, use the $k$ expansion. Both $Q_i,Q_j$ have valuation at most two. If $X_h$ is a multiple of 4 and $m$ is not, use the $h$ expansion, since the other $Q$ has valuation at most two and $\nu_2(nm)\le2$. If every term counted in $H'_S$ has bounded valuation, integrality suffices.
 
-**The crossed case.** Expand in $X_h,m$ with $X_h$ and $m$ both multiples of 4. The shifts $h,k$ are opposite endpoints, so $Y_h$ has valuation one and the other position is odd. The normalizing denominator costs only a bounded factor. The exponent of $m$ has capacity $L+1$. The exponent $x$ of $X_h$ still has capacity $L-r+1$ among leading columns, even though we have changed the second coordinate. In fact before translation the coefficient of $X_h^x$ belongs to the span of
+**The crossed case.** Suppose $X_h$ and $m$ are both multiples of 4. Matching and the distinct shifts force $h,k$ to be opposite endpoints. Then $\nu_2(n)=\nu_2(Y_h)=1$ and the middle entries are odd. In particular $\nu_2(Q_iQ_j)=1$ and $\nu_2(nm X_i^2X_j^2)=1+\nu_2(m)+2\nu_2(X_h)$.
+
+Expand in $X_h,m$ and use the same elimination, ordering by increasing monomial valuation. Consider a row with leading monomial $X_h^x m^y$. Write $C_x(t)$ for the coefficient of $X_h^x$ in this row, using $t$ as the formal variable for $m$. This nonzero polynomial has degree at most $L-x$. Two divisibilities hold in $\mathbb Q[t]$.
+
+* In the original expansion in $X_h,Y_h$, the weight condition forces the exponent of $Y_h$ to be at least $a_x=\max(0,r-\lfloor x/2\rfloor)$. Since $Y_h=m+h-k$, every row after elimination still satisfies $(t+h-k)^{a_x}\mid C_x(t)$.
+* For fixed $x$, each column $X_h^x m^\ell$ with $\ell<y$ comes strictly before the leading column since $\nu_2(m)>0$. Its coefficient vanishes, giving $t^y\mid C_x(t)$.
+
+The two factors are coprime over $\mathbb Q$ because $h\ne k$. Hence $y+a_x\le L-x$. Since $x+a_x\ge r$, there are at most $L-r+1$ possible leading columns for fixed $x$, even after translation. For fixed $y$ the total degree bound alone gives at most $L+1$ choices of $x$. Applying both counts to the same leading columns gives a valuation gain of at least
 
 $$
-Y_h^y,\qquad \max(0,\lceil(2r-x)/2\rceil)\le y\le L-x.
-$$
-
-This span has dimension at most $L-r+1$. Replacing $Y_h$ by $m+h-k$ preserves its dimension. The rows with leading column in the block of exponent $x$ are independent after projection onto that block, since their leading columns there give a triangular minor in the chosen order. Thus the capacity bound follows from dimension, even if the translation introduces extra nonzero coefficients. The local gain is at least
-
-$$
-A_1\nu_2(X_h)+A_0\nu_2(m)-O_{r,L}(1).
+A_1\nu_2(X_h)+A_0\nu_2(m)-O_{r,L}(1)
+\ \ge\ A_*\nu_2(nm X_i^2X_j^2)-O_{r,L}(1).
 $$
 
 Combining all places gives

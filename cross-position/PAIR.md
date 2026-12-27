@@ -26,6 +26,8 @@ Also $A\ge Z(N-1)^2/(M+1)> ZN^2/(3M)$, and the same lower bound holds for $B$.
 
 ## B2. A numerical consequence
 
+**Update.** The [later computer-assisted proof](../quadratic-gap/README.md) strengthens this section to $Z>2^{24}=16\,777\,216$ under the same hypothesis $M\ge2^{64}$. See the public reviews of the [original result](https://erdosproblemaday.com/submission/nhh6cb) and the [stronger bound](https://erdosproblemaday.com/submission/8pta01). We retain the elementary proof below because it gives a shorter independent bound.
+
 **If $M\ge2^{64}$ then $Z>315$.** Suppose $Z\le315$. At each $h=i,j$ there is a prime that decreases. Otherwise $a_h=1$, and $4Z>c_h\ge X_h^2/Y_h>N^2/(3M)$ gives $M<768Z^3$, impossible. At $k$ some prime decreases as well, since $g_k<2\sqrt Z$ but $X_k\ge N-1>M/(8Z)-1$. Some prime increases there because $Y_k>X_k$.
 
 The three decreasing primes are distinct. Only 2 can repeat and one even lower endpoint has valuation 1. If the increasing prime at $k$ is distinct from all three, then

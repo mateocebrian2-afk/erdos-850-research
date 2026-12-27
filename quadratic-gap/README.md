@@ -2,7 +2,7 @@
 
 27 December 2026 · Proposed computer-assisted partial result for public review
 
-Mateo Cebrián Fraile directed the research. OpenAI ChatGPT (Codex, GPT-6) developed the argument, generated the lattice certificates and ran the checks. Independent mathematical review is pending.
+Mateo Cebrián Fraile directed the research. OpenAI ChatGPT (Codex, GPT-6) developed the argument, generated the lattice certificates and ran the checks. The original submission received [VERIFIED from Erdős Problem a Day](https://erdosproblemaday.com/submission/8pta01). The reviewers reproduced the logs and checksums and read the lattice argument. An independent implementation of the lattice reduction remains open.
 
 ## 1. Statement
 
