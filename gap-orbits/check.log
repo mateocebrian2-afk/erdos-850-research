@@ -1,0 +1,9 @@
+b = 3/8 | c1, c2, c3 = 11/112 5/48 19/176 | doubling (base, X, Y) = 431/784 943/1568 265/392
+b = 3/5 | c1, c2, c3 = 8/55 7/45 13/80 | doubling (base, X, Y) = 481/605 562/605 125/121
+Both shifts, four root formulas, reciprocity, odd trace factors through 29: OK
+PR 106 range {'pairs': 302, 'solutions': 1027, 'even_modulus': 86, 'imprimitive': 21, 'aligned': 906, 'outside_window': 311, 'both_nonintegral': 121}
+All indices, 3 <= l <= 70, v <= 150 {'pairs': 2414, 'solutions': 5557, 'even_modulus': 482, 'imprimitive': 65, 'aligned': 5063, 'outside_window': 460, 'both_nonintegral': 494}
+Odd doubled-prime transfers through powers 1 to 12: 2400 | positive jumps: 668
+Residue overlaps for 5 <= p < 250 and indices <= 20: 1436
+GCD divisibility conditions for index triples: 27000
+Finite checks only. No analytic input or matching triple certified.
