@@ -1,0 +1,16 @@
+height cost 42233/70400 < 3/5
+synthetic normalized coordinates 2280
+possible before exact Z 47 6 8 9
+possible before exact Z 47 6 27 32
+possible before exact Z 47 6 243 256
+possible before exact Z 47 6 2048 2187
+possible before exact Z 47 6 59049 65536
+possible before exact Z 47 6 524288 531441
+possible before exact Z 47 6 129140163 134217728
+possible before exact Z 47 6 274877906944 282429536481
+possible before exact Z 47 6 68630377364883 70368744177664
+possible before exact Z 47 10 125 128
+possible before exact Z 47 12 524288 531441
+L 47 pairs 32172 retained 11 orientations tested 506 surviving 0
+possible before exact Z 97 6 524288 531441
+L 97 pairs 32172 retained 1 orientations tested 96 surviving 0
