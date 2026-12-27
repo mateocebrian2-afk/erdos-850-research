@@ -1,0 +1,9 @@
+small range and eight-prime slack checks passed
+alpha 1/100 beta 1/256 goal 1/32 squared slack 50467/20480000
+alpha 1/50 beta 0 goal 0 squared slack 281/160000
+counts 3/14 9/392 41/784 checks through 64 groups
+biquadratic identity and 50176 linear factor comparisons
+local sign comparisons 33144
+auxiliary polynomials and nonzero resultants 57
+synthetic cyclotomic splits 2520
+all checks passed
