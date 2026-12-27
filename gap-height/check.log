@@ -1,0 +1,8 @@
+Symbolic identities, discriminants and constant terms: 7
+Integral polynomial expansions across ordered shifts: 12
+Ordered common-difference and divisibility tests: 46986
+Single-position support checks: 756
+Two-position support checks of the radical bound: 16
+Minimum on [1/2,1]: 33/112 at 11/14
+Coefficient for log Z: 11/112
+All finite checks passed.
