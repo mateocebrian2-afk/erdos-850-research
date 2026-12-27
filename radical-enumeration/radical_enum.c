@@ -15,7 +15,9 @@
  * Miller-Rabin, Pollard-Brent in Montgomery form).  A factor of a neighbour is
  * computed only when the radicals found so far still allow R(n) < C n.
  *
- * Usage: radical_enum X C [PARTS PART]   (X <= 4e18, 1 <= C <= 20)
+ * Usage: radical_enum X C [PARTS PART [XLO]]   (X <= 4e18, 1 <= C <= 20)
+ * With XLO only the starts XLO < n <= X are tested (candidates m <= XLO are skipped;
+ * they cannot serve a start n > XLO because n <= m).
  * With PARTS > 1 the run handles every PARTS-th squarefree radical, starting
  * at index PART, so PARTS runs with PART = 0..PARTS-1 together cover all m.
  * Output: counts, and every n <= X with R(n) < C n together with R(n).
@@ -33,6 +35,7 @@ typedef unsigned __int128 u128;
 
 static u64 X, C, LIM;          /* LIM = X + 2 */
 static u64 PARTS = 1, PART = 0, rcount = 0;   /* work split over squarefree radicals */
+static u64 XLO = 0;            /* test only starts n > XLO */
 static u64 *P;                 /* primes up to the radical bound */
 static int NP;
 static u64 rmax;               /* largest r with r^3 < 2 C LIM */
@@ -172,7 +175,7 @@ static void test_m(u64 m, u64 r) {
     for (int off = 0; off <= 2; off++) {
         if (m < (u64)off + 1) continue;
         u64 n = m - off;
-        if (n > X) continue;
+        if (n > X || n <= XLO) continue;
         st_n++;
         u128 bound = (u128)(n % 2 == 0 ? 2 : 1) * C * n;   /* need product < bound */
         u64 oth[2]; int no = 0;
@@ -208,7 +211,7 @@ static u128 cur_need;            /* need u with 2 C u > r^2 */
 
 static void gen_u(int i, u64 u) {
     if (i == cur_k) {
-        if ((u128)2 * C * u > cur_need) test_m(cur_r * u, cur_r);
+        if ((u128)2 * C * u > cur_need && cur_r * u > XLO) test_m(cur_r * u, cur_r);
         return;
     }
     u64 p = cur_ps[i];
@@ -240,15 +243,19 @@ static void gen_r(int start, u64 r, int k) {
 }
 
 int main(int argc, char **argv) {
-    if (argc != 3 && argc != 5) { fprintf(stderr, "usage: %s X C [PARTS PART]\n", argv[0]); return 2; }
+    if (argc != 3 && argc != 5 && argc != 6) { fprintf(stderr, "usage: %s X C [PARTS PART [XLO]]\n", argv[0]); return 2; }
     X = strtoull(argv[1], 0, 10);
     C = strtoull(argv[2], 0, 10);
-    if (argc == 5) { PARTS = strtoull(argv[3], 0, 10); PART = strtoull(argv[4], 0, 10); }
+    if (argc >= 5) { PARTS = strtoull(argv[3], 0, 10); PART = strtoull(argv[4], 0, 10); }
+    if (argc == 6) XLO = strtoull(argv[5], 0, 10);
+    if (XLO >= X) { fprintf(stderr, "XLO must be below X\n"); return 2; }
     if (PARTS < 1 || PART >= PARTS) { fprintf(stderr, "bad part\n"); return 2; }
     if (X < 1 || X > 4000000000000000000ULL || C < 1 || C > 20) { fprintf(stderr, "range\n"); return 2; }
     LIM = X + 2;
     rmax = icbrt_floor((u128)2 * C * LIM);
     if ((u128)rmax * rmax * rmax == (u128)2 * C * LIM) rmax--;   /* strict inequality */
+    /* the exact test multiplies a product below 2*C*n by a radical <= X+4 */
+    if ((u128)2 * C * LIM > (~(u128)0) / (LIM + 2)) { fprintf(stderr, "C*X too large for 128-bit products\n"); return 2; }
     /* sieve primes up to rmax */
     char *s = calloc(rmax + 1, 1);
     P = malloc(sizeof(u64) * (rmax / 2 + 10));
@@ -277,7 +284,7 @@ int main(int argc, char **argv) {
         }
     }
     st_fact = 0;
-    printf("X=%llu C=%llu part %llu of %llu radical bound r<=%llu primes=%d\n", (unsigned long long)X,
+    printf("X=%llu XLO=%llu C=%llu part %llu of %llu radical bound r<=%llu primes=%d\n", (unsigned long long)X, (unsigned long long)XLO,
            (unsigned long long)C, (unsigned long long)PART, (unsigned long long)PARTS,
            (unsigned long long)rmax, NP);
     fflush(stdout);

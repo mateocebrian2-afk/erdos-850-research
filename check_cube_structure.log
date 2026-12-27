@@ -1,0 +1,3 @@
+C=20, n<=10^6: items 1 and 4 hold at all 14 starts with R(n)<20n
+m<=10^6: kappa identity, kappa>=1 and the cube case checked; 61 fourth-power-free cubes
+quality bound at n=4e18: 1.4183

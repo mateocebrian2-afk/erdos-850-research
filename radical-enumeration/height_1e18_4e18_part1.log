@@ -1,0 +1,3 @@
+X=4000000000000000000 XLO=1000000000000000000 C=1 part 1 of 2 radical bound r<=2000000 primes=148933
+squarefree radicals=607938 candidates m=87511097 starts n tested=262533291 neighbour factorisations=175025982 hits=0
+DONE: no n <= X with R(n) < C n
