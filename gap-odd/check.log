@@ -1,0 +1,8 @@
+Sign table, admissible residue checks: 40
+Even L, surviving (Q,G,L) classes modulo (80,4,4): 48
+Endpoint indices in both orientations: 30000
+Exact center indices: 34425
+Trace congruence checks: 5066
+Both rises even after the factorization test: k=1, P=7 mod 12, s odd, a even
+Resultant and interpolation margins: OK
+Finite checks passed. Asymptotic deductions require proof review.
