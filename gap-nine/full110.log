@@ -1,0 +1,6 @@
+D <= 1048576, least or u < 2^257, prime bound 1301
+squarefree D 637460, largest fundamental u bits 8805
+Pell solutions 1311228, records 3490458, sum mod 1000000007 = 616767712
+distinct centers 3473400, radical classes 3257489, candidate pairs 5491946
+radical divides M-N, cumulative counts
+N 80829, N^2-1 20082, M^2-1 0, M 0
