@@ -1,0 +1,7 @@
+b = 3/8 baseline, auxiliary, bounded, gain, R, B_h, B_i B_j: 11/112 377/3832 25/248 9/53648 549/1568 331/1568 431/784
+b = 3/5 baseline, auxiliary, bounded, gain, R, B_h, B_i B_j: 8/55 55/377 19/125 9/20735 306/605 149/484 481/605
+Pointwise inequalities on rational grid: 23012 instances
+Trace ratios, both opposite substitutions, integral quartics, 6400 valuation pairs: OK
+Aligned Pell levels: 906 across 302 local pairs
+Extra representations outside both prescribed signs: 121
+The finite checks do not prove the analytic estimates or a global match.
