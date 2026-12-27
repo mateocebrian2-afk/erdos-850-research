@@ -1,0 +1,15 @@
+even (h+1)(k+2)*difference = 3*j**3/8 + 13*j**2/4 + 15*j/2 + 2
+odd (h+1)(k+2)*difference = 3*j**3/8 + 3*j**2 + 15*j/2 + 2
+Section 6 inequalities hold for 2<=k<=2000; theta(2), theta(3) = 3/8 4/15
+k=3 refinement: 2+E-(1+6(1-3E)) at E=5/19 -> 0 ; (5-7E)/12 - E -> 0 ; B-E -> -1/19
+k=2 A=1 sum=1 exponent=7/16
+k=2 A=3/2 sum=1 exponent=3/5
+k=2 A=2 sum=1 exponent=11/16
+k=3 A=1 sum=1 exponent=5/16
+k=3 A=3/2 sum=1 exponent=16/35
+k=3 A=5/3 sum=1 exponent=349/693
+k=3 A=2 sum=1 exponent=16/27
+k=3 A=5/2 sum=1 exponent=5/7
+k=3 A=3 sum=1 exponent=4/5
+k=3 A=4 sum=1 exponent=6/7
+Theorem 2 weights (k<30) and general-A weights (5<=J<40): sums exactly 1

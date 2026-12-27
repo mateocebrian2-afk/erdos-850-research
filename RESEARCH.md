@@ -641,6 +641,24 @@ Allow separate weighted orders at each of the three positions, including one-sid
 
 The argument uses 16 groups and 46 intervals. For two endpoint rises with no falls beyond three the center supplies an integer $c=N^3/M$. Excluding $c=1$ by the matching condition, one obtains $\operatorname{lcm}(N-1,N+1)\mid(c-1)^3$ and $M<2^{1/3}N^{7/3}$. For the adjacent pair the current upper bound is $M<N^{51/20}$. The intervening ranges remain open.
 
+## Two Taylor conditions and the fifth powers in adjacent entries
+
+**Both endpoints beyond three, 26 December 2026.** Under $2r\le5s$ at every prime occurrence, [the proposed argument](BOTH_ENDPOINTS.md) forces $s>3r$ at three distinct primes, one per position. It combines 83 intervals with an exact sieve using the fifth powers in the two neighbors. If either endpoint has all $3s\le10r$, then [additional estimates](ENDPOINT_ALTERNATIVE.md) require a rise beyond $7/2$ at the center and beyond $16/3$ at the center or the other endpoint. The latter note also gives $F_3D_K^{2/K}>M^{2/K}/26$ for all matches and $K\ge2$ without a fall restriction. [Polynomial checks](check_both_endpoints.log) · [Second calculation](audit_both_endpoints.log) · [Sieve](cube_sieve.log) · [Second sieve](audit_cube_sieve.log). Independent mathematical review is pending.
+
+For an endpoint $x$ with upper partner $y\mid x^3$, charge the loss from the extra Taylor condition at the two neighbors to the product of their maximal fifth-power roots. At moderate heights, large products force a sparse family of simultaneous congruences for $x$. Two sieves checked the same 12,039,384 oriented candidates. The primary computation also treats small centers and the strengthened endpoint bound when $N\le2^{27}$. The case of an endpoint in $(3,10/3]$ at larger heights remains open, as do larger simultaneous rises and unrestricted falls.
+
+## Lifting both endpoint congruences
+
+**A rise beyond ten thirds at an endpoint, 26 December 2026.** If every lower multiplicity is at most $5/2$ times the upper one, the [proposed divisibility argument](ENDPOINT_LIFT.md) forces $3s>10r$ at some prime of at least one endpoint. The product of the two upper endpoint entries after removing their gcds with the corresponding lower cubes exceeds $N^{4/13}$ for $N\ge32$. Here $N$ is the lower center. The first claim uses a [small finite check](check_endpoint_lift.log) with a [separate direct audit](audit_endpoint_lift.log). Independent mathematical review is pending.
+
+The proof records $w_i=\gcd(g_i^2,b_i)$ at each endpoint. The linear forms at the two endpoints give the same residue after adding the corresponding quadratic terms. The resulting integer $Z=3t^2(N^2-1)-4A(A+t)$ is divisible by the product of the two $w_i$, the reduced endpoint denominators and $\gcd(3,v)$. The sign of $Z$ separates the two estimates. Which endpoint carries the stronger rise and whether both must do so remain open.
+
+## Three simultaneous rises and the product of their excesses
+
+**Three simultaneous rises, 26 December 2026.** If no lower multiplicity exceeds $5/2$ times the upper one and the smaller start is at least $2^{27}$, the [proposed certificates](THREE_RISES.md) require a rise beyond $11/4$ at each endpoint and beyond three at the center, at three distinct primes. [Verification](check_rises.log) and [second calculation](audit_rises.log). The [product argument](RISE_PRODUCT.md) gives $F_2D_{5/2}^{16/27}>M^{35/27}/24$ for all matches with $M>N\ge3$, where $F_2$ measures rises beyond two and $D_{5/2}$ measures falls beyond $5/2$. It also treats primes outside any fixed finite set. [Algebra checks](check_rise_product.log). Independent mathematical review is pending.
+
+The positional proof treats one choice of position at a time, leaving the other two upper multiplicities unrestricted. The product proof combines two congruences from the common difference before taking absolute values. Both approaches allow all three rises to occur. The fixed-set estimate in Section 4 of RISE_PRODUCT.md uses the earlier proposed multiplicity integral from [PR 79](https://github.com/mateocebrian2-afk/erdos-850-research/pull/79), which targeted a research branch, and the theorem of Bugeaud, Evertse and Győry on the part supported on a fixed set of primes. The explicit estimates are independent of these inputs.
+
 ## Successive central quotients
 
 **Central quotient for two endpoint rises, 26 December 2026.** The [proposed descent](CENTER_DESCENT.md) applies to matches with $M=y+1>N=x+1\ge2^{27}$, no fall beyond three and no central rise beyond three. It gives $11/9<\log_N M<1.964$ and excludes $0.61\le M^3/N^5\le1.64$. The reduced denominator of $M/N$ must exceed one. The proof combines two endpoint divisibilities with the reduced central ratio, the Catalan–Mihăilescu theorem and the integral points on $Y^2=X^3+4$. [Exact checks](check_center_descent.log). Independent review is pending.
@@ -678,3 +696,27 @@ Use the six integral functions of size $N^{4+o(1)}$ and the slow parameter $D$. 
 **Crossed cubic quotients, 26 December 2026.** Under the [central descent assumptions](CENTER_DESCENT.md), the [proposed congruences](CROSSED_PRIMES.md) reconstruct $N,M,D$ from $U,V$. With exactly two primes in the reduced fraction $U/V$, the odd radical of $UV$ must exceed $2^{34}$. A [primary search](check_crossed_primes.log) and [second implementation](audit_crossed_primes.log) covered 2,893,843,384 prime pairs. The finite exclusion does not cover arbitrary additional primes in the quotients. Independent review is pending.
 
 The identity retains the full upper valuation at odd primes, with an extra power at 3. In the critical regime with one growing exceptional prime per endpoint, each side must separately recover the same $D$ and $N$ even if other bounded rises occur. For the two-prime reduced fraction, the bound on the odd radical implies $M^3/N^5<2^{-32}$ or $M^3/N^5>2^{32}$. The finite proof uses the basic crossed congruences and the two-logarithm estimate of [PRIME_CONCENTRATION.md](PRIME_CONCENTRATION.md). The full reconstruction remains available beyond the search range.
+
+## 26 December 2026 · Short intervals and four independent ratios
+
+**Independent square and cube classes, 26 December 2026.** The [proposed proof](PRIMITIVE_PAIRS.md) shows that the four adjacent ratios within two matching triples are independent modulo squares and modulo cubes. In particular the product of all six entries cannot be a cube. At least two positions must each have two primes with different ratios of final to initial multiplicity. For arbitrary $m>n\ge2^{27}$ and $d=1,2$ the two ratios $(n+d)/n,(m+d)/m$ are independent modulo rational $k$-th powers for every odd prime $k$. The application to smaller starts uses the previous exclusion. [Exact checks](check_primitive_pairs.log). Independent mathematical review is pending.
+
+The Padé argument compares a rational root of a product or quotient with a fractional power of the shorter step ratio. Using two consecutive orders avoids equality with the approximant outside four small cases. For the cubic classes of a whole triple, the four projective directions all have representatives of the form $1+2/t$. The square case uses common primes of Pell solutions for different choices of positions.
+
+The main unresolved issue is how to exclude matches satisfying all these independence conditions. Neither rank four nor primitivity alone contradicts equality of the three supports.
+
+## 26 December 2026 · Counting after removing common valuation ratios
+
+**Counting matching pairs, 26 December 2026.** The [proposed proof](VALUATION_COUNT.md) gives at most $X^{5/19+o(1)}$ matching ordered pairs of triples with both starts at most $X$, and $X^{3/8+o(1)}$ for two positions. If only one start is bounded by $X$, the count is $\ll X\exp(-c(\log X)^{1/3}(\log\log X)^{2/3})$ for some $c>0$, already for two positions. These bounds use no abc estimate. The note also explains why the earlier local tests can coexist with independent power classes. [Checks](check_valuation_count.py) and [output](check_valuation_count.log). Independent mathematical review is pending.
+
+The identity in Section 2 removes a whole group of primes at one position and restricts the adjacent one. The unrestricted estimate uses Matveev and the removal of one prime. For bounded heights, a weighted inequality controls the size of the remaining radical. Recording selected prime powers by the Chinese remainder theorem yields the sharper exponents in Section 6.
+
+Section 8 adapts the earlier local obstruction to keep the four adjacent ratios independent modulo every prime degree. A global solution still needs to exploit exact consecutiveness beyond these congruences. The counting results permit individual exceptions.
+
+## 26 December 2026 · The common difference and a quarter exponent
+
+**The common gap, 26 December 2026.** The [proposed counting proof](GAP_COUNT.md) gives $A_3(X,X)\le X^{1/4+o(1)}$ for both starts at most $X$, improving the previous $5/19$ exponent. For an [individual match](COMMON_GAP.md) with smaller start at least $10^8$, if no multiplicity falls by a factor above $5/2$, all three positions must have a rise beyond two. If one position has no such rise, a fall beyond $17/7$ occurs at another position. With three integral ratios the gap parameter $t=2(M-N)/(N^3-N)$ must have $\omega(t+1)\ge3$, using the earlier independence and smaller-start results. The notes also treat two families by negative Pell equations. [Checks](check_common_gap.py) and [output](check_common_gap.log). Independent mathematical review is pending.
+
+The counting proof records the normalized difference and the primes of decreasing multiplicity. A fourth-power case requires changing to the smaller member to select the moduli. Neither this estimate nor the individual inequalities assume abc. Section 2 of COMMON_GAP.md uses the earlier proposed independence result. Its extension below the stated height uses the separate smaller-start computation.
+
+The remaining difficulty is to exclude a single pair with all three rises beyond two, or with a sufficiently large fall at another position. The count alone cannot exclude either configuration. The restrictions on the multiplier in Sections 2 and 3 of COMMON_GAP.md do not apply to arbitrary rational ratios.

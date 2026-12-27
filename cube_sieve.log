@@ -1,0 +1,10 @@
+ten thirds N=3..134217728 cube-bearing endpoints=45122024 tests=258 divided=4 survivors=0
+centers=3..134217728 candidates=134217726 tests=98 max=42 divided=1 survivors=0
+lo=1 hi=22 e=0 step=+1 CRT=4194302 canonical=4194302 unique=25 tests=135 max=41 divided=8 survivors=0
+lo=1 hi=22 e=0 step=-1 CRT=4194300 canonical=4194300 unique=49 tests=229 max=104 divided=14 survivors=0
+lo=22 hi=26 e=12 step=+1 CRT=116865 canonical=110772 unique=2 tests=2 max=1 divided=0 survivors=0
+lo=22 hi=26 e=12 step=-1 CRT=116863 canonical=110772 unique=4 tests=4 max=1 divided=0 survivors=0
+lo=26 hi=34 e=8 step=+1 CRT=196186 canonical=186309 unique=0 tests=0 max=0 divided=0 survivors=0
+lo=26 hi=34 e=8 step=-1 CRT=196166 canonical=186300 unique=1 tests=1 max=1 divided=0 survivors=0
+lo=34 hi=56 e=6 step=+1 CRT=1605705 canonical=1528845 unique=0 tests=7 max=7 divided=0 survivors=0
+lo=34 hi=56 e=6 step=-1 CRT=1604513 canonical=1527784 unique=0 tests=2 max=2 divided=0 survivors=0

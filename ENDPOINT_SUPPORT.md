@@ -45,7 +45,7 @@ Also $N\equiv M\equiv-i\pmod p$, so $N^5/M^3\equiv1\pmod p$. This proves $p\mid 
 
 At an odd prime giving such a rise, $s>3r$ and $\nu_p(e)=2r$. If $p\ne5$, then $\nu_p(N^5-M^3)=r$ by expanding both powers at $-i$ and using $p\nmid5$. The two terms in the identity for $D-4$ have different valuations, so $D\ne4$. Consequently if $D=4$, the only possible odd prime for either rise is 5. It cannot divide both endpoints, so one rise has to occur at 2.
 
-This forces odd centers. Since $d^2h=4$ and $N^2=ab^3h$ is odd, $h=1$ and the coprime odd integers $a,b$ are both squares. Thus $8\mid a-b$. At a rise at 2 we have $s>3r$, so $r=\nu_2(a-b)\ge3$. The other lower endpoint has valuation one. Therefore $\nu_2(e)=1+3r-(r+1)=2r-1$. The first term in the identity for $D-4$ has valuation $r+2$, using the odd derivative of the fifth power. The second has valuation $2r+1>r+2$. Again $D\ne4$.
+This forces odd centers. Since $d^2h=4$ and $N^2=ab^3h$ is odd, $h=1$ and the coprime odd integers $a,b$ are both squares. Thus $8\mid a-b$. At a rise at 2 we have $s>3r$, so $r=\nu_2(a-b)\ge3$. The other lower endpoint has valuation one. Therefore $\nu_2(e)=1+3r-(r+1)=2r$. The first term in the identity for $D-4$ has valuation $r+2$, using the odd derivative of the fifth power. The second has valuation $\nu_2(e)+\nu_2(e-4b^3)=2r+2>r+2$. Again $D\ne4$. (An earlier version gave $2r-1$ and $2r+1$ here; the conclusion is unchanged.)
 
 ## 3. Separation and growth
 
