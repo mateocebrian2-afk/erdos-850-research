@@ -1,0 +1,6 @@
+n = 10 | delta/P = 262/45 | patterns = 42
+  excluded simplices = 545 | maximum depth = 15
+  Omega <= 9
+n = 11 | delta/P = 59/9 | patterns = 56
+  excluded simplices = 548 | maximum depth = 15
+  Omega <= 10

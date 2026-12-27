@@ -156,7 +156,7 @@ Let $f_{\rm out}(u)$ count with normalization $\log y/y$ the primes in $Y_iY_j$ 
 $$
 \liminf f_{\rm out}(u)\ge(1-u-\pi)_+ . \tag{10}
 $$
-In the ratio $Y_j/Y_i$ keep each prime of $\mathcal E$ as one generator. Their number is $o(y)$, since the weights are positive and tend to infinity with $p$. Keep individually also the $l$ primes counted in $f_{\rm out}(u)$. By (6), primes outside $J(S)$ divide $Z c_*$, so their log sum is $O(H)$. Group everything else into a single rational generator of logarithmic height $O(H x^u)$, including the whole contribution of $J_{\rm rem}$. A trivial generator can be omitted.
+In the ratio $Y_j/Y_i$ keep each prime of $\mathcal E$ as one generator. Their number is $o(y)$, since the weights are positive and tend to infinity with $p$. More explicitly, for any fixed $K>0$ only finitely many primes have weight below $K$, and the count of all others is at most the total weight divided by $K$. Divide by $y$ and then let $K\to\infty$. Keep individually also the $l$ primes counted in $f_{\rm out}(u)$. By (6), primes outside $J(S)$ divide $Z c_*$, so their log sum is $O(H)$. Group everything else into a single rational generator of logarithmic height $O(H x^u)$, including the whole contribution of $J_{\rm rem}$. A trivial generator can be omitted.
 
 The negative log distance from 1 of the ratio is $\log Y_i=x+o(1)$. Apply Pastén's Theorem 2.1(i) to the indicated generators and use arithmetic-geometric mean for the $l$ heights. Taking logs gives
 $$
