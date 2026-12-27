@@ -1,0 +1,3 @@
+D <= 268435456 | M < 2^128 | u < 2^129
+solutions 7786070 | records 20786256 | sum mod 1000000007 = 73044544
+pair 20506897 | third (one prime or direct) 145241 | third (cofactor bound) 134118 | unresolved 0
