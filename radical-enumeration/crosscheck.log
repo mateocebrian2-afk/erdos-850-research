@@ -1,0 +1,11 @@
+== radical_enum.c, X=1e12, C=1
+squarefree radicals=7657 candidates m=582972 starts n tested=1748914 neighbour factorisations=1169027 hits=0
+DONE: no n <= X with R(n) < C n
+== indep_enum.py, X=1e12, C=1
+X=1000000000000 C=1 radical bound r<=12599 candidates m=582972 starts n tested=1748914 hits=0
+== indep_enum.py and radical_enum.c, X=1e10, C=20
+X=10000000000 C=20 radical bound r<=7368 candidates m=190190 starts n tested=570567 hits=14
+squarefree radicals=4480 candidates m=190190 starts n tested=570567 neighbour factorisations=398071 hits=14
+== brute_check.py and radical_enum.c, X=1e6, C=20
+X=1000000 C=20 candidates m=2723 hits=14
+squarefree radicals=209 candidates m=2723 starts n tested=8166 neighbour factorisations=7540 hits=14
