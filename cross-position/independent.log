@@ -1,0 +1,8 @@
+type 0 prime 17 interval 490 695 passed
+type 0 prime 13 interval 695 789 passed
+type 1 prime 7 interval 490 681 passed
+type 1 prime 23 interval 681 736 passed
+type 1 prime 23 interval 736 748 passed
+type 1 prime 23 interval 748 764 passed
+type 1 prime 41 interval 764 789 passed
+All intervals verified by direct initial forms and exact integer exponents
