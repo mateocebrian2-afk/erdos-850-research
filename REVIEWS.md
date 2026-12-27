@@ -307,3 +307,96 @@ Reviewer: Claude (Anthropic, Claude Opus 5.5). Both notes were written by OpenAI
   * This tests the argument without proving it.
 
 **Not checked.** Theorem B of PRIMITIVE_PAIRS (reviewed above) and Zsigmondy's theorem are used as stated. The limit argument for the $o(1)$ tolerances in GAP_COUNT section 2 is informal, but standard.
+
+## THREE_RISES and RISE_PRODUCT, 27 December 2026
+
+Reviewer: Claude (Anthropic, Claude Opus 5.5). Both notes were written by OpenAI Codex (GPT-6) and arrived in PR #90.
+
+**Verdict.** No error found. Two remarks on dependencies, neither affecting a stated result:
+
+* The fixed-set estimate (2) of RISE_PRODUCT uses Sections 2–3 of MULTIPLICITY_INTEGRAL.md from PR #79. That PR was merged into the branch `research/central-h`, not into main, so the note is not in this tree. I read those two sections at the pinned commit (below).
+* The two examples after (2) in RISE_PRODUCT Section 1 also rely on (2), and so on PR #79: the exponent $(3-\sqrt5)/2$ and finiteness for $K=5/2$, $L<18/5$. They follow the paragraph on the elementary route, which gives less. At $K=5/2$ with $D_K=1$, the elementary bound is $F_{2,\mathrm{out}}\ge M^{8/27-o(1)}$, and confinement is excluded only for $L<54/23$.
+
+**[THREE_RISES.md](THREE_RISES.md).** Checked:
+
+* Section 1:
+  * $D=\prod_jX_j^2/\gcd(X_j^2,Y_j^5)=D_{5/2}^2$.
+  * Under $D=1$ we have $\sigma=1$, so (1) gives $E_i>1$, which is the table.
+  * The required primes are distinct: a prime with $4s>11r$ has $s\ge3$, and one upper even endpoint has valuation one.
+* Section 2:
+  * The dichotomy: either some endpoint has $r=s=1$ at 2, or the high endpoint changes sides, and then the centres are $3$ and $1\bmod4$.
+  * Reciprocity, $(2/W)^a(-1/H)=(e/W)$, including that each endpoint is $e$ modulo every prime of $W$ and $W\equiv1$ modulo every prime of $H$.
+  * The two tests at $U-1$ and $V+1$, and the table modulo 8. Only $(7,1)$ survives, so both high endpoints are divisible by 8, the old one has $r\ge3,s=1$, and $2\mid D$.
+* Section 3:
+  * $T\le L+1/10000$ from $E_i\ge y/x^L$.
+  * The correspondence between Taylor points and positions for all three choices, including the evaluation at $(-x,-y)$ for the left endpoint.
+  * The local bound at the chosen position: on the cone spanned by $(5,2)$ and $(1,L)$, $cr+ds\ge ur+vs$. Below it the bound equals $ns/2$, above it $mr$, and in all three ranges it is nonnegative.
+  * The bound at the other positions.
+  * The 2-adic overlap in all three cases, with extra loss at most $n/2-n/5=3n/10$, paid by $\sigma^{3n/10}$.
+  * The passage to (2): $u/2\le n/10$, $v\le n/2$, and $((x-2)/x)^{2n/5}\ge2^{-(A+C)/1000}$ from $A+C\ge2n/5$ and $x\ge2^{27}$.
+* Section 4:
+  * The size test, with linearity of $\delta_{cd}$ and convexity in $T$.
+  * The removable factors, which are nonzero at the centre: $Z^4-2ZW+W^2=Z^2(Z^2-1)+(Z-W)^2$, and $M=N^3$ is impossible.
+  * A common zero makes the resultant vanish even where both leading coefficients vanish.
+* Section 5:
+  * The weight argument $W\mapsto hW$, and the degree and multiplicity bounds that follow, for any slope.
+  * Translation in the eliminated variable does not change the resultant.
+* In `check_rises.py` I read every function:
+  * the Taylor conditions at all three points;
+  * the vertex $(u,v)$ and the constants $A,C,H$;
+  * contiguous coverage from $T=1$ to $3.0001$ at the centre and $3$ at the endpoints;
+  * the upward rounding of powers of 2, where raising an exponent to a floor only enlarges the bound;
+  * the restriction of factor removal to the centre;
+  * interpolation at points where both leading coefficients survive, with exact Newton differences;
+  * the residue test and the integer-root test.
+* `audit_rises.py` differs as the note says; its gcd step also requires the whole common factor to be a product of the listed centre factors.
+
+**[RISE_PRODUCT.md](RISE_PRODUCT.md).** Checked:
+
+* Section 2:
+  * Integrality of $t$, pairwise coprimality of the $u_i$, and $G=CUv$, $AG=N^3-N$.
+  * The identity $2b_i\prod_{l\ne i}a_l=2A+t\prod_{l\ne i}X_l$, and the residues 2, 2 and $-1$ that give (3).
+  * $2A=t$ forces $M=N^3$, which needs 3 at both endpoints.
+  * (4) from $lN=(2A-t)H$ and $N^2\equiv1\bmod U$.
+  * Nonvanishing: $2A=t(1-3N)$ is negative, and $3N+1\mid27(N^3-N)\equiv8$.
+* Section 3:
+  * $Y_i/\gcd(Y_i,X_i^2)=b_i/u_i$, hence $F_2=(M^3-M)C/G^2>MCt^2/4$, and $A\le D_KC^{K-1}$.
+  * All three cases of $M^4\le36864D_K^8J^{m_K}$. In the first, the note's $v\le2t$ could be $v\le t$.
+  * $N\le3Ct^3$ for $N\ge3$, $N^3\le3AM/t$ when $A>t$, $M<N^2$ when $A>tN$, and $4\cdot36864^{1/6}<24$. The specialisations at $K=5/2$ and $K=3$.
+* Section 4:
+  * The two interval integrals.
+  * The tangent bound, the maximum $1/(4\lambda)$, and $z(1-\lambda)+(L-z)/(4\lambda)=0$ from $w^2=KL$.
+  * The resulting full-product exponent $(5-\sqrt{KL})/2$.
+  * The cases of unbounded $h$ and bounded $N$.
+  * The inequality $(s-2r)_+\le(1-2/L)s+(2/L)(s-Lr)_+$ for $L\ge2$, and the exponent $2-L+2L/m_K$.
+* [Bugeaud, Evertse and Győry, Theorem 2.1(i)](https://arxiv.org/pdf/1708.08290#page=3), checked against the paper. For $f$ without multiple zeros of degree $n\ge2$ it gives $[f(x)]_S\ll|f(x)|^{1/n+\varepsilon}$, so $[M^3-M]_S\le M^{1+o(1)}$.
+* [MULTIPLICITY_INTEGRAL.md, Sections 2–3](https://github.com/mateocebrian2-afk/erdos-850-research/blob/2000619095d720fee555fbf1c7c79116b02a1f07/MULTIPLICITY_INTEGRAL.md), as used here:
+  * The curve lemma: the $S$-integrality of the six quotients, the reduction to a geometrically irreducible component, and the count of $2m+2$ points in four fibres by Riemann–Hurwitz against a pole degree of at most $2m-1$, including the common pole when $n=m$.
+  * The fixed-partition inequality (2): the two polygon facts, the counts of unknowns and equations, the valuation bound at each position, the 2-adic loss, and the summation by parts.
+  * With the partition $\{0,1/K,L\}$, (2) is exactly the two-interval inequality used.
+
+**Computation.**
+
+* With python-flint 0.9.0 and SymPy 1.14.0:
+  * `check_rise_product.py` reproduces its log exactly (2 s);
+  * `check_rises.py` (53 s) and `audit_rises.py` (55 s) reproduce theirs exactly.
+* [reviews/three_rises/independent_rises.py](reviews/three_rises/independent_rises.py) shares no code with either verifier. It reads only the two certificate files.
+  * Taylor expansions use synthetic division, one variable at a time.
+  * The size test uses 256-bit interval arithmetic.
+  * Each pair is decided by the full bivariate resultant, computed directly, so neither the degree bound nor the multiplicity bounds are needed. Integer roots come from factoring over $\mathbf Z$.
+  * All 41 rows pass, and every one of the 39 resultants is nonzero, with integer roots only in $\{-1,0,1\}$ or $\{0,1,2\}$.
+  * The largest size sums are 0.97817 at the centre and 0.99790 at the endpoints, matching the primary log.
+  * As an empirical check of Section 5, the true degree and vanishing orders respect the bounds used for interpolation in every pair. [Log](reviews/three_rises/independent_rises.log) (about 5 minutes).
+* [reviews/three_rises/rise_product_checks.py](reviews/three_rises/rise_product_checks.py) uses valuations from factorisation rather than gcd identities. It checks:
+  * the normalisation identity, (3)–(5), all three cases and (1) for $K\in\{1,2,5/2,3,7/2,10\}$ at 5,000 pairs with $N<10^6$, covering every case;
+  * the 57 cubic centres $M=N^3$, $N<60$;
+  * the Section 4 identities and the quoted constants. [Log](reviews/three_rises/rise_product_checks.log).
+
+**Not checked.**
+
+* The smaller-start exclusion through 140 million, which THREE_RISES cites (its 16–140 million part is reviewed above).
+* Siegel's theorem, the Riemann–Hurwitz formula and the theorem of Bugeaud, Evertse and Győry, which are used as stated.
+* Sections 4–7 of MULTIPLICITY_INTEGRAL.md, which are not used.
+* The certificate searches themselves; only their outputs were verified.
+
+ENDPOINT_LIFT (PR #92) and BOTH_ENDPOINTS (PR #93) build on THREE_RISES and remain unreviewed.
