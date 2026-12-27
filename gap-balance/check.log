@@ -1,0 +1,10 @@
+b = 3/8 | base, d=1, d=2, individual d=1: 11/112 5/48 19/176 13/128
+  third: 9/784 27/784 25/392 | opposite doubled radical: 331/1568 349/1568
+b = 3/5 | base, d=1, d=2, individual d=1: 8/55 7/45 13/80 37/245
+  third: 9/484 27/484 217/2420 | opposite doubled radical: 149/484 79/242
+One-sided cases: 3120/21449 3011739/20704310 | gain: 8/1179695
+Mixed count inequality on rational grid: 2424
+Valuation pairs 1 <= r,w <= 150: 22500 OK
+Consecutive pairs, both local targets and T integrality: 19306
+Finite local example: 361132225521534938800367341225 361132225521534938800464338125 T = 1, all six indices 1, unmatched at 23
+Finite checks only. No analytic estimate or global match certified.
