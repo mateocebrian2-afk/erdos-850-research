@@ -1,0 +1,14 @@
+H lower 0.0190670439
+L1 upper 0.0472710921
+V2 upper 0.0426257460
+G upper 0.4147254814
+Phi upper 1.4415020980
+A upper 0.7893493518
+before credits upper 2.2308514497
+K+J/2 <= 0.6413451398
+Ordinary primes passed for both positions through 12.
+2 center <= 0.1969560362
+2 outer <= 0.1692492965
+3 center <= 0.1809767078
+3 outer <= 0.1947920870
+All directed comparisons passed. Spectral input not checked.
