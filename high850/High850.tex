@@ -1,0 +1,1219 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools}
+\usepackage[top=24mm,bottom=25mm,left=26mm,right=26mm]{geometry}
+\usepackage{xcolor,booktabs,titlesec,fancyhdr,microtype,hyperref}
+\definecolor{ink}{HTML}{143449}
+\definecolor{accent}{HTML}{085B70}
+\definecolor{muted}{HTML}{435969}
+\hypersetup{pdftitle={Unequal successor exponents},pdfauthor={Mateo Cebrian Fraile},colorlinks=true,urlcolor=accent,linkcolor=accent}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\sffamily\small\color{ink}ERD\H OS \#850 \quad / \quad UNEQUAL EXPONENTS}
+\rhead{\sffamily\small\color{accent}RESEARCH DRAFT}
+\lfoot{\small\color{muted}Mateo Cebrián Fraile \quad $\cdot$ \quad 29 December 2026}
+\rfoot{\sffamily\color{ink}\thepage}
+\setlength{\headheight}{15pt}
+\titleformat{\section}{\Large\bfseries\sffamily\color{ink}}{\thesection}{.65em}{}
+\titleformat{\subsection}{\large\bfseries\sffamily\color{accent}}{\thesubsection}{.65em}{}
+\newtheoremstyle{numbered}{9pt}{8pt}{\normalfont}{}{\color{accent}\sffamily\bfseries}{.}{.45em}{}
+\theoremstyle{numbered}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\setlength{\parskip}{3pt}
+\setlength{\parindent}{1.2em}
+\setlength{\emergencystretch}{1.5em}
+\widowpenalty=10000 \clubpenalty=10000
+\allowdisplaybreaks[1]
+\linespread{1.035}\raggedbottom
+\begin{document}
+\pdfbookmark[1]{Results}{results}
+{\noindent\fontsize{23}{26}\selectfont\bfseries\sffamily\color{ink}Unequal successor exponents\\in the class 8 modulo 24\par}
+\vspace{7pt}
+{\noindent\sffamily\large Mateo Cebrián Fraile\par}
+\vspace{9pt}
+\noindent\textbf{Abstract.}
+In one configuration of Erd\H os problem \#850, exactly one successor
+contains a single factor of the shared prime $q$. If its center is
+the larger one, we prove that the smaller center divides it and reduce
+the odd-prime exponents to ten triples.
+With the order reversed we obtain a separation by a factor of seventeen
+under additional assumptions. An independent descent proves that
+the two exponents in the second successor are coprime.
+
+\section{Setting and results}
+Write $S(n)$ for the set of primes dividing $n$. Consider distinct
+positive centers $X,Y\equiv8\bmod24$ with $S(X+i)=S(Y+i)$ of size
+at most two for $i=-1,0,1$. Throughout we work in the branch
+\begin{equation}\label{branch}
+\begin{aligned}
+ X&=2^ap^b,& X+1&=3^r q,\\
+ Y&=2^cp^d,& Y+1&=3^t q^u .
+\end{aligned}
+\end{equation}
+Here $p\ge5$, $q\ge11$ are primes. The exponents are positive,
+$a,c\ge3$, $b$ is even, $a,d,u$ are odd, $u\ge3$ and $r\equiv t\bmod2$.
+We also use the structural fact that every predecessor prime is
+$1\bmod3$ and $\pm1\bmod8$. This follows from
+\texttt{six\_prime\_shape} in the earlier project file \texttt{Structure850.lean},
+included with its dependency. Equivalently one may take this local
+condition as a hypothesis. Write
+\[
+ x=\log(X+1),\quad y=\log(Y+1),\quad P=\log p,\quad Q=\log q,
+ \quad \lambda=\log2,\quad \mu=\log3 .
+\]
+
+\begin{theorem}[Computer-assisted]\label{main}
+If $X>Y$, then $a>c$ and $b>d$. In particular $Y\mid X$.
+With $k=\lfloor(b-1)/d\rfloor$, we also have $ku\le60$ and $b+kd\le81$.
+\end{theorem}
+
+Corollary~\ref{few} sharpens this to two pairs $(b,d)=(2,1),(8,1)$,
+with eight and two possible values of $u$ respectively.
+Lemma~\ref{lem:power-pell} proves $\gcd(t,u)=1$ in either order.
+Theorem~\ref{thm:seventeen} together with Section~\ref{sec:small17}
+gives $d>17b$ whenever $Y>X$, $c<a$ and $t\ge r$, at every height.
+These are partial results. The assumption that $q$ occurs once in
+$X+1$ is imposed here. We make no appeal to the earlier modular
+argument for locating that exponent.
+\newpage
+\section{Coprime exponents in the second successor}\label{sec:power-pell}
+\begin{lemma}\label{lem:power-pell}
+Let $p\ge5$ and $q\ge11$ be primes, and let all exponents below be
+positive integers. Suppose
+\[
+ X=2^a p^b,\quad Y=2^c p^d,\qquad
+ X+1=3^r q,\quad Y+1=3^t q^u,
+\]
+where $a,c\ge3$, $a$ is odd, $b$ is even, $d$ is odd, $u\ge3$ is odd, and $r\equiv t\bmod2$.
+Then $\gcd(t,u)=1$.
+\end{lemma}
+
+The proof uses only these factorizations and congruences. In particular
+it needs neither an ordering of $X,Y$ nor any condition on the
+predecessors. We will not need to exclude the prime 7.
+
+\begin{proof}
+Suppose an odd prime $n$ divides $t$ and $u$. Put $j=t/n$,
+$v=u/n$ and $V=3^j q^v$. Then
+\[
+ 2^c p^d=(V-1)R,\qquad R=1+V+\cdots+V^{n-1}.
+\]
+As $R>1$ is odd, it is a power of $p$. If $p\mid V-1$, then
+$R\equiv n\bmod p$ forces $p=n$. Lifting the exponent gives
+$\nu_p(R)=\nu_p(n)=1$, contrary to $R>n$. Hence
+\[
+ T=2^c,\qquad V=T+1,\qquad p^d=R.
+\]
+
+\medskip
+\noindent\textbf{The possible values of $c$.}
+Since $3\mid V$, the exponent $c$ is odd. For every odd $e\ge5$,
+lifting at 3 gives $3^{\nu_3(2^e+1)}=3^{1+\nu_3(e)}\le3e<2^e+1$.
+If such an $e$ properly divides $c$, both 3 and $q$ therefore divide
+$2^e+1$. Put $h=c/e>1$. Lifting at both primes shows that
+$(2^c+1)/(2^e+1)$ divides $h$. This is impossible, since for
+$w=2^e\ge32$ and odd $h\ge3$ the quotient
+$(w^h+1)/(w+1)$ exceeds $w^{h-1}/2>h$. The only odd composite
+remaining is 9, and $c=3$ would give $V=9$. Thus $c$ is a prime
+at least 5 or $c=9$.
+
+\medskip
+\noindent\textbf{The exponent of $q$ in $V$.}
+For prime $c\ge5$, we have $j=1$ and
+\[
+ q^v=\frac{2^c+1}{3}=\frac{(-2)^c-1}{(-2)-1}.
+\]
+If $v>1$, this would be a solution of the Nagell--Ljunggren
+equation with base $-2$. Proposition~1 of
+\href{https://doi.org/10.1007/s00605-015-0748-1}{M.~A. Bennett and
+A.~Levin, \emph{The Nagell--Ljunggren equation via Runge's method}},
+Monatsh. Math. \textbf{177} (2015), 15--31, p.~16, requires the
+absolute base to be at least $10^4$ outside four listed solutions.
+None has base $-2$. For $c=9$ we have $V=513=3^3\cdot19$.
+In both cases $v=1$, and $j$ is odd.
+
+\newpage
+\noindent\textbf{The order of 2 and divisibility of $a$.}
+We have $\operatorname{ord}_q(2)=2c$. Indeed $2^c\equiv-1\bmod q$,
+so in the prime case the only other possibility would be order two.
+For $c=9$, $2^3\not\equiv-1\bmod19$ excludes the proper possibilities
+two and six. Also $p^d=R\equiv1\bmod q$ and
+$2^a p^b\equiv-1\bmod q$. Raising the last congruence to $2d$ gives
+$c\mid ad$.
+
+We show $\gcd(c,d)=1$. If $c$ is prime and $c\mid d$, write
+$Y=W^c$ with $W=2p^{d/c}$. Then $3\mid W+1$ and lifting gives
+$\nu_3(W+1)=\nu_3(Y+1)=n$, since $c\ne3$ and $j=1$. Thus
+$W\ge3^n-1>(5/2)^n$. But $(5/2)^c>2^c+1$ for $c\ge5$,
+contradicting $W^c+1=(2^c+1)^n$.
+
+If $c=9$ and $3\mid d$, put $W=8p^{d/3}$. Now
+\[
+ (W+1)(W^2-W+1)=513^n=3^{3n}19^n .
+\]
+We have $3\mid W+1$, so $\nu_3(W^2-W+1)=1$ by lifting.
+This second factor exceeds 3, hence contains 19. The two factors
+have gcd dividing 3, so $W+1=3^{3n-1}$. This gives
+$W^3\ge3^{9n-6}\ge3^{7n}>513^n$, again impossible.
+We conclude that $c\mid a$ in all cases.
+
+\medskip
+\noindent\textbf{A Pell descent.}
+Since $X>T$, we have $r>j$. Also $r\equiv t=nj\equiv j\bmod2$.
+Both $a,c$ are odd. Setting $z=3^{(r-j)/2}>1$ and
+$w=2^{(a-c)/2}p^{b/2}$ gives
+\[
+                 (T+1)z^2-Tw^2=1 .
+\]
+Write $\alpha=\sqrt{T+1}+\sqrt T$. Every integral solution with
+$z>0$ has $z\sqrt{T+1}+w\sqrt T=\alpha^k$ for an odd signed integer
+$k$. To see this, induct on $z$, allowing either sign of $w$.
+For $z=1$ we have $w=\pm1$. Otherwise we may take $w>0$ by inversion.
+Then $1<w/z<\sqrt{1+1/T}<1+1/(2T)$. Multiplication by
+$\alpha^{-2}$ preserves the equation and gives integral coefficients
+$z'=(2T+1)z-2Tw$ and $w'=(2T+1)w-2(T+1)z$ with $0<z'<z$.
+This proves the assertion.
+
+Take $k>0$ by inversion if needed. The coefficient of $\sqrt{T+1}$
+in $\alpha^k$ is $z\equiv kT^{(k-1)/2}\bmod3$, since $3\mid T+1$.
+Thus $3\mid k$. Expanding $(\alpha^3)^{k/3}$ shows that
+$4T+1$, the coefficient of $\sqrt{T+1}$ in $\alpha^3$, divides $z$.
+Hence $2^{c+2}+1=3^m$ for some $m>0$. Modulo 8 this forces $m$ even.
+The two positive even integers $3^{m/2}-1$ and $3^{m/2}+1$ then
+have product $2^{c+2}$, so they must be 2 and 4. This contradicts
+$c\ge3$.
+\end{proof}
+
+\newpage
+\section{A lower bound for the larger center}
+Until Section~\ref{sec:seventeen}, assume $X>Y$. Thus $uQ<y<x$,
+$r>t$ and $r\mu>2x/3$. Put
+\[
+ g=\gcd(b,d),\quad B=b/g,\quad D=d/g,\quad J=Bc-Da,\quad E=t-ru.
+\]
+Then $B$ is even, $D,J$ odd and $E<0$ even. We have
+\begin{equation}\label{cross}
+ Y^B=2^J X^D,\qquad Y+1=3^E(X+1)^u.
+\end{equation}
+All congruences involving negative exponents are taken at units.
+Lifting at 2 in the second identity yields
+\begin{equation}\label{two}
+ 2^{\min(a,c)}\le4|E|<\frac{4x^2}{\mu Q}<1.52 x^2 .
+\end{equation}
+In fact $\min(a,c)=2+\nu_2(E)$ if $a\ne c$, since $u$ is odd.
+
+Write $X=2Z^2$ with $Z$ even. We have $3^r\mid 2Z^2+1$ and
+$Z^4<3^{3r}$ by $2x<3r\mu$. If $x<146$ then $r\le132$ and
+$Z<3^r$. There are exactly two roots modulo $3^r$, starting at
+$\pm1$ and each lifting uniquely since $3\nmid4Z$.
+Testing the two least positive residues for every $1\le r\le132$
+in \texttt{audit.py}, with $Z$ even, $Z^4<3^{3r}$, $2Z^2\ge200$
+and $(2Z^2+1)/3^r\ge11$, leaves just
+$(r,Z,q)=(7,254,59)$. This violates $3q^3\le Y+1<X+1$.
+
+For $x\ge146$ let $N=2^{23}$. The program \texttt{par\_raiz.cpp}
+computes the root $R\equiv1\bmod3$ modulo $3^N$. To double
+precision from $m$ to $m^2$, it adds $mk$ where
+$2k\equiv R(2R^2+1)/m\bmod m$. This solves the linearized equation
+since $2R^2\equiv-1\bmod m$. The final congruence is checked directly.
+The largest runs of zeroes and twos in the low 1000 ternary digits
+are 5 and 11. In all $N$ digits, including leading zeroes, they
+are 15 and 14.
+
+For $j=\min(r,N)$ one has $Z\equiv\pm R\bmod3^j$.
+Thus $Z\ge3^{j-h}$ for $h=12$ if $j\le1000$ and $h=25$ otherwise.
+A smaller positive residue would force the top $h$ digits in the
+low $j$ positions of $R$ all to be zero or all to be two.
+If $r\le N$ this gives $x>2(r-h)\mu>4x/3-2h\mu$.
+This is impossible for $x\ge146$ when $h=12$, and for $x>1000\mu$
+when $h=25$. Hence
+\[
+                       x>2(N-25)\mu>18\,000\,000 .
+\]
+
+\newpage
+\section{Reduction to bounded exponent sets}
+If $\gcd(a,b)=l>1$, then $l$ is odd and $X=W^l$. Lifting at 3
+gives $r\mu\le\log(W+1)+\log l<x/3+1+\log(2x)<2x/3$.
+Thus $\gcd(a,b)=1$. Also $3\nmid b$, since otherwise
+$p^b\equiv1\bmod9$ and $X\equiv-1\bmod9$ would force $3\mid a$.
+In \eqref{cross}, $Y^B-1$ has 3-adic valuation $t$ since $3\nmid B$.
+As $X^D\equiv-1\bmod3^{t+1}$, lifting once more gives
+\[
+ t=1+\nu_3(J),\qquad 3^t\le3|J|<3x^2 ,
+\]
+where $\lambda P>1$ and both $Bc$ and $Da$ are less than $x^2$.
+
+We use two determinant estimates proved in Appendix~\ref{app:det}.
+First $r\mu<50P$. In particular, keeping a little slack,
+\[
+ x<81P,\quad P>200000,\quad p>3x^2,\quad b,d<81 .
+\]
+If $l=\gcd(c,d)>1$, then $l$ is odd and $Y=W^l$ with $W\ge p$.
+Since $W+1>3^t$ and $3\mid W+1$, both $3,q$ divide $W+1$.
+Lifting at these two primes makes $(W^l+1)/(W+1)$ a divisor
+of $l$, although it exceeds $l$. Thus $\gcd(c,d)=1$.
+
+The second estimate applies to a center $Z=2^A p^j$ with
+$Z+1=3^R q^S$, $\gcd(R,S)=1$ and $S$ odd. For
+$z=\log(Z+1)$ it gives
+\begin{equation}\label{bin}
+ \begin{aligned}
+ A\lambda\ge50000,\quad z\le4A\lambda&\ \Longrightarrow\ A\lambda<60Q,\\
+ A\lambda\ge100000,\quad z\le2A\lambda&\ \Longrightarrow\ A\lambda<38Q.
+ \end{aligned}
+\end{equation}
+The coprimality for $Y+1$ follows from Lemma~\ref{lem:power-pell}.
+
+Put $G=3^t q$, $A_0=3^{(r-t)/2}$ and $B_0=q^{(u-1)/2}$.
+Then $X+1=GA_0^2$, $Y+1=GB_0^2$ and $A_0>B_0$.
+With $m=\min(b,d)$ the odd prime power $p^m$ divides $A_0^2-B_0^2$.
+It divides one of $A_0\pm B_0$ in full since $p\nmid 2A_0B_0$.
+Both factors are even, positive and less than $2A_0$. Consequently
+\begin{equation}\label{gap}
+ A_0>p^m,\qquad 2mP<(r-t)\mu=x-Q-t\mu<50P.
+\end{equation}
+This elementary separation will also be used for higher powers.
+\newpage
+\section{A lower bound for the binary part of the smaller center}
+Here $X=2^ap^b>Y=2^cp^d$, $3\le a<c$, $b\ge2d$, $P=\log p$,
+$x=\log(X+1)$ and $y=\log(Y+1)\ge146$.
+Write $X+1=GA^2$, $Y+1=GB^2$ with $G\ge33$.
+We prove $c\log2>y/4$. Assume the opposite and put $v=x/y$. Then
+\[
+ dP>0.749y,\qquad bP>(v-0.251)y,\qquad
+ p^{2d}\ge e^{3y/2}(1-e^{-y})^2 .
+\]
+These follow by writing $\log Y=y+\log(1-e^{-y})$ and similarly
+for $X$, using $a<c$. Since $b\ge2d$ and
+$(1+Y)(1-Y/2)^2\equiv1\pmod{p^{2d}}$,
+we get $A\equiv\pm B(1-Y/2)\pmod{p^{2d}}$.
+Equality would force
+$1+X=(1+Y)(1-Y/2)^2\equiv1\bmod 2^c$, impossible.
+If $v\le3$, then
+\[
+ p^{2d}\le A+B|1-Y/2|<\frac{3e^{3y/2}}{2\sqrt G},
+\]
+contradicting $G\ge33$. Thus $v>3$.
+
+For $n,m\ge1$, $h=n+m$, take the Pad\'e polynomials
+\[
+ U_{n,m}(Z)=\sum_{j=0}^n\binom{h-j}m\binom{m-1/2}j Z^j,
+ \qquad
+ V_{n,m}(Z)=\sum_{j=0}^m\binom{h-j}n\binom{n+1/2}j Z^j .
+\]
+Omit the indices temporarily. For $f=(1+Z)^{-1/2}$ we have
+\[
+ fV=[w^m](1+Z+w)^{m-1/2}(1+w)^{n+1/2}.
+\]
+Indeed, substitute $w=(1+Z)z$, divide by $(1+Z)^m$ to compensate
+for coefficient extraction, and expand in $Zz/(1+z)$. Expanding
+instead in $Z$ before substitution gives
+$[Z^j]fV=\binom{m-1/2}j\binom{h-j}m$ using generalized binomials.
+Thus $fV-U$ has exact order $h+1$ at zero.
+
+Each degree-$j$ coefficient of $U,V$ has denominator dividing $4^j$
+and absolute value at most $2^{2h+1}$. Indeed the coefficients of $f$
+are $(-1)^j\binom{2j}{j}/4^j$. Multiplication by $(1+Z)^m$ or
+$(1+Z)^{n+1}$ bounds the half-integer binomials by $2^{h+1}$.
+In particular $U(Y),V(Y)$ are integers. In $\mathbb Z_p$,
+$A^2\equiv B^2 f(Y)^2\bmod p^b$. Since $p\nmid 2AB$, a single
+sign $\eta$ works for all $n,m$ in
+\[
+ p^{\min(b,(h+1)d)}\mid Z_{n,m}=A V(Y)-\eta B U(Y).
+\]
+
+\newpage
+\subsection{Nonvanishing and choice of degrees}
+If $h\ge3$ and $8\nmid\binom hn$, then
+$\nu_2(V(Y))=\nu_2\binom hn\le2$. The linear term is divisible
+by $2^{c-1}$, and the higher terms by $2^{j(c-2)}$, with $c\ge4$.
+If $Z_{n,m}=0$, we obtain
+\[
+ XV(Y)^2=(1+Y)U(Y)^2-V(Y)^2.
+\]
+The polynomial on the right has order at least $h+1$ at zero
+and its degree-$j$ coefficient has denominator dividing $4^j$.
+Consequently $a+4\ge(h+1)(c-2)\ge c+4$, a contradiction.
+
+When $Z_{n,m}\ne0$, its divisibility and
+$\sum_{j=0}^kY^j\le(1+Y)^k$ imply
+\[
+ \min\{v-0.251,0.749(h+1)\}
+ <\max\{n+1/2,v/2+m\}+1.4(h+1)/146 .
+\]
+Here the coefficient cost is at most $(2h+2)\log2<1.4(h+1)$.
+For $3\le v\le16$, the following choices contradict the inequality.
+The last column is a lower bound for the left side minus the right
+side, in thousandths. Each bound follows by substitution at the
+two endpoints since the difference is concave.
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+$v$ & $(n,m)$ & $\binom hn$ & Margin $\times 1000$\\
+\midrule
+$[3,3.8]$     & $(2,1)$  & 3     & 57\\
+$[3.8,5.3]$   & $(3,1)$  & 4     & 1\\
+$[5.3,6.3]$   & $(4,2)$  & 15    & 25\\
+$[6.3,7.8]$   & $(5,2)$  & 21    & 15\\
+$[7.8,9.2]$   & $(6,2)$  & 28    & 54\\
+$[9.2,11.7]$  & $(8,3)$  & 165   & 22\\
+$[11.7,14.1]$ & $(10,4)$ & 1001  & 41\\
+$[14.1,16]$   & $(13,6)$ & 27132 & 157\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For $v\ge16$ put $h=\lfloor(v-0.251)/0.749\rfloor\ge21$,
+$n=\lfloor h/2+v/4+1/4\rfloor$ and $m=h-n$. Then
+$v<0.749h+1$ and $2\le n<h$. The determinant
+$U_{n,m}V_{n-1,m}-U_{n-1,m}V_{n,m}$ is a nonzero monomial
+of degree $h$, by the two distinct error orders and the degree
+bound. Hence one of $Z_{n,m},Z_{n-1,m}$ is nonzero.
+The common precision gives the contradiction
+\[
+ 0.749h<\frac{\min(b,hd)P}{y}
+ <h/2+v/4+3/4+1.4(h+1)/146<0.749h.
+\]
+The last bound uses $v<0.749h+1$ and $h\ge21$.
+Thus $c\log2>y/4$.
+
+\newpage
+\section{Two orders of the prime exponents}
+We apply the previous section with $A=A_0$ and $B=B_0$ when
+$a<c$, and return to $B=b/g$ elsewhere. Let $L=\log(2x^2+1)$.
+Since $18\,000\,000<x<81P$, we have $L<0.0002P$,
+by comparison at $P=200000$ and monotonicity.
+
+\subsection{If \texorpdfstring{$a<c$}{a is smaller}}
+Here $b>d$ and \eqref{two} gives $x<bP+L$.
+By \eqref{gap}, $d\le25$ since $d$ is odd, and $2dP<x$ implies
+$b\ge2d$. Thus the preceding Pad\'e estimate gives $c\lambda>y/4$
+as $y>P>200000$. By \eqref{bin},
+\[
+ c\lambda<60Q,\qquad Q>y/240>P/240,\qquad u\le239.
+\]
+Now $Q>L$ and \eqref{gap} gives $b>2d$ strictly. We also have
+$c>a+30$ since $(c-a)\lambda>P/4-L$.
+We use the slightly enlarged set
+\[
+ 1\le d\le25,\quad 2d<b\le82,\quad 3\nmid b,\quad 3\le u\le239
+\]
+with $b$ even and $d,u$ odd. This gives 29\,393 triples.
+
+\subsection{If \texorpdfstring{$b<d$}{b is smaller}}
+Here $a>c$, $b\le26$ and $y<dP+L$. By \eqref{gap},
+\[
+  a\lambda=x-bP-\log(1+1/X)>\max(x/2,bP+Q).
+\]
+Thus $a\lambda<38Q$ by \eqref{bin}, so $x<76Q$, $u\le75$ and
+$a>c+30$. Also $a\lambda>(d-b)P$ by $X>Y$. Thus
+$bP<37Q$ and $(d-b)P<38Q$. Since $uQ<dP+L$ and
+$38L<P$, integrality gives
+\begin{equation}\label{lastsize}
+ bu\le37d,\quad (d-b)u\le38d,\qquad
+ x/P<b+38d/u+0.1.
+\end{equation}
+Before these last tests we take
+\[
+ 2\le b\le26,\quad 3\nmid b,\quad b<d\le81,\quad 3\le u\le75
+\]
+with the same parity conditions. This gives 11\,396 triples.
+Both cases have $p,q>400000$. The rest of the proof for these
+two orders is a finite calculation followed by separation of powers.
+
+\newpage
+\section{The finite calculation}
+For each triple, lift $(J,E)$ modulo $M$, starting with $(0,0)$
+modulo 1. To pass to $fM$ always try all $f^2$ lifts.
+Write $(j,e)$ for the residues at the current stage.
+Require $j$ odd and $e$ even once 2 divides $M$. Require
+$\gcd(j,\gcd(BD,M))=1$, since $\gcd(J,BD)=1$ follows from
+$\gcd(a,b)=\gcd(c,d)=\gcd(B,D)=1$.
+If $3^{\nu_3(M)}\nmid j$, then $t=1+\nu_3(j)$ is determined,
+so $\gcd(M,u)\mid e-t$.
+
+Write $v=\nu_2(M)$. If $2^v\nmid e$, set $w=\nu_2(e)$.
+For $a<c$, we have $a=w+2$. With $h=\gcd(B,M)$ require
+\[
+ \gcd(a,b)=1,\quad h\mid j+Da,\quad
+ \gcd((j+Da)/h,\gcd(M/h,d))=1 .
+\]
+Indeed $(j+Da)/h\equiv(B/h)c\bmod M/h$. Additionally set
+$i=\min(v-w,2+\nu_2(b))$. By lifting, $2^i\mid p^b-1$.
+Since $c>a+30$, require $3^e(1+2^a)^u\equiv1\bmod2^{a+i}$.
+This is legitimate since $a+i-2\le v$.
+For $b<d$, we have $c=w+2$. With $h=\gcd(D,M)$ require
+\[
+ \gcd(c,d)=1,\quad h\mid Bc-j,\quad
+ \gcd((Bc-j)/h,\gcd(M/h,b))=1
+\]
+by the same argument. Skip tests with undetermined valuations.
+
+For auxiliary primes $5\le\ell\le400000$ with $\ell-1\mid M$,
+seek residues $z=X$, $v'=Y$, neither $0$ nor $-1$, satisfying
+\[
+ (v')^B=2^jz^D,\qquad 1+v'=3^e(1+z)^u,\qquad
+ z=1\ \Longleftrightarrow\ v'=1 .
+\]
+At 5 insist that $z=v'$. In fact, 2 and 3 have successors of opposite
+quadratic characters, whereas the ratio of the two successors is a square.
+For $a<c$ test that $z/2^a$ is a $b$-th power if $a$ is determined
+by $e\bmod(\ell-1)$. For $b<d$ require $z/2$ square, require
+$v'/2^c$ a $d$-th power when $c$ is determined, and allow $z=1$
+only at $\ell\equiv1\bmod3$, $\ell\equiv\pm1\bmod8$.
+
+Use the successive factors
+\[
+ 24,5,3,2,7,2,3,5,[F],11,2,2,3,5,7,13,17,2,2,2,[u]
+\]
+where $F=B$ for $a<c$ and $F=D$ for $b<d$.
+Brackets insert the prime factors of the argument divided by its gcd
+with the current modulus, in increasing order with multiplicities.
+Test each $\ell\le12000$ when first available, and larger primes
+at the end. Stop empty rows immediately.
+
+\newpage
+\section{The fourteen remaining triples}
+The table \texttt{other.csv} has no surviving row for $a<c$.
+For $b<d$ the numbers of nonempty rows before $[u]$, after $[u]$
+and after testing larger primes are respectively $150,116,14$.
+The 32 surviving classes in \texttt{large/classes.csv} have the following
+projections. All satisfy $E\equiv t(1-u)\bmod 512\cdot7$.
+\[
+\begin{array}{cc|l|cc|c}
+ b&d&u&c&t&J\bmod9\\ \hline
+ 2&3&5,13,21,29,37,45,53,61,69&4&1&8\\
+ 2&3&33&7&1&8\\
+ 2&7&65&8&1&4\\
+ 4&5&17,49&6&1&8\\
+ 4&5&33&8&2&6
+\end{array}
+\]
+As $u$ is odd, $r\equiv t\bmod512$. Moreover $a>c+30$,
+$c\le8$ and $p^d\equiv p\bmod8$. Thus \eqref{cross} at 2 gives
+\begin{equation}\label{last2}
+ (2^c p+1)3^{t(u-1)}\equiv1\bmod2^{c+3}
+\end{equation}
+since $2^{c+1}\mid512$.
+
+\subsection{The character when \texorpdfstring{$c=4$}{c equals four}}
+In the first row $A_0,B_0$ are odd squares since $4\mid r-t,u-1$.
+The difference $G(A_0^2-B_0^2)=X-Y$ has valuation 4 at 2.
+Hence $A_0-B_0\equiv8\bmod16$ and $K=(A_0+B_0)/2\equiv5\bmod8$.
+Suppose $p\equiv3\bmod4$. Then $p\nmid K$ since $-1$ is a
+nonsquare, so $A_0\equiv B_0\bmod p$. For every prime $\ell\mid K$
+we have $X\equiv Y\bmod\ell$ and $p^{d-b}\equiv2^{a-c}\bmod\ell$.
+Both exponents are odd. Jacobi symbols and reciprocity give
+\[
+  (K/p)=(p/K)=(2/K)=-1,
+\]
+contradicting $K\equiv B_0\bmod p$. Thus $p\equiv1\bmod4$.
+Since $Y\equiv-1\bmod3$, we have $p\equiv-1\bmod3$, hence
+$(3/p)=-1$. The order of 3 modulo $p$ has the full 2-part of
+$p-1$ by Euler's criterion. It divides $|E|$ by \eqref{cross},
+and $\nu_2(E)=2$. Therefore $p\equiv5\bmod8$.
+
+\newpage
+\subsection{Fourteenth and sixteenth powers}
+Using the first two inequalities in \eqref{lastsize}, \eqref{last2}
+and the character just proved, testing all odd residues gives
+\[
+\begin{array}{ccccc|c|c|c}
+ b&d&u&c&t&p\bmod8& n & b+38d/u+0.1<nb\\ \hline
+ 2&3&29&4&1&5&14& 6.04<28\\
+ 2&3&33&7&1&3&16& 5.56<32\\
+ 4&5&17&6&1&3&16& 15.28<64\\
+ 4&5&33&8&2&3&16& 9.86<64
+\end{array}
+\]
+The last column rounds the left sides upward. The checks in \texttt{High850.lean}
+and \texttt{audit.py} use integer inequalities.
+
+In the first case $J=8-3a\equiv8\bmod9$, so $3\mid a$.
+If $p\equiv1\bmod7$, then $X\equiv1$ but $Y\equiv2\bmod7$,
+contrary to the common predecessor support. Thus $7\nmid p-1$.
+Also $7\mid r-t$ since $7\nmid u$ and
+$E\equiv t(1-u)\bmod7$.
+
+In every row $n\mid r-t$ and $n\mid u-1$. Put
+\[
+  A=3^{(r-t)/n},\qquad C=q^{(u-1)/n}.
+\]
+Then $X+1=GA^n$, $Y+1=GC^n$, $A>C$ and $p^b\mid A^n-C^n$.
+The order of $A/C$ modulo $p^b$ divides both $n$ and
+$p^{b-1}(p-1)$. Their gcd equals 2 since $p>400000$, using
+$7\nmid p-1$ for $n=14$ and $p\equiv3\bmod4$ for $n=16$.
+Consequently $p^b\mid A^2-C^2$, which forces $A>p^b$
+by the argument of \eqref{gap}. Yet
+\[
+   n\log A=(r-t)\mu < x < (b+38d/u+0.1)P < nbP .
+\]
+This eliminates $b<d$. The preceding sieve eliminated $a<c$.
+It follows that $Y\mid X$ since $b$ and $d$ have opposite parity.
+The next step excludes $a=c$ and bounds the remaining exponents.
+
+\newpage
+\section{What remains when the smaller center divides the larger}
+Suppose $a\ge c$, $b>d$. By \eqref{two}, $T=2^c<1.52x^2$ and
+$y<dP+L$ with $L<0.0002P$. Put
+\[
+ k=\lfloor(b-1)/d\rfloor,\quad j=b-kd,\quad
+ \alpha_i=\binom{-1/2}{i},\quad S=\sum_{i=0}^{k-1}\alpha_iY^i.
+\]
+We have $1\le k\le80$, $1\le j\le d$. Every $\alpha_i T^i$
+is integral since $4^i\alpha_i=(-1)^i\binom{2i}{i}$.
+As $A_0^2/B_0^2=(1+X)/(1+Y)$, there is a sign $\epsilon$
+with $A_0\equiv\epsilon B_0(1+Y)^{-1/2}\bmod p^b$,
+by expansion at $Y=0$ and separation of the two signs.
+The integer
+\[
+ H=(A_0-\epsilon B_0 S)/p^{kd}
+\]
+therefore satisfies $H\equiv\epsilon B_0\alpha_k T^k\bmod p^j$.
+Since $GB_0^2=1+Y$, we obtain
+\[
+  GH^2\equiv(\alpha_k T^k)^2\bmod p^j,\qquad
+  0<(\alpha_k T^k)^2\le T^{2k}<p^j .
+\]
+Indeed $2kL<P$. Equality of the two sides as integers is impossible
+since $G=3^t q$ is nonsquare. Thus $GH^2\ge p^j$.
+
+On the other hand $|\alpha_i|\le1$ gives
+\[
+ \sqrt G B_0 |S|\le k\exp((k-1/2)y)<p^{kd}/2 .
+\]
+The last inequality follows from $\log(2k)+kL<dP/2$. Consequently
+\[
+ e^{x/2}=\sqrt G A_0\ge p^{kd+j/2}-p^{kd}/2
+      >\tfrac12 p^{(b+kd)/2}.
+\]
+Together with $x<81P$ this yields $b+kd\le81$ and
+$a\lambda>kdP-2$. In particular $a>c$.
+Since $b\le(k+1)d$, we have $x/(a\lambda)<3.1$.
+By \eqref{bin}, $a\lambda<60Q$, so $u<x/Q<186$.
+Finally $ku\,dP<60uQ+2u<60dP+60L+372<(60d+1)P$,
+giving $ku\le60$. This proves Theorem~\ref{main}.\hfill$\square$
+
+The remaining possibilities are reduced further in Section~\ref{div}.
+\newpage
+\section{Ten triples for divisible centers}\label{div}
+In this section $X>Y$ and $Y\mid X$. Keep $k=\lfloor(b-1)/d\rfloor$.
+The bound $r\mu<50P$ in Appendix~\ref{app:det} and the preceding
+truncation give
+\[
+  (b+kd-50)u\le d .
+\]
+Indeed $(b+kd)P-2\lambda<x<50P+(dP+L)/u$ and $L+2u\lambda<P$.
+Moreover $a\lambda>kdP-2>199000$ and $b\le(k+1)d$, so
+\[
+ \frac{x}{a\lambda}<1+\frac{bP+1}{kdP-2}<3.01 .
+\]
+The extra binary rows in Appendix~\ref{app:det} now imply
+$a\lambda<45Q$. Hence, as in the preceding section,
+\[
+ ku\le45,\qquad x/P<b+45d/u+0.1.
+\]
+If $d=1$ and $b\ge14$, then $k=b-1\ge13$, $a\lambda>10^6$ and
+$x/(a\lambda)<2.1$. The last binary row gives $a\lambda<38.9Q$.
+This would imply $ku<38.9+(38.9L+2u)/P<39$, impossible.
+Thus $b<14$ whenever $d=1$.
+
+\subsection{Reusing the local conditions}
+Now $a>c+30$, $Q>a\lambda/60$, and $d\le25$ by \eqref{gap}.
+The field and exponent tests of Section~7 for $b<d$ require only
+$a>c$, the two coprimalities, the parities, the local identities
+and the prime bounds. In particular neither the sign of $J$ nor a
+comparison between $b$ and $d$ is used in those tests.
+We rerun them with $F=D$ on the enlarged list
+\[
+ 1\le d<b\le82,\quad d\le25,\quad 3\nmid b,\quad
+ 3\le u\le75,\quad ku\le60,\quad b+kd\le82
+\]
+with $b$ even and $d,u$ odd. This includes 2369 triples.
+The sieve in \texttt{Divisible.cpp} leaves 117 triples,
+20 pairs $(b,d)$ and 478 residue classes. Each final modulus $M$
+is divisible by $1024\cdot9\cdot7$, and the residues give
+$c\le8$, $t\le2$ and $E\equiv t(1-u)\bmod512$.
+Thus \eqref{last2} determines $p\bmod8$. For $c=4,t=1$ all
+rows have $4\mid u-1$. The character argument of Section~8.1
+still applies with $b>d$, by taking inverses in the congruence
+$p^{d-b}\equiv2^{a-c}$.
+
+\newpage
+\subsection{Choosing the power by local tests}
+For a class $(j,e)\bmod M$ set $N=\gcd(M,e,u-1)$.
+Since $E=t-ru$, we have $N\mid r-t$. Start with $n=N$.
+Keep only one factor 2 if $p\equiv1\bmod4$, and all factors 2
+if $p\equiv3\bmod4$. For each odd prime $\ell\mid N$ keep
+its full multiplicity only if we can rule out $p\equiv1\bmod\ell$.
+Here $\ell\le u-1\le58<p$.
+
+At 3, $Y\equiv-1\bmod3$ rules out that residue exactly when $c$ is
+even. For $\ell>3$ use the following test only if $\ell-1\mid M$.
+Suppose $p\equiv1\bmod\ell$. Put $v'=2^c\bmod\ell$ and take every
+odd $a_0\bmod(\ell-1)$ with
+\[
+ Bc-Da_0-j\equiv0\bmod\gcd(M,D(\ell-1)).
+\]
+This follows from $a\equiv a_0\bmod(\ell-1)$.
+For $z=2^{a_0}\bmod\ell$ we must have $z,v'\ne-1$,
+$z=1\Leftrightarrow v'=1$ and $3^e(1+z)^u\equiv1+v'\bmod\ell$.
+If there is no such $a_0$, the proposed residue of $p$ is impossible.
+
+The resulting even $n$ has $\gcd(n,p^{d-1}(p-1))=2$.
+Applying Section~8.2 with $p^d$ in place of $p^b$ gives
+$n dP<(r-t)\mu<x$. Thus any row with
+\[
+                   (10b+1)u+450d<10ndu
+\]
+is impossible. The script \texttt{divisible/tail.py} removes
+126 classes by the binary bounds, 198 by the ternary height,
+50 by the character and 74 by the power test, in that order.
+The remaining 30 classes give 14 distinct tuples $(b,d,u,c,t,p\bmod8)$.
+
+\begin{corollary}\label{few}
+Under Theorem~\ref{main} we have $d=1$ and only the following
+ten triples $(b,d,u)$ can remain.
+\[
+\begin{array}{c|c|l}
+ b&d&u\\ \hline
+ 2&1&3,5,7,13,19,25,29,39\\
+ 8&1&3,5
+\end{array}
+\]
+\end{corollary}
+The complete list, including $c,t,p\bmod8$, is in
+\texttt{divisible/tail.log}. These are necessary conditions.
+No surviving tuple is known here to arise from actual centers.
+
+\newpage
+\section{A separation by a factor of seventeen}\label{sec:seventeen}
+
+\begin{theorem}\label{thm:seventeen}
+Let $X=2^ap^b$, $Y=2^cp^d$ with $Y>X$, $3\le c<a$,
+$b$ positive and even, $d$ positive and odd, and $p\ge5$ prime.
+Suppose
+\[
+ X+1=3^r q,\qquad Y+1=3^t q^u,\qquad
+ t\ge r\ge1,\quad u\ge3\text{ odd},
+\]
+where $q\ge11$ is prime. If $x=\log(X+1)\ge146$, then $d>17b$.
+\end{theorem}
+
+\noindent
+This result uses only the centers and successors. Its proof includes
+the exact integer checks in \texttt{checks/verify17.py}.
+
+\subsection{The sign of the excess exponent}
+Suppose $d\le17b$. Then $b<d<17b$ by size and parity.
+Write $y=\log(Y+1)$, $P=\log p$, $Q=\log q$,
+$\lambda=\log 2$, $\mu=\log 3$ and $E=t-ru$. Put
+\[
+ Z=X+1,\qquad L=Y+1=3^E Z^u,\qquad
+ \delta=y-dP=\log(2^c+p^{-d}).
+\]
+We have $y<17x$ since $Y<X^{17}$. For $J=ad-bc>0$ the identity
+$X^d=2^JY^b$ gives $2^J\equiv-1\pmod{3^r}$, as $t\ge r$.
+Thus $J$ is odd. Lifting the exponent gives
+\[
+ 3^r\le3J<51x^2,\qquad r\mu<0.096x,\qquad Q>0.904x
+\]
+using $a<x/\lambda$, $d<17x/P$ and $\lambda P>1$.
+In particular $u<19$.
+
+The difference $L-Z^u$ has binary valuation exactly $c$ and is
+divisible by $p^b$. Since $Z$ is coprime to $2p$, we get $E\ne0$, $p^b\mid 3^{|E|}-1$ and
+$\nu_2(3^{|E|}-1)=c$. These statements also hold for $E<0$
+by clearing the power of 3. Hence $E$ is even and $2^c\le4|E|$.
+Moreover $3^{|E|/2}>p^b$ because one of $3^{|E|/2}\pm1$ is a
+positive even multiple of $p^b$.
+
+If $E<0$, then $|E|\mu<0.096ux$, so $\delta<\log(8x+1)<0.05x$.
+This gives
+\[
+ bP>\frac{y-\delta}{17}>
+ \frac{0.904u-0.05}{17}x>0.052ux ,
+\]
+contradicting $2bP<|E|\mu$. Thus $E>0$.
+
+\newpage
+\subsection{Two variables for the approximation}
+Set $e=E\mu/x$, so $y=(u+e)x$ and $0<e<17-u$.
+Now $u\le15$ and
+\begin{equation}\label{eq:seventeen-delta}
+ \delta<\log(68x+1)<0.064x,\qquad
+ 2\delta+\log 53<24x/146,\qquad bP>0.17x.
+\end{equation}
+The numerical comparisons here and above follow at $x=146$
+and persist since the logarithmic bounds divided by $x$ decrease.
+For $5\le p\le199$ prime, direct modular exponentiation gives
+$p^{\nu_p(3^{p-1}-1)}\le199$. Lifting in $3^{(p-1)E}-1$
+would imply $p^b\le199 E<199\cdot17x$, contradicting
+\eqref{eq:seventeen-delta}. We have $p>199$.
+
+Choose $H=\pm3^{E/2}$ with $H\equiv1\pmod{p^b}$. This is
+possible since $H^2\equiv1\pmod{p^b}$ and $p$ is odd. Write
+\[
+ R=Z^{(u+1)/2}H,\qquad R^2=ZL,\qquad R\equiv1\pmod{p^b}.
+\]
+For nonnegative $i,j$ we have the exact Laurent identity
+\[
+ Z^iH^j=R^{\ell}L^k,\qquad
+ \ell=2i-uj,\qquad k=\frac{j-\ell}{2}.
+\]
+The two bases on the right are units at $p$. For an integer sum
+$F=\sum c_{ij} Z^iH^j$ with finitely many terms put
+\[
+ T_{m,n}=\sum_{i,j}c_{ij}\binom{\ell}{m}\binom{k}{n}.
+\]
+These are the coefficients in the expansion of $F$ in $R-1$ and
+$L-1=Y$. All binomials are integral, including those with negative
+upper index. The expansion is valid modulo any fixed power of $p$
+by truncation, since a term of indices $m,n$ has valuation at least
+$bm+dn$.
+
+For $u\ge5$ we will force $T_{m,0}=0$ for $0\le m<17$.
+This gives $p^d\mid F$. For $u=3$ we use two rows of conditions,
+\begin{equation}\label{eq:seventeen-double}
+ T_{m,0}=0\ (0\le m<34),\qquad
+ T_{m,1}=0\ (0\le m<17).
+\end{equation}
+Since $17b>d$, these imply the more precise congruence
+\begin{equation}\label{eq:seventeen-leading}
+ F\equiv Y^2T_{0,2}\pmod{p^{2d+1}}.
+\end{equation}
+Indeed after the displayed vanishings, terms other than $(0,2)$
+have valuation at least $\min(34b,17b+d,2d+b,3d)>2d$.
+
+\newpage
+\subsection{The eighteen single certificates for \texorpdfstring{$u\ge5$}{u at least five}}
+For each of $u=5,7,9,11,13,15$ take the indicated list. A list
+$(m_0,\ldots,m_v)$ specifies $0\le j\le v$ and $0\le i<m_j$,
+omitting $i=0$ when $j>0$. Thus the constant term is present.
+\[
+\begin{array}{c|c|c}
+ e & (m_0,\ldots,m_v)&\text{number of points}\\ \hline
+ {[0,2]} &(5,5,5,4,3)&18\\
+ {[2,4]} &(7,6,5,3)&18\\
+ {[4,14]}&(8,7,5)&18
+\end{array}
+\]
+The resulting $\ell$ are distinct. For each of these indices take
+\[
+ D_{\ell}=\prod_{\ell'\ne\ell}(\ell-\ell'),\qquad
+ c_{ij}=\frac{\operatorname{lcm}_{v}|D_v|}{D_{\ell}}.
+\]
+Here the least common multiple is taken over the eighteen indices.
+Lagrange interpolation of $\binom{z}{m}$ at those indices, followed
+by extraction of the coefficient of $z^{17}$, gives $T_{m,0}=0$
+for $m<17$.
+
+The verifier checks distinctness, the vanishings and the bounds
+\[
+ \max\ell-\min\ell\le66,\qquad
+ \sum|c_{ij}|<2^{57},\qquad i+je/2\le u+e-1 .
+\]
+The last comparison is affine in $e$, so it suffices to check
+both endpoints of the relevant interval. Since $q>66$, every
+difference in the products $D_\ell$ is a unit at $q$. All terms
+except the constant contain $Z$, so $F\equiv c_{00}\not\equiv0\pmod q$.
+On the other hand
+\[
+ |F|<2^{57}\exp(y-x)<\exp(y-\delta)=p^d
+\]
+by \eqref{eq:seventeen-delta}. This contradicts $p^d\mid F$.
+
+\subsection{How to obtain the double certificates for \texorpdfstring{$u=3$}{u equals three}}
+The remaining check uses the integer data in
+\texttt{checks/pairs17.json}. Each of ten intervals has a set of
+53 points and two coefficient vectors on these points. One way to
+find them is to rank $0\le i<30$, $0\le j<35$ by $i+je_0/2$ at
+an interior point $e_0$, breaking ties by $i$ and then $j$. Keep
+the first 53 points and find short integer vectors in the kernel
+of the 51 equations \eqref{eq:seventeen-double}. The verification
+only uses the supplied integers, independently of how they were found.
+
+\newpage
+\subsection{The ten double certificates}
+For each vector let $M_2=\sum c_{ij}\binom{j}{2}$.
+The two vectors in a given interval have the following gcd of
+their $M_2$ values. Terminating decimals are exact.
+\[
+\begin{array}{c|r@{\qquad}c|r}
+ e & \gcd & e & \gcd \\ \hline
+ {[0,1]} &17425070221667328 &[2.75,3]&140\\
+ {[1,1.23]} &3643149312 &[3,3.4]&1372\\
+ {[1.23,1.7]} &57671250000 &[3.4,4.5]&941192\\
+ {[1.7,2.35]} &7812500 &[4.5,6]&3042857664\\
+ {[2.35,2.75]} &812500 &[6,14]&8526987612
+\end{array}
+\]
+The verifier checks that the intervals cover $[0,14]$ and that
+each gcd is positive with all prime factors at most 199. It tests
+\eqref{eq:seventeen-double} and $4T_{0,2}=M_2$ for every vector
+in exact arithmetic. The latter identity also follows on expanding
+$k=(j-\ell)/2$ and using the vanished moments of $1,\ell,\ell^2,j$
+and $j\ell$. Since $p>199$, at least one of the vectors in our
+interval has $p\nmid T_{0,2}$. For this vector,
+\eqref{eq:seventeen-leading} gives $\nu_p(F)=2d$, in particular
+$F\ne0$.
+
+Finally let $B_{ij}$ be the number of binary digits of $|c_{ij}|$
+when $c_{ij}\ne0$. At both endpoints of each interval and for
+both vectors, the verifier checks the rational inequalities
+\[
+ i+\frac{je}{2}+\frac{7B_{ij}+240}{1460}\le2(3+e).
+\]
+By affinity these hold throughout the interval. Using $x\ge146$,
+$\lambda<0.7$ and \eqref{eq:seventeen-delta} yields
+\[
+ \begin{aligned}
+ \log |c_{ij}Z^iH^j|
+ &< 0.7 B_{ij}+(i+je/2)x\\
+ &\le 2y-24x/146 < 2y-2\delta-\log 53 .
+ \end{aligned}
+\]
+Summing over at most 53 nonzero terms gives
+$0<|F|<\exp(2y-2\delta)=p^{2d}$. This contradicts the exact
+valuation and proves Theorem~\ref{thm:seventeen}.\hfill$\square$
+\newpage
+\subsection{The range below height 146}\label{sec:small17}
+We now remove the height restriction in Theorem~\ref{thm:seventeen}.
+Keep its other assumptions and suppose $x<146$ and $d\le17b$.
+As before, $b<d<17b$, $y<17x$, $E\ne0$ is even,
+$c=2+\nu_2(E)$ and $p^b\mid 3^{|E|}-1$.
+Also $a$ is odd since $X\equiv-1\bmod3$ and $b$ is even.
+Set $J=ad-bc$. The preceding lifting argument gives
+\[
+ r\le1+\nu_3(J),\qquad r\mu\le\log(51x^2),\qquad r\le13.
+\]
+Since $q\ge11$, we have $u<1100$ and $t<2300$. Thus $|E|<16000$,
+$c\le15$ and $a\le211$. The two exact computations below are
+implemented in \texttt{checks/small17.cpp}.
+
+\paragraph{Primes $5\le p\le10000$.}
+Write $w_p=\nu_p(3^{p-1}-1)$. Modular powering gives $w_p=1$
+except at 11, where $w_{11}=2$. Lifting at $p$ gives
+\[
+ b\le \nu_p(3^{(p-1)|E|}-1)
+   =w_p+\nu_p(E)\le w_p+\lfloor\log_p16000\rfloor.
+\]
+For each prime we take all positive even $b$ up to this bound,
+odd $5\le a\le211$, $3\le c< a$ with $c\le15$, and odd
+$b<d<17b$. We retain $Y>X$, $p\equiv(-1)^{c+1}\bmod3$ and
+$Z<2^{212}$, the last condition following from $x<146$.
+Of 8\,673\,587 pairs, none satisfies $Z\mid L$, which is necessary
+since $t\ge r$.
+
+\paragraph{Primes $p>10000$.}
+Here $x>21$ and $\log(51x^2)<x/2$ by monotonicity.
+Therefore $Q>x/2$, $q>500$ and $u<34$. We loop over positive
+even $b\le14$, odd $a\ge5$ with $69a+920b<14600$, odd
+$b<d<17b$ and odd $3\le u\le33$. The bound on $a,b$ uses
+$P>9.2$ and $\lambda>0.69$. For negative even $E$ we require
+$-E\le(u-1)\min(13,1+\nu_3(J))$ by $t\ge r$. For positive even
+$E$ the inequality $E\mu=y-ux<(d-bu)P$ follows by expanding the
+two logarithms and using $Y>X$ and $c<a$. Therefore
+\[
+ 109 E b < (d-bu)(14600-69a).
+\]
+In both cases $c=2+\nu_2(E)$ must be smaller than $a$.
+For each prime $5\le\ell\le500$ we require a nonzero residue $z$
+such that $1+2^az^b\not\equiv0\bmod\ell$ and
+\[
+ 3^E(1+2^az^b)^u\equiv1+2^cz^d\pmod\ell .
+\]
+Indeed $z=p\bmod\ell$ works since $p,q>500$. Exponents of
+units are reduced modulo $\ell-1$, including negative $E$.
+None of the 17\,858\,721 tuples passes all the tests.
+\begin{corollary}\label{cor:all}
+Under the hypotheses of Theorem~\ref{thm:seventeen} on the centers
+and successors, $d>17b$ holds with no restriction on $x$.
+\end{corollary}
+
+\newpage
+\appendix
+\section{The interpolation determinants}\label{app:det}
+This appendix supplies the two estimates used for $X>Y$. All symbols
+in the construction are local. Write $\ell$ for the valuation prime.
+Choose positive coprime $i,j$, bases $U,V$ and a precision $h$ as follows.
+\[
+\begin{array}{c|cc|cc|c|c}
+ \ell&i&j&U&V&h&w\\ \hline
+ 3&a&b&-2&\pm 1/p&r&x/P\\
+ 2&R&S&-3&(-1)^R/q&A&A\lambda/Q
+\end{array}
+\]
+The second row uses the notation of \eqref{bin}. Choose the sign in
+the first row so $V\equiv1\bmod3$. In the second, $V\equiv1\bmod4$
+since $S$ is odd. In both rows $\nu_\ell(U^i-V^j)=h$.
+Let $W,H$ be positive integers, $\rho>0$, $K=\lfloor h/\rho\rfloor$
+and $J'=\lceil WK/H\rceil+W-1$. Our choices give $K\ge2$ and
+$j\ge H$ or $i\ge J'$, as verified below. Hence the nodes
+$n=i l+j m$ for $0\le l<H$, $0\le m<J'$ are distinct.
+Use these columns and the $WK$ rows
+\[
+           \binom nf (V^l U^m)^k,\qquad 0\le k<W,\quad 0\le f<K.
+\]
+
+\subsection{Existence of a nonzero minor}
+A row dependence gives $\sum_{k\in I}P_k(n)(V^l U^m)^k=0$
+with $s=|I|\ge1$, each $P_k\ne0$ of degree less than $K$.
+Shift $m$ by $e=0,\ldots,s-1$ wherever all shifts are allowed.
+The determinant of $U^{ek}P_k(n+je)$ for those $e,k$ must vanish
+at $H(J'-s+1)\ge WK$ distinct nodes, because the column of
+$(V^lU^m)^k$ is a nonzero vector in its kernel. But the determinant
+has degree less than $WK$ and nonzero leading coefficient by
+Vandermonde in the distinct $U^k$. Fix a nonzero minor $\Delta$
+of order $WK$.
+
+Take $\alpha i+\beta j=1$ and put $T=V^\alpha U^\beta$,
+$D=V^j U^{-i}$. Then
+\[
+ V^l U^m=T^n D^{\beta l-\alpha m},\qquad \nu_\ell(D-1)=h .
+\]
+Divide row $(k,f)$ by the unit $z_k^f$, $z_k=T^k$.
+Expand $(D^k)^{\beta l-\alpha m}$ in $D^k-1$ to arbitrary
+$\ell$-adic precision. All binomials are integral, even when
+the upper index is negative.
+
+\newpage
+\subsection{Lower bounds for the valuations}
+By multilinearity, each chosen expansion index $s$ contributes at
+least $hs$ per row. Group equal indices by Laplace expansion. Within
+a group take $\binom{\beta l-\alpha m}{s}$ out of each column.
+The remaining entries are $\binom nf z_k^{n-f}$, zero for $f>n$.
+
+For a group of size $m_s$ write $m_{s,a,d}$ for the number of its
+rows with $k\equiv a\bmod d$. Set $e=1$ for $\ell=3$ and $e=2$
+for $\ell=2$. Since $z_k=1+\ell^e v_k$,
+\[
+ \binom nf z_k^{n-f}=\sum_{g=f}^n
+ \ell^{e(g-f)}\binom gf v_k^{g-f}\binom ng .
+\]
+By Cauchy--Binet the selected $g$ are distinct. This gives
+$e\binom{m_s}2-e\sum f$ in valuation. Also
+$v_k\equiv k(T-1)/\ell^e\bmod \ell^e$.
+Group rows by $k\bmod\ell$ and expand $\binom gf v_k^{g-f}$
+about a common residue $v_0$ modulo $\ell$. The same identity with
+$1$ replaced by $v_0$ includes the factor $v_0^{g-g'}$ in the
+column part at new index $g'$. This gives
+$\sum_a\binom{m_{s,a,\ell}}2-\sum f$.
+At 2 repeat once more on $(v_k-v_0)/2$ grouping by $k\bmod4$,
+which gives $\sum_a\binom{m_{s,a,4}}2-\sum f$.
+The estimates apply to each term at arbitrary finite precision.
+
+Put $x_s=m_s/K$, so $\sum_s x_s=W$. By Cauchy in each residue
+group and $\sum_{\rm all} f=WK(K-1)/2$, we obtain
+\[
+ \nu_\ell(\Delta)/K^2\ge -eW+
+       \sum_{s\ge0}(\rho s x_s+\gamma x_s^2),
+\qquad
+ \gamma=\begin{cases}2/3&\ell=3,\\11/8&\ell=2.\end{cases}
+\]
+The minimum for $2\gamma W/3\le\rho\le2\gamma W$ occurs at
+$x_1=(2\gamma W-\rho)/(4\gamma)$, $x_0=W-x_1$, others zero.
+The two active derivatives agree and are at most $2\rho$.
+For $\rho\ge2\gamma W$ only $x_0=W$ is needed.
+In particular the lower bound is
+\[
+ E_*=\gamma W^2-eW-\frac{\max(0,2\gamma W-\rho)^2}{8\gamma}.
+\]
+
+\newpage
+\subsection{Upper bound at the real place}
+Let $L=\log|1/V|$, $L'=\log|U|$, $\eta=\log\ell$.
+Over all assignments of the chosen columns to $W$ blocks of $K$
+rows, multiply $\Delta$ by
+$|1/V|^{\max\sum kl}|U|^{-\min\sum km}$.
+The result is a nonzero integer of unchanged $\ell$-adic valuation.
+For $D_*\ge J'/K$ take
+\[
+ A_*\ge\sqrt{H^2-1}\,L/(K\eta),\quad C_*\ge D_*L'/\eta .
+\]
+The logarithm of each normalized monomial divided by $K^2\eta$
+is bounded by
+\[
+ U_*=\frac{\sqrt{W(W^2-1)HD_*}}{12}
+ (A_*+C_*+\sqrt{A_*^2+C_*^2}).
+\]
+Indeed, center $k,l,m$ at the midpoints of their full intervals.
+The sums of the three coordinates are fixed, so the common linear and
+constant terms cancel. The sum of centered $k$-squares is
+$KW(W^2-1)/12$. Apply Cauchy to the three forms with coefficients
+$(L,0),(0,-L'),(-L,L')$. For coefficients $(a',b')$ the square
+sum over the full rectangle is
+$HJ'((a')^2(H^2-1)+(b')^2((J')^2-1))/12$, by zero covariance.
+
+Take $F_*\ge1$ with $0\le n\le4KF_*$. Each block determinant
+of binomials is a Vandermonde divided by $\prod_{f<K} f!$.
+Replace powers of positive degree $f$ by the monic polynomials
+$2(KF_*)^f T_f(n/(2KF_*)-1)$, where $T_f$ is Chebyshev's polynomial.
+Hadamard bounds the numerator by
+$K^{K/2}2^{K-1}(KF_*)^{K(K-1)/2}$. Moreover
+\[
+ 2\sum_{f<K}\log f!\ge K(K-1)\log K-\tfrac32 K^2 .
+\]
+This follows by $\log f!\ge f\log f-f+1$ for $f\ge1$ and the
+trapezoid bound for the convex function $z\log z$ on $[1,K]$.
+With at most $W^{WK}$ assignments and $K\ge K_0$, it follows that
+\begin{equation}\label{cost}
+ E_*\le U_*+V_*,\qquad V_*=
+ \frac{W}{2\eta}\left(\log F_*+\frac32+
+                 \frac{\log(4K_0W^2)}{K_0}\right).
+\end{equation}
+The last fraction decreases in $K_0$ in our ranges. When
+$A_*$ is a constant times $1/w$, $C_*,D_*$ are constant and $F_*$
+is a maximum of a constant and a multiple of $w$, the right side is
+convex in $\log w$. This follows by composition for the increasing
+convex function $A\mapsto A+\sqrt{A^2+C_*^2}$.
+Thus it suffices to test endpoints.
+
+\newpage
+\subsection{Ternary parameters}
+Here $\tau=r\mu/x>\tau_0=2/3$, $w=x/P$ and $x>18\,000\,000$.
+We prove $\tau w<50$. In each fixed row below, suppose
+$\tau w\ge C_0$, $w\le w_1$. Set
+\[
+ K_0=\left\lfloor\frac{10^5\tau_0/1.099-4}{\rho}\right\rfloor,
+ \quad B_*=\frac{\rho+(\rho+4)/K_0}{\tau},\quad
+ D_*=W/H+W/K_0.
+\]
+Then $K\ge K_0$, $J'/K\le D_*$ and $x/(K\mu)\le B_*$ by
+$r<\rho(K+1)$. Choose
+\[
+ \begin{aligned}
+ A_*&=\sqrt{H^2-1}\,B_*/w,\quad C_*=0.631D_*,\\
+ F_*&=\max(1,1.586(H-1)B_*/4,wD_*/4).
+ \end{aligned}
+\]
+The bound on the nodes follows from $a\lambda+bP<x$.
+They are distinct even for $b<H$, because then
+$a\lambda>x-1-HP>0.77x-1$, whereas
+$J'\le D_*K<x$. Here $H/w<0.23$ and $D_*<1.65$.
+
+For $w\le C_0/\tau_0$, the quantities $B_*/w,B_*,w$ are bounded
+above by their values at $w=C_0/\tau_0,\ \tau=\tau_0$.
+Thereafter use $\tau_0$ and convexity. Upper bounds for
+$(U_*+V_*)/E_*$ are given in the last two columns, using
+$1.098<\mu<1.099$.
+\[
+ \begin{array}{c|ccc|r|cc}
+ C_0&W&\rho&H&w_1&C_0/\tau_0&w_1\\ \hline
+ 160&18&14&12&10^6&0.78870&0.94171\\
+ 50&9&7&7&240&0.98712&0.92447
+ \end{array}
+\]
+
+For completeness take $v=\sqrt w\ge1000$, $W=3\lceil v/96\rceil$,
+$\rho=W$, $H=\lfloor0.12v\rfloor$. Then $v/32\le W\le0.03425v$
+and $K\ge6v$ since $\tau P>1$ and $K>\tau P v^2/(1.099W)-1$.
+Thus $D_*=0.295$ and $B_*=46W$ suffice, with the same node
+argument. Take $A_*=0.190$, $C_*=0.187$, $F_*=w$.
+As $\log(24vW^2)/(6v)<0.003$, we have
+{\small \[
+ U_*/W^2<0.06,\quad V_*/W^2\le
+ \frac{16(2\log v+1.503)}{1.098v}<0.23,\quad
+ E_*/W^2\ge2/3-32/v-1/48>0.61 .
+\]}
+This excludes $w\ge10^6$. The two fixed rows then exclude $w\ge240$
+and finally $\tau w\ge50$ by \eqref{cost}.
+
+\newpage
+\subsection{Binary parameters}
+Now $w=A\lambda/Q$, $z=R\mu+SQ$ and $z\le Y_0 A\lambda$.
+Use $W=8$ and
+\[
+ \begin{aligned}
+ D_*&=8/H+8/K_0,\quad \rho'=\rho(1+1/K_0),\\
+ A_*&=\sqrt{H^2-1}\,\rho'/w,\quad C_*=1.586D_*,\\
+ F_*&=\tfrac14Y_0\max((H-1)\rho'/1.584,wD_*).
+ \end{aligned}
+\]
+Indeed $A/K\le\rho'$ and $1.584<\mu/\lambda<1.586$.
+If $S<H$, then $R\mu>A\lambda-HQ$ and
+$1-H/w>1.586D_*/\rho$ ensures $R>J'$. Thus all nodes are
+distinct. In these ranges $E_*=72-(22-\rho)^2/11$.
+The table includes bounds for $(U_*+V_*)/E_*$ at both endpoints.
+\[
+\begin{array}{c|r|r|ccc|c}
+ w& A\lambda\text{ at least}&Y_0&\rho&H&K_0&\text{upper bound}\\ \hline
+ {[60,2000]}&50000&4&15&9&3000&0.995551\\
+ {[38,60]}&100000&2&11.5&7&6000&0.997951\\
+ {[45,60]}&199000&3.01&14&7&15000&0.995121\\
+ {[38.9,60]}&1000000&2.1&11.5&7&50000&0.996337
+\end{array}
+\]
+Convexity excludes each row under its stated hypotheses.
+
+For $w\ge2000$ take $v=\sqrt w>44$, $W=4\lceil v/16\rceil$,
+$\rho=3W$ and $H=\lfloor v\rfloor$.
+Here $v/4\le W<0.341v$, $W\ge12$ and $K>2.9v$
+since $A>3w$. Thus $D_*=0.47$ suffices as $H>0.977v$.
+The same separation inequality applies if $S<H$. We may take
+$A_*=1.04$, $C_*=0.746$ and $F_*=w$ since
+$H\rho(1+1/(2.9v))/w<1.04$ and $Y_0\le4$.
+Using $H/W\le4$ gives
+\[
+ U_*/W^2<0.36,\quad \log(4KW^2)/K\le
+ \log(12v^3)/(2.9v)<0.12 .
+\]
+The necessary inequality would imply
+\[
+ 1.2<11/8-2/W\le0.36+
+ \frac{2(2\log v+1.62)}{0.693v}<1 ,
+\]
+which is impossible. This proves \eqref{bin}.
+The script \texttt{par\_margenes.py} checks the fixed rows
+with rational upper bounds for logarithms and square roots.
+It also checks the estimates in the unbounded ternary range.
+
+\newpage
+\section{Verification and scope}
+\subsection{Formal results}
+The package pins Lean and Mathlib to version 4.24.0.
+\texttt{Power850.lean} proves the separation argument at exponents
+2, 14 and 16 and the general reduction to exponent two.
+\texttt{High850.lean} checks all eight residues for each of the
+fourteen rows. The final theorem takes, as explicit hypotheses,
+membership in that list, the local and size tests, the extra restriction
+at 7 for the exceptional row, and the conversion from a short exponent
+to roots satisfying the prescribed congruence and size bound.
+That conversion is justified in the paper. The formal theorem does
+not assume the desired contradiction.
+
+A fresh kernel replay checks 58 declarations, including 33 theorem
+declarations. The eight axiom reports involve only
+\texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}.
+The combined file \texttt{single/High850.lean} contains the two modules
+in dependency order and can be checked directly with Mathlib.
+The earlier structural sources are supplied separately in
+\texttt{checks/background}. Neither the support reduction nor the
+sieve is an input module of this replay.
+
+\subsection{External computations}
+The two field tests for each sieve use different evaluations of the
+residue conditions. One uses indices in a finite field, the other uses
+direct products. They share the lifting strategy and the exponent tests.
+All three sieves agree byte for byte between versions.
+\texttt{audit.py} also checks that the final rows match the Lean data.
+For the opposite order of the centers, \texttt{verify17.py} uses
+only exact integers and fractions to check the certificates, and
+\texttt{small17.cpp} handles small heights. The source archive includes
+all tables, build commands and reference outputs.
+
+\subsection{Open cases}
+The ten triples in Corollary~\ref{few} remain to be addressed for
+$X>Y$. For $Y>X$, they leave $c\ge a$, the order $t<r$ and the
+range $d>17b$ in the order treated above, subject to coprimality.
+The hypotheses of \eqref{branch} and the restriction on the number of
+prime divisors are essential to the stated scope. Neither the full
+theorems nor the underlying problem are certified by the Lean files.
+
+\medskip
+\noindent\small\color{muted}Research draft prepared with ChatGPT assistance in
+mathematics, implementation and exposition. Independent review remains pending.
+\end{document}
