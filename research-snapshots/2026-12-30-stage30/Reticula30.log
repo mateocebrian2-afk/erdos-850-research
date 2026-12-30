@@ -1,0 +1,10 @@
+Reticula30.lean:60:77: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Reticula30.lean:55:57: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Reticula30.lean:60:77: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Cubic850.N30.variableTrap' depends on axioms: [propext, Classical.choice, Quot.sound]

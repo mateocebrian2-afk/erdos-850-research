@@ -1,0 +1,14 @@
+Acopla30.lean:49:21: warning: This simp argument is unused:
+  neg_pow
+
+Hint: Omit it from the simp argument list.
+  simp only [̵n̵e̵g̵_̵m̵u̵l̵,̵n̵e̵g̵_̵p̵o̵w̵,̵E̵v̵e̵n̵.̵n̵e̵g̵_̵p̵o̵w̵[̲n̲e̲g̲_̲m̲u̲l̲,̲ ̲E̲v̲e̲n̲.̲n̲e̲g̲_̲p̲o̲w̲ (by decide : Even 2̵)̵,̵s̵u̵m̵_̵n̵e̵g̵_̵d̵i̵s̵t̵r̵i̵b̵,̵
+  ̵ ̵ ̵ ̵ ̵s̵u̵m̵_̵a̵d̵d̵_̵d̵i̵s̵t̵r̵i̵b̵,̵←̵m̵u̵l̵_̵s̵u̵m̵]̵2̲)̲,̲ ̲s̲u̲m̲_̲n̲e̲g̲_̲d̲i̲s̲t̲r̲i̲b̲,̲ ̲s̲u̲m̲_̲a̲d̲d̲_̲d̲i̲s̲t̲r̲i̲b̲,̲
+  ̲ ̲ ̲ ̲ ̲←̲ ̲m̲u̲l̲_̲s̲u̲m̲]̲ at hsq
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Acopla30.lean:58:50: warning: unused variable `hb`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Cubic850.N30.residueMonomialDual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N30.coupledPrime3' depends on axioms: [propext, Classical.choice, Quot.sound]
