@@ -1,0 +1,21 @@
+Cheb32.lean:66:37: warning: This simp argument is unused:
+  du
+
+Hint: Omit it from the simp argument list.
+  simp only [du,̵d̵u̵D]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Cheb32.lean:66:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Cheb32.lean:66:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Cheb32.lean:86:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Cheb32.lean:108:120: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Cubic850.Momentos26.cheb_deriv_any' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.Momentos26.scoreConvexAny' depends on axioms: [propext, Classical.choice, Quot.sound]
