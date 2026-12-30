@@ -1,0 +1,8 @@
+PASS 191 176 max digits 39 factors 10
+PASS 199 184 max digits 39 factors 9
+PASS 223 208 max digits 30 factors 13
+PASS 239 224 max digits 23 factors 18
+attempting order cert 247 48
+PASS 247 232 max digits 48 factors 10
+attempting order cert 263 58
+FAIL 263 248 digits 58 1775095540159377171261799587686317173393286900372755361201

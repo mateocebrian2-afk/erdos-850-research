@@ -1,0 +1,5 @@
+Fine33.lean:10:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Cubic850.Momentos26.Cert11.log_ratio_gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.Momentos26.Cert11.factorialTermSaveFine' depends on axioms: [propext, Classical.choice, Quot.sound]

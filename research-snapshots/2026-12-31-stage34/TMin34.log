@@ -1,0 +1,41 @@
+TMin34.lean:173:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TMin34.lean:173:17: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TMin34.lean:173:27: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TMin34.lean:174:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TMin34.lean:174:17: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TMin34.lean:174:27: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TMin34.lean:173:8: warning: 'exfalso' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TMin34.lean:173:17: warning: 'apply h3' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TMin34.lean:173:27: warning: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TMin34.lean:174:8: warning: 'exfalso' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TMin34.lean:174:17: warning: 'apply h5' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TMin34.lean:174:27: warning: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Cubic850.N34.t_min263' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]

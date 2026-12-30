@@ -1,0 +1,5 @@
+PASS 191 176 max digits 39 factors 10
+PASS 199 184 max digits 39 factors 9
+PASS 223 208 max digits 30 factors 13
+PASS 239 224 max digits 23 factors 18
+FAIL 247 232 max digits 48 bad [277991360381003661564752468378981135693842991081]
