@@ -1,0 +1,21 @@
+Factorial33.lean:15:32: warning: This simp argument is unused:
+  f
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵f̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Factorial33.lean:15:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Factorial33.lean:15:35: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Factorial33.lean:70:27: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Factorial33.lean:70:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Cubic850.N33.factorialProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N33.factorialProductSave' depends on axioms: [propext, Classical.choice, Quot.sound]
