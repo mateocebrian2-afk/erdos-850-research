@@ -1,0 +1,6 @@
+'Cubic850.cinco_condicional' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Cubic850.P60.balance27' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]

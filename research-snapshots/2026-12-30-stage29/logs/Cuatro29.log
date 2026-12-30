@@ -1,0 +1,4 @@
+Cuatro29.lean:93:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Cubic850.N29.fourPrime' depends on axioms: [propext, Classical.choice, Quot.sound]

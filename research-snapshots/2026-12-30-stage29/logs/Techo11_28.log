@@ -1,0 +1,4 @@
+Techo11_28.lean:107:35: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Cubic850.Momentos26.Cert11.techo_from_checks' depends on axioms: [propext, Classical.choice, Quot.sound]

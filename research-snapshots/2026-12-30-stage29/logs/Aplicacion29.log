@@ -1,0 +1,5 @@
+Aplicacion29.lean:77:17: warning: unused variable `hp`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Cubic850.N29.capacityThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N29.normalizedReal' depends on axioms: [propext, Classical.choice, Quot.sound]
