@@ -1,0 +1,7 @@
+'Cubic850.N30.sevenWindowArithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N30.preparedWindow15' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Cubic850.N30.normalizedBinaryVal' depends on axioms: [propext, Classical.choice, Quot.sound]

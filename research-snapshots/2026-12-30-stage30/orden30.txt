@@ -1,0 +1,11 @@
+Peso30
+Binaria30
+Tabla30
+Perfil30
+Primos30
+Cota30
+Acopla30
+Ventana30
+EnergiaVentana30
+CotaVentana30
+Reticula30

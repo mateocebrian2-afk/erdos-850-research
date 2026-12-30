@@ -1,0 +1,2 @@
+'Cubic850.N30.rewardColumns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N30.variableCapacity3' depends on axioms: [propext, Classical.choice, Quot.sound]
