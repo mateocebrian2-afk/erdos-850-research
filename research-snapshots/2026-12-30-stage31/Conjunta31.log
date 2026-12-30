@@ -1,0 +1,6 @@
+Conjunta31.lean:124:2: warning: 'norm_num only [Nat.cast_ofNat] at Hup' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Cubic850.N31.jointEnvelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N31.jointLogUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N31.jointWindowCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'Cubic850.N31.cancelLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N31.coupledWindow15' depends on axioms: [propext, Classical.choice, Quot.sound]
