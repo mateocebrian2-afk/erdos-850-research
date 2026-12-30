@@ -1,0 +1,15 @@
+exact ideal vertical transport P/K²: 128937/8000 16.117125
+R 11.52 proved floor in unnormalized units 70.4395
+theta=0.000 normalized exploration=44.89593672 unnormalized exploration=70.44097546 gap=+0.00147546
+theta=0.125 normalized exploration=44.87126511 unnormalized exploration=70.41630385 gap=-0.02319615
+theta=0.250 normalized exploration=44.84635419 unnormalized exploration=70.39139294 gap=-0.04810706
+theta=0.500 normalized exploration=44.79601396 unnormalized exploration=70.34105270 gap=-0.09844730
+theta=0.750 normalized exploration=44.74714082 unnormalized exploration=70.29217956 gap=-0.14732044
+theta=1.000 normalized exploration=44.70040027 unnormalized exploration=70.24543901 gap=-0.19406099
+R 11.554 proved floor in unnormalized units 70.48183
+theta=0.000 normalized exploration=44.93716277 unnormalized exploration=70.48220152 gap=+0.00037152
+theta=0.125 normalized exploration=44.91415950 unnormalized exploration=70.45919825 gap=-0.02263175
+theta=0.250 normalized exploration=44.89228076 unnormalized exploration=70.43731950 gap=-0.04451050
+theta=0.500 normalized exploration=44.83745079 unnormalized exploration=70.38248954 gap=-0.09934046
+theta=0.750 normalized exploration=44.78798451 unnormalized exploration=70.33302325 gap=-0.14880675
+theta=1.000 normalized exploration=44.74101691 unnormalized exploration=70.28605566 gap=-0.19577434

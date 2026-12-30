@@ -1,0 +1,3 @@
+'Cubic850.N31.orderedMin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N31.cutLow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N31.cutHigh' depends on axioms: [propext, Classical.choice, Quot.sound]
