@@ -1,0 +1,2 @@
+'Cubic850.N29.rewardLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N29.tableThree' depends on axioms: [propext, Classical.choice, Quot.sound]
