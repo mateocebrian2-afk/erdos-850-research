@@ -1,0 +1,6 @@
+'Cubic850.N32.coupledWindowVariable15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N32.preparedVariable15' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
