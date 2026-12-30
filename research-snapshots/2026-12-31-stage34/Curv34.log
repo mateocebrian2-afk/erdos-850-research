@@ -1,0 +1,13 @@
+Curv34.lean:42:83: warning: This simp argument is unused:
+  ← mul_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [dc, ̲Nat.cast_add, ̲Nat.cast_mul, ̲Nat.cast_ofNat, ̲add_mul, ̲sum_add_distrib,̵←̵m̵u̵l̵_̵a̵s̵s̵o̵c̵]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Curv34.lean:116:120: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Cubic850.N34.scoreConvexCombined' depends on axioms: [propext, Classical.choice, Quot.sound]

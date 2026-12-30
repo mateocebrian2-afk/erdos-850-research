@@ -1,0 +1,42 @@
+Lean 4.24 / Mathlib, stage 34.
+
+Compiled Lean modules (no error, no sorryAx in printed axiom reports where requested):
+Fine33
+Curv34
+Order34
+TMin34
+Data34
+Calc34
+Bridge34
+Grid34
+Assignment34
+CornerBound34
+Params34
+Fast34
+CheckCorners34
+
+Pending modules (not claimed compiled):
+Techo34
+Cierre34
+CheckParams34
+Check0034
+Check0134
+Check0234
+Check0334
+Check0434
+Check0534
+Check0634
+Check0734
+Check0834
+Check0934
+Check1034
+Check1134
+Check1234
+Check1334
+Check1434
+Check1534
+Final34
+
+The stage 33 native corner checks and Final33 are also pending.
+Independent exact arithmetic: all 64 stage 34 corner inequalities and all 112 sets of coefficient/ratio constraints passed. Stage 33: all 40 corner inequalities passed. No floating-point conclusions are used in these checkers.
+In particular the result is NOT an unconditional Lean proof of the branch or Erdős #850.

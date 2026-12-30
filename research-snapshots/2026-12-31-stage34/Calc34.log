@@ -1,0 +1,1 @@
+'Cubic850.N32.Corners34.dcFast_eq' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]

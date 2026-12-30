@@ -1,0 +1,16 @@
+Factorial33
+Coste33
+Shift33
+Transport33
+Data33
+Calc33
+Bridge33
+Grid33
+Assignment33
+CornerBound33
+Params33
+Techo33
+Cierre33
+SmallT33
+Turbo33
+Fast33
