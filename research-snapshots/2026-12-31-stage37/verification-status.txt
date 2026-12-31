@@ -1,0 +1,70 @@
+Lean 4.24.0, mathlib v4.24.0. All six modules compiled successfully.
+=== Bridge37 ===
+Bridge37.lean:45:16: warning: `mul_le_mul_right` has been deprecated: Use `mul_le_mul_iff_left₀` instead
+Bridge37.lean:157:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Bridge37.lean:157:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Cubic850.N37.logHeightBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N37.excludesRoots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N37.height9' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Cubic850.N37.exclude9_from_pade' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Cubic850.N37.descending_three_from_pade' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+=== Gcd37 ===
+'Cubic850.N37.intervalWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N37.commonPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Second37 ===
+Second37.lean:86:31: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Cubic850.N37.residualWitness' depends on axioms: [propext, Quot.sound]
+'Cubic850.N37.secondCarry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N37.secondCommon' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Product37 ===
+'Cubic850.N37.productDvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N37.fullCommon' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== General37 ===
+General37.lean:49:16: warning: `mul_le_mul_right` has been deprecated: Use `mul_le_mul_iff_left₀` instead
+General37.lean:44:2: warning: 'push_cast at hh' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+General37.lean:170:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+General37.lean:170:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Cubic850.N37.General.height3m' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Cubic850.N37.General.exclude3m_from_pade' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Cubic850.N37.General.descending_two_from_pade' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+=== Height37 ===
+'Cubic850.N37.primeLogSaving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N37.overhead37' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N37.denominatorLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N37.combinedHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== exact tests ===
+Exact coefficient, gcd, determinant, height and modular checks passed (degrees 1–130).
+5583 bits P/Q 47610 47610 G bits 4732 accuracy bits 78169
+5584 bits P/Q 47618 47618 G bits 4732 accuracy bits 78183

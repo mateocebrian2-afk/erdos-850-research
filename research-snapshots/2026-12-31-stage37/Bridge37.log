@@ -1,0 +1,20 @@
+Bridge37.lean:45:16: warning: `mul_le_mul_right` has been deprecated: Use `mul_le_mul_iff_left₀` instead
+Bridge37.lean:157:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Bridge37.lean:157:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Cubic850.N37.logHeightBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N37.excludesRoots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N37.height9' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Cubic850.N37.exclude9_from_pade' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Cubic850.N37.descending_three_from_pade' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
