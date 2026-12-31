@@ -1,0 +1,70 @@
+Lean 4.24.0 / Mathlib 4.24.0
+
+== Core44 ==
+Core44.lean:26:40: warning: unused variable `hc`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos850.N44.slopeUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N44.chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N44.projLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+== Sieve44 ==
+'Erdos850.N44.mpow_correct' depends on axioms: [propext, Quot.sound]
+'Erdos850.N44.walk_sound' depends on axioms: [propext, Quot.sound]
+
+== Correct44 ==
+'Erdos850.N44.sieveCorrect' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+
+== Results44 ==
+'Erdos850.N44.sieveCorrect' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Erdos850.N44.exclude5' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Erdos850.N44.exclude7' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+
+== Recover44 ==
+'Erdos850.N44.periodChoice' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Erdos850.N44.convergentChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+== Adaptive44 ==
+'Erdos850.N44.chartStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N44.chartRecover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N44.capChart' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+
+== General44 ==
+'Erdos850.N44.sieveCorrectFor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N44.chartRepresentative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N44.chartSurvives' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+== Old44 ==
+'Erdos850.N44.oldRepresentative5' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Erdos850.N44.oldRepresentative7' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+== Python exact reconstruction ==
+(999999999996,219523429811) -> (372,11638652753073201411577) -> (999999999996, 219523429811)
+(20790,29) -> (20790,29) -> (20790, 29)
+(20790,17) -> (20790,17) -> (20790, 17)
+(1002,1) -> (6,320667599002220497524503) -> (1002, 1)
+All reconstruction and chart-lift tests passed.
