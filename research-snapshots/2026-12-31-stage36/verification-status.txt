@@ -1,0 +1,6 @@
+Lean 4.24.0, mathlib v4.24.0
+12/12 new Lean modules compiled; no sorryAx in any axiom audit.
+Finite sieve: 12/12 candidates excluded; t_min329 and descending_remainder compiled.
+Prime-power, depth, nested and normalized assignment lemmas: standard axioms only.
+Native finite computation: Lean.ofReduceBool, Lean.trustCompiler, inherited as well.
+Numerical optimization is exploratory; no proof of exclusion of u=9.

@@ -1,0 +1,2 @@
+'Cubic850.N27.primePowerGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N27.lowerFourPower' depends on axioms: [propext, Classical.choice, Quot.sound]

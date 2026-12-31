@@ -1,0 +1,18 @@
+theorem t_min257 {p q a b c d t : ℕ} (s : Baja23 p q a b c d t 9) : 257≤t := by
+  obtain ⟨_,_,hcop,ha,_,_,_,hpdiv,hs,_,_,_,hdiv,_,_⟩ := s.basic
+  have hp := s.umbral.1
+  have hd := s.d5
+  have h : 3^82 < 3^((t-9)/2) := calc
+    3^82 < (2:ℕ)^130 := by decide
+    _ = (2^26)^5 := by decide
+    _ ≤ p^5 := Nat.pow_le_pow_left (by omega) _
+    _ ≤ p^d := Nat.pow_le_pow_right (by omega) hd
+    _ < _ := hs
+  have H := (Nat.pow_lt_pow_iff_right (by decide : (1:ℕ)<3)).mp h
+  have h8 : 8∣t-9 := (pow_dvd_pow 2 (show 3≤a-2 by omega)).trans hdiv
+  have h3 : ¬3∣t := by
+    intro h
+    have H := Nat.dvd_gcd h (by decide : 3∣9)
+    rw [hcop.gcd_eq_one] at H
+    exact (by decide : ¬3∣1) H
+  have hP : p^5∣3^(t-9)-1 := (pow_dvd_pow p s.d5).trans hpdiv
