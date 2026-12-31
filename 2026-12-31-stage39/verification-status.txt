@@ -1,0 +1,51 @@
+Lean 4.24.0 / Mathlib v4.24.0
+
+PASS Val39.lean
+'Quintic850.N39.factVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quintic850.N39.chooseVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quintic850.N39.progressionVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS Residue39.lean
+'Quintic850.N39.localCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quintic850.N39.rho5Spec' depends on axioms: [propext, Quot.sound]
+'Quintic850.N39.residueIntervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS Exact39.lean
+'Quintic850.N39.coeffVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quintic850.N39.commonIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quintic850.N39.commonExponentOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS Den39.lean
+'Quintic850.N39.factValBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quintic850.N39.cancel5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quintic850.N39.cancel5Squared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quintic850.N39.cancelOddScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS Integral39.lean
+'Quintic850.N39.progressionDivisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quintic850.N39.integralDen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quintic850.N39.coeffEquation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quintic850.N39.largePrimeContent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quintic850.N39.strip5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quintic850.N39.strip25' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS Common39.lean
+'Quintic850.N39.GdivCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quintic850.N39.combinedStrip5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quintic850.N39.combinedStrip25' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS Vand39.lean
+'Quintic850.N39.vandermondeShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS Link39.lean
+'Quintic850.N39.chooseTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quintic850.N39.padeA_asU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quintic850.N39.padeB_asU' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS Normalize39.lean
+'Quintic850.N39.castCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quintic850.N39.intZMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS Hom39.lean
+'Quintic850.N39.homMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quintic850.N39.quinticConcrete' depends on axioms: [propext, Classical.choice, Quot.sound]

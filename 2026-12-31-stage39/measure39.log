@@ -1,0 +1,24 @@
+n=   50 m=5 log2(D)/n=2.879191 log2(G)/n=0.942602
+  1/1 target= -3 v= 2 evalG/n=1.034301 extraOdd/n=0.031699 height/accuracy=0.946318 v2(g)=3
+  1/1 target=  9 v= 3 evalG/n=1.034301 extraOdd/n=0.031699 height/accuracy=0.964092 v2(g)=3
+  449/357 target= -3 v=26 evalG/n=3.441188 extraOdd/n=2.438586 height/accuracy=0.849510 v2(g)=3
+n=  100 m=5 log2(D)/n=2.879191 log2(G)/n=0.945580
+  1/1 target= -3 v= 2 evalG/n=0.965580 extraOdd/n=-0.010000 height/accuracy=0.972155 v2(g)=3
+  1/1 target=  9 v= 3 evalG/n=0.965580 extraOdd/n=-0.010000 height/accuracy=0.979664 v2(g)=3
+  449/357 target= -3 v=26 evalG/n=3.375614 extraOdd/n=2.400034 height/accuracy=0.853305 v2(g)=3
+n=  200 m=5 log2(D)/n=2.890800 log2(G)/n=1.041310
+  1/1 target= -3 v= 2 evalG/n=1.078272 extraOdd/n=0.021962 height/accuracy=0.948160 v2(g)=3
+  1/1 target=  9 v= 3 evalG/n=1.078272 extraOdd/n=0.021962 height/accuracy=0.965405 v2(g)=3
+  449/357 target= -3 v=26 evalG/n=3.472534 extraOdd/n=2.416223 height/accuracy=0.852959 v2(g)=3
+n=  500 m=5 log2(D)/n=2.897766 log2(G)/n=0.963699
+  1/1 target= -3 v= 2 evalG/n=0.965699 extraOdd/n=-0.010000 height/accuracy=0.982164 v2(g)=6
+  1/1 target=  9 v= 3 evalG/n=0.984679 extraOdd/n=0.008980 height/accuracy=0.984935 v2(g)=6
+  449/357 target= -3 v=26 evalG/n=3.307353 extraOdd/n=2.331653 height/accuracy=0.857369 v2(g)=6
+n= 1000 m=5 log2(D)/n=2.900088 log2(G)/n=0.984259
+  1/1 target= -3 v= 2 evalG/n=1.000345 extraOdd/n=0.010085 height/accuracy=0.974645 v2(g)=6
+  1/1 target=  9 v= 3 evalG/n=0.989429 extraOdd/n=-0.000830 height/accuracy=0.984737 v2(g)=6
+  449/357 target= -3 v=26 evalG/n=3.332581 extraOdd/n=2.342321 height/accuracy=0.857097 v2(g)=6
+n= 2000 m=5 log2(D)/n=2.901249 log2(G)/n=0.952411
+  1/1 target= -3 v= 2 evalG/n=0.962186 extraOdd/n=0.006775 height/accuracy=0.984427 v2(g)=6
+  1/1 target=  9 v= 3 evalG/n=0.954496 extraOdd/n=-0.000915 height/accuracy=0.990896 v2(g)=6
+  449/357 target= -3 v=26 evalG/n=3.292330 extraOdd/n=2.336919 height/accuracy=0.858096 v2(g)=6
