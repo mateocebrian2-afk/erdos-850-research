@@ -1,0 +1,3 @@
+'Stage70.rootObstruction70' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage70.squareGap70' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage70.excludeTwelve70' depends on axioms: [propext, Classical.choice, Quot.sound]

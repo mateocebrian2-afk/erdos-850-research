@@ -1,0 +1,3 @@
+SquareRoot70.lean:101:53: warning: `mul_lt_mul_left` has been deprecated: Use `mul_lt_mul_iff_right₀` instead
+'Stage70.cancelPrimePower70' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage70.signedRootLower70' depends on axioms: [propext, Classical.choice, Quot.sound]
