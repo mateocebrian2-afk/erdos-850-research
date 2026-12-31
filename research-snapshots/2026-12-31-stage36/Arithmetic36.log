@@ -1,0 +1,4 @@
+'Cubic850.N13V.prime9H2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N13V.prime9H3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N13V.arithmetic9H2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N13V.arithmetic9H3' depends on axioms: [propext, Classical.choice, Quot.sound]

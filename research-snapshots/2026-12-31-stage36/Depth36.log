@@ -1,0 +1,2 @@
+'Cubic850.N29.singleResidueDepth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N29.partitionValDepth' depends on axioms: [propext, Classical.choice, Quot.sound]
