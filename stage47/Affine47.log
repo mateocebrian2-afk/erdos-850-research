@@ -1,0 +1,5 @@
+'Stage47.affineOnly' depends on axioms: [propext, Quot.sound]
+'Stage47.smallList' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Stage47.high31' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage47.list37' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Stage47.high37' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]

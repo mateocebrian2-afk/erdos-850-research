@@ -1,0 +1,9 @@
+Fixed a=17..101: Counter({'EXCLUDED': 1802, 'WITNESS': 298}) ; witness a values: Counter({79: 18, 19: 16, 23: 16, 29: 16, 31: 16, 41: 16, 43: 16, 47: 16, 53: 16, 59: 16, 61: 16, 67: 16, 71: 16, 73: 16, 83: 16, 89: 16, 101: 16, 17: 8, 37: 8, 97: 8})
+Affine a 17 8 parents 136 Counter({'EXCLUDED': 136})
+Affine a 19 16 parents 304 Counter({'EXCLUDED': 304})
+Affine a 23 16 parents 368 Counter({'EXCLUDED': 368})
+Affine a 29 16 parents 464 Counter({'EXCLUDED': 464})
+Affine a 31 16 parents 496 Counter({'EXCLUDED': 494, 'WITNESS': 2})
+Independent mask calculation agrees on all 1272 earlier affine children.
+Two a=31 witnesses further refined: 80 Counter({'EXCLUDED': 78, 'WITNESS': 2}) ; all terminal leaves excluded.
+Conditional conclusion: a>=37, 2^35=34359738368 divides E=t-u.

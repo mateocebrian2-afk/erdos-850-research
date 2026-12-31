@@ -1,0 +1,8 @@
+'Stage47.log3Stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage47.exp3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage47.exp2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage47.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage47.invert61' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage47.residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage47.powMul' depends on axioms: [propext]
+'Stage47.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
