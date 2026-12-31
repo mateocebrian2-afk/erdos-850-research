@@ -1,0 +1,65 @@
+name: Stage 57 final cross-run assembly
+on:
+  push:
+    branches:
+      - research/stage57-integral-verification
+    paths:
+      - stage57/assembly_trigger57.json
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: stage57-finish-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  assembly:
+    name: Genuine full source theorem
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate source run identifiers
+        id: ids
+        shell: bash
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          r=json.load(open('stage57/assembly_trigger57.json'))
+          for k in ('finite_run','structure_run'):
+              v=r[k]
+              assert isinstance(v,int) and v>0
+              print(f'{k}={v}')
+          PY
+      - name: Official Lean 4.24.0
+        run: |
+          curl -L --fail --retry 4 https://github.com/leanprover/lean4/releases/download/v4.24.0/lean-4.24.0-linux.tar.zst -o /tmp/lean.tar.zst
+          tar --zstd -xf /tmp/lean.tar.zst -C /tmp
+          echo /tmp/lean-4.24.0-linux/bin >> "$GITHUB_PATH"
+      - name: Prepare identical sources and checker
+        run: |
+          bash stage57/ci_mathlib57.sh
+          bash stage57/ci_prepare_finite57.sh
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ steps.ids.outputs.finite_run }}
+          pattern: finite-*
+          path: stage57/downloads/finite
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ steps.ids.outputs.structure_run }}
+          name: structure
+          path: stage57/downloads/structure
+      - name: Verify and assemble proof objects
+        run: |
+          find stage57/downloads -type f -name '*.tar.gz' -print0 | while IFS= read -r -d '' f; do tar -xzf "$f"; done
+          python stage57/ci_structure_artifact57.py verify
+          python -u stage57/ci_finite57.py aggregate 3
+      - name: Compile actual theorem without snapshots
+        run: |
+          set -o pipefail
+          bash stage57/ci_assemble57.sh | tee stage57/final.log
+          ! grep -E "sorryAx|declaration uses 'sorry'|error:" stage57/final.log
+          grep "Stage56.noBajaUsingMatveev56.*depends on axioms" stage57/final.log
+          grep -A8 "Stage56.noBajaUsingMatveev56.*depends on axioms" stage57/final.log >> "$GITHUB_STEP_SUMMARY"
