@@ -1,0 +1,51 @@
+'Stage49.orbitLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage49.forcedDivisor' depends on axioms: [propext]
+'Stage49.combineIndependent' depends on axioms: [propext]
+'Stage49.capContradiction' depends on axioms: [propext, Quot.sound]
+'Stage49.min17' depends on axioms: [propext, Quot.sound]
+'Stage49.eBoundRational' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage49.logTwoTaylor' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage49.logThreeTaylor' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage49.coefficientRational' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage49.logArgumentBound' does not depend on any axioms
+'Stage49.capFromTangent' depends on axioms: [propext, Quot.sound]
+'Stage49.productMinimum' does not depend on any axioms
+'Stage49.closeByProduct' depends on axioms: [propext, Quot.sound]
+'Stage49.local0' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage49.local1' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage49.local2' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage49.local3' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage49.local4' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage49.local5' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage49.primeBatch0' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage49.primeBatch1' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage49.primeBatch2' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage49.primeBatch3' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage49.primeBatch4' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage49.primeBatch5' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage49.primeBatch6' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage49.primeBatch7' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage49.primeBatch8' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage49.baseCoverage' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage49.coverage17' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage49.coverage19' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage49.coverage23' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage49.coverage29' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage49.grow17' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage49.grow19' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage49.grow23' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage49.grow29' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage49.rootValues' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage49.counts' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
