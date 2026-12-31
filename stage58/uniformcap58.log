@@ -1,0 +1,13 @@
+UniformCap58.lean:14:48: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+UniformCap58.lean:50:14: warning: `mul_lt_mul_right` has been deprecated: Use `mul_lt_mul_iff_left₀` instead
+UniformCap58.lean:30:60: warning: unused variable `hL`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+UniformCap58.lean:174:11: warning: `mul_le_mul_right` has been deprecated: Use `mul_le_mul_iff_left₀` instead
+UniformCap58.lean:136:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Stage58.uniformCap58' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage58.normalizedCap58' depends on axioms: [propext]
