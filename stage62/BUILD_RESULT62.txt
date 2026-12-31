@@ -1,0 +1,19 @@
+Lean 4.24.0, mathlib v4.24.0 commit f897ebcf72cd16f89ab4577d0c826cd14afaafc7.
+Successful local build from original stage29 ZIP: 25 unchanged original modules,
+plus the extracted 26th module TernaryCore62 (unchanged theorem bodies).
+Four new modules PrimeMatveev62, InverseCap62, Superelliptic62, TransferSalto62
+successfully compiled. All queried declarations use only standard Lean axioms;
+MatveevQThree62 and BEGBound62 are explicit hypotheses, not axioms.
+Original stage23 strip/orientation estimates are explicit hypotheses of the
+Family850 wrappers; no claim to have rebuilt the full original graph.
+'Stage62.primeLogsIndependent62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage62.inverseMatveev62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage62.solveLog62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage62.inverseCap62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage62.normalizedRight62' depends on axioms: [propext]
+'Stage62.inverseFixedUBox62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.close21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.signed21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage62.ternaryDichotomy62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage62.inverseFamilyCap62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage62.inverseFamilyFixedU62' depends on axioms: [propext, Classical.choice, Quot.sound]

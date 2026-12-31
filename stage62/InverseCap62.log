@@ -1,0 +1,14 @@
+InverseCap62.lean:25:38: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+InverseCap62.lean:51:38: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+InverseCap62.lean:180:16: warning: `mul_lt_mul_right` has been deprecated: Use `mul_lt_mul_iff_left₀` instead
+InverseCap62.lean:194:11: warning: `mul_lt_mul_right` has been deprecated: Use `mul_lt_mul_iff_left₀` instead
+InverseCap62.lean:233:11: warning: `mul_lt_mul_right` has been deprecated: Use `mul_lt_mul_iff_left₀` instead
+InverseCap62.lean:156:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Stage62.solveLog62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage62.inverseCap62' depends on axioms: [propext, Classical.choice, Quot.sound]

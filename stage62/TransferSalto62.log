@@ -1,0 +1,3 @@
+'Stage62.ternaryDichotomy62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage62.inverseFamilyCap62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage62.inverseFamilyFixedU62' depends on axioms: [propext, Classical.choice, Quot.sound]
