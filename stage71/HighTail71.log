@@ -1,0 +1,4 @@
+'Stage71.highIdentity4_71' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage71.highIdentity8_71' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage71.highPowerCong71' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage71.highBounds71' depends on axioms: [propext, Classical.choice, Quot.sound]
