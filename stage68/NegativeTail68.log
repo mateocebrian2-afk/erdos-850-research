@@ -1,0 +1,3 @@
+'Stage68.fullInverse68' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage68.inverseIdentity68' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage68.recoverNegative68' depends on axioms: [propext, Classical.choice, Quot.sound]

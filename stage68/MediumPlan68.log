@@ -1,0 +1,1 @@
+'Cubic850.extendedFeasible68' depends on axioms: [propext, Classical.choice, Quot.sound]
