@@ -1,0 +1,61 @@
+--- ../Residuo15_850/Ternaria21.lean	2026-12-30 16:55:02.000000000 +0100
++++ TernaryLow67.lean	2026-12-31 23:51:35.089683156 +0100
+@@ -1,8 +1,6 @@
+ import Det21
+-import Techo21
++import TechoLow67
+ import Firma21
+-import Parametros21
+-import Rutas21
+ 
+ namespace Cubic850
+ open N21 Real Finset
+@@ -20,15 +18,15 @@
+   unfold h
+   linarith only [h1]
+ 
+-theorem close21 {B : ℤ} {q t u c : ℕ} {w L : ℝ} (hb : B=(q:ℤ) ∨ B = -(q:ℤ))
++theorem closeLow67 {B : ℤ} {q t u c : ℕ} {w L : ℝ} (hb : B=(q:ℤ) ∨ B = -(q:ℤ))
+     (ho : ¬ (3:ℤ) ∣ B) (h3 : ¬ 3 ∣ u) (hu : Odd u) (htu : Nat.Coprime t u)
+     (h : B^u * (-2:ℤ)^t ≡ 1 [ZMOD (3:ℤ)^c])
+-    (hw : 1000 ≤ w) (hq : 5 ≤ q) (hc : 1000 ≤ c) (hL : 1 ≤ L)
++    (hw : 0 < w) (hq : 5 ≤ q) (hc : 0 < c) (hL : 1 ≤ L)
+     (he : w * log q = c*log 3)
+     (hz : (c:ℝ)*log 3 < t*log 2 + u*log q)
+     (hz' : (t:ℝ)*log 2 + u*log q ≤ L*c*log 3) (hp : feasible21 c w L) : False := by
+   obtain ⟨W,H,K,r,R,D,k,F,P⟩ := hp
+-  obtain ⟨hK,hJ,hn,hs,hh⟩ := techo21 P hw hq hc hL he hz hz'
++  obtain ⟨hK,hJ,hn,hs,hh⟩ := techoLow67 P hw hq hc hL he hz hz'
+   let e : Fin (W*K) ≃ Fin W × Fin K := finProdFinEquiv.symm
+   obtain ⟨l,m,Z,A,hZ,hA,hM,htop⟩ :=
+     firma21 (by omega : 0 < q) hb ho htu hn P.hh P.hw hK hJ e F P.hf hs
+@@ -47,7 +45,7 @@
+   unfold lower21 at ht
+   linarith only [ht,he',mul_le_mul_of_nonneg_right hwgt hl.le]
+ 
+-theorem signed21 {p q c d t u : ℕ} (hy : 2^c*p^d+1 = 3^t*q^u)
++theorem signedLow67 {p q c d t u : ℕ} (hy : 2^c*p^d+1 = 3^t*q^u)
+     (hd : Odd d) (hp : Nat.Prime p) (h5 : 5 ≤ p) :
+     ∃ B : ℤ, (B = (p:ℤ) ∨ B = -(p:ℤ)) ∧ (¬ (3:ℤ) ∣ B) ∧
+     B^d * (-2:ℤ)^c ≡ 1 [ZMOD (3:ℤ)^t] := by
+@@ -64,18 +62,6 @@
+       by rw [he.neg_pow,hd.neg_pow,neg_mul,mul_comm];exact hh⟩
+   · exact ⟨p,Or.inl rfl,hp',by rw [ho.neg_pow,mul_neg,mul_comm];exact hh⟩
+ 
+-set_option exponentiation.threshold 6200
+-/-- Excludes both residual alternatives without assuming TernaryStrong850. -/
+-theorem ternaria850 {p q a b c d t u r : ℕ} (s : Case850 p q a b c d t u r)
+-    (ha : (p ≤ 7*t ∧ p^6000 ≤ 3^t) ∨
+-      (40000 ≤ p ∧ t < 2*p ∧ p^1000 < 3^t ∧ 3^t*q^u < 3^(34*t))) : False := by
+-  obtain ⟨hcd,h3,w,L,hw,ht,hL,he,hz,hz',hp⟩ := rutas21 s ha
+-  have hd := d_odd s.hp s.hq s.p5 s.q11 s.a3 (s.a3.trans s.ac) s.b6 s.bpos
+-    (s.bpos.trans s.bd) s.rpos (by omega) s.u3 s.uodd s.left s.right
+-  obtain ⟨B,hb,ho,h⟩ := signed21 s.right hd s.hp s.p5
+-  apply close21 hb ho h3 hd hcd h hw s.p5 ht hL he hz hz'
+-  rcases hp with ⟨h1,h2,rfl⟩ | ⟨h1,h2,rfl⟩
+-  · exact pequeño21 hw h1 h2
+-  · exact grande21 h1 h2
+ end Cubic850
+-#print axioms Cubic850.ternaria850
++#print axioms Cubic850.closeLow67
++#print axioms Cubic850.signedLow67

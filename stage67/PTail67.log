@@ -1,0 +1,4 @@
+'Stage67.negBounds67' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage67.pTailLower67' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage67.shiftUpper67' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage67.pTailExcl67' depends on axioms: [propext, Classical.choice, Quot.sound]
