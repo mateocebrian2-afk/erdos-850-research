@@ -1,0 +1,28 @@
+Lean 4.24.0, Mathlib v4.24.0 commit f897ebcf72cd16f89ab4577d0c826cd14afaafc7.
+Genuine archived RecoverShift63 and Spacing63 recompiled locally.
+All five new modules compiled; the queried theorems below have no sorryAx.
+Inherited structural and height conditions remain explicit premises.
+HigherSpacing64.log:'Stage64.cross64' depends on axioms: [propext, Classical.choice, Quot.sound]
+HigherSpacing64.log:'Stage64.crossLift64' depends on axioms: [propext, Classical.choice, Quot.sound]
+HigherSpacing64.log:'Stage64.lowGap64' depends on axioms: [propext, Classical.choice, Quot.sound]
+HigherSpacing64.log:'Stage64.highEqual64' depends on axioms: [propext, Classical.choice, Quot.sound]
+RootRecovery64.log:'Stage64.principalExponent64' depends on axioms: [propext, Classical.choice, Quot.sound]
+RootRecovery64.log:'Stage64.recoverRoot64' depends on axioms: [propext, Classical.choice, Quot.sound]
+RootRecovery64.log:'Stage64.injectPrincipal64' depends on axioms: [propext, Classical.choice, Quot.sound]
+RootRecovery64.log:'Stage64.equalShiftDeep64' depends on axioms: [propext, Classical.choice, Quot.sound]
+RootRecovery64.log:'Stage64.actualRecover64' depends on axioms: [propext, Classical.choice, Quot.sound]
+RootRecovery64.log:'Stage64.exactCoefficient64' depends on axioms: [propext]
+InversePair64.log:'Stage64.inversePair64' depends on axioms: [propext, Classical.choice, Quot.sound]
+InversePair64.log:'Stage64.highNumericalGap64' depends on axioms: [propext, Classical.choice, Quot.sound]
+DualQ64.log:'Stage64.qLattice64' depends on axioms: [propext, Classical.choice, Quot.sound]
+DualQ64.log:'Stage64.qPrimitive64' depends on axioms: [propext, Classical.choice, Quot.sound]
+DualQ64.log:'Stage64.dualUnique64' depends on axioms: [propext, Classical.choice, Quot.sound]
+DualQ64.log:'Stage64.qOriginal64' depends on axioms: [propext, Classical.choice, Quot.sound]
+CapApplication64.log:'Stage64.capThreshold64' depends on axioms: [propext, Classical.choice, Quot.sound]
+CapApplication64.log:'Stage64.fitCoefficient64' depends on axioms: [propext, Classical.choice, Quot.sound]
+CapApplication64.log:'Stage64.highCapImpossible64' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 15000 exact synthetic root reconstructions.
+PASS: 26341 constructed exact cross-congruences, 24579 low-depth gap checks, 2801 high-depth checks.
+Synthetic validation only; not a search of the original inverse family.
+PASS: exact dual projector against exhaustive cubic-strip scan for 2258 primes <= 20000; 1 local hits.
+Local artificial range only, not authentic Family850 candidates.

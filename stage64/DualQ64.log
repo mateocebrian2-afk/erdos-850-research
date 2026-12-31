@@ -1,0 +1,4 @@
+'Stage64.qLattice64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage64.qPrimitive64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage64.dualUnique64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage64.qOriginal64' depends on axioms: [propext, Classical.choice, Quot.sound]

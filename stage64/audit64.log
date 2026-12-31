@@ -1,0 +1,5 @@
+PASS: 15000 exact synthetic root reconstructions.
+PASS: 26341 constructed exact cross-congruences, 24579 low-depth gap checks, 2801 high-depth checks.
+Synthetic validation only; not a search of the original inverse family.
+PASS: exact dual projector against exhaustive cubic-strip scan for 2258 primes <= 20000; 1 local hits.
+Local artificial range only, not authentic Family850 candidates.

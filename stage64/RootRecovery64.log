@@ -1,0 +1,6 @@
+'Stage64.principalExponent64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage64.recoverRoot64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage64.injectPrincipal64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage64.equalShiftDeep64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage64.actualRecover64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage64.exactCoefficient64' depends on axioms: [propext]
