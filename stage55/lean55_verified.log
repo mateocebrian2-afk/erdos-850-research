@@ -1,0 +1,177 @@
+=== arithmetic55 ===
+'Stage55.detRepCong55' depends on axioms: [propext, Quot.sound]
+'Stage55.gcdJLeft55' depends on axioms: [propext]
+'Stage55.gcdJRight55' depends on axioms: [propext]
+'Stage55.gcdERes55' depends on axioms: [propext]
+'Stage55.gcdESub55' depends on axioms: [propext]
+'Stage55.detTransport55' depends on axioms: [propext, Quot.sound]
+
+=== binary55 ===
+'Stage55.equationLink55' depends on axioms: [propext]
+'Stage55.binaryRule55' depends on axioms: [propext, Quot.sound]
+'Stage55.smallBitLinear55' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+=== good55 ===
+'Stage55.binaryAccept55' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage55.goodFromArithmetic55' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+
+=== prime55 ===
+Prime55.lean:104:45: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Prime55.lean:104:74: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'Stage55.primeTestSound55' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage55.primeOrder55' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage55.rootSurjective55' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== localfacts55 ===
+'Stage55.powPeriodZ55' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage55.rootPowEq55' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage55.localWitnessFromEquations55' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== small55 ===
+'Stage55.logPow55' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage55.smallFromLocal55' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== direct55 ===
+'Stage55.directFromLocal55' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== qfilter55 ===
+'Stage55.determinantDiv55' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage55.qOKFromEquations55' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage55.qAllFromEquations55' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== input55 ===
+'Stage55.alignedRel55' depends on axioms: [propext]
+'Stage55.inputReqDiv55' depends on axioms: [propext, Quot.sound]
+'Stage55.levelGood55' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage55.levelQ55' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage55.levelWitness55' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage55.levelSmall55' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage55.levelDirect55' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== plan55 ===
+'Stage55.compatibleFields55' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage55.directPeriod55' depends on axioms: [propext, Quot.sound]
+'Stage55.hybridEntryTrue55' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage55.compatibleHybrid55' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage55.excludedFieldsArithmetic55' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage55.excludedHybridArithmetic55' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+
+=== registry55 ===
+'Stage55.auxRoot55' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage55.fieldsAuditSound55' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage55.rootCompatible55' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage55.roundCompatible55' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+
+=== prepare55 ===
+Prepare55.lean:117:54: warning: This simp argument is unused:
+  pure_bind
+
+Hint: Omit it from the simp argument list.
+  simp only [List.forIn_cons, ̲stepOuter55, ̲forGroup55, ̲pu̵re_̵b̵i̵n̵d̵,̵pr̵e̵p̵areAux55]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Stage55.prepareEquals55' depends on axioms: [propext, Quot.sound]
+'Stage55.preparedValid55' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== spec55 ===
+'Stage55.rawAux55' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage55.specAuditSound55' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage55.compatibleSpec55' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage55.specCompatible8AndReq55' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+
+=== scopedata55 ===
+'Stage55.scopeFields55' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+=== scopebridge55 ===
+ScopeBridge55.lean:71:25: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [̵r̵e̵q̵5̵4̵,̵h̵5̵,̵h̵7̵,̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵]̵[̲r̲e̲q̲5̲4̲,̲ ̲h̲5̲,̲ ̲h̲7̲]̲ at hreq
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Stage55.registryRoot55' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage55.scopeAuditSound55' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage55.scopeCompatible55' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+
+=== auxprime54_recheck55 ===
+'Stage54.allRegistryChecked54' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage54.auxPrimeCount54' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage54.auxRegistry54' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage54.auxFields54' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+=== PrimeCheck49_recheck55 ===
+'Stage49.primeBatch0' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage49.primeBatch1' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage49.primeBatch2' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage49.primeBatch3' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage49.primeBatch4' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage49.primeBatch5' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage49.primeBatch6' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage49.primeBatch7' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage49.primeBatch8' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+

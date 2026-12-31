@@ -1,0 +1,1 @@
+216 exact source specifications; 20140 prime-period occurrences; all registry, divisor, and dyadic checks passed in Python. This supplemental audit is not a Lean theorem and does not identify source declarations in the top-level proof.
