@@ -1,0 +1,44 @@
+Lean 4.24.0 / Mathlib v4.24.0
+
+PASS Wronskian40.lean
+'Erdos850.N40.wronskianFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS HomWronskian40.lean
+'Erdos850.N40.homWronskian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N40.gcdWronskian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N40.homGcdBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS Large40.lean
+'Erdos850.N40.topVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N40.valuationBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N40.largeEvalCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N40.capIntervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS FiveMod40.lean
+'Erdos850.N40.reducedIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N40.reducedNoCommon' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS Five40.lean
+'Erdos850.N40.factorialWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N40.witnessCast5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N40.exactFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS Bessel40.lean
+'Erdos850.N40.besselODE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N40.besselIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N40.besselNoCommonRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS PrimeBessel40.lean
+'Erdos850.N40.besselReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N40.besselPrimeNoCommon' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS PrimeIntegral40.lean
+'Erdos850.N40.primeIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N40.primeEquation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N40.primeStrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N40.primeStripFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS PrimeStrip40.lean
+'Erdos850.N40.factorialWitnessPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N40.witnessCastPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N40.exactPrimeStrip' depends on axioms: [propext, Classical.choice, Quot.sound]
