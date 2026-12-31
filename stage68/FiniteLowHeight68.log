@@ -1,0 +1,2 @@
+FiniteLowHeight68.lean:52:11: warning: `mul_lt_mul_right` has been deprecated: Use `mul_lt_mul_iff_left₀` instead
+'Stage68.finiteLowHeight68' depends on axioms: [propext, Classical.choice, Quot.sound]

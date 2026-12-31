@@ -1,0 +1,3 @@
+'Stage68.chartMember68' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage68.bennettMember68' depends on axioms: [propext]
+'Stage68.counts68' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
