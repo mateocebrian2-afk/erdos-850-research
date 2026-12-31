@@ -1,0 +1,2 @@
+'Stage64.inversePair64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage64.highNumericalGap64' depends on axioms: [propext, Classical.choice, Quot.sound]

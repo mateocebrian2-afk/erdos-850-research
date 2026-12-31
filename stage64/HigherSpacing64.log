@@ -1,0 +1,4 @@
+'Stage64.cross64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage64.crossLift64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage64.lowGap64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage64.highEqual64' depends on axioms: [propext, Classical.choice, Quot.sound]
