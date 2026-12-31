@@ -1,0 +1,9 @@
+Det38.lean:82:49: warning: This simp argument is unused:
+  C_comp
+
+Hint: Omit it from the simp argument list.
+  simp only [mul_comp, ̲pow_comp, ̲sub_comp, ̲X_comp, ̲C_c̵o̵m̵p̵,̵C̵_̵1, ̲one_comp, ̲E, ̲mul_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Cubic850.N38.detFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N38.detEvalNe' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+Lean 4.24.0, Mathlib v4.24.0.
+All 11 modules compiled locally; no errors, no sorryAx.
+Bridge38/Scale38 use Lean.ofReduceBool and Lean.trustCompiler
+for the finite ZMod 128 cubic check. Uniform General38, Det38,
+Pair38 and Height38 depend only on propext, Classical.choice,
+Quot.sound. See the #print axioms lines in the accompanying logs.
+The exploratory lattice search is not a proof certificate.

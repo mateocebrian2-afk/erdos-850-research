@@ -1,0 +1,2 @@
+'Cubic850.N38.padeOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N38.padeExact' depends on axioms: [propext, Classical.choice, Quot.sound]
