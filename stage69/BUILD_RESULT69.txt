@@ -1,0 +1,5 @@
+Frontier69.log:'Stage69.noBlock69' depends on axioms: [propext, Classical.choice, Quot.sound]
+Frontier69.log:'Stage69.frontier69' depends on axioms: [propext, Classical.choice, Quot.sound]
+Frontier69.log:'Stage69.remainingCounts69' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+Inputs69.log:'Stage69.chartInputs69' depends on axioms: [propext, Classical.choice, Quot.sound]
+RationalPlan69.log:'Cubic850.rationalPlan69' depends on axioms: [propext, Classical.choice, Quot.sound]
