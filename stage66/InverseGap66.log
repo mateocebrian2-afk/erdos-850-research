@@ -1,0 +1,9 @@
+InverseGap66.lean:9:50: warning: unused variable `hD`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+InverseGap66.lean:67:16: warning: unused variable `hq`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Stage66.actualLower66' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage66.heightRestriction66' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage66.gRestriction66' depends on axioms: [propext, Classical.choice, Quot.sound]

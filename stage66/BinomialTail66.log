@@ -1,0 +1,3 @@
+'Stage66.truncDvd66' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage66.truncBounds66' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage66.jointBinomialLower66' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,29 @@
+Lean 4.24.0, Mathlib v4.24.0 commit f897ebcf72cd16f89ab4577d0c826cd14afaafc7.
+Original Stage65.DetValuations65 recompiled. All three new modules compiled.
+No queried declaration depends on sorryAx; finite table uses native compiler axioms.
+The supplemental p-tail argument is not Lean-verified in this stage.
+BinomialTail66.log:'Stage66.truncDvd66' depends on axioms: [propext, Classical.choice, Quot.sound]
+BinomialTail66.log:'Stage66.truncBounds66' depends on axioms: [propext, Classical.choice, Quot.sound]
+BinomialTail66.log:'Stage66.jointBinomialLower66' depends on axioms: [propext, Classical.choice, Quot.sound]
+--
+InverseGap66.log:'Stage66.actualLower66' depends on axioms: [propext, Classical.choice, Quot.sound]
+InverseGap66.log:'Stage66.heightRestriction66' depends on axioms: [propext, Classical.choice, Quot.sound]
+InverseGap66.log:'Stage66.gRestriction66' depends on axioms: [propext, Classical.choice, Quot.sound]
+--
+LowHeightRemainder66.log:'Stage66.finiteTable66' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+LowHeightRemainder66.log:'Stage66.finiteRemainder66' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+LowHeightRemainder66.log:'Stage66.lowHeightFive66' depends on axioms: [propext,
+LowHeightRemainder66.log- Classical.choice,
+LowHeightRemainder66.log- Lean.ofReduceBool,
+LowHeightRemainder66.log- Lean.trustCompiler,
+LowHeightRemainder66.log- Quot.sound]
+Five charts: [(3, 30, 5), (3, 42, 7), (3, 60, 5), (5, 30, 5), (7, 30, 5)]
+D choices before p-tail: 104
+Ancillary p-tail coefficient certificates: 13
+p-tail arithmetic exclusions: 83
+(3, 30, 5) [199, 203, 205, 209, 211, 215, 217]
+(3, 42, 7) []
+(3, 60, 5) []
+(5, 30, 5) [211, 215, 217, 221, 223, 227, 229]
+(7, 30, 5) [223, 227, 229, 233, 235, 239, 241]
+The 21 stage-p-tail survivors are not a proof of nonexistence.
