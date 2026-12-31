@@ -1,0 +1,2 @@
+'Stage61.inverseQOriginal61' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage61.inversePOriginal61' depends on axioms: [propext, Classical.choice, Quot.sound]

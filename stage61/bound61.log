@@ -1,0 +1,3 @@
+'Stage61.squareLePowTwo61' depends on axioms: [propext, Quot.sound]
+'Stage61.inverseDsmall61' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage61.normalizedDsmall61' depends on axioms: [propext, Classical.choice, Quot.sound]

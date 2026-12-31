@@ -1,0 +1,6 @@
+840 root labels per u 192 total 80640 Counter({'WITNESS': 76560, 'COPRIME': 4080})
+840 direct witnesses independently verified 76560
+840 status map verified, no omitted labels
+2520 root labels per u 576 total 725760 Counter({'WITNESS': 689016, 'COPRIME': 36720, 'EXCLUDED': 24})
+2520 direct witnesses independently verified 10000
+2520 status map verified, no omitted labels

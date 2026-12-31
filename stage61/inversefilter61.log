@@ -1,0 +1,6 @@
+'Stage61.inverseGoodSound61' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage61.slopeCoprimeU61' depends on axioms: [propext]

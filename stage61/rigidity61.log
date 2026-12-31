@@ -1,0 +1,3 @@
+'Stage61.noSquare61' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage61.noWieferich61' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage61.inverseRigidity61' depends on axioms: [propext, Classical.choice, Quot.sound]
