@@ -1,0 +1,137 @@
+{
+  "archive_sha256": "604dbd35d6b768213b5ac4282a9ca2d0232e7ae6410910a45e8f2fbb8df569e6",
+  "lean": "4.24.0",
+  "mathlib_commit": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+  "compiled_modules": [
+    {
+      "module": "Base20",
+      "source_sha256": "b4f30ddbba6499ac58716c2ae1bff5107f225890c2bd4a4270d32239a603c1b2",
+      "olean_sha256": "9a76b0657e9335dcc142930fa5368da07ef9fb20a38a67ca8ca8c6d032246d58"
+    },
+    {
+      "module": "Base21",
+      "source_sha256": "d0cdab52659c7d339dbe6d7ad4d1d7a34d801f47b69ace311fe665ab40d5f200",
+      "olean_sha256": "7769a2dc12e030581810c7b91141cf1366649979f625cc4186325303050d52bc"
+    },
+    {
+      "module": "Bounds20",
+      "source_sha256": "3f5e99041a752ee3fd74ecd2afefb4bc923001098b47fe07eae7d924999ec310",
+      "olean_sha256": "a0e07d51dcb4d31cf4a10988ea75dc75f4632a2b2c46ac40b4d732be5cd91dd7"
+    },
+    {
+      "module": "Bounds21",
+      "source_sha256": "2c7e0ee31c3402ffa77bc7f27378654436b55ed8f156c4522f658bfcbd58b3a2",
+      "olean_sha256": "94ca22dd572472ac2adde7ac18f10adf8319e2786adbb7bac1db3e03baa098c5"
+    },
+    {
+      "module": "Cambio20",
+      "source_sha256": "a4d4569000e6243d5367c1046549d44e18fdd1f0f88d54afd39e4acbdee942d7",
+      "olean_sha256": "644a86634ed607049630e254ab57dc5fd05723453f84676b480242f38cd63ee7"
+    },
+    {
+      "module": "Cauchy20",
+      "source_sha256": "eaaff27899c5fad0d31ffccf3d1c79ec07a6aa9e6cedf38c2416cf4d2527aa0c",
+      "olean_sha256": "c7a8040755079f260312ee3f9ea0ab3451d4ccb2c2a285d0bddcabc3fb151218"
+    },
+    {
+      "module": "Cota20",
+      "source_sha256": "253b93dcaf8244d58b8303e8443f4aaa1b6eb0efd1f95b74288aaeb93fefee60",
+      "olean_sha256": "94b1edc8fee07b93bab56336ca56e27ab09fab298cb67ec3004e618d6a91b89c"
+    },
+    {
+      "module": "Det20",
+      "source_sha256": "ceba17925e1ef6a5977280592a2d3681e655d27f8051a709b89dda4d16e6a2ad",
+      "olean_sha256": "e8eef37a0b0546457adc946ef653fb65841226fe482cee97e68f5eb577b1e25c"
+    },
+    {
+      "module": "Det21",
+      "source_sha256": "0e07a668b926191c9ffd1fb947f5c6da3c1661669ecdf755c22d4856cf938f91",
+      "olean_sha256": "7c56d0b42a02fde620dae40c027a9db04dcffa04aa7449c89ea1218e9f21d6d5"
+    },
+    {
+      "module": "Dual20",
+      "source_sha256": "6cd80b075ab401fa285ac3035dd75506386095db73021854428186627557b5f5",
+      "olean_sha256": "ef7bb6f02759aee051bce294f9bbab1a305686131553bb0aac85a34c46fee79e"
+    },
+    {
+      "module": "Entero20",
+      "source_sha256": "8f608afea13b0dafbfe11827da1faa94cb2e93cab2c816bad661da3f6bce65e0",
+      "olean_sha256": "bba33fe23adbda12a5f00045c617ffe6dda2158dcac7f69227f16dc91bf54f01"
+    },
+    {
+      "module": "Factoriales20",
+      "source_sha256": "5507ba24cbbbc8d73823fc8cec4a81cdf12a28301157ace0858f8ccb20944e73",
+      "olean_sha256": "9b6df1244ba439c89185391ba24705759dd51544663708d6bb1df6801e938e30"
+    },
+    {
+      "module": "Finitud850",
+      "source_sha256": "afb74c788a3484d8c848ced786956c325c116366e1a315e2e59eff576b55bfa6",
+      "olean_sha256": "c21adca5c7d3a6943d47a479531b7f4d24249b50188a52a8161d4cd213bbf48b"
+    },
+    {
+      "module": "Firma21",
+      "source_sha256": "b86fb4021e4698c16a4a0ce64fa43e1dfd7e36ad07dca8914a5b06d8865bc3cc",
+      "olean_sha256": "1024b714841a6de9610fb1b69ba77985fb7131d11c90e9dbc20f5e89c01495b2"
+    },
+    {
+      "module": "Independencia20",
+      "source_sha256": "5d2993039b9eb733320f0dcb2c984718daabd881a699ac555f4a92f32ca4ac0f",
+      "olean_sha256": "4b8d2bb017006a991e78f23f8b481cef6342c277da23da306555a4ee522f22d5"
+    },
+    {
+      "module": "Lift20",
+      "source_sha256": "79c4bb909b7dfaeafaccd127a7f74c6483c59832271d7c522c184b104b183ac9",
+      "olean_sha256": "7ce06656381ae1d3242db494ccc6c8c142c1bb3c2441e06ffb675f2e1eba58ec"
+    },
+    {
+      "module": "Lift21",
+      "source_sha256": "4987e4a6088b1c85800b3cf004fa5ccb571ed17e3d7ed57cfbbe790920cc6e71",
+      "olean_sha256": "59702687999d08568d8b63a8b9183785ed3d31f4e70db2768d3c154c313b0b4e"
+    },
+    {
+      "module": "Newton20",
+      "source_sha256": "96c62e2db5c717448e60134fdbc71bfd9ff8bd41a6e86e817aa3314cc222456e",
+      "olean_sha256": "a67469971aa7405fc377288818175d694b8aa4a82533a84810756b1321bd6522"
+    },
+    {
+      "module": "Newton21",
+      "source_sha256": "24df2d1f2308bdeff829d414bc79f597dfcaf7f9d905083eddac84149b34acdd",
+      "olean_sha256": "ee4e6bd8a560efac3b2d957f240377a4b8a96f94f161c343d98bd321dc8364a0"
+    },
+    {
+      "module": "NormalB20",
+      "source_sha256": "5a750b554f2d7cf31127e27bd7fbd19efee5bc8b0210624c84d476a4eaa37eb9",
+      "olean_sha256": "9e0bf3d84089f5034e22c5b1db4bb51e921b7a3420d0e02b3706bfb208b44798"
+    },
+    {
+      "module": "NormalB21",
+      "source_sha256": "9fa5d249f54effa9697591330ebf6b5429e9a57ac6fb8c28e9526613429589ab",
+      "olean_sha256": "01f329b0479267b6cf07d3d0384d5d417632c6ef2c8cff7efc8eba44b78a9ec9"
+    },
+    {
+      "module": "Parametros21",
+      "source_sha256": "02d5708ad10b29c6eaab1d0ba1709ae95c49d91763468bde603ab7b1bb10409a",
+      "olean_sha256": "cbaa84f98dc47fe76b7c58551e6fac039b3931b07399dec147620db2d3620e3a"
+    },
+    {
+      "module": "Radio20",
+      "source_sha256": "b8c9c1845bad260a02511796a5aea400ab3f4dca9ec19be090f7c99750375f9b",
+      "olean_sha256": "85ee50a7e08f66bde04293df1782c38cc0b06eecc5482097dc878dadf33f9f4d"
+    },
+    {
+      "module": "Techo20",
+      "source_sha256": "17e8a2bbb5c254e4fd9e1a34f14223d3f1300268ce4c3427cb0ddf6f973079a3",
+      "olean_sha256": "081c0416a823c4d49bb17cc3fead3ed69bdd4bf6ac314f679026af70ff1fed4d"
+    },
+    {
+      "module": "Techo21",
+      "source_sha256": "49216014b9ceb57d52ec19c45d3edf66b09d3e593ef1a241e0de5ad1996db00c",
+      "olean_sha256": "02985f67340ef60bcd82313aa975377addd42ff7fab4da6dd21feecc2ac1c10d"
+    },
+    {
+      "module": "TernaryCore62",
+      "source_sha256": "33a286cbce91afd05769ffaf51574e96fcd48c10bf32b8168dbbd817dec5a0a3",
+      "olean_sha256": "4adab0ea3083bd6d4ce6c7155c675ccf484b7360468b0ce051761329a772da62"
+    }
+  ]
+}
