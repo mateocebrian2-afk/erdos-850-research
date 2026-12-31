@@ -1,0 +1,210 @@
+Blocks69.lean:14:40: warning: exponent 415 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Blocks69.lean:7:5: warning: unused variable `hw1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Blocks69.lean:14:48: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Blocks69.lean:24:40: warning: exponent 422 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Blocks69.lean:17:5: warning: unused variable `hw1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Blocks69.lean:24:48: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Blocks69.lean:34:40: warning: exponent 416 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Blocks69.lean:27:5: warning: unused variable `hw1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Blocks69.lean:34:48: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Blocks69.lean:44:40: warning: exponent 421 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Blocks69.lean:37:5: warning: unused variable `hw1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Blocks69.lean:44:48: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Blocks69.lean:54:40: warning: exponent 418 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Blocks69.lean:47:5: warning: unused variable `hw1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Blocks69.lean:54:48: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Blocks69.lean:64:40: warning: exponent 420 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Blocks69.lean:57:5: warning: unused variable `hw1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Blocks69.lean:64:48: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Blocks69.lean:74:40: warning: exponent 431 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Blocks69.lean:67:5: warning: unused variable `hw1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Blocks69.lean:74:48: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Blocks69.lean:84:40: warning: exponent 419 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Blocks69.lean:77:5: warning: unused variable `hw1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Blocks69.lean:84:48: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Blocks69.lean:94:40: warning: exponent 420 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Blocks69.lean:87:5: warning: unused variable `hw1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Blocks69.lean:94:48: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Blocks69.lean:104:40: warning: exponent 427 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Blocks69.lean:97:5: warning: unused variable `hw1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Blocks69.lean:104:48: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Blocks69.lean:114:40: warning: exponent 420 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Blocks69.lean:107:5: warning: unused variable `hw1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Blocks69.lean:114:48: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Blocks69.lean:124:40: warning: exponent 426 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Blocks69.lean:117:5: warning: unused variable `hw1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Blocks69.lean:124:48: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Blocks69.lean:134:40: warning: exponent 422 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Blocks69.lean:127:5: warning: unused variable `hw1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Blocks69.lean:134:48: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Blocks69.lean:144:40: warning: exponent 427 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Blocks69.lean:137:5: warning: unused variable `hw1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Blocks69.lean:144:48: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Blocks69.lean:154:40: warning: exponent 423 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Blocks69.lean:147:5: warning: unused variable `hw1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Blocks69.lean:154:48: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Blocks69.lean:164:40: warning: exponent 429 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Blocks69.lean:157:5: warning: unused variable `hw1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Blocks69.lean:164:48: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Blocks69.lean:174:40: warning: exponent 420 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Blocks69.lean:167:23: warning: unused variable `hw2`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Blocks69.lean:174:48: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Blocks69.lean:184:40: warning: exponent 420 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Blocks69.lean:177:23: warning: unused variable `hw2`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Blocks69.lean:184:48: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Blocks69.lean:194:40: warning: exponent 431 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Blocks69.lean:187:5: warning: unused variable `hw1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Blocks69.lean:194:48: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Blocks69.lean:204:40: warning: exponent 420 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Blocks69.lean:197:23: warning: unused variable `hw2`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Blocks69.lean:204:48: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Blocks69.lean:214:40: warning: exponent 422 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Blocks69.lean:207:5: warning: unused variable `hw1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Blocks69.lean:214:48: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Blocks69.lean:224:40: warning: exponent 429 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Blocks69.lean:217:5: warning: unused variable `hw1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Blocks69.lean:224:48: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Blocks69.lean:234:40: warning: exponent 423 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Blocks69.lean:227:5: warning: unused variable `hw1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Blocks69.lean:234:48: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Blocks69.lean:244:40: warning: exponent 428 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Blocks69.lean:237:5: warning: unused variable `hw1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Blocks69.lean:244:48: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Blocks69.lean:254:40: warning: exponent 424 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Blocks69.lean:247:5: warning: unused variable `hw1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Blocks69.lean:254:48: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Blocks69.lean:264:40: warning: exponent 426 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Blocks69.lean:257:5: warning: unused variable `hw1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Blocks69.lean:264:48: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Blocks69.lean:274:40: warning: exponent 425 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Blocks69.lean:267:5: warning: unused variable `hw1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Blocks69.lean:274:48: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Blocks69.lean:284:40: warning: exponent 427 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Blocks69.lean:277:5: warning: unused variable `hw1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Blocks69.lean:284:48: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Blocks69.lean:294:40: warning: exponent 427 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Blocks69.lean:287:5: warning: unused variable `hw1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Blocks69.lean:294:48: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Blocks69.lean:304:40: warning: exponent 430 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Blocks69.lean:297:5: warning: unused variable `hw1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Blocks69.lean:304:48: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
