@@ -1,0 +1,15 @@
+InverseLifts61.lean:118:21: warning: This simp argument is unused:
+  Int.mul_emod
+
+Hint: Omit it from the simp argument list.
+  simp [̵I̵n̵t̵.̵a̵d̵d̵_̵e̵m̵o̵d̵,̵I̵n̵t̵.̵m̵u̵l̵_̵e̵m̵o̵d̵,̵I̵n̵t̵.̵e̵m̵o̵d̵_̵e̵q̵_̵o̵f̵_̵l̵t̵[̲I̲n̲t̲.̲a̲d̲d̲_̲e̲m̲o̲d̲,̲ ̲I̲n̲t̲.̲e̲m̲o̲d̲_̲e̲q̲_̲o̲f̲_̲l̲t̲ hD hlt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Stage61.inverseMixedIdentity61' depends on axioms: [propext, Quot.sound]
+'Stage61.inverseQRelation61' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage61.inverseQFirst61' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage61.inverseQSecond61' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage61.recoverD61' depends on axioms: [propext, Quot.sound]
+'Stage61.inversePNormalized61' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage61.inversePFirst61' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage61.inversePSecond61' depends on axioms: [propext, Classical.choice, Quot.sound]

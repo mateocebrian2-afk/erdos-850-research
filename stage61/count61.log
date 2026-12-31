@@ -1,0 +1,1 @@
+'Stage61.inverseUniformCounts61' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]

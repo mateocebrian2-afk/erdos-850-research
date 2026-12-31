@@ -1,0 +1,8 @@
+PrimitiveRough61.lean:107:5: warning: unused variable `hu`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Stage61.noPair61' depends on axioms: [propext, Quot.sound]
+'Stage61.atMostOne61' depends on axioms: [propext, Quot.sound]
+'Stage61.noCommonExponent61' depends on axioms: [propext, Quot.sound]
+'Stage61.noCommonDU61' depends on axioms: [propext, Quot.sound]
+'Stage61.coprimeDU61' depends on axioms: [propext, Quot.sound]
