@@ -1,0 +1,13 @@
+DigitProof01.lean 0
+DigitProof00.lean 0
+DigitProof03.lean 0
+DigitProof02.lean 0
+DigitProof05.lean 0
+DigitProof04.lean 0
+DigitProof06.lean 0
+DigitProof07.lean 0
+DigitProof08.lean 0
+DigitProof09.lean 0
+DigitProof10.lean 0
+DigitProof11.lean 0
+DigitProof12.lean 0
