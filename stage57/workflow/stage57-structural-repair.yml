@@ -1,0 +1,39 @@
+name: Stage 57 structural verification repair
+on:
+  push:
+    branches:
+      - research/stage57-integral-verification
+    paths:
+      - stage57/ci_structure57.py
+      - .github/workflows/stage57-structural-repair.yml
+permissions:
+  contents: read
+concurrency:
+  group: stage57-structure-repair-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  structural:
+    name: Original descending structural proof
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - name: Official Lean 4.24.0
+        run: |
+          curl -L --fail --retry 4 https://github.com/leanprover/lean4/releases/download/v4.24.0/lean-4.24.0-linux.tar.zst -o /tmp/lean.tar.zst
+          tar --zstd -xf /tmp/lean.tar.zst -C /tmp
+          echo /tmp/lean-4.24.0-linux/bin >> "$GITHUB_PATH"
+      - name: Original source and Mathlib
+        run: bash stage57/ci_mathlib57.sh
+      - name: Compile exact original dependency graph
+        run: |
+          export MATHLIB_LEAN_PATH="$(cd Residuo15_850 && lake env printenv LEAN_PATH)"
+          python -u stage57/ci_structure57.py 3 --fresh
+          python stage57/ci_structure_artifact57.py pack
+          test "$(stat -c%s stage57/artifacts/structure.tar.gz)" -le 100000000
+      - uses: actions/upload-artifact@v4
+        with:
+          name: structure
+          path: stage57/artifacts/structure.tar.gz
+          retention-days: 1
+          if-no-files-found: error

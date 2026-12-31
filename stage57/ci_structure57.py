@@ -3,6 +3,7 @@ Unlike a generic Lake build, asks only for the .olean files of the exact
 transitive imports needed by Descenso850, not native library targets."""
 import os,sys,subprocess,pathlib,time,re,concurrent.futures,heapq,shutil
 ROOT=pathlib.Path(__file__).resolve().parent.parent;SRC=ROOT/'Residuo15_850';OUT=SRC/'.lake/build/lib/lean';LOG=ROOT/'stage57/logs'
+LOG.mkdir(parents=True,exist_ok=True)
 LEAN=shutil.which('lean') or ROOT/'leanbin/lean-4.24.0-linux/bin/lean'
 BASE=os.environ.get('MATHLIB_LEAN_PATH') or (ROOT/'stage55/mathlib_path55.txt').read_text().strip()
 env=os.environ.copy();env['LEAN_PATH']=str(OUT)+':'+BASE;env['LEAN_NUM_THREADS']='1'
@@ -42,6 +43,7 @@ def build(m):
     t=time.monotonic()-start
     text=logfile.read_text(errors='replace')
     if rc==0 and ('sorryAx' in text or "declaration uses 'sorry'" in text or 'error:' in text):rc=97
+    if rc:print('MODULE FAILURE '+m+'\n'+text[-14000:],flush=True)
     if rc and out.exists():out.unlink()
     return m,rc,round(t,1)
 # Priority to modules supporting most downstream modules.

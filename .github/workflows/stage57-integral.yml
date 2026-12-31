@@ -2,7 +2,7 @@ name: Stage 57 integral Lean verification
 on:
   push:
     branches:
-      - research/stage57-integral-verification
+      - 'research/stage57-full-rebuild-*'
 permissions:
   contents: read
 concurrency:
