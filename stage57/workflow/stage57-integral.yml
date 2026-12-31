@@ -1,0 +1,95 @@
+name: Stage 57 integral Lean verification
+on:
+  push:
+    branches:
+      - research/stage57-integral-verification
+permissions:
+  contents: read
+concurrency:
+  group: stage57-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  finite:
+    name: Finite certificate shard ${{ matrix.shard }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Official Lean 4.24.0
+        run: |
+          curl -L --fail --retry 4 https://github.com/leanprover/lean4/releases/download/v4.24.0/lean-4.24.0-linux.tar.zst -o /tmp/lean.tar.zst
+          tar --zstd -xf /tmp/lean.tar.zst -C /tmp
+          echo /tmp/lean-4.24.0-linux/bin >> "$GITHUB_PATH"
+      - name: Compile the original checker
+        run: bash stage57/ci_prepare_finite57.sh
+      - name: Check exact original certificates
+        run: python -u stage57/ci_finite57.py shard ${{ matrix.shard }} 8 3
+      - name: Bound short-lived artifact size
+        run: test "$(stat -c%s stage57/artifacts/finite-${{ matrix.shard }}.tar.gz)" -le 40000000
+      - uses: actions/upload-artifact@v4
+        with:
+          name: finite-${{ matrix.shard }}
+          path: stage57/artifacts/finite-${{ matrix.shard }}.tar.gz
+          retention-days: 1
+          if-no-files-found: error
+  structural:
+    name: Original descending structural proof
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - name: Official Lean 4.24.0
+        run: |
+          curl -L --fail --retry 4 https://github.com/leanprover/lean4/releases/download/v4.24.0/lean-4.24.0-linux.tar.zst -o /tmp/lean.tar.zst
+          tar --zstd -xf /tmp/lean.tar.zst -C /tmp
+          echo /tmp/lean-4.24.0-linux/bin >> "$GITHUB_PATH"
+      - name: Original source and Mathlib
+        run: bash stage57/ci_mathlib57.sh
+      - name: Compile exact original dependency graph
+        run: |
+          export MATHLIB_LEAN_PATH="$(cd Residuo15_850 && lake env printenv LEAN_PATH)"
+          python -u stage57/ci_structure57.py 3 --fresh
+          python stage57/ci_structure_artifact57.py pack
+          test "$(stat -c%s stage57/artifacts/structure.tar.gz)" -le 100000000
+      - uses: actions/upload-artifact@v4
+        with:
+          name: structure
+          path: stage57/artifacts/structure.tar.gz
+          retention-days: 1
+          if-no-files-found: error
+  assembly:
+    name: Genuine full source theorem
+    needs: [finite, structural]
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - name: Official Lean 4.24.0
+        run: |
+          curl -L --fail --retry 4 https://github.com/leanprover/lean4/releases/download/v4.24.0/lean-4.24.0-linux.tar.zst -o /tmp/lean.tar.zst
+          tar --zstd -xf /tmp/lean.tar.zst -C /tmp
+          echo /tmp/lean-4.24.0-linux/bin >> "$GITHUB_PATH"
+      - name: Prepare identical sources and checker
+        run: |
+          bash stage57/ci_mathlib57.sh
+          bash stage57/ci_prepare_finite57.sh
+      - uses: actions/download-artifact@v4
+        with:
+          path: stage57/downloads
+      - name: Verify and assemble the proof objects
+        run: |
+          for f in stage57/downloads/*/*.tar.gz; do tar -xzf "$f"; done
+          python stage57/ci_structure_artifact57.py verify
+          python -u stage57/ci_finite57.py aggregate 3
+      - name: Compile actual theorem without snapshots
+        run: |
+          set -o pipefail
+          bash stage57/ci_assemble57.sh | tee stage57/final.log
+          ! grep -E "sorryAx|declaration uses 'sorry'|error:" stage57/final.log
+          grep "Stage56.noBajaUsingMatveev56.*depends on axioms" stage57/final.log
+          grep -A8 "Stage56.noBajaUsingMatveev56.*depends on axioms" stage57/final.log >> "$GITHUB_STEP_SUMMARY"
