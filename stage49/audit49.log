@@ -1,0 +1,19 @@
+Base: Counter({'EXCLUDED': 88, 'WITNESS': 17}) ; independent direct traversal reproduces all 88 exclusions.
+k= 17 Counter({'EXCLUDED': 294, 'WITNESS': 12}) all WITNESS children growing; 12 original roots not fully eliminated.
+k= 19 Counter({'EXCLUDED': 228, 'WITNESS': 12}) all WITNESS children growing; 12 original roots not fully eliminated.
+k= 23 Counter({'EXCLUDED': 276, 'WITNESS': 12}) all WITNESS children growing; 12 original roots not fully eliminated.
+k= 29 Counter({'EXCLUDED': 348, 'WITNESS': 12}) all WITNESS children growing; 12 original roots not fully eliminated.
+Common surviving roots of independent projections: 12
+root (5, 8648640, 2162160, 1) mandatory product 465817912560 > tightened cap
+root (5, 8648640, 2162160, 3) mandatory product 465817912560 > tightened cap
+root (5, 8648640, 2882880, 1) mandatory product 621090550080 > tightened cap
+root (5, 8648640, 2882880, 2) mandatory product 621090550080 > tightened cap
+root (5, 8648640, 4324320, 1) mandatory product 931635825120 > tightened cap
+root (5, 8648640, 8648640, 0) mandatory product 1863271650240 > tightened cap
+root (7, 8648640, 2162160, 1) mandatory product 465817912560 > tightened cap
+root (7, 8648640, 2162160, 3) mandatory product 465817912560 > tightened cap
+root (7, 8648640, 2882880, 1) mandatory product 621090550080 > tightened cap
+root (7, 8648640, 2882880, 2) mandatory product 621090550080 > tightened cap
+root (7, 8648640, 4324320, 1) mandatory product 931635825120 > tightened cap
+root (7, 8648640, 8648640, 0) mandatory product 1863271650240 > tightened cap
+CONDITIONAL CLOSURE: every root excluded or forces B>=465817912560; B<420000000000.
