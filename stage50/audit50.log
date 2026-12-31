@@ -1,0 +1,7 @@
+Stage45 original root enumeration: 27648 rows; surviving 3536
+Independent initial root calculation: Counter({'EXCLUDED': 24112, 'WITNESS': 3536}) identical survivor set.
+Reconstructed Stage45 tree: all refinement child sets exact; 16 roots and 2478 leaves; 4 valid conditional CAPs.
+Independent first refinement: Counter({'EXCLUDED': 42037, 'WITNESS': 395}) no new survivor beyond Stage45.
+Fresh all-descendant sieve: Counter({'EXCLUDED': 2671, 'WITNESS': 17}) exact same 17 as Stage49, bypassing Stage46–48.
+Independent four-projection affine exclusions: 1146 of 1146 certified by a fresh traversal using only primes <10^8 and E≡0 mod64.
+Remaining dependency: the Stage45 tree from the first refinement to the 16 roots, and earlier descending proof hypotheses. Stage46–48 not needed.
