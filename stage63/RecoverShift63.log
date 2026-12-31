@@ -1,0 +1,12 @@
+RecoverShift63.lean:185:26: warning: This simp argument is unused:
+  Finsupp.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵F̵i̵n̵s̵u̵p̵p̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵,̵F̵i̵n̵s̵u̵p̵p̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵p̵2̵,̵N̵e̵.̵s̵y̵m̵m̵[̲F̲i̲n̲s̲u̲p̲p̲.̲a̲d̲d̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲p̲2̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ hp2] at h2 hP
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Stage63.order63' depends on axioms: [propext]
+'Stage63.lattice63' depends on axioms: [propext]
+'Stage63.uniqueSmallFraction63' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage63.uniqueShift63' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage63.uniqueCompletion63' depends on axioms: [propext, Classical.choice, Quot.sound]
