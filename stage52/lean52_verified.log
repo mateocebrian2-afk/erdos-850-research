@@ -1,0 +1,139 @@
+'Stage52.gcdProjection' depends on axioms: [propext]
+'Stage52.scaledRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage52.transportSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage52.transportDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage52.memoAllCorrect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage52.memoAnyCorrect' depends on axioms: [propext, Quot.sound]
+'Stage52.memoWalkCorrect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage52.walkComplete' depends on axioms: [propext, Quot.sound]
+'Stage52.excludedMemoSound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage52.projectionCoverage' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage52.allProjectionsValid' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Stage52.counts' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage52.groupedRefute' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage52.fromRejected' depends on axioms: [propext, Quot.sound]
+'Stage52.groupedPremises' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage52.common17Coverage' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage52.common17Gcd' depends on axioms: [propext]
+'Stage52.fieldsOK' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage52.parentOK' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage52.allLifts' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage52.fieldCert0' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage52.fieldCert1' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage52.fieldCert2' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage52.fieldCert3' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage52.fieldCert4' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage52.fieldCert5' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage52.fieldCert6' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage52.fieldCert7' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage52.check1' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage52.check2' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage52.verifiedCounts' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage52.allVerifiedInExpected' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage52.specialCoverage' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+
+-- GroupCert001.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert005.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert000.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert004.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert002.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert010.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert008.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert006.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert009.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert012.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert003.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert011.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert007.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert015.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert014.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert018.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert013.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert023.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert020.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert017.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert021.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert022.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert016.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert019.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert025.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert024.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert029.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert033.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert026.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert028.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert032.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert031.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert034.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert027.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+-- GroupCert030.lean --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
