@@ -1,0 +1,1 @@
+'Stage60.finalCoverage60' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]

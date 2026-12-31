@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "23": {
+      "EXCLUDED": 368
+    },
+    "29": {
+      "EXCLUDED": 464
+    },
+    "31": {
+      "EXCLUDED": 124
+    }
+  },
+  "all_affine_excluded": true,
+  "total": 956,
+  "missing": 0
+}

@@ -1,0 +1,6 @@
+'Stage60.projectionAudit60' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Stage60.growth17Bound60' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage60.fourPrimeClosure60' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage60.alternateAudit60' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Stage60.fivePrimeClosure60' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage60.finalCoverage60' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
