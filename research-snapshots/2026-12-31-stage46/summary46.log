@@ -1,0 +1,6 @@
+Input: 2478
+Stage 46: Counter({'EXCLUDED': 2373, 'UNPROCESSED': 54, 'WITNESS': 50, 'LIMIT': 1})
+Per u: Counter({(5, 'EXCLUDED'): 1194, (7, 'EXCLUDED'): 1179, (7, 'UNPROCESSED'): 28, (5, 'UNPROCESSED'): 26, (5, 'WITNESS'): 25, (7, 'WITNESS'): 25, (5, 'LIMIT'): 1})
+All retained A multiples of 65520 or 332640; roots remaining: 16
+Small-a audited: 90 required for current frontier: 89 all EXCLUDED in three exact runs.
+All remaining a cannot be 11 or13: conditional on Stage 45 coverage and local sieve soundness, a>=17, 32768|(t-u).

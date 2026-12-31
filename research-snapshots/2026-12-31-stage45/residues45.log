@@ -1,0 +1,2 @@
+'Stage45.residueDivides' depends on axioms: [propext]
+'Stage45.capImpossible' depends on axioms: [propext, Quot.sound]
