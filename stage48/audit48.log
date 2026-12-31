@@ -1,0 +1,6 @@
+a= 37 initial Counter({'EXCLUDED': 292, 'WITNESS': 4}) tail Counter({'EXCLUDED': 91, 'WITNESS': 5}) terminal witnesses 0
+a= 41 initial Counter({'EXCLUDED': 643, 'WITNESS': 13}) tail Counter({'EXCLUDED': 234, 'WITNESS': 13}) terminal witnesses 0
+a= 43 initial Counter({'EXCLUDED': 687, 'WITNESS': 1}) tail Counter({'EXCLUDED': 18, 'WITNESS': 1}) terminal witnesses 0
+a= 47 initial Counter({'EXCLUDED': 749, 'WITNESS': 3}) tail Counter({'EXCLUDED': 54, 'WITNESS': 3}) terminal witnesses 0
+All four fixed-a cases excluded, conditional on prior coverage and correctness of local computations.
+Repeat runs exporting the full witness pair lists agree byte-for-byte.
