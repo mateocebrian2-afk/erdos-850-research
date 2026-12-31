@@ -1,0 +1,6 @@
+Transport60.lean:10:39: warning: unused variable `hn`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Stage60.crtCong60' depends on axioms: [propext, Quot.sound]
+'Stage60.crtUnique60' depends on axioms: [propext, Quot.sound]
+'Stage60.transportCRT60' depends on axioms: [propext, Quot.sound]

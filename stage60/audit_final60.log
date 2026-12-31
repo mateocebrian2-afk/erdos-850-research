@@ -1,0 +1,7 @@
+all 26 difficult affine children independently re-traversed: excluded
+18 children of exceptional A=120: excluded
+remaining after period13 31
+period17 rows 558 Counter({'EXCLUDED': 542, 'WITNESS': 12, 'LIMIT': 4})
+roots fully excluded 15 remaining roots 16 forcing 17 16 not forced 0
+u 3 remaining 8 forcing 8
+u 9 remaining 8 forcing 8

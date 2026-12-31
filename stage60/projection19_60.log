@@ -1,0 +1,2 @@
+'Stage60.affine19Coverage60' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Stage60.growth19Bound60' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]

@@ -1,0 +1,2 @@
+'Stage60.uniqueParents60' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage60.exactCoverage60' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
