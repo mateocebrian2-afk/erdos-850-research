@@ -1,0 +1,69 @@
+name: Stage 60 final cubic projections
+on:
+  push:
+    branches: ['research/stage60-cubic-projection-refinement']
+    paths: ['stage60/closure_trigger60.json']
+permissions:
+  contents: read
+jobs:
+  shard:
+    name: Final projection shard ${{ matrix.shard }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0,1,2,3,4,5,6,7]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile exact checker
+        run: cd stage60 && g++ -O3 -std=c++17 direct60.cpp -o direct60
+      - name: Check remaining affine labels
+        run: |
+          cd stage60
+          ./direct60 30000000 <closure_tasks/task${{ matrix.shard }}.txt >result${{ matrix.shard }}.csv
+          python -c "import csv,collections; print(collections.Counter(r['result'] for r in csv.DictReader(open('result${{ matrix.shard }}.csv'))))"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: final-projection-${{ matrix.shard }}
+          path: stage60/result${{ matrix.shard }}.csv
+          retention-days: 7
+  aggregate:
+    name: Exact coverage and formal conditional cap
+    needs: shard
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: final-projection-*
+          merge-multiple: true
+          path: stage60/ci_results
+      - name: Audit every required affine label
+        run: cd stage60 && python closure_audit60.py
+      - name: Verify Lean coverage and conditional bound when all affine labels excluded
+        shell: bash
+        run: |
+          cd stage60
+          if test -f ClosureCoverage60.lean; then
+            curl -fsSL --retry 3 https://github.com/leanprover/lean4/releases/download/v4.24.0/lean-4.24.0-linux.tar.zst -o lean.tar.zst
+            tar --zstd -xf lean.tar.zst
+            export PATH="$PWD/lean-4.24.0-linux/bin:$PATH"
+            export LEAN_PATH="$PWD"
+            set -o pipefail
+            lean -o Projection60.olean Projection60.lean 2>&1 | tee closure_lean60.log
+            lean -o Alternate60.olean Alternate60.lean 2>&1 | tee -a closure_lean60.log
+            lean ClosureCoverage60.lean 2>&1 | tee -a closure_lean60.log
+            ! grep -E "sorryAx|error:" closure_lean60.log
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: final-projection-summary
+          path: |
+            stage60/closure_summary60.json
+            stage60/closure_merged60.csv
+            stage60/closure_pending60.csv
+            stage60/ClosureCoverage60.lean
+            stage60/closure_lean60.log
+          retention-days: 7

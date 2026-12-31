@@ -1,0 +1,7 @@
+# Stage 60 final projections — durable continuation
+
+The initial projection by 41 proved computationally expensive (LIMIT, not exclusion). We switched to 23 and 29 for all 16 remaining original charts, and 31 only for the four smallest-A charts (A=1441440). Alternate60 proves that these three required divisibilities, together with the already forced 17 and 19, contradict the 420-billion cap. The theorem passed Lean with no sorryAx. For A>=2162160 the product A*17*19*23*29 already exceeds the cap. The four smaller charts require the extra factor 31.
+
+The expected affine labels are exactly 368+464+124=956. The local computation completed 328 exclusions before being stopped for transfer; no completed exclusion is repeated. The 628 unprocessed or capped labels are split into eight independent standard public GitHub Actions runners. The final job audits exact label coverage, retains every WITNESS or LIMIT, and if all required affine labels are excluded, generates and checks a Lean coverage theorem and recompiles the conditional product inequality. This is a durable computational follow-up, not a claim that the bulk C++ comparisons have all been formally verified. The published raw local partial archive preserves the abandoned 41 diagnostic and partial computations.
+
+The workflow is triggered only by the explicit closure_trigger60.json marker. Artifacts are retained seven days. No merge or outside submission is made.
