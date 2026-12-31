@@ -1,0 +1,21 @@
+Lean 4.24.0, Mathlib v4.24.0 commit f897ebcf72cd16f89ab4577d0c826cd14afaafc7.
+All three modules compiled locally; the following queried declarations have no sorryAx.
+PublishedAbc63 is an explicit external hypothesis of the abc bridge.
+The arithmetic uniqueness and spacing proofs have only the explicit hypotheses shown in source.
+AbcBudget63.log:'Stage63.abcZero63' depends on axioms: [propext, Classical.choice, Quot.sound]
+AbcBudget63.log:'Stage63.radRight63' depends on axioms: [propext, Classical.choice, Quot.sound]
+AbcBudget63.log:'Stage63.halfBudget63' depends on axioms: [propext, Classical.choice, Quot.sound]
+AbcBudget63.log:'Stage63.noModestBudget63' depends on axioms: [propext, Classical.choice, Quot.sound]
+AbcBudget63.log:'Stage63.publishedUniform63' depends on axioms: [propext, Classical.choice, Quot.sound]
+RecoverShift63.log:'Stage63.order63' depends on axioms: [propext]
+RecoverShift63.log:'Stage63.lattice63' depends on axioms: [propext]
+RecoverShift63.log:'Stage63.uniqueSmallFraction63' depends on axioms: [propext, Classical.choice, Quot.sound]
+RecoverShift63.log:'Stage63.uniqueShift63' depends on axioms: [propext, Classical.choice, Quot.sound]
+RecoverShift63.log:'Stage63.uniqueCompletion63' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spacing63.log:'Stage63.nearbyFractions63' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spacing63.log:'Stage63.secondDigit63' depends on axioms: [propext]
+Spacing63.log:'Stage63.scaleObstruction63' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spacing63.log:'Stage63.scaledShiftImpossible63' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spacing63.log:'Stage63.inverseSpacing63' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 97590 exhaustive reduced synthetic pairs, 109590 residue checks.
+No actual p range or original Erdős solutions asserted.
