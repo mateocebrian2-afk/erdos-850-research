@@ -1,0 +1,4 @@
+Stage 33: Cierre33, Fast33 and dependencies from earlier stages.
+Stage 34: Data34, Calc34, Fast34, CheckCorners34 and all dependencies of Cierre34, CheckParams34.
+Stage 34 native corner modules used directly: Check0034, Check0734, Check1034, Check1134, Check1234, Check1334, Check1434, Check1534.
+Their corresponding source files are in the merged stage34 snapshot. New logs from those historical runs are in inherited-logs/.

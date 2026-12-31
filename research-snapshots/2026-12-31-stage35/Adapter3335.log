@@ -1,0 +1,8 @@
+Adapter3335.lean:11:8: warning: unused variable `i`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Cubic850.N32.Corners33.total_rapid' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]

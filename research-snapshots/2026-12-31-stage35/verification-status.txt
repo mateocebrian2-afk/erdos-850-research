@@ -1,0 +1,13 @@
+Stage 35 — verification status (Lean 4.24.0)
+
+Completed general modules: Core35, Affine35, Envelope35, Quadrature35, Adapter3335, Adapter3435, ErrorSize35, Cache35, Cache3335, Audit34_35, Closed33_35, Final35, Statement35
+Completed inherited modules: Techo34, Cierre34, CheckParams34
+
+Stage 33: 40/40 native corners, bands [0, 1, 2, 3, 4, 5, 6, 7, 8, 9].
+Stage 34: 64/64 native corners, bands [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15].
+Total: 104/104 native corners.
+
+All 104 independent exact-arithmetic certificates passed in stages 33 and 34.
+Final35 compiled without sorryAx; the descending u=15 hypothesis is excluded in Lean.
+This is not a solution of all of Erdős #850.
+Finite checks use native_decide (Lean.trustCompiler and Lean.ofReduceBool).
