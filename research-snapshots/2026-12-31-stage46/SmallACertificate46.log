@@ -1,0 +1,3 @@
+'Stage46Small.generators' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage46Small.allExcluded' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+Lean 4.24.0, exit code 0 (verified before separately extracting the path proof).

@@ -1,0 +1,8 @@
+CoverageSmall46.lean:9:44: warning: unused variable `S`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+CoverageSmall46.lean:9:46: warning: unused variable `u`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Stage46SmallCoverage.coverage' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Stage46SmallCoverage.residueCheck' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]

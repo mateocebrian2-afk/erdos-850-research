@@ -1,0 +1,8 @@
+M0: Counter({('7', 'EXCLUDED'): 12227, ('5', 'EXCLUDED'): 11885, ('5', 'WITNESS'): 1939, ('7', 'WITNESS'): 1597})
+M1: Counter({('5', 'EXCLUDED'): 23001, ('7', 'EXCLUDED'): 18888, ('7', 'WITNESS'): 276, ('5', 'WITNESS'): 267})
+M2: Counter({('7', 'EXCLUDED'): 2595, ('5', 'EXCLUDED'): 2453, ('5', 'LIMIT'): 1238, ('7', 'LIMIT'): 1223, ('5', 'WITNESS'): 47, ('7', 'WITNESS'): 46})
+M1 parent status after M2 5 Counter({'CLOSED': 139, 'PENDING': 128})
+M1 parent status after M2 7 Counter({'CLOSED': 151, 'PENDING': 125})
+Pending M2: 2554
+A=1890 closed coverage: 5 192 Counter({'EXCLUDED': 184, 'WITNESS': 8}) Counter({'EXCLUDED': 5, 'WITNESS': 3}) 42
+A=1890 closed coverage: 7 192 Counter({'EXCLUDED': 190, 'WITNESS': 2}) Counter({'EXCLUDED': 2}) 0

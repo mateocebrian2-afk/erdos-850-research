@@ -1,0 +1,5 @@
+'Stage45.reuseDet' depends on axioms: [propext, Quot.sound]
+'Stage45.reuseResidue' depends on axioms: [propext, Quot.sound]
+'Stage45.localCoset' depends on axioms: [propext, Quot.sound]
+'Stage45.scalarLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage45.cosetInverse' depends on axioms: [propext, Classical.choice, Quot.sound]

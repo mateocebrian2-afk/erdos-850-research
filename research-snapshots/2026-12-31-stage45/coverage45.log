@@ -1,0 +1,4 @@
+'Stage45.cover5' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage45.cover7' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage45.coverLast5' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage45.coverLast7' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]

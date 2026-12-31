@@ -1,0 +1,16 @@
+PQLifts46.lean:122:22: warning: This simp argument is unused:
+  Int.mul_emod
+
+Hint: Omit it from the simp argument list.
+  simp [Int.add_emod, I̵n̵t̵.̵m̵u̵l̵_̵e̵m̵o̵d̵,̵ ̵Int.emod_eq_of_lt hD hlt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Stage46.detMultiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage46.qAtOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage46.powPlusFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage46.pNormalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage46.qFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage46.powPlusSecond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage46.qSecond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage46.unitAfterNormalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage46.qRecover' depends on axioms: [propext, Classical.choice, Quot.sound]

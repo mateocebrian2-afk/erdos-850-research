@@ -1,0 +1,3 @@
+'Stage46Small.planValid' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage46Small.digit' depends on axioms: [propext]
+'Stage46Small.walkSound' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,9 @@
+roots remaining 5 8 of 1939
+roots remaining 7 8 of 1597
+frontier counts Counter({(5, 'LIMIT'): 1238, (7, 'LIMIT'): 1223, (7, 'WITNESS'): 9, (5, 'WITNESS'): 8})
+leaf count 2478 remaining original chart/exponent combinations 16
+refinement 1 42432 Counter({'EXCLUDED': 41889, 'WITNESS': 543})
+refinement 2 7602 Counter({'EXCLUDED': 5048, 'LIMIT': 2461, 'WITNESS': 93})
+refinement 3 1368 Counter({'EXCLUDED': 1351, 'WITNESS': 17})
+refinement 4 340 Counter({'EXCLUDED': 328, 'WITNESS': 12})
+refinement 5 746 Counter({'EXCLUDED': 727, 'WITNESS': 15, 'CAP': 4})
