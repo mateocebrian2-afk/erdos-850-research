@@ -1,0 +1,10 @@
+Five charts: [(3, 30, 5), (3, 42, 7), (3, 60, 5), (5, 30, 5), (7, 30, 5)]
+D choices before p-tail: 104
+Ancillary p-tail coefficient certificates: 13
+p-tail arithmetic exclusions: 83
+(3, 30, 5) [199, 203, 205, 209, 211, 215, 217]
+(3, 42, 7) []
+(3, 60, 5) []
+(5, 30, 5) [211, 215, 217, 221, 223, 227, 229]
+(7, 30, 5) [223, 227, 229, 233, 235, 239, 241]
+The 21 stage-p-tail survivors are not a proof of nonexistence.
