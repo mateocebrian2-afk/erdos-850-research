@@ -1,0 +1,4 @@
+retry 3 Counter({'EXCLUDED': 725, 'WITNESS': 181, 'LIMIT': 162}) unprocessed 0
+retry 9 Counter({'WITNESS': 800, 'EXCLUDED': 739, 'LIMIT': 159}) unprocessed 0
+direct retry witnesses 981
+remaining after retry 1302
