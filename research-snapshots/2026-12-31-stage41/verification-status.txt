@@ -1,0 +1,82 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Mathlib v4.24.0, previous Stage 38/39/40 .olean files and matching sources.
+PASS Link41
+'Erdos850.N41.chooseTailPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N41.padeA_asPrimeU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N41.padeB_asPrimeU' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Normalize41
+'Erdos850.N41.castPrimeCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N41.primeIntZMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Hom41
+'Erdos850.N41.primeHomMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N41.primeConcrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS GenWronskian41
+'Erdos850.N41.primeHomWronskian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N41.primeHomGcdBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Content41
+'Erdos850.N41.primeCoeffVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N41.primeCommonIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Cap41
+'Erdos850.N41.primeTopVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N41.primeValuationBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N41.primeLargeEvalCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Inverse41
+'Erdos850.N41.inversePrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Rect41
+'Erdos850.N41.rectOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N41.rectExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Sieve41
+'Erdos850.N41.excludeInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N41.heightInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Reduction41
+'Erdos850.N41.inverseRelation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N41.quinticReducedHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N41.septicReducedHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Cert41
+'Erdos850.N41.quinticSieve' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Erdos850.N41.septicSieve' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+PASS Close41
+'Erdos850.N41.descendingQuinticFinite' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Erdos850.N41.descendingSepticFinite' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+PASS CertBig41
+'Erdos850.N41.coverWindows' depends on axioms: [propext, Quot.sound]
+'Erdos850.N41.quinticSieveBig' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Erdos850.N41.septicSieveBig' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+PASS CloseBig41
+'Erdos850.N41.descendingQuinticBig' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Erdos850.N41.descendingSepticBig' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+All 14 listed modules compiled, no sorryAx. Cert/Close modules use native_decide.
+Independent GMP verifier: VERIFIED m=5 all 1<=r<5 and 65536<=c<=268435456;VERIFIED m=7 all 1<=r<7 and 65536<=c<=402653184;
+Verified 676 exact shifted-to-sparse identities, 0<=a,b<=12, m=3,5,7,11.
