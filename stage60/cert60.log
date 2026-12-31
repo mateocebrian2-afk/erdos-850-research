@@ -1,0 +1,2 @@
+'Stage60.anomaly120' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage60.anomaly2040' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]

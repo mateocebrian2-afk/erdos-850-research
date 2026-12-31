@@ -1,0 +1,8 @@
+full stream coverage 18228
+3 Counter({'EXCLUDED': 4682, 'LIMIT': 104, 'WITNESS': 16})
+9 Counter({'EXCLUDED': 13306, 'LIMIT': 104, 'WITNESS': 16})
+independently verified stream witnesses 32
+pilot processed 224
+combined 3 Counter({'EXCLUDED': 4773, 'WITNESS': 16, 'LIMIT': 13})
+combined 9 Counter({'EXCLUDED': 13397, 'WITNESS': 16, 'LIMIT': 13})
+open 58 parents 32
