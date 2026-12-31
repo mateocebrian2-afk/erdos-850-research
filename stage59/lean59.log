@@ -1,0 +1,47 @@
+COMPILE stage50/Logic50
+'Stage50.dyadicWeak' depends on axioms: [propext, Quot.sound]
+'Stage50.affineLabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage50.growingLabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage50.powerPeriod' depends on axioms: [propext]
+'Stage50.powerCongruent' depends on axioms: [propext]
+'Stage50.localIdentity' depends on axioms: [propext]
+'Stage50.determinantDiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage50.gcdGrowth' depends on axioms: [propext]
+'Stage50.affineDigit' depends on axioms: [propext]
+'Stage50.dyadicWeak210' depends on axioms: [propext, Quot.sound]
+COMPILE stage51/Sieve51
+COMPILE stage55/Arithmetic55
+'Stage55.detRepCong55' depends on axioms: [propext, Quot.sound]
+'Stage55.gcdJLeft55' depends on axioms: [propext]
+'Stage55.gcdJRight55' depends on axioms: [propext]
+'Stage55.gcdERes55' depends on axioms: [propext]
+'Stage55.gcdESub55' depends on axioms: [propext]
+'Stage55.detTransport55' depends on axioms: [propext, Quot.sound]
+COMPILE stage55/Binary55
+'Stage55.equationLink55' depends on axioms: [propext]
+'Stage55.binaryRule55' depends on axioms: [propext, Quot.sound]
+'Stage55.smallBitLinear55' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+COMPILE stage55/Good55
+'Stage55.binaryAccept55' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage55.goodFromArithmetic55' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+COMPILE stage59/Binary59
+'Stage59.smallBitLinear59' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+COMPILE stage59/Good59
+'Stage59.binaryAccept59' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage59.goodFromArithmetic59' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]

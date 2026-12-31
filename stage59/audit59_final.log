@@ -1,0 +1,6 @@
+root {3: {'WITNESS': 1653, 'EXCLUDED': 12171}, 9: {'WITNESS': 3068, 'EXCLUDED': 10756}}
+round11 {3: {'EXCLUDED': 18768, 'WITNESS': 167, 'LIMIT': 901}, 9: {'EXCLUDED': 35118, 'WITNESS': 779, 'LIMIT': 919}}
+unprocessed round11 0
+root independent direct witnesses 4721
+round11 independent direct witnesses 946
+remaining processed round11 2766
