@@ -1,0 +1,71 @@
+name: Stage 57 exact structural sharded rebuild
+on:
+  push:
+    branches:
+      - research/stage57-integral-verification
+    paths:
+      - stage57/ci_structure_shards57.py
+      - .github/workflows/stage57-structural-shards.yml
+permissions:
+  contents: read
+concurrency:
+  group: stage57-structure-shards-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  shards:
+    name: Exact structural shard ${{ matrix.shard }}
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - name: Official Lean
+        run: |
+          curl -L --fail --retry 4 https://github.com/leanprover/lean4/releases/download/v4.24.0/lean-4.24.0-linux.tar.zst -o /tmp/lean.tar.zst
+          tar --zstd -xf /tmp/lean.tar.zst -C /tmp
+          echo /tmp/lean-4.24.0-linux/bin >> "$GITHUB_PATH"
+      - name: Exact original source and Mathlib
+        run: bash stage57/ci_mathlib57.sh
+      - name: Compile exact original source shard
+        run: |
+          export MATHLIB_LEAN_PATH="$(cd Residuo15_850 && lake env printenv LEAN_PATH)"
+          python -u stage57/ci_structure_shards57.py 3 --fresh --shard ${{ matrix.shard }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: structural-part-${{ matrix.shard }}
+          path: stage57/structural_shards/part-${{ matrix.shard }}.tar.gz
+          retention-days: 1
+          if-no-files-found: error
+  structural:
+    needs: shards
+    name: Original descending structural proof
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - name: Official Lean
+        run: |
+          curl -L --fail --retry 4 https://github.com/leanprover/lean4/releases/download/v4.24.0/lean-4.24.0-linux.tar.zst -o /tmp/lean.tar.zst
+          tar --zstd -xf /tmp/lean.tar.zst -C /tmp
+          echo /tmp/lean-4.24.0-linux/bin >> "$GITHUB_PATH"
+      - name: Exact original source and Mathlib
+        run: bash stage57/ci_mathlib57.sh
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: structural-part-*
+          path: stage57/downloads/structural-shards
+      - name: Verify shard hashes and compile exact remaining dependency graph
+        run: |
+          export MATHLIB_LEAN_PATH="$(cd Residuo15_850 && lake env printenv LEAN_PATH)"
+          python -u stage57/ci_structure_shards57.py 3 --combine
+          python stage57/ci_structure_artifact57.py pack
+      - uses: actions/upload-artifact@v4
+        with:
+          name: structure
+          path: stage57/artifacts/structure.tar.gz
+          retention-days: 1
+          if-no-files-found: error
