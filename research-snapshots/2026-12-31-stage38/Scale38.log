@@ -1,0 +1,18 @@
+Scale38.lean:26:38: warning: This simp argument is unused:
+  pow_comp
+
+Hint: Omit it from the simp argument list.
+  simp only [̵s̵u̵b̵_̵c̵o̵m̵p̵,̵m̵u̵l̵_̵c̵o̵m̵p̵,̵X̵_̵c̵o̵m̵p̵,̵p̵o̵w̵_̵c̵o̵m̵p̵]̵[̲s̲u̲b̲_̲c̲o̲m̲p̲,̲ ̲m̲u̲l̲_̲c̲o̲m̲p̲,̲ ̲X̲_̲c̲o̲m̲p̲]̲ at H
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Cubic850.N38.normalizedOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N38.normalizedDirect' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Cubic850.N38.normalizedInverse' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]

@@ -1,0 +1,3 @@
+'Cubic850.N38.weightedMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N38.sparseMultiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N38.sparseNotHigher' depends on axioms: [propext, Classical.choice, Quot.sound]
