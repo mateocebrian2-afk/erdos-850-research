@@ -1,0 +1,25 @@
+General37.lean:49:16: warning: `mul_le_mul_right` has been deprecated: Use `mul_le_mul_iff_left₀` instead
+General37.lean:44:2: warning: 'push_cast at hh' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+General37.lean:170:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+General37.lean:170:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Cubic850.N37.General.height3m' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Cubic850.N37.General.exclude3m_from_pade' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Cubic850.N37.General.descending_two_from_pade' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]

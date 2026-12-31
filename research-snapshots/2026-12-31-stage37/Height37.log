@@ -1,0 +1,4 @@
+'Cubic850.N37.primeLogSaving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N37.overhead37' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N37.denominatorLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.N37.combinedHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
