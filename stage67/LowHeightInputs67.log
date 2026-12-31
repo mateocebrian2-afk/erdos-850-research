@@ -1,0 +1,11 @@
+LowHeightInputs67.lean:52:11: warning: `mul_lt_mul_right` has been deprecated: Use `mul_lt_mul_iff_left₀` instead
+LowHeightInputs67.lean:12:5: warning: unused variable `hcd`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+LowHeightInputs67.lean:12:25: warning: unused variable `hod`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+LowHeightInputs67.lean:12:39: warning: unused variable `h3d`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Stage67.lowInputs67' depends on axioms: [propext, Classical.choice, Quot.sound]

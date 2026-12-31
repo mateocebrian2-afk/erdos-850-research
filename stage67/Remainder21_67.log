@@ -1,0 +1,2 @@
+'Stage67.tableD67' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Stage67.reduced21_67' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]

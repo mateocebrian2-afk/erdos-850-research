@@ -1,0 +1,2 @@
+'Cubic850.closeLow67' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic850.signedLow67' depends on axioms: [propext, Classical.choice, Quot.sound]

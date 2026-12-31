@@ -1,0 +1,94 @@
+--- ../Residuo15_850/Techo21.lean	2026-12-30 16:55:02.000000000 +0100
++++ TechoLow67.lean	2026-12-31 23:51:35.089532449 +0100
+@@ -14,10 +14,10 @@
+   norm_num at h
+   exact h
+ 
+-theorem ratioLog21 : 0.630 * log 3 ≤ log 2 ∧ log 2 ≤ 0.631 * log 3 := by
++theorem ratioLogLow67 : 0.630 * log 3 ≤ log 2 ∧ log 2 ≤ 0.631 * log 3 := by
+   constructor <;> linarith only [logratio21,ratioLog20.2,log_two_gt_d9]
+ 
+-theorem log321 : 1.098 ≤ log 3 := by
++theorem log3Low67 : 1.098 ≤ log 3 := by
+   linarith only [logratio21,log_two_gt_d9]
+ 
+ private theorem grid21 (P : Plan21 c w L W H K r R D k F) :
+@@ -38,7 +38,7 @@
+   linarith only [h1,h2,h3]
+ 
+ private theorem separation21 (P : Plan21 c w L W H K r R D k F)
+-    (hw : 1000 ≤ w) (hq : 5 ≤ q) (he : w * log q = c*log 3)
++    (hw : 0 < w) (hq : 5 ≤ q) (he : w * log q = c*log 3)
+     (hz : (c:ℝ)*log 3 < t*log 2 + u*log q) (hJ : (J:ℝ) ≤ D*K) :
+     H ≤ u ∨ J ≤ t := by
+   have hw' : 0 < w := by linarith only [hw]
+@@ -54,7 +54,7 @@
+     rw [← he, ← mul_assoc, div_mul_cancel₀ _ hw'.ne']
+     exact mul_le_mul_of_nonneg_right hu hq'.le
+   have h4 : (t:ℝ)*log 2 ≤ (0.631*D/r)*(c*log 3) := by
+-    refine (mul_le_mul ht ratioLog21.2 h3.le (le_trans (Nat.cast_nonneg _) ht)).trans ?_
++    refine (mul_le_mul ht ratioLogLow67.2 h3.le (le_trans (Nat.cast_nonneg _) ht)).trans ?_
+     have h5 := mul_le_mul_of_nonneg_left P.hlo
+       (show 0 ≤ 0.631*D*log 3 by positivity)
+     rw [div_mul_eq_mul_div, le_div_iff₀ hr]
+@@ -63,7 +63,7 @@
+   linarith only [hz,h1,h4,h6]
+ 
+ private theorem nodes21 (P : Plan21 c w L W H K r R D k F)
+-    (hw : 1000 ≤ w) (hc : 1000 ≤ c) (hL0 : 1 ≤ L) (he : w * log q = c*log 3)
++    (hw : 0 < w) (hc : 0 < c) (hL0 : 1 ≤ L) (he : w * log q = c*log 3)
+     (hz' : (t:ℝ)*log 2 + u*log q ≤ L*c*log 3) (hJ : (J:ℝ) ≤ D*K) :
+     ∀ l m : ℕ, l < H → m < J → ((t*l+u*m:ℕ):ℝ) ≤ 4*K*F := by
+   intro l m hl hm
+@@ -78,7 +78,7 @@
+   have hm' : (m:ℝ) ≤ D*K := (show (m:ℝ) ≤ J by exact_mod_cast hm.le).trans hJ
+   have h1 : (t:ℝ)*0.630*w + u*c ≤ L*c*w := by
+     apply le_of_mul_le_mul_right _ h2
+-    linarith only [mul_le_mul_of_nonneg_right ratioLog21.1
++    linarith only [mul_le_mul_of_nonneg_right ratioLogLow67.1
+       (show 0 ≤ (t:ℝ)*w by positivity), mul_le_mul_of_nonneg_right hz' hw'.le,
+       congrArg (fun x : ℝ => (u:ℝ)*x) he]
+   have hL : (l:ℝ)*c*L ≤ 4*0.630*F*K := by
+@@ -123,7 +123,7 @@
+   obtain ⟨hl,hh⟩ := logdec21 P
+   have hk : 0 < k := lt_of_lt_of_le zero_lt_one P.hk
+   have hF := log_nonneg P.hf
+-  have h2 : 1.098 ≤ log 3 := log321
++  have h2 : 1.098 ≤ log 3 := log3Low67
+   calc
+     _ ≤ (W:ℝ)*K^2/2*(log F+3/2) + ((W:ℝ)*K)*(log (2*W*k) * ((K:ℝ)/k)) := by
+       exact add_le_add le_rfl (mul_le_mul_of_nonneg_left hh (by positivity))
+@@ -149,7 +149,7 @@
+   linarith only [hX,hY]
+ 
+ private theorem archRadio21 (P : Plan21 c w L W H K r R D k F)
+-    (hw : 1000 ≤ w) (hq : 5 ≤ q) (hc : 1000 ≤ c) (he : w * log q = c*log 3)
++    (hw : 0 < w) (hq : 5 ≤ q) (hc : 0 < c) (he : w * log q = c*log 3)
+     (hJ : (J:ℝ) ≤ D*K) :
+     let A := √((H:ℝ)^2-1)*R/w
+     let C := 0.631*D
+@@ -187,15 +187,15 @@
+     rw [← mul_pow]
+     apply pow_le_pow_left₀ (by positivity) _ 2
+     unfold C
+-    refine (mul_le_mul hJ ratioLog21.2 h3.le (le_trans (Nat.cast_nonneg _) hJ)).trans ?_
++    refine (mul_le_mul hJ ratioLogLow67.2 h3.le (le_trans (Nat.cast_nonneg _) hJ)).trans ?_
+     exact le_of_eq (by ring)
+   unfold radio20
+   refine (scaleRoot21 (by positivity) (by positivity) hA hC hZ hX hY).trans ?_
+   exact le_of_eq (by ring)
+ 
+ /-- A plan gives admissible nodes, a nonempty grid and the normalized real bound. -/
+-theorem techo21 (P : Plan21 c w L W H K r R D k F) (hw : 1000 ≤ w)
+-    (hq : 5 ≤ q) (hc : 1000 ≤ c) (hL : 1 ≤ L) (he : w * log q = c*log 3)
++theorem techoLow67 (P : Plan21 c w L W H K r R D k F) (hw : 0 < w)
++    (hq : 5 ≤ q) (hc : 0 < c) (hL : 1 ≤ L) (he : w * log q = c*log 3)
+     (hz : (c:ℝ)*log 3 < t*log 2 + u*log q)
+     (hz' : (t:ℝ)*log 2 + u*log q ≤ L*c*log 3) :
+     0 < K ∧ 0 < gridHeight W K H ∧ (H ≤ u ∨ gridHeight W K H ≤ t) ∧
+@@ -212,4 +212,4 @@
+   linarith only [ha,hb]
+ 
+ end Cubic850
+-#print axioms Cubic850.techo21
++#print axioms Cubic850.techoLow67

@@ -1,0 +1,57 @@
+Lean 4.24.0, Mathlib v4.24.0 commit f897ebcf72cd16f89ab4577d0c826cd14afaafc7.
+23 unchanged archived dependencies + 2 generalized core modules compiled.
+Stage65/66 modules recompiled. All six new application modules compiled.
+No queried declaration uses sorryAx. The final closeFive67 theorem
+does NOT depend on native compiler axioms; reduced21_67 uses them
+only for the finite table. Published p lower and inherited degree/strip
+hypotheses are explicit. Scope is the specified small-u, low-height,
+nontrivial-g inverse region only.
+NegativeTail67.log:'Stage67.fullInverse67' depends on axioms: [propext, Classical.choice, Quot.sound]
+NegativeTail67.log:'Stage67.inverseIdentity67' depends on axioms: [propext, Classical.choice, Quot.sound]
+NegativeTail67.log:'Stage67.recoverNegative67' depends on axioms: [propext, Classical.choice, Quot.sound]
+--
+PTail67.log:'Stage67.negBounds67' depends on axioms: [propext, Classical.choice, Quot.sound]
+PTail67.log:'Stage67.pTailLower67' depends on axioms: [propext, Classical.choice, Quot.sound]
+PTail67.log:'Stage67.shiftUpper67' depends on axioms: [propext, Classical.choice, Quot.sound]
+PTail67.log:'Stage67.pTailExcl67' depends on axioms: [propext, Classical.choice, Quot.sound]
+--
+Remainder21_67.log:'Stage67.tableD67' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+Remainder21_67.log:'Stage67.reduced21_67' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+--
+LowHeightInputs67.log:'Stage67.lowInputs67' depends on axioms: [propext, Classical.choice, Quot.sound]
+--
+core_TechoLow67.log:'Cubic850.techoLow67' depends on axioms: [propext, Classical.choice, Quot.sound]
+--
+core_TernaryLow67.log:'Cubic850.closeLow67' depends on axioms: [propext, Classical.choice, Quot.sound]
+core_TernaryLow67.log:'Cubic850.signedLow67' depends on axioms: [propext, Classical.choice, Quot.sound]
+--
+LowPlan67.log:'Cubic850.lowFeasible67' depends on axioms: [propext, Classical.choice, Quot.sound]
+--
+LowHeightClose67.log:'Stage67.excludeLow67' depends on axioms: [propext, Classical.choice, Quot.sound]
+LowHeightClose67.log:'Stage67.closeFive67' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Finitud850.lean
+Compiling Entero20.lean
+Compiling Base21.lean
+Compiling Lift21.lean
+Compiling Newton20.lean
+Compiling Lift20.lean
+Compiling Base20.lean
+Compiling Det20.lean
+Compiling Newton21.lean
+Compiling Radio20.lean
+Compiling Bounds20.lean
+Compiling Dual20.lean
+Compiling Bounds21.lean
+Compiling Det21.lean
+Compiling Techo20.lean
+Compiling TechoLow67.lean
+Compiling Cambio20.lean
+Compiling Factoriales20.lean
+Compiling Cota20.lean
+Compiling Independencia20.lean
+Compiling NormalB20.lean
+Compiling NormalB21.lean
+Compiling Cauchy20.lean
+Compiling Firma21.lean
+Compiling TernaryLow67.lean
+SUCCESS 25 modules

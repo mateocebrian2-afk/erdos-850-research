@@ -1,0 +1,2 @@
+'Stage67.excludeLow67' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage67.closeFive67' depends on axioms: [propext, Classical.choice, Quot.sound]
