@@ -1,0 +1,14 @@
+Normalize65.lean:18:5: warning: unused variable `hg`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Normalize65.lean:58:5: warning: unused variable `hg`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Normalize65.lean:58:16: warning: unused variable `hB`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Stage65.recoverB65' depends on axioms: [propext, Quot.sound]
+'Stage65.recoverTuple65' depends on axioms: [propext, Quot.sound]
+'Stage65.primitiveSix65' depends on axioms: [propext]
+'Stage65.detCoprimeB65' depends on axioms: [propext]
+'Stage65.qUpperU65' depends on axioms: [propext, Classical.choice, Quot.sound]

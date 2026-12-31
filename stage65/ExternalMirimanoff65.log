@@ -1,0 +1,2 @@
+'Stage65.externalPLower65' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage65.externalQLower65' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+JointCertificate65.lean:20:16: warning: unused variable `hu`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Stage65.mutual65' depends on axioms: [propext, Quot.sound]
+'Stage65.jointCertificate65' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage65.jointIff65' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage65.reconstructedAll65' depends on axioms: [propext, Classical.choice, Quot.sound]

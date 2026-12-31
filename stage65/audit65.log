@@ -1,0 +1,4 @@
+PASS: 18 additional artificial positive certificates and 36 mutated negatives.
+PASS: 7512 synthetic normalized gcd reconstructions, 9682 exact odd-prime determinant valuation checks.
+PASS: 2511 synthetic joint certificate comparisons (0 true, 2511 false), plus one explicit artificial positive case.
+No genuine inverse-family solution or global search asserted.
