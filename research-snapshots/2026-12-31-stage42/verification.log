@@ -1,0 +1,19 @@
+Gap42.lean:6:31: warning: unused variable `hp`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Gap42.lean:18:29: warning: unused variable `hp`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos850.N42.squareGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N42.cubeGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N42.square5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N42.square7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N42.excludeMultiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+Effective42.lean:210:8: warning: exponent 27062 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'Erdos850.N42.expConstant_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N42.heightConstant_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N42.effectiveCaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N42.effectiveUniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N42.excludeEvenMatched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N42.excludeEvenOriginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos850.N42.descendingResidual' depends on axioms: [propext, Classical.choice, Quot.sound]
