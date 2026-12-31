@@ -1,0 +1,1781 @@
+-- dyadic54.log --
+'Stage54.reqDiv54' depends on axioms: [propext, Quot.sound]
+-- freshchain54.log --
+'Stage54.usedFresh54' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Stage54.refinesUsedOfFresh54' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage54.conditionalClosureAt54' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- normalization54.log --
+'Stage54.bezout54' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage54.intUnitCancel54' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage54.modCancel54' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage54.labelExists54' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage54.normalizedExists54' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage54.normalizedRefine54' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage54.normalizedUsed54' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage54.normalizedPrimitive54' depends on axioms: [propext]
+'Stage54.normalizedInitial54' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage54.normalizedRepRel54' depends on axioms: [propext]
+'Stage54.normalizedProjection54' depends on axioms: [propext, Classical.choice, Quot.sound]
+-- reducedcore54.log --
+'Stage54.checkAnySound54' depends on axioms: [propext, Classical.choice, Quot.sound]
+-- extra54.log --
+'Stage54.allParentChecks54' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage54.allDigitChecks54' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage54.extraPairs54' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage54.extraPeriods54' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage54.extraLabels54' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Stage54.extraCount54' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage54.noExtraCompatible54' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage54.extraRejectsFromChecks54' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Direct11_54.log --
+'Stage54.direct11Checked' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage54.direct11Count' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage54.noDirect11' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Links11_54.log --
+'Stage54.linkCount11' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage54.linksValid11' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+-- Direct13_54.log --
+'Stage54.direct13Checked' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage54.direct13Count' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage54.direct13ReqAudit' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Stage54.direct13PlanAudit' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Stage54.noDirect13' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Links13_54.log --
+'Stage54.linkCount13' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage54.linksValid13' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+-- combined11_54.log --
+'Stage54.allReducedChecks11' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage54.allLinksTargets11' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage54.completeCover11' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage54.combinedSubset11' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage54.combinedCount11' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage54.reducedAllAudits11' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Stage54.noReduced11' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage54.round11RejectsCombined' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- combined13_54.log --
+'Stage54.allReducedChecks13' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage54.allLinksTargets13' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage54.completeCover13' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage54.combinedSubset13' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage54.combinedCount13' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage54.reducedAllAudits13' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Stage54.noReduced13' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage54.round13RejectsCombined' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- auxprime54.log --
+'Stage54.allRegistryChecked54' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage54.auxPrimeCount54' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage54.auxRegistry54' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage54.auxFields54' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- planregistry54.log --
+'Stage54.direct11Registry54' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage54.direct13Registry54' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Stage54.alt11Registry54' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Stage54.reduced13Registry54' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+-- alltables54.log --
+'Stage54.conditionalClosureAll54' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- normalizedclosure54.log --
+'Stage54.normalizedClosureAll54' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11DirectPart00.log --
+'Stage54.alt11DirectPartOK00' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Alt11DirectPart01.log --
+'Stage54.alt11DirectPartOK01' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Alt11DirectPart02.log --
+'Stage54.alt11DirectPartOK02' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Alt11DirectPart03.log --
+'Stage54.alt11DirectPartOK03' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Alt11DirectPart04.log --
+'Stage54.alt11DirectPartOK04' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Alt11DirectPart05.log --
+'Stage54.alt11DirectPartOK05' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Alt11DirectPart06.log --
+'Stage54.alt11DirectPartOK06' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Alt11DirectPart07.log --
+'Stage54.alt11DirectPartOK07' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Alt11DirectPart08.log --
+'Stage54.alt11DirectPartOK08' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Alt11DirectPart09.log --
+'Stage54.alt11DirectPartOK09' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Alt11DirectPart10.log --
+'Stage54.alt11DirectPartOK10' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Alt11Part00_54.log --
+'Stage54.alt11PartOK00' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11Part01_54.log --
+'Stage54.alt11PartOK01' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11Part02_54.log --
+'Stage54.alt11PartOK02' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11Part03_54.log --
+'Stage54.alt11PartOK03' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11Part04_54.log --
+'Stage54.alt11PartOK04' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11Part05_54.log --
+'Stage54.alt11PartOK05' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- ReducedPart00_54.log --
+'Stage54.reducedPartOK00' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- ReducedPart01_54.log --
+'Stage54.reducedPartOK01' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- ReducedPart02_54.log --
+'Stage54.reducedPartOK02' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- ReducedPart03_54.log --
+'Stage54.reducedPartOK03' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- ReducedPart04_54.log --
+'Stage54.reducedPartOK04' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- ReducedPart05_54.log --
+'Stage54.reducedPartOK05' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- ReducedPart06_54.log --
+'Stage54.reducedPartOK06' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- ReducedPart07_54.log --
+'Stage54.reducedPartOK07' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Round003.lean --
+'Stage51.checkRound003' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round005.lean --
+'Stage51.checkRound005' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round004.lean --
+'Stage51.checkRound004' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round002.lean --
+'Stage51.checkRound002' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round000.lean --
+'Stage51.checkRound000' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round001.lean --
+'Stage51.checkRound001' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round007.lean --
+'Stage51.checkRound007' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round006.lean --
+'Stage51.checkRound006' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round011.lean --
+'Stage51.checkRound011' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round009.lean --
+'Stage51.checkRound009' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round008.lean --
+'Stage51.checkRound008' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round012.lean --
+'Stage51.checkRound012' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round010.lean --
+'Stage51.checkRound010' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round013.lean --
+'Stage51.checkRound013' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round018.lean --
+'Stage51.checkRound018' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round019.lean --
+'Stage51.checkRound019' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round015.lean --
+'Stage51.checkRound015' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round016.lean --
+'Stage51.checkRound016' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round020.lean --
+'Stage51.checkRound020' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round017.lean --
+'Stage51.checkRound017' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round014.lean --
+'Stage51.checkRound014' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round021.lean --
+'Stage51.checkRound021' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round022.lean --
+'Stage51.checkRound022' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round028.lean --
+'Stage51.checkRound028' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round024.lean --
+'Stage51.checkRound024' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round026.lean --
+'Stage51.checkRound026' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round027.lean --
+'Stage51.checkRound027' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round025.lean --
+'Stage51.checkRound025' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round023.lean --
+'Stage51.checkRound023' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round029.lean --
+'Stage51.checkRound029' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round030.lean --
+'Stage51.checkRound030' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round031.lean --
+'Stage51.checkRound031' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round033.lean --
+'Stage51.checkRound033' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round032.lean --
+'Stage51.checkRound032' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round034.lean --
+'Stage51.checkRound034' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round035.lean --
+'Stage51.checkRound035' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round040.lean --
+'Stage51.checkRound040' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round037.lean --
+'Stage51.checkRound037' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round036.lean --
+'Stage51.checkRound036' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round039.lean --
+'Stage51.checkRound039' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round043.lean --
+'Stage51.checkRound043' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round041.lean --
+'Stage51.checkRound041' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round038.lean --
+'Stage51.checkRound038' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round042.lean --
+'Stage51.checkRound042' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round044.lean --
+'Stage51.checkRound044' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round045.lean --
+'Stage51.checkRound045' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round049.lean --
+'Stage51.checkRound049' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round048.lean --
+'Stage51.checkRound048' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round047.lean --
+'Stage51.checkRound047' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round050.lean --
+'Stage51.checkRound050' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round046.lean --
+'Stage51.checkRound046' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round051.lean --
+'Stage51.checkRound051' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round052.lean --
+'Stage51.checkRound052' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round053.lean --
+'Stage51.checkRound053' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round054.lean --
+'Stage51.checkRound054' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round059.lean --
+'Stage51.checkRound059' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round058.lean --
+'Stage51.checkRound058' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round057.lean --
+'Stage51.checkRound057' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round060.lean --
+'Stage51.checkRound060' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round056.lean --
+'Stage51.checkRound056' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round062.lean --
+'Stage51.checkRound062' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round055.lean --
+'Stage51.checkRound055' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round065.lean --
+'Stage51.checkRound065' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round061.lean --
+'Stage51.checkRound061' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round064.lean --
+'Stage51.checkRound064' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round063.lean --
+'Stage51.checkRound063' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round069.lean --
+'Stage51.checkRound069' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round068.lean --
+'Stage51.checkRound068' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round070.lean --
+'Stage51.checkRound070' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round071.lean --
+'Stage51.checkRound071' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round072.lean --
+'Stage51.checkRound072' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round073.lean --
+'Stage51.checkRound073' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round075.lean --
+'Stage51.checkRound075' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round076.lean --
+'Stage51.checkRound076' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round067.lean --
+'Stage51.checkRound067' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round074.lean --
+'Stage51.checkRound074' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round066.lean --
+'Stage51.checkRound066' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round077.lean --
+'Stage51.checkRound077' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round081.lean --
+'Stage51.checkRound081' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round082.lean --
+'Stage51.checkRound082' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round080.lean --
+'Stage51.checkRound080' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round079.lean --
+'Stage51.checkRound079' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round078.lean --
+'Stage51.checkRound078' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round085.lean --
+'Stage51.checkRound085' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round087.lean --
+'Stage51.checkRound087' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round084.lean --
+'Stage51.checkRound084' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round088.lean --
+'Stage51.checkRound088' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round089.lean --
+'Stage51.checkRound089' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round092.lean --
+'Stage51.checkRound092' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round086.lean --
+'Stage51.checkRound086' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round093.lean --
+'Stage51.checkRound093' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round090.lean --
+'Stage51.checkRound090' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round083.lean --
+'Stage51.checkRound083' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round095.lean --
+'Stage51.checkRound095' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round091.lean --
+'Stage51.checkRound091' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round097.lean --
+'Stage51.checkRound097' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round094.lean --
+'Stage51.checkRound094' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round098.lean --
+'Stage51.checkRound098' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round096.lean --
+'Stage51.checkRound096' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round101.lean --
+'Stage51.checkRound101' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round099.lean --
+'Stage51.checkRound099' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round105.lean --
+'Stage51.checkRound105' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round100.lean --
+'Stage51.checkRound100' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Round13Batch000.lean --
+'Stage54.Round13Batch000.checked' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Round13Batch001.lean --
+'Stage54.Round13Batch001.checked' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Round13Batch002.lean --
+'Stage54.Round13Batch002.checked' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Round13Batch003.lean --
+'Stage54.Round13Batch003.checked' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Round13Batch004.lean --
+'Stage54.Round13Batch004.checked' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Round13Batch006.lean --
+'Stage54.Round13Batch006.checked' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Round13Batch007.lean --
+'Stage54.Round13Batch007.checked' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Round13Batch008.lean --
+'Stage54.Round13Batch008.checked' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Round13Batch009.lean --
+'Stage54.Round13Batch009.checked' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Round13Batch010.lean --
+'Stage54.Round13Batch010.checked' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Round13Batch011.lean --
+'Stage54.Round13Batch011.checked' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Round13Batch012.lean --
+'Stage54.Round13Batch012.checked' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Round13Batch005.lean --
+'Stage54.Round13Batch005.checked' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Round13Batch014.lean --
+'Stage54.Round13Batch014.checked' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Round13Batch013.lean --
+'Stage54.Round13Batch013.checked' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_001.lean --
+'Stage54.Reduced0_001.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_002.lean --
+'Stage54.Reduced0_002.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_003.lean --
+'Stage54.Reduced0_003.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_000.lean --
+'Stage54.Reduced0_000.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_004.lean --
+'Stage54.Reduced0_004.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_005.lean --
+'Stage54.Reduced0_005.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_006.lean --
+'Stage54.Reduced0_006.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_008.lean --
+'Stage54.Reduced0_008.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_007.lean --
+'Stage54.Reduced0_007.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_010.lean --
+'Stage54.Reduced0_010.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_011.lean --
+'Stage54.Reduced0_011.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_012.lean --
+'Stage54.Reduced0_012.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_013.lean --
+'Stage54.Reduced0_013.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_009.lean --
+'Stage54.Reduced0_009.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_015.lean --
+'Stage54.Reduced0_015.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_014.lean --
+'Stage54.Reduced0_014.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced1_000.lean --
+'Stage54.Reduced1_000.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced1_001.lean --
+'Stage54.Reduced1_001.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced1_002.lean --
+'Stage54.Reduced1_002.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced1_003.lean --
+'Stage54.Reduced1_003.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced1_004.lean --
+'Stage54.Reduced1_004.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced1_005.lean --
+'Stage54.Reduced1_005.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced1_006.lean --
+'Stage54.Reduced1_006.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced1_007.lean --
+'Stage54.Reduced1_007.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced1_008.lean --
+'Stage54.Reduced1_008.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced1_009.lean --
+'Stage54.Reduced1_009.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_017.lean --
+'Stage54.Reduced0_017.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_016.lean --
+'Stage54.Reduced0_016.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced1_010.lean --
+'Stage54.Reduced1_010.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced1_011.lean --
+'Stage54.Reduced1_011.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced1_012.lean --
+'Stage54.Reduced1_012.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced1_013.lean --
+'Stage54.Reduced1_013.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced1_014.lean --
+'Stage54.Reduced1_014.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced1_015.lean --
+'Stage54.Reduced1_015.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced1_016.lean --
+'Stage54.Reduced1_016.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced1_017.lean --
+'Stage54.Reduced1_017.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced1_018.lean --
+'Stage54.Reduced1_018.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_018.lean --
+'Stage54.Reduced0_018.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced1_019.lean --
+'Stage54.Reduced1_019.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced1_020.lean --
+'Stage54.Reduced1_020.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced1_021.lean --
+'Stage54.Reduced1_021.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced1_022.lean --
+'Stage54.Reduced1_022.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_019.lean --
+'Stage54.Reduced0_019.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced1_023.lean --
+'Stage54.Reduced1_023.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_020.lean --
+'Stage54.Reduced0_020.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_022.lean --
+'Stage54.Reduced0_022.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_023.lean --
+'Stage54.Reduced0_023.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_021.lean --
+'Stage54.Reduced0_021.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_024.lean --
+'Stage54.Reduced0_024.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_025.lean --
+'Stage54.Reduced0_025.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_026.lean --
+'Stage54.Reduced0_026.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_027.lean --
+'Stage54.Reduced0_027.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_028.lean --
+'Stage54.Reduced0_028.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_029.lean --
+'Stage54.Reduced0_029.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_030.lean --
+'Stage54.Reduced0_030.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_031.lean --
+'Stage54.Reduced0_031.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_033.lean --
+'Stage54.Reduced0_033.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_034.lean --
+'Stage54.Reduced0_034.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_035.lean --
+'Stage54.Reduced0_035.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_036.lean --
+'Stage54.Reduced0_036.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_032.lean --
+'Stage54.Reduced0_032.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_038.lean --
+'Stage54.Reduced0_038.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_039.lean --
+'Stage54.Reduced0_039.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_037.lean --
+'Stage54.Reduced0_037.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_040.lean --
+'Stage54.Reduced0_040.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_041.lean --
+'Stage54.Reduced0_041.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_042.lean --
+'Stage54.Reduced0_042.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_043.lean --
+'Stage54.Reduced0_043.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_045.lean --
+'Stage54.Reduced0_045.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_044.lean --
+'Stage54.Reduced0_044.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_047.lean --
+'Stage54.Reduced0_047.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_048.lean --
+'Stage54.Reduced0_048.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_049.lean --
+'Stage54.Reduced0_049.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_046.lean --
+'Stage54.Reduced0_046.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_051.lean --
+'Stage54.Reduced0_051.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_050.lean --
+'Stage54.Reduced0_050.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_052.lean --
+'Stage54.Reduced0_052.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_054.lean --
+'Stage54.Reduced0_054.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_055.lean --
+'Stage54.Reduced0_055.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_056.lean --
+'Stage54.Reduced0_056.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_057.lean --
+'Stage54.Reduced0_057.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_058.lean --
+'Stage54.Reduced0_058.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_059.lean --
+'Stage54.Reduced0_059.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_053.lean --
+'Stage54.Reduced0_053.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_060.lean --
+'Stage54.Reduced0_060.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_061.lean --
+'Stage54.Reduced0_061.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_062.lean --
+'Stage54.Reduced0_062.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_064.lean --
+'Stage54.Reduced0_064.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_065.lean --
+'Stage54.Reduced0_065.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_063.lean --
+'Stage54.Reduced0_063.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_066.lean --
+'Stage54.Reduced0_066.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_068.lean --
+'Stage54.Reduced0_068.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_072.lean --
+'Stage54.Reduced0_072.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_067.lean --
+'Stage54.Reduced0_067.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_071.lean --
+'Stage54.Reduced0_071.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_074.lean --
+'Stage54.Reduced0_074.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_070.lean --
+'Stage54.Reduced0_070.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_075.lean --
+'Stage54.Reduced0_075.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_078.lean --
+'Stage54.Reduced0_078.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_076.lean --
+'Stage54.Reduced0_076.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_077.lean --
+'Stage54.Reduced0_077.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_079.lean --
+'Stage54.Reduced0_079.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_080.lean --
+'Stage54.Reduced0_080.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_069.lean --
+'Stage54.Reduced0_069.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_082.lean --
+'Stage54.Reduced0_082.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_083.lean --
+'Stage54.Reduced0_083.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_086.lean --
+'Stage54.Reduced0_086.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_073.lean --
+'Stage54.Reduced0_073.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_081.lean --
+'Stage54.Reduced0_081.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_087.lean --
+'Stage54.Reduced0_087.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_089.lean --
+'Stage54.Reduced0_089.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_088.lean --
+'Stage54.Reduced0_088.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_085.lean --
+'Stage54.Reduced0_085.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_090.lean --
+'Stage54.Reduced0_090.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Reduced0_084.lean --
+'Stage54.Reduced0_084.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_003.lean --
+'Stage54.Alt11_003.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_002.lean --
+'Stage54.Alt11_002.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_004.lean --
+'Stage54.Alt11_004.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_006.lean --
+'Stage54.Alt11_006.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_005.lean --
+'Stage54.Alt11_005.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_007.lean --
+'Stage54.Alt11_007.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_009.lean --
+'Stage54.Alt11_009.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_008.lean --
+'Stage54.Alt11_008.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_010.lean --
+'Stage54.Alt11_010.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_012.lean --
+'Stage54.Alt11_012.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_011.lean --
+'Stage54.Alt11_011.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_013.lean --
+'Stage54.Alt11_013.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_001.lean --
+'Stage54.Alt11_001.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_000.lean --
+'Stage54.Alt11_000.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_014.lean --
+'Stage54.Alt11_014.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_015.lean --
+'Stage54.Alt11_015.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_017.lean --
+'Stage54.Alt11_017.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_016.lean --
+'Stage54.Alt11_016.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_019.lean --
+'Stage54.Alt11_019.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_018.lean --
+'Stage54.Alt11_018.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_020.lean --
+'Stage54.Alt11_020.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_021.lean --
+'Stage54.Alt11_021.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_022.lean --
+'Stage54.Alt11_022.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_024.lean --
+'Stage54.Alt11_024.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_026.lean --
+'Stage54.Alt11_026.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_027.lean --
+'Stage54.Alt11_027.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_028.lean --
+'Stage54.Alt11_028.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_025.lean --
+'Stage54.Alt11_025.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_031.lean --
+'Stage54.Alt11_031.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_030.lean --
+'Stage54.Alt11_030.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_032.lean --
+'Stage54.Alt11_032.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_023.lean --
+'Stage54.Alt11_023.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_033.lean --
+'Stage54.Alt11_033.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_036.lean --
+'Stage54.Alt11_036.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_034.lean --
+'Stage54.Alt11_034.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_029.lean --
+'Stage54.Alt11_029.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_037.lean --
+'Stage54.Alt11_037.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_038.lean --
+'Stage54.Alt11_038.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_035.lean --
+'Stage54.Alt11_035.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_040.lean --
+'Stage54.Alt11_040.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_041.lean --
+'Stage54.Alt11_041.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_039.lean --
+'Stage54.Alt11_039.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_043.lean --
+'Stage54.Alt11_043.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_044.lean --
+'Stage54.Alt11_044.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_042.lean --
+'Stage54.Alt11_042.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_045.lean --
+'Stage54.Alt11_045.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_047.lean --
+'Stage54.Alt11_047.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_048.lean --
+'Stage54.Alt11_048.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_046.lean --
+'Stage54.Alt11_046.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_050.lean --
+'Stage54.Alt11_050.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_051.lean --
+'Stage54.Alt11_051.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_052.lean --
+'Stage54.Alt11_052.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_054.lean --
+'Stage54.Alt11_054.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_055.lean --
+'Stage54.Alt11_055.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_053.lean --
+'Stage54.Alt11_053.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_049.lean --
+'Stage54.Alt11_049.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_056.lean --
+'Stage54.Alt11_056.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_059.lean --
+'Stage54.Alt11_059.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_060.lean --
+'Stage54.Alt11_060.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_061.lean --
+'Stage54.Alt11_061.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_062.lean --
+'Stage54.Alt11_062.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_063.lean --
+'Stage54.Alt11_063.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_064.lean --
+'Stage54.Alt11_064.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_065.lean --
+'Stage54.Alt11_065.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_066.lean --
+'Stage54.Alt11_066.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_057.lean --
+'Stage54.Alt11_057.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_069.lean --
+'Stage54.Alt11_069.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_068.lean --
+'Stage54.Alt11_068.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_058.lean --
+'Stage54.Alt11_058.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_071.lean --
+'Stage54.Alt11_071.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_067.lean --
+'Stage54.Alt11_067.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_074.lean --
+'Stage54.Alt11_074.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_072.lean --
+'Stage54.Alt11_072.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_075.lean --
+'Stage54.Alt11_075.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_073.lean --
+'Stage54.Alt11_073.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_076.lean --
+'Stage54.Alt11_076.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_077.lean --
+'Stage54.Alt11_077.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_078.lean --
+'Stage54.Alt11_078.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_080.lean --
+'Stage54.Alt11_080.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_082.lean --
+'Stage54.Alt11_082.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_079.lean --
+'Stage54.Alt11_079.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_081.lean --
+'Stage54.Alt11_081.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_084.lean --
+'Stage54.Alt11_084.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_070.lean --
+'Stage54.Alt11_070.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_085.lean --
+'Stage54.Alt11_085.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Alt11_083.lean --
+'Stage54.Alt11_083.checkedBundle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- ParentCert00.lean --
+'Stage51.parentCert00' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- ParentCert01.lean --
+'Stage51.parentCert01' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- ParentCert02.lean --
+'Stage51.parentCert02' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- ParentCert03.lean --
+'Stage51.parentCert03' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- ParentCert04.lean --
+'Stage51.parentCert04' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- ParentCert05.lean --
+'Stage51.parentCert05' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- ParentCert06.lean --
+'Stage51.parentCert06' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- ParentCert07.lean --
+'Stage51.parentCert07' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- ParentCert08.lean --
+'Stage51.parentCert08' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- ParentCert09.lean --
+'Stage51.parentCert09' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- ParentCert10.lean --
+'Stage51.parentCert10' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- ParentCert11.lean --
+'Stage51.parentCert11' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- ParentCert12.lean --
+'Stage51.parentCert12' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- DigitProof00.lean --
+'Stage51.digitProof00' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- DigitProof01.lean --
+'Stage51.digitProof01' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- DigitProof02.lean --
+'Stage51.digitProof02' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- DigitProof03.lean --
+'Stage51.digitProof03' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- DigitProof04.lean --
+'Stage51.digitProof04' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- DigitProof05.lean --
+'Stage51.digitProof05' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- DigitProof06.lean --
+'Stage51.digitProof06' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- DigitProof07.lean --
+'Stage51.digitProof07' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- DigitProof08.lean --
+'Stage51.digitProof08' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- DigitProof09.lean --
+'Stage51.digitProof09' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- DigitProof10.lean --
+'Stage51.digitProof10' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- DigitProof11.lean --
+'Stage51.digitProof11' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- DigitProof12.lean --
+'Stage51.digitProof12' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]

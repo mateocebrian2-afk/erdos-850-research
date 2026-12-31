@@ -1,0 +1,15 @@
+Round13Batch000.lean 0 2
+Round13Batch001.lean 0 10
+Round13Batch002.lean 0 11
+Round13Batch003.lean 0 4
+Round13Batch004.lean 0 8
+Round13Batch006.lean 0 2
+Round13Batch007.lean 0 9
+Round13Batch008.lean 0 27
+Round13Batch009.lean 0 28
+Round13Batch010.lean 0 4
+Round13Batch011.lean 0 1
+Round13Batch012.lean 0 12
+Round13Batch005.lean 0 111
+Round13Batch014.lean 0 126
+Round13Batch013.lean 0 180
