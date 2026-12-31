@@ -160,7 +160,7 @@ scores and the search are not Lean theorems.
 To reproduce, build the dependency Stage 38 using verify38.sh
 and the same Lean/Mathlib version, set LEAN_PATH to the Mathlib
 and package build paths, then run bash verify39.sh. The script
-adds the current directory and Stage 38 sibling, or STAGE38_DIR
+adds the current directory and Stage 38 repository snapshot path, or STAGE38_DIR
 if specified. See verification-status.txt and SHA256SUMS.
 
 - Val39, Residue39, Exact39: exact local content.
