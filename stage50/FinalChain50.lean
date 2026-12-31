@@ -72,3 +72,4 @@ theorem conditionalClosure (good : Chart → Prop) (B : Nat)
 
 end Stage50
 #print axioms Stage50.conditionalClosure
+

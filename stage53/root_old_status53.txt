@@ -1,0 +1,13 @@
+Root01.lean 0 6
+Root06.lean 0 6
+Root09.lean 0 2
+Root03.lean 0 8
+Root00.lean 0 8
+Root08.lean 0 2
+Root02.lean 0 9
+Root07.lean 0 9
+Root10.lean 0 2
+Root12.lean 0 2
+Root13.lean 0 2
+Root11.lean 0 2
+Root15.lean 0 2

@@ -1,0 +1,2339 @@
+-- lazy53.log --
+'Stage52.lazyWalkCorrect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage52.excludedLazySound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage52.excludedLazyEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+-- dense53.log --
+'Stage52.denseRowsSound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage52.denseWalkCorrect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage52.excludedDenseEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage52.excludedDenseSound' depends on axioms: [propext, Classical.choice, Quot.sound]
+-- fast53.log --
+'Stage52.preGoodEq' depends on axioms: [propext]
+'Stage52.qDormant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage52.activeQEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage52.preGoodQEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage52.fastWalkCorrect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage52.excludedFastEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage52.excludedFastSound' depends on axioms: [propext, Classical.choice, Quot.sound]
+-- pure53.log --
+'Stage52.denseEvalEq' does not depend on any axioms
+'Stage52.pureKeysEq' depends on axioms: [propext]
+'Stage52.pureWalkEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage52.excludedPureEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage52.excludedPureSound' depends on axioms: [propext, Classical.choice, Quot.sound]
+-- denseTest53.log --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+real	2m40.237s
+user	2m13.100s
+sys	0m1.489s
+-- pureTest53.log --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+real	5m9.579s
+user	3m49.366s
+sys	0m2.405s
+-- nativeExport53.log --
+'Stage52.check0' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+real	0m4.905s
+user	0m3.944s
+sys	0m0.377s
+-- cover17_53.log --
+'Stage53.partition17' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage53.partitionCounts17' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage53.affineLinksValid' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Stage53.rejected17Mem' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage53.affineNoGood' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage53.projection17Rejects' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- scope53.log --
+'Stage53.scopedRejects' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage53.scopedProjection' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- scope29_53.log --
+'Stage53.scopedRejectsSpec' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage53.scopedProjectionSpec' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- special_recheck53.log --
+'Stage52.fieldsOK' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage52.parentOK' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage52.allLifts' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- bridge51_recheck53.log --
+'Stage51.samePairsContains' depends on axioms: [propext, Quot.sound]
+'Stage51.certifiedNoLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+-- certified17_53.log --
+'Stage53.allEntryChecks' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage53.allEntryLabels' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage53.specialEntryLabels' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage53.specialData' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage53.specialParentPeriod' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage53.noEntryCompatible' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage53.noSpecialCompatible' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage53.period17FromCertificates' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- certified19_53.log --
+'Stage53.allChecks19' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage53.coverage19' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage53.period19FromCertificates' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- certified23_53.log --
+'Stage53.allChecks23' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage53.coverage23' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage53.period23FromCertificates' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Certified29Part0.log --
+'Stage53.checks29Part0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Certified29Part1.log --
+'Stage53.checks29Part1' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Certified29Part2.log --
+'Stage53.checks29Part2' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Certified29Part3.log --
+'Stage53.checks29Part3' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Certified29Part4.log --
+'Stage53.checks29Part4' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- certified29_53.log --
+'Stage53.allChecks29' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage53.coverage29' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage53.period29FromCertificates' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- mainclosure53.log --
+'Stage53.mainProjectionPremises53' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage53.conditionalClosure53' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- verified53.log --
+'Stage53.all1146' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage53.counts53' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage53.allVerifiedInExpected53' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage53.projectionCounts53' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+-- planaudit53.log --
+'Stage53.auditCount' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage53.allPlanAudits' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+-- finalchain50_recheck53.log --
+'Stage50.conditionalClosure' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- rootcoverage53.log --
+'Stage53.newRootChecks53' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage53.newRootCount53' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Stage53.newRootSubset53' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage53.combinedDistinct53' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- initial53.log --
+Initial53.lean:89:26: warning: This simp argument is unused:
+  List.all_append
+
+Hint: Omit it from the simp argument list.
+  simp only [̵i̵n̵i̵t̵i̵a̵l̵P̵a̵r̵t̵6̵,̵L̵i̵s̵t̵.̵a̵l̵l̵_̵a̵p̵p̵e̵n̵d̵,̵c̵h̵e̵c̵k̵R̵o̵o̵t̵6̵0̵,̵B̵o̵o̵l̵.̵a̵n̵d̵_̵s̵e̵l̵f̵]̵[̲i̲n̲i̲t̲i̲a̲l̲P̲a̲r̲t̲6̲,̲ ̲c̲h̲e̲c̲k̲R̲o̲o̲t̲6̲0̲,̲ ̲B̲o̲o̲l̲.̲a̲n̲d̲_̲s̲e̲l̲f̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Initial53.lean:89:54: warning: This simp argument is unused:
+  Bool.and_self
+
+Hint: Omit it from the simp argument list.
+  simp only [̵i̵n̵i̵t̵i̵a̵l̵P̵a̵r̵t̵6̵,̵L̵i̵s̵t̵.̵a̵l̵l̵_̵a̵p̵p̵e̵n̵d̵,̵c̵h̵e̵c̵k̵R̵o̵o̵t̵6̵0̵,̵B̵o̵o̵l̵.̵a̵n̵d̵_̵s̵e̵l̵f̵]̵[̲i̲n̲i̲t̲i̲a̲l̲P̲a̲r̲t̲6̲,̲ ̲L̲i̲s̲t̲.̲a̲l̲l̲_̲a̲p̲p̲e̲n̲d̲,̲ ̲c̲h̲e̲c̲k̲R̲o̲o̲t̲6̲0̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Stage53.initialChecks53' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage53.initialCounts53' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage53.initialCover53' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage53.initialSubset53' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage53.initialRejectsFromChecks53' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- initialclosure53.log --
+'Stage53.conditionalClosureWithInitial53' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- RootCoverage51_recheck53.log --
+'Stage51.checkedRootCount' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Stage51.checkedRootSubset' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- NativeGroup000.lean --
+'Stage53.NativeGroup000.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup001.lean --
+'Stage53.NativeGroup001.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup002.lean --
+'Stage53.NativeGroup002.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup003.lean --
+'Stage53.NativeGroup003.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup004.lean --
+'Stage53.NativeGroup004.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup005.lean --
+'Stage53.NativeGroup005.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup006.lean --
+'Stage53.NativeGroup006.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup007.lean --
+'Stage53.NativeGroup007.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup008.lean --
+'Stage53.NativeGroup008.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup009.lean --
+'Stage53.NativeGroup009.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup011.lean --
+'Stage53.NativeGroup011.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup010.lean --
+'Stage53.NativeGroup010.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup012.lean --
+'Stage53.NativeGroup012.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup013.lean --
+'Stage53.NativeGroup013.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup014.lean --
+'Stage53.NativeGroup014.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup016.lean --
+'Stage53.NativeGroup016.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup015.lean --
+'Stage53.NativeGroup015.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup018.lean --
+'Stage53.NativeGroup018.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup017.lean --
+'Stage53.NativeGroup017.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup019.lean --
+'Stage53.NativeGroup019.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup020.lean --
+'Stage53.NativeGroup020.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup021.lean --
+'Stage53.NativeGroup021.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup022.lean --
+'Stage53.NativeGroup022.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup023.lean --
+'Stage53.NativeGroup023.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup024.lean --
+'Stage53.NativeGroup024.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup025.lean --
+'Stage53.NativeGroup025.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup026.lean --
+'Stage53.NativeGroup026.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup027.lean --
+'Stage53.NativeGroup027.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup029.lean --
+'Stage53.NativeGroup029.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup028.lean --
+'Stage53.NativeGroup028.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup031.lean --
+'Stage53.NativeGroup031.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup030.lean --
+'Stage53.NativeGroup030.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup032.lean --
+'Stage53.NativeGroup032.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup033.lean --
+'Stage53.NativeGroup033.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup034.lean --
+'Stage53.NativeGroup034.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup035.lean --
+'Stage53.NativeGroup035.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup036.lean --
+'Stage53.NativeGroup036.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup037.lean --
+'Stage53.NativeGroup037.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup038.lean --
+'Stage53.NativeGroup038.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup040.lean --
+'Stage53.NativeGroup040.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup039.lean --
+'Stage53.NativeGroup039.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup041.lean --
+'Stage53.NativeGroup041.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup043.lean --
+'Stage53.NativeGroup043.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup042.lean --
+'Stage53.NativeGroup042.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup045.lean --
+'Stage53.NativeGroup045.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup047.lean --
+'Stage53.NativeGroup047.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup044.lean --
+'Stage53.NativeGroup044.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup046.lean --
+'Stage53.NativeGroup046.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup048.lean --
+'Stage53.NativeGroup048.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup049.lean --
+'Stage53.NativeGroup049.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup051.lean --
+'Stage53.NativeGroup051.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup052.lean --
+'Stage53.NativeGroup052.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup053.lean --
+'Stage53.NativeGroup053.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup050.lean --
+'Stage53.NativeGroup050.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup054.lean --
+'Stage53.NativeGroup054.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup056.lean --
+'Stage53.NativeGroup056.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup058.lean --
+'Stage53.NativeGroup058.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup057.lean --
+'Stage53.NativeGroup057.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup055.lean --
+'Stage53.NativeGroup055.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup060.lean --
+'Stage53.NativeGroup060.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup061.lean --
+'Stage53.NativeGroup061.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup062.lean --
+'Stage53.NativeGroup062.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup059.lean --
+'Stage53.NativeGroup059.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup066.lean --
+'Stage53.NativeGroup066.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup067.lean --
+'Stage53.NativeGroup067.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup064.lean --
+'Stage53.NativeGroup064.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup063.lean --
+'Stage53.NativeGroup063.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup070.lean --
+'Stage53.NativeGroup070.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup069.lean --
+'Stage53.NativeGroup069.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup068.lean --
+'Stage53.NativeGroup068.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup072.lean --
+'Stage53.NativeGroup072.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup065.lean --
+'Stage53.NativeGroup065.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup075.lean --
+'Stage53.NativeGroup075.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup074.lean --
+'Stage53.NativeGroup074.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup071.lean --
+'Stage53.NativeGroup071.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup073.lean --
+'Stage53.NativeGroup073.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup076.lean --
+'Stage53.NativeGroup076.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup077.lean --
+'Stage53.NativeGroup077.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup078.lean --
+'Stage53.NativeGroup078.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup079.lean --
+'Stage53.NativeGroup079.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup083.lean --
+'Stage53.NativeGroup083.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup110.lean --
+'Stage53.NativeGroup110.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup117.lean --
+'Stage53.NativeGroup117.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup081.lean --
+'Stage53.NativeGroup081.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup122.lean --
+'Stage53.NativeGroup122.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup085.lean --
+'Stage53.NativeGroup085.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup109.lean --
+'Stage53.NativeGroup109.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup123.lean --
+'Stage53.NativeGroup123.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup151.lean --
+'Stage53.NativeGroup151.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup090.lean --
+'Stage53.NativeGroup090.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup159.lean --
+'Stage53.NativeGroup159.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup164.lean --
+'Stage53.NativeGroup164.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup168.lean --
+'Stage53.NativeGroup168.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup177.lean --
+'Stage53.NativeGroup177.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup150.lean --
+'Stage53.NativeGroup150.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup179.lean --
+'Stage53.NativeGroup179.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup178.lean --
+'Stage53.NativeGroup178.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup170.lean --
+'Stage53.NativeGroup170.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup197.lean --
+'Stage53.NativeGroup197.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup184.lean --
+'Stage53.NativeGroup184.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup185.lean --
+'Stage53.NativeGroup185.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup206.lean --
+'Stage53.NativeGroup206.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup231.lean --
+'Stage53.NativeGroup231.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup195.lean --
+'Stage53.NativeGroup195.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup314.lean --
+'Stage53.NativeGroup314.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup215.lean --
+'Stage53.NativeGroup215.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup223.lean --
+'Stage53.NativeGroup223.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup080.lean --
+'Stage53.NativeGroup080.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup082.lean --
+'Stage53.NativeGroup082.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup319.lean --
+'Stage53.NativeGroup319.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup320.lean --
+'Stage53.NativeGroup320.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup116.lean --
+'Stage53.NativeGroup116.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup111.lean --
+'Stage53.NativeGroup111.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup114.lean --
+'Stage53.NativeGroup114.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup134.lean --
+'Stage53.NativeGroup134.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup097.lean --
+'Stage53.NativeGroup097.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup119.lean --
+'Stage53.NativeGroup119.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup126.lean --
+'Stage53.NativeGroup126.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup127.lean --
+'Stage53.NativeGroup127.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup124.lean --
+'Stage53.NativeGroup124.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup131.lean --
+'Stage53.NativeGroup131.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup136.lean --
+'Stage53.NativeGroup136.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup141.lean --
+'Stage53.NativeGroup141.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup165.lean --
+'Stage53.NativeGroup165.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup139.lean --
+'Stage53.NativeGroup139.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup172.lean --
+'Stage53.NativeGroup172.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup142.lean --
+'Stage53.NativeGroup142.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup155.lean --
+'Stage53.NativeGroup155.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup162.lean --
+'Stage53.NativeGroup162.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup233.lean --
+'Stage53.NativeGroup233.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup232.lean --
+'Stage53.NativeGroup232.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup192.lean --
+'Stage53.NativeGroup192.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup228.lean --
+'Stage53.NativeGroup228.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup224.lean --
+'Stage53.NativeGroup224.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup258.lean --
+'Stage53.NativeGroup258.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup230.lean --
+'Stage53.NativeGroup230.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup254.lean --
+'Stage53.NativeGroup254.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup260.lean --
+'Stage53.NativeGroup260.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup257.lean --
+'Stage53.NativeGroup257.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup255.lean --
+'Stage53.NativeGroup255.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup261.lean --
+'Stage53.NativeGroup261.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup256.lean --
+'Stage53.NativeGroup256.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup267.lean --
+'Stage53.NativeGroup267.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup266.lean --
+'Stage53.NativeGroup266.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup268.lean --
+'Stage53.NativeGroup268.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup259.lean --
+'Stage53.NativeGroup259.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup263.lean --
+'Stage53.NativeGroup263.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup262.lean --
+'Stage53.NativeGroup262.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup277.lean --
+'Stage53.NativeGroup277.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup264.lean --
+'Stage53.NativeGroup264.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup273.lean --
+'Stage53.NativeGroup273.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup274.lean --
+'Stage53.NativeGroup274.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup278.lean --
+'Stage53.NativeGroup278.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup270.lean --
+'Stage53.NativeGroup270.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup283.lean --
+'Stage53.NativeGroup283.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup284.lean --
+'Stage53.NativeGroup284.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup285.lean --
+'Stage53.NativeGroup285.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup286.lean --
+'Stage53.NativeGroup286.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup271.lean --
+'Stage53.NativeGroup271.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup288.lean --
+'Stage53.NativeGroup288.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup279.lean --
+'Stage53.NativeGroup279.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup289.lean --
+'Stage53.NativeGroup289.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup281.lean --
+'Stage53.NativeGroup281.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup290.lean --
+'Stage53.NativeGroup290.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup291.lean --
+'Stage53.NativeGroup291.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup293.lean --
+'Stage53.NativeGroup293.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup292.lean --
+'Stage53.NativeGroup292.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup294.lean --
+'Stage53.NativeGroup294.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup295.lean --
+'Stage53.NativeGroup295.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup299.lean --
+'Stage53.NativeGroup299.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup296.lean --
+'Stage53.NativeGroup296.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup297.lean --
+'Stage53.NativeGroup297.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup301.lean --
+'Stage53.NativeGroup301.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup300.lean --
+'Stage53.NativeGroup300.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup302.lean --
+'Stage53.NativeGroup302.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup305.lean --
+'Stage53.NativeGroup305.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup303.lean --
+'Stage53.NativeGroup303.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup304.lean --
+'Stage53.NativeGroup304.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup306.lean --
+'Stage53.NativeGroup306.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup308.lean --
+'Stage53.NativeGroup308.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup311.lean --
+'Stage53.NativeGroup311.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup316.lean --
+'Stage53.NativeGroup316.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup310.lean --
+'Stage53.NativeGroup310.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup312.lean --
+'Stage53.NativeGroup312.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup317.lean --
+'Stage53.NativeGroup317.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup318.lean --
+'Stage53.NativeGroup318.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup322.lean --
+'Stage53.NativeGroup322.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup084.lean --
+'Stage53.NativeGroup084.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup086.lean --
+'Stage53.NativeGroup086.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup087.lean --
+'Stage53.NativeGroup087.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup088.lean --
+'Stage53.NativeGroup088.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup091.lean --
+'Stage53.NativeGroup091.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup092.lean --
+'Stage53.NativeGroup092.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup089.lean --
+'Stage53.NativeGroup089.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup094.lean --
+'Stage53.NativeGroup094.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup093.lean --
+'Stage53.NativeGroup093.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup099.lean --
+'Stage53.NativeGroup099.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup102.lean --
+'Stage53.NativeGroup102.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup095.lean --
+'Stage53.NativeGroup095.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup096.lean --
+'Stage53.NativeGroup096.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup098.lean --
+'Stage53.NativeGroup098.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup100.lean --
+'Stage53.NativeGroup100.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup103.lean --
+'Stage53.NativeGroup103.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup101.lean --
+'Stage53.NativeGroup101.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup106.lean --
+'Stage53.NativeGroup106.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup105.lean --
+'Stage53.NativeGroup105.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup104.lean --
+'Stage53.NativeGroup104.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup107.lean --
+'Stage53.NativeGroup107.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup120.lean --
+'Stage53.NativeGroup120.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup115.lean --
+'Stage53.NativeGroup115.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup112.lean --
+'Stage53.NativeGroup112.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup108.lean --
+'Stage53.NativeGroup108.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup113.lean --
+'Stage53.NativeGroup113.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup129.lean --
+'Stage53.NativeGroup129.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup118.lean --
+'Stage53.NativeGroup118.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup133.lean --
+'Stage53.NativeGroup133.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup125.lean --
+'Stage53.NativeGroup125.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup121.lean --
+'Stage53.NativeGroup121.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup128.lean --
+'Stage53.NativeGroup128.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup137.lean --
+'Stage53.NativeGroup137.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup130.lean --
+'Stage53.NativeGroup130.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup143.lean --
+'Stage53.NativeGroup143.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup132.lean --
+'Stage53.NativeGroup132.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup135.lean --
+'Stage53.NativeGroup135.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup145.lean --
+'Stage53.NativeGroup145.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup148.lean --
+'Stage53.NativeGroup148.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup147.lean --
+'Stage53.NativeGroup147.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup138.lean --
+'Stage53.NativeGroup138.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup140.lean --
+'Stage53.NativeGroup140.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup144.lean --
+'Stage53.NativeGroup144.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup153.lean --
+'Stage53.NativeGroup153.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup154.lean --
+'Stage53.NativeGroup154.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup156.lean --
+'Stage53.NativeGroup156.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup157.lean --
+'Stage53.NativeGroup157.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup146.lean --
+'Stage53.NativeGroup146.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup158.lean --
+'Stage53.NativeGroup158.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup160.lean --
+'Stage53.NativeGroup160.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup166.lean --
+'Stage53.NativeGroup166.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup149.lean --
+'Stage53.NativeGroup149.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup152.lean --
+'Stage53.NativeGroup152.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup171.lean --
+'Stage53.NativeGroup171.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup174.lean --
+'Stage53.NativeGroup174.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup173.lean --
+'Stage53.NativeGroup173.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup176.lean --
+'Stage53.NativeGroup176.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup175.lean --
+'Stage53.NativeGroup175.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup161.lean --
+'Stage53.NativeGroup161.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup163.lean --
+'Stage53.NativeGroup163.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup181.lean --
+'Stage53.NativeGroup181.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup169.lean --
+'Stage53.NativeGroup169.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup167.lean --
+'Stage53.NativeGroup167.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup183.lean --
+'Stage53.NativeGroup183.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup182.lean --
+'Stage53.NativeGroup182.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup190.lean --
+'Stage53.NativeGroup190.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup188.lean --
+'Stage53.NativeGroup188.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup193.lean --
+'Stage53.NativeGroup193.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup187.lean --
+'Stage53.NativeGroup187.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup180.lean --
+'Stage53.NativeGroup180.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup194.lean --
+'Stage53.NativeGroup194.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup196.lean --
+'Stage53.NativeGroup196.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup186.lean --
+'Stage53.NativeGroup186.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup198.lean --
+'Stage53.NativeGroup198.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup189.lean --
+'Stage53.NativeGroup189.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup201.lean --
+'Stage53.NativeGroup201.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup202.lean --
+'Stage53.NativeGroup202.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup203.lean --
+'Stage53.NativeGroup203.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup191.lean --
+'Stage53.NativeGroup191.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup205.lean --
+'Stage53.NativeGroup205.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup207.lean --
+'Stage53.NativeGroup207.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup208.lean --
+'Stage53.NativeGroup208.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup199.lean --
+'Stage53.NativeGroup199.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup210.lean --
+'Stage53.NativeGroup210.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup211.lean --
+'Stage53.NativeGroup211.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup212.lean --
+'Stage53.NativeGroup212.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup200.lean --
+'Stage53.NativeGroup200.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup213.lean --
+'Stage53.NativeGroup213.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup216.lean --
+'Stage53.NativeGroup216.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup214.lean --
+'Stage53.NativeGroup214.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup219.lean --
+'Stage53.NativeGroup219.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup217.lean --
+'Stage53.NativeGroup217.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup218.lean --
+'Stage53.NativeGroup218.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup220.lean --
+'Stage53.NativeGroup220.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup209.lean --
+'Stage53.NativeGroup209.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup221.lean --
+'Stage53.NativeGroup221.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup229.lean --
+'Stage53.NativeGroup229.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup251.lean --
+'Stage53.NativeGroup251.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup252.lean --
+'Stage53.NativeGroup252.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup222.lean --
+'Stage53.NativeGroup222.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup226.lean --
+'Stage53.NativeGroup226.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup253.lean --
+'Stage53.NativeGroup253.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup275.lean --
+'Stage53.NativeGroup275.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup225.lean --
+'Stage53.NativeGroup225.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup269.lean --
+'Stage53.NativeGroup269.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup265.lean --
+'Stage53.NativeGroup265.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup272.lean --
+'Stage53.NativeGroup272.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup280.lean --
+'Stage53.NativeGroup280.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup227.lean --
+'Stage53.NativeGroup227.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup313.lean --
+'Stage53.NativeGroup313.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup309.lean --
+'Stage53.NativeGroup309.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup234.lean --
+'Stage53.NativeGroup234.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup298.lean --
+'Stage53.NativeGroup298.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup307.lean --
+'Stage53.NativeGroup307.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup282.lean --
+'Stage53.NativeGroup282.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup287.lean --
+'Stage53.NativeGroup287.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup276.lean --
+'Stage53.NativeGroup276.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup315.lean --
+'Stage53.NativeGroup315.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup204.lean --
+'Stage53.NativeGroup204.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup321.lean --
+'Stage53.NativeGroup321.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup328.lean --
+'Stage53.NativeGroup328.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup330.lean --
+'Stage53.NativeGroup330.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup235.lean --
+'Stage53.NativeGroup235.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup236.lean --
+'Stage53.NativeGroup236.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup237.lean --
+'Stage53.NativeGroup237.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup238.lean --
+'Stage53.NativeGroup238.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup239.lean --
+'Stage53.NativeGroup239.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup240.lean --
+'Stage53.NativeGroup240.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup331.lean --
+'Stage53.NativeGroup331.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup241.lean --
+'Stage53.NativeGroup241.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup242.lean --
+'Stage53.NativeGroup242.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup323.lean --
+'Stage53.NativeGroup323.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup243.lean --
+'Stage53.NativeGroup243.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup246.lean --
+'Stage53.NativeGroup246.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup244.lean --
+'Stage53.NativeGroup244.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup245.lean --
+'Stage53.NativeGroup245.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup247.lean --
+'Stage53.NativeGroup247.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup248.lean --
+'Stage53.NativeGroup248.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup249.lean --
+'Stage53.NativeGroup249.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup250.lean --
+'Stage53.NativeGroup250.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup332.lean --
+'Stage53.NativeGroup332.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGroup324.lean --
+'Stage53.NativeGroup324.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGrow00.lean --
+'Stage53.NativeGrow00.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGrow02.lean --
+'Stage53.NativeGrow02.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGrow01.lean --
+'Stage53.NativeGrow01.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- NativeGrow03.lean --
+'Stage53.NativeGrow03.check0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+-- Root04.lean --
+'Stage51.checkRoot04' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root05.lean --
+'Stage51.checkRoot05' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root14.lean --
+'Stage51.checkRoot14' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root16.lean --
+'Stage51.checkRoot16' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root17.lean --
+'Stage51.checkRoot17' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root18.lean --
+'Stage51.checkRoot18' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root19.lean --
+'Stage51.checkRoot19' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root20.lean --
+'Stage51.checkRoot20' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root21.lean --
+'Stage51.checkRoot21' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root22.lean --
+'Stage51.checkRoot22' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root23.lean --
+'Stage51.checkRoot23' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root24.lean --
+'Stage51.checkRoot24' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root25.lean --
+'Stage51.checkRoot25' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root26.lean --
+'Stage51.checkRoot26' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root27.lean --
+'Stage51.checkRoot27' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root28.lean --
+'Stage51.checkRoot28' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root29.lean --
+'Stage51.checkRoot29' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root30.lean --
+'Stage51.checkRoot30' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root31.lean --
+'Stage51.checkRoot31' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root32.lean --
+'Stage51.checkRoot32' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root33.lean --
+'Stage51.checkRoot33' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root34.lean --
+'Stage51.checkRoot34' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root35.lean --
+'Stage51.checkRoot35' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root36.lean --
+'Stage51.checkRoot36' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root37.lean --
+'Stage51.checkRoot37' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root38.lean --
+'Stage51.checkRoot38' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root41.lean --
+'Stage51.checkRoot41' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root45.lean --
+'Stage51.checkRoot45' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root46.lean --
+'Stage51.checkRoot46' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root43.lean --
+'Stage51.checkRoot43' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root42.lean --
+'Stage51.checkRoot42' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root40.lean --
+'Stage51.checkRoot40' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root39.lean --
+'Stage51.checkRoot39' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root44.lean --
+'Stage51.checkRoot44' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root47.lean --
+'Stage51.checkRoot47' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root51.lean --
+'Stage51.checkRoot51' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root49.lean --
+'Stage51.checkRoot49' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root50.lean --
+'Stage51.checkRoot50' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root52.lean --
+'Stage51.checkRoot52' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root53.lean --
+'Stage51.checkRoot53' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root48.lean --
+'Stage51.checkRoot48' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root56.lean --
+'Stage51.checkRoot56' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root54.lean --
+'Stage51.checkRoot54' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root57.lean --
+'Stage51.checkRoot57' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root60.lean --
+'Stage51.checkRoot60' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root55.lean --
+'Stage51.checkRoot55' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root58.lean --
+'Stage51.checkRoot58' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root59.lean --
+'Stage51.checkRoot59' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root01.lean --
+'Stage51.checkRoot01' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root06.lean --
+'Stage51.checkRoot06' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root09.lean --
+'Stage51.checkRoot09' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root03.lean --
+'Stage51.checkRoot03' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root00.lean --
+'Stage51.checkRoot00' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root08.lean --
+'Stage51.checkRoot08' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root02.lean --
+'Stage51.checkRoot02' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root07.lean --
+'Stage51.checkRoot07' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root10.lean --
+'Stage51.checkRoot10' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root12.lean --
+'Stage51.checkRoot12' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root13.lean --
+'Stage51.checkRoot13' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root11.lean --
+'Stage51.checkRoot11' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+-- Root15.lean --
+'Stage51.checkRoot15' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
