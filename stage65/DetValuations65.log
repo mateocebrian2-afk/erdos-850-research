@@ -1,0 +1,4 @@
+'Stage65.mixed65' depends on axioms: [propext]
+'Stage65.evenPowerVal65' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage65.deltaVal65' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage65.originalVals65' depends on axioms: [propext, Classical.choice, Quot.sound]

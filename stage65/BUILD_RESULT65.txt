@@ -1,0 +1,28 @@
+Lean 4.24.0, Mathlib v4.24.0 commit f897ebcf72cd16f89ab4577d0c826cd14afaafc7.
+All four new modules compiled. All queried declarations below have no sorryAx.
+MirimanoffSearch65 is an explicit external hypothesis of the published-search bridge.
+No actual Family850 solution or global exclusion is claimed.
+Normalize65.log:'Stage65.recoverB65' depends on axioms: [propext, Quot.sound]
+Normalize65.log:'Stage65.recoverTuple65' depends on axioms: [propext, Quot.sound]
+Normalize65.log:'Stage65.primitiveSix65' depends on axioms: [propext]
+Normalize65.log:'Stage65.detCoprimeB65' depends on axioms: [propext]
+Normalize65.log:'Stage65.qUpperU65' depends on axioms: [propext, Classical.choice, Quot.sound]
+DetValuations65.log:'Stage65.mixed65' depends on axioms: [propext]
+DetValuations65.log:'Stage65.evenPowerVal65' depends on axioms: [propext, Classical.choice, Quot.sound]
+DetValuations65.log:'Stage65.deltaVal65' depends on axioms: [propext, Classical.choice, Quot.sound]
+DetValuations65.log:'Stage65.originalVals65' depends on axioms: [propext, Classical.choice, Quot.sound]
+JointCertificate65.log:'Stage65.mutual65' depends on axioms: [propext, Quot.sound]
+JointCertificate65.log:'Stage65.jointCertificate65' depends on axioms: [propext, Classical.choice, Quot.sound]
+JointCertificate65.log:'Stage65.jointIff65' depends on axioms: [propext, Classical.choice, Quot.sound]
+JointCertificate65.log:'Stage65.reconstructedAll65' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExternalMirimanoff65.log:'Stage65.externalPLower65' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExternalMirimanoff65.log:'Stage65.externalQLower65' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 18 additional artificial positive certificates and 36 mutated negatives.
+PASS: 7512 synthetic normalized gcd reconstructions, 9682 exact odd-prime determinant valuation checks.
+PASS: 2511 synthetic joint certificate comparisons (0 true, 2511 false), plus one explicit artificial positive case.
+No genuine inverse-family solution or global search asserted.
+Published endpoint arithmetic: 970453984500000
+Conservative model bound: 970000000000000
+11 mod p^2: 1 mod p^3: 485
+1006003 mod p^2: 1 mod p^3: 717092505034537041
+The published exhaustive search is NOT independently repeated here.
