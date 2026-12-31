@@ -1,0 +1,403 @@
+=== Alt11Data56_00.log ===
+'Stage56.Alt11Data56_00Audit' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+
+=== Alt11Data56_01.log ===
+'Stage56.Alt11Data56_01Audit' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+
+=== Alt11Data56_02.log ===
+'Stage56.Alt11Data56_02Audit' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+
+=== Alt11Data56_03.log ===
+'Stage56.Alt11Data56_03Audit' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+
+=== Alt11Data56_04.log ===
+'Stage56.Alt11Data56_04Audit' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+
+=== Alt11Data56_05.log ===
+'Stage56.Alt11Data56_05Audit' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+
+=== Alt11Data56_06.log ===
+'Stage56.Alt11Data56_06Audit' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+
+=== Alt11Data56_07.log ===
+'Stage56.Alt11Data56_07Audit' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+
+=== Alt11Data56_08.log ===
+'Stage56.Alt11Data56_08Audit' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+
+=== Direct13Data56_00.log ===
+'Stage56.Direct13Data56_00Audit' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+
+=== Direct13Data56_01.log ===
+'Stage56.Direct13Data56_01Audit' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+
+=== Reduced13Data56_00.log ===
+'Stage56.Reduced13Data56_00Audit' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+
+=== Reduced13Data56_01.log ===
+'Stage56.Reduced13Data56_01Audit' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+
+=== Reduced13Data56_02.log ===
+'Stage56.Reduced13Data56_02Audit' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+
+=== Reduced13Data56_03.log ===
+'Stage56.Reduced13Data56_03Audit' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+
+=== Reduced13Data56_04.log ===
+'Stage56.Reduced13Data56_04Audit' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+
+=== Reduced13Data56_05.log ===
+'Stage56.Reduced13Data56_05Audit' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+
+=== Reduced13Data56_06.log ===
+'Stage56.Reduced13Data56_06Audit' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+
+=== Reduced13Data56_07.log ===
+'Stage56.Reduced13Data56_07Audit' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+
+=== Reduced13Data56_08.log ===
+'Stage56.Reduced13Data56_08Audit' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+
+=== Reduced13Data56_09.log ===
+'Stage56.Reduced13Data56_09Audit' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+
+=== Reduced13Data56_10.log ===
+'Stage56.Reduced13Data56_10Audit' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+
+=== Reduced13Data56_11.log ===
+'Stage56.Reduced13Data56_11Audit' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+
+=== analyticupper56.log ===
+AnalyticUpper56.lean:66:57: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Stage56.LPositive56' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage56.LUpper56' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage56.logUpper56' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage56.actualMatveevLog56' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage56.arithmeticClosureFromMatveev56' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+
+=== archivedassembly56.log ===
+'Stage56.descendingFromArchived56' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+
+=== cap56.log ===
+Cap56.lean:15:4: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'Stage56.logAtCap56' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage56.capFromLog56' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage56.normalizedCap56' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage56.arithmeticClosureFromLog56' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+
+=== closure56.log ===
+'Stage56.arithmeticClosure56' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+
+=== combinedproof56.log ===
+'Stage56.links11Targets56' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage56.links13Targets56' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage56.combinedCover11_56' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage56.combinedCover13_56' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage56.reject11_56' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage56.reject13_56' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+=== extra_build56.log ===
+'Stage51.parentCoverage' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Stage51.liftCoverage' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Stage51.liftCount' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage51.digitProof01' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage51.digitProof03' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage51.digitProof02' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage51.digitProof05' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage51.digitProof00' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage51.digitProof07' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage51.digitProof06' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage51.digitProof04' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage51.digitProof10' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage51.digitProof09' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage51.digitProof08' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage51.digitProof12' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage51.digitProof11' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage51.parentCert00' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage51.parentCert02' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage51.parentCert01' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage51.parentCert03' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage51.parentCert05' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage51.parentCert04' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage51.parentCert06' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage51.parentCert07' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage51.parentCert10' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage51.parentCert08' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage51.parentCert11' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage51.parentCert09' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage51.parentCert12' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage52.fieldsOK' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage52.parentOK' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage52.allLifts' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage54.allParentChecks54' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage54.allDigitChecks54' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage54.extraPairs54' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage54.extraPeriods54' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage54.extraLabels54' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Stage54.extraCount54' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage54.noExtraCompatible54' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage54.extraRejectsFromChecks54' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+
+=== extrabridge56.log ===
+'Stage56.allExtraAudit56' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage56.extraCompatible56' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage56.extraRejectsArithmetic56' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+
+=== liftbridge56.log ===
+'Stage56.alignedParent56' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage56.liftTransport56' depends on axioms: [propext, Quot.sound]
+'Stage56.directAuditSound56' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage56.liftCompatible56' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+
+=== links11_56.log ===
+'Stage54.linkCount11' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage54.linksValid11' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+
+=== links13_56.log ===
+'Stage54.linkCount13' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage54.linksValid13' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+
+=== matveevexternal56.log ===
+'Stage56.specializeMatveev56' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== matveevnumeric56.log ===
+MatveevNumeric56.lean:71:19: warning: `mul_lt_mul_right` has been deprecated: Use `mul_lt_mul_iff_left₀` instead
+MatveevNumeric56.lean:48:27: warning: unused variable `hL`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Stage56.logThreeUpper56' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage56.matveevKUpper56' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage56.matveevLogInequality56' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== originalstructurelink56.log ===
+'Stage56.sourceDescendingFacts56' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage56.noBajaFromArchived56' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+
+=== primelogs56.log ===
+PrimeLogs56.lean:51:26: warning: This simp argument is unused:
+  Finsupp.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵F̵i̵n̵s̵u̵p̵p̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵,̵F̵i̵n̵s̵u̵p̵p̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵p̵2̵,̵h̵p̵3̵'̵,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵p̵2̵,̵N̵e̵.̵s̵y̵m̵m̵[̲F̲i̲n̲s̲u̲p̲p̲.̲a̲d̲d̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲p̲2̲,̲ ̲h̲p̲3̲'̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ ̲h̲p̲2̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ hp3'] at h2 h3 hP
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Stage56.primeLogsIndependent56' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== reducedcore56.log ===
+'Stage54.checkAnySound54' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== rootrounddata56.log ===
+'Stage56.RootDataCount56' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Stage56.RoundDataCount56' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+
+=== rootroundproof56.log ===
+'Stage56.rootCoverage56' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage56.rootRejects56' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage56.roundDirectReject56' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+
+=== roundbridge56.log ===
+'Stage56.reducedCompatible56' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage56.direct13Compatible56' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage56.validFromExcluded56' depends on axioms: [propext, Quot.sound]
+
+=== rounddata56.log ===
+'Stage56.Alt11Compatibility56' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage56.Reduced13Compatibility56' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage56.Direct13Compatibility56' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+
+=== scope17bridge56.log ===
+'Stage56.rows17Exact56' depends on axioms: [propext, Quot.sound]
+'Stage56.rows17Audit56' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Stage56.local17Arithmetic56' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+
+=== scope17closure56.log ===
+'Stage56.period17Arithmetic56' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+
+=== scopedataproof56.log ===
+'Stage56.scopeEntryLocal56' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage56.scopeCover19_56' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage56.scopeCover23_56' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage56.scopeCover29_56' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage56.scope19Rejects56' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage56.scope23Rejects56' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage56.scope29Rejects56' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+
+=== scoperow56.log ===
+'Stage56.rowCompatible56' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+
+=== scoperowdata56.log ===
+'Stage56.scopeRowDataAudit56' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Stage56.scopeRowDataCompatible56' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+
+=== smallspec56.log ===
+'Stage56.smallFieldsAudit56' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+=== sourcedatalink56.log ===
+'Stage56.rootSource56' depends on axioms: [propext]
+'Stage56.roundSource56' depends on axioms: [propext]
+'Stage56.alt11Source56' depends on axioms: [propext]
+'Stage56.reduced13Source56' depends on axioms: [propext]
+'Stage56.direct13Source56' depends on axioms: [propext]
+'Stage56.scope19Source56' depends on axioms: [propext, Quot.sound]
+'Stage56.scope23Source56' depends on axioms: [propext, Quot.sound]
+'Stage56.scope29Source56' does not depend on any axioms
+'Stage56.sourceChecks56' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== sourcelink17test56.log ===
+'Stage56.scopeCopy17Exact56' depends on axioms: [propext, Quot.sound]
+
+=== specialactual56.log ===
+'Stage56.specialActualLabels56' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage56.specialActualCompatible56' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+
+=== specialbridge56.log ===
+'Stage56.allSpecialAudit56' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage56.specialCompatibleData56' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage56.specialReject56' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+
+=== structural56.log ===
+Structural56.lean:56:5: warning: unused variable `hq11`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Stage56.primitiveFirst56' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage56.largeGap56' depends on axioms: [propext, Quot.sound]
+'Stage56.inputFromFacts56' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage56.descendingClosure56' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+
+=== weighted56.log ===
+'Stage56.weightedLinear56' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage56.weightedBounds56' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage56.matveevLowerFromWeights56' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage56.arithmeticClosureWeighted56' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+
+
+=== Isolated source snapshot ===
+All 69 data-only modules and the aggregate plus exact original structure data compiled; no certificate proof in the snapshot.
