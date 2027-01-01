@@ -1,0 +1,5 @@
+OrderRestrict74.lean:28:49: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Stage74.cOrder74' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage74.oddMultiplier74' depends on axioms: [propext, Classical.choice, Quot.sound]
