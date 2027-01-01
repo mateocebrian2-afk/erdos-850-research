@@ -13,9 +13,9 @@ Here \(u,v\ge2\), all exponents are positive, \(r^a,r^b\equiv1\bmod4\), and the 
 1. \(r=3\) is impossible for every odd m.
 2. If \(r\equiv3\bmod4,\ r\ne3\), then **5 necessarily divides m and does not divide \(R_0\)**.
 3. For \(r\equiv1\bmod4\), even \(b\ge4\) is impossible. Every odd \(b\ge3\) also forces **5 external**.
-4. For \(b=2,\ r\equiv1\bmod4\), 5 cannot be a support prime; if it is not external, necessarily \(a\) is odd, \(r\equiv1\bmod12\), \(r\equiv2,3\bmod5\), and v is even.
+4. For \(b=2,\ r\equiv1\bmod4\), 5 also necessarily lies outside the support and divides m.
 
-Thus a no-external-prime match in the entire right-single pattern must have \(r\equiv1\bmod4,\ b\in\{1,2\}\), in addition to the stated restrictions. The two small-b cases and even m remain open, not claimed excluded.
+Thus a no-external-prime match in the entire right-single pattern must have \(r\equiv1\bmod4,\ b=1\). This last case and even m remain open, not claimed excluded.
 
 ## 1. The base 3
 
@@ -106,6 +106,27 @@ If a is odd, v even forces \(r\equiv1\bmod3\) since the right endpoints coincide
 
 If 5 is not external, the right residues must be distinct, \(Y+2\equiv3,X+2\equiv4\bmod5\) because \(2r^2\) has nonresidue character. Thus \(r^2\equiv4\bmod5\) and \(r\equiv2,3\bmod5\). The residue of \(2^{v+1}r^a\) is a square, so \(v+a\) is odd. If \(r\equiv-1\bmod3\), the equality of the right endpoints modulo 3 instead gives \(v+a\) even. Therefore \(r\equiv1\bmod3\), v is even and a odd, as stated.
 
+## 7. Finish b=2: 5 is mandatory externally
+
+Still under the supposition that 5 is not external, Section 6 gives \(a\) odd, v even, \(r\equiv1\bmod12,\ r\equiv2,3\bmod5\), and \(C\ne5\). The disjoint odd supports of \(r-1,r+1\) force
+\[
+ r-1=2^{u-1}3^e,\qquad r+1=2C^f.
+\]
+At C we have \(r=-1\) and \(2^v r^a=1\), hence \(2^v=-1\bmod C\). Because v is even, \(C\equiv1\bmod4\). The odd parts of both left endpoints are 3 modulo 4 by crossed reciprocity, so c,e are odd.
+
+Subtracting the two displayed equations gives
+\[
+ C^f-1=2^{u-2}3^e.
+\]
+If f is even, let \(Z=C^{f/2}\equiv1\bmod4\). The two factors \(Z-1,Z+1\) have gcd 2, and the plus factor has 2-adic valuation one and exceeds two. It must contain 3, hence \(Z+1=2\cdot3^e\). The minus factor is pure 2, so \(3^e-1=(Z-1)/2\) is a power of 2. Since e odd, this implies \(e=1\) by the odd geometric quotient. Then \(Z=5,r=49\), contrary to primality. Thus f odd. Also \(C^f\equiv1\bmod3\) since \(r\equiv1\bmod3\), so \(C\equiv1\bmod3\). If f>1, the odd geometric quotient \((C^f-1)/(C-1)>f\) would be a power of 3 dividing f by the standard 3-adic lifting formula. Impossible. Hence \(f=1\) and \(C=(r+1)/2\).
+
+Since 5 is neither support nor external, the right residues from Section 6 are \(Y+2=3,\ X+2=4\bmod5\), i.e. \(X/2=1\bmod5\).
+
+* If \(r\equiv2\bmod5\), then \(C\equiv4\bmod5\) is a residue and \(3^c\) is a nonresidue since c is odd. This contradicts \(3^c C^d\equiv X/2\equiv1\bmod5\).
+* Therefore \(r\equiv3\bmod5,\ C\equiv2\bmod5\). The same left product forces d odd. Since \(r-1=2^{u-1}3^e\equiv2\bmod5\) is a nonresidue and e is odd, u is odd. Because \(C\equiv1\bmod4\), \(r=2C-1\equiv1\bmod8\), giving \(u-1\ge3\), and with u odd this implies \(u\ge5\). Thus \(r=1\bmod16\) and \(C=1\bmod8\). The odd exponents c,d give \(X/2=3^c C^d\equiv3\bmod8\), forcing \(v=2\) in \(X/2=2^v r^a-1\). But the right-prime congruence \(2^v=-1\bmod C\) now forces \(C\mid5\), i.e. \(C=5\), contradiction.
+
+This proves the same fixed-external-prime obstruction in b=2, without any bound on a,v,r,m.
+
 ## Scope and verification
 
-In combination with PR 207, odd m coprime to 5 now leaves only the right-single \(r\equiv1\bmod4,b=1,2\) branches. The algebraic and finite residue checks are isolated in Lean; the written argument uses the classical results named above, basic Pell theory and the earlier rank-six/reciprocity reduction. The complete proof is not claimed kernel-formalized or independently peer-reviewed. The result does not settle m divisible by 5, even m, or the general problem.
+In combination with PR 207, odd m coprime to 5 now leaves only the right-single \(r\equiv1\bmod4,b=1\) branch. The algebraic and finite residue checks are isolated in Lean; the written argument uses the classical results named above, basic Pell theory and the earlier rank-six/reciprocity reduction. The complete proof is not claimed kernel-formalized or independently peer-reviewed. The result does not settle m divisible by 5, even m, or the general problem.
