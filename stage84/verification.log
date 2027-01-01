@@ -1,0 +1,139 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Always rebuilt for the main results: DataProof83, Engine83, Exclude83, Extremos21, Factor83, FieldData83, Finitud850, Full83, Index83, Normalize83, Pass83, Reach83, Reciprocity83, RecoverShift63, Sieve83, Sign83, Square83, Tables83.
+Earlier dependencies: 154, reused: 136. Fresh Stage 84 modules: 42.
+Built Engine83
+Built FieldData83
+Built FieldData84
+Built AuxData84
+Built Index83
+Built Engine84
+Built Primes84
+Built Factor83
+Built DataProof83
+Built DataProof84
+Built Project84
+Built FourJacobi84
+Built Primitive84
+Built RecoverShift63
+Built Sieve83
+Built AuxEval84
+Built Sieve84
+Built Square83
+Built Aux84
+Built Reciprocity83
+Built FourFactor84
+Built Case1D385_84
+Built Case1D35_84
+Built Case1D55_84
+Built Case1D5_84
+Built Case1D77_84
+Built Case1D11_84
+Built Case1D7_84
+Built Case5D35_84
+Built Case5D385_84
+Built Case5D55_84
+Built Case5D77_84
+Built Case5D5_84
+Built Case5D11_84
+Built Tables83
+Built Pass83
+Built Pass84
+Built Case5D7_84
+Built Case1D1_84
+Built Case5D1_84
+Built Finitud850
+Built Extremos21
+Built Normalize83
+Built Sign83
+Built Reach83
+Built Local84
+Built Four84
+Built Nonzero84
+Built Exclude83
+Built Reach84
+Built Escape84
+Built FourShift84
+Built Full83
+Built Exception84
+Built Checked84
+Built Transfer84
+Built Main84
+Built Close84
+Built Divisors84
+Built Range84
+'Stage84.auxValid84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.auxTestSound84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.auxAcceptSound84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.auxStepSound84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.auxRows84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.noAuxOfEval84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.noAux84' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage84.auxEval84' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage84.empty1D11_84' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage84.empty1D1_84' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage84.empty1D35_84' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage84.empty1D385_84' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage84.empty1D55_84' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage84.empty1D5_84' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage84.empty1D77_84' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage84.empty1D7_84' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage84.empty5D11_84' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage84.empty5D1_84' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage84.empty5D35_84' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage84.empty5D385_84' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage84.empty5D55_84' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage84.empty5D5_84' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage84.empty5D77_84' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage84.empty5D7_84' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage84.checked84' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage84.cubic84' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage84.lower84' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage84.family84' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage84.dataValid84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.listIff84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.count84' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Stage84.escapeField84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.escape84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.escapeRow84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.rawEscape84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.primeListed84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.goodWithout84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.fourEuler84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.four84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.oddResidue84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.fourFactor84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.fourJacobi84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.fourShift84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.noTwentyOrTwentyEight84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.small84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.modPower84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.sixPower84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.balance84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.local84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.reduceLocal84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.ofChecks84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.good84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.reduceGood84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.goodToLocal84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.lookup84' depends on axioms: [propext, Quot.sound]
+'Stage84.scanSuccess84' depends on axioms: [propext, Quot.sound]
+'Stage84.passSound84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.projectUnit84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.primitive84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.divisors84' depends on axioms: [propext, Quot.sound]
+'Stage84.gcdPeriod84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.project84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.inverseShift84' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage84.inverse84' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage84.noScoped84' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage84.heights84' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage84.acceptSound84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.stepSound84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.rowsSound84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.noBad84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.transfer84' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 42 new Lean modules, 71 public theorem axiom reports, 27 with native_decide, all others standard axioms only.
