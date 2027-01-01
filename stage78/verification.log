@@ -1,0 +1,125 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Reproduced Caps78.lean byte for byte.
+Reproduced GlobalPlans78.lean byte for byte.
+Reproduced candidates78.csv byte for byte.
+Reproduced Joint0x78.lean byte for byte.
+Reproduced Joint1x78.lean byte for byte.
+Reproduced Joint2x78.lean byte for byte.
+Reproduced Joint3x78.lean byte for byte.
+Reproduced Joint4x78.lean byte for byte.
+Reproduced Joint5x78.lean byte for byte.
+Reproduced Joint6x78.lean byte for byte.
+Reproduced Joint7x78.lean byte for byte.
+Earlier dependencies: 84, reused: 84. Fresh Stage 78 modules: 27.
+Built Caps78
+Built GlobalPlans78
+Built Plan78
+Built PrimeMatveev78
+Built SwapPoly78
+Built Triangle78
+Built Growth78
+Built Joint78
+Built SwapBound78
+Built Upper78
+Built AnyDegree78
+Built Box78
+Built Global78
+Built Joint0x78
+Built Joint1x78
+Built Joint2x78
+Built Joint3x78
+Built Joint4x78
+Built Joint5x78
+Built Joint6x78
+Built Joint7x78
+Built Swap78
+Built TriangleDegree78
+Built Degree78
+Built Setup78
+Built ShiftLimit78
+Built Result78
+'Stage78.variableAnchor78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.solveVariable78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.anyDegree78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.boxFromDegree78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.box78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.bounded78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.cap1128' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.cap1164' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.cap1188' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.cap1212' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.cap1224' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.cap1236' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.cap1248' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.cap1300' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.capPlans78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.combine78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.degreeFromSwap78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.degree78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.sixThree78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.globalShift78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.count78' does not depend on any axioms
+'Stage78.mem78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.global1502' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.global1520' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.absorption78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.forced78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.growth78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.exponential78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.logSquare78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.zone0x78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.zone1x78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.zone2x78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.zone3x78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.zone4x78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.zone5x78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.zone6x78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.Window78.posH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.Window78.mon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.Window78.divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.Window78.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.zone7x78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.large78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.plan78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.logThreeUpper78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.matveevKPos78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.matveevKUpper78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.logNaturalProduct78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.intNatDiff78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.primeLogsIndependent78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.inverseMatveev78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.cover78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.cubic78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.sixCubic78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.setupSign78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.setup78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.envelope78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.shiftBudget78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.shiftLimit78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.tinyBinary78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.swapCore78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.padeSwap78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.swapNonzero78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.swapSize78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.swapIdentity78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.swapDiv78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.triangleIdentity78' depends on axioms: [propext, Quot.sound]
+'Stage78.triangleDiv78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.triangleNonzero78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.triangleSize78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.triangleCore78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.triangleMin78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.triangle78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.triangleCombine78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.triangleDegree78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.triangleSixThree78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.powGap78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.rawLogarithmicUpper78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.logarithmicUpper78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.degreeByHeight78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.logAnchor78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.solveUpper78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.upper78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.heightUpper78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage78.degreeUpper78' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 27 new Lean modules, 84 public theorem axiom reports, standard axioms only.
