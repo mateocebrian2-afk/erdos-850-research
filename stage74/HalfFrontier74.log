@@ -1,0 +1,5 @@
+'Stage74.normalizedGap74' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage74.frontier74' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage74.counts74' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Stage74.smallCounts74' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Stage74.smallThreeCounts74' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
