@@ -98,6 +98,41 @@ theorem mixed_order_chart {F : Type*} [Field F]
   apply h2
   linear_combination h
 
+-- The additional nonsquare-right-part obstruction in Section 3.
+theorem right_square_low_factor (z U R : ℤ)
+    (h : (z-1=2*U ∧ z+1=2*R) ∨ (z-1=2*R ∧ z+1=2*U)) :
+    R=U+1 ∨ R=U-1 := by
+  rcases h with ⟨h1,h2⟩ | ⟨h1,h2⟩
+  · left; omega
+  · right; omega
+
+theorem right_square_wrong_assignment (z W R : ℤ)
+    (hz : 1<z) (hW : 4≤W) (hR : 3≤R)
+    (h : (z-1=2 ∧ z+1=W*R) ∨ (z+1=2 ∧ z-1=W*R)) : False := by
+  rcases h with ⟨ha,hb⟩ | ⟨ha,hb⟩
+  · have hh := mul_nonneg (show 0≤W-4 by omega) (show 0≤R-3 by omega)
+    nlinarith
+  · omega
+
+theorem even_power_two_mod3 (k : ℕ) : (2:Fin 3)^(2*k)=1 := by
+  rw [pow_mul]
+  have H : (2:Fin 3)^2=1 := by decide
+  rw [H,one_pow]
+
+theorem minus_one_divisible_three (k : ℕ) (r : Fin 3)
+    (h : r+1=(2:Fin 3)^(2*k)) : r=0 := by
+  rw [even_power_two_mod3 k] at h
+  fin_cases r <;> first | decide | contradiction
+
+theorem right_residue_non_square (C : Fin 8) :
+    (C=1 ∨ (3:Fin 8)*C=1) → C=1 ∨ C=3 := by
+  fin_cases C <;> decide
+
+#print axioms right_square_low_factor
+#print axioms right_square_wrong_assignment
+#print axioms even_power_two_mod3
+#print axioms minus_one_divisible_three
+#print axioms right_residue_non_square
 #print axioms avoid_five
 #print axioms square_mask
 #print axioms no_mixed_class_five
