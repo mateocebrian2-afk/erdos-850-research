@@ -1,0 +1,141 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Rebuilding the dependency graph from source
+Built Filter96
+Built Approx99
+Built Index99
+Built Split96
+Built Optimize99
+Built Gap95
+Built Abc95
+Built Criterion95
+Built Collapse95
+Built Exact95
+Built Multiplier96
+Built RadicalTest95
+Built Kernel96
+Built RiseMultiplier96
+Built Pell96
+Built Scale97
+Built EvenD96
+Built Residue96
+Built ScaleDual97
+Built Inter96
+Built Odd96
+Built Block96
+Built ScaleOdd97
+Built Heavy96
+Built ScaleCommon97
+Built Threshold96
+Built GapDet98
+Built Cube96
+Built GapCommon98
+Built Pair97
+Built GapRatio98
+Built Span99
+Built GapPower98
+Built GapExact98
+Built PairDirection97
+Built GapReject98
+Built PairFirst97
+Built GapPlus98
+Built GapIndependent98
+Built GapRank98
+Built FlipElim99
+Built Center99
+Built FlipRoot99
+Built FlipOrder99
+Built Weight99
+Built GapHalf98
+Built SplitGap97
+Built Spread99
+Built Window99
+Built RankProduct98
+Built RankOdd99
+Built DetJacobi99
+Built RankEquiv99
+Built Controls99
+Built RankBases99
+Built DetGcd99
+Built RankNormal99
+Built RankDet99
+Built DetSign99
+Built DetPowers99
+Built DetNormal99
+Built FlipParity99
+Built DetFive99
+Built DetSquare99
+Built FlipSmall99
+Built Orbit99
+Built Cross99
+'Stage99.approx99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.areaPos99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.centerBound99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.centerEscape99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.near99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.control99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.positiveCross99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.crossBounds99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.reducedFive99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.normalFive99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.oddComparable99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.gcdSide99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.rankGcd99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.flipCharacters99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.normalSigns99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.signsOfPowers99' depends on axioms: [propext, Quot.sound]
+'Stage99.rankLeftSquare99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.rankDichotomy99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.detSign99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.detRankSix99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.squareLeft99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.normalSquare99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.flipMinus99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.flipPlus99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.flipOrder99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.flipIndexPos99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.flipParity99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.flipRoot99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.flipEight99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.indexCover99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.cyclicPower99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.indexBound99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.optimize99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.inPowers99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.sharedOrbit99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.orbitBound99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.swapPowers99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.oddLarge99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.powersIff99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.rankBases99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.sideGcd99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.detOfRows99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.rankDet99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.proportionalRelation99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.rankIff99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.rankResidues99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.rankNormal99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.normalEquations99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.stripPowers99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.normalSupport99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.normalIff99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.oddFactor99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.oddPos99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.oddIsOdd99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.oddDvd99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.oddMul99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.oddPow99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.relationProportional99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.spanDet99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.spanRows99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.fractionGap99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.spread99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.massUpper99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.fracVal99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.fracPos99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.fracSupp99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.widthSymm99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.widthApprox99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.windowRows99' depends on axioms: [propext, Quot.sound]
+'Stage99.windowBound99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage99.windowEscape99' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 28 new modules, 71 public theorems, standard axioms only.
