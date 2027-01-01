@@ -145,6 +145,6 @@ This eliminates the last odd prime \(b\ge5\) branch.
 
 ## Conclusion
 
-The right-single-odd-prime pattern is completely excluded under the stated assumptions. Together with PRs 199 and 203, this excludes **every even-start, exactly-six-support, squarefree radical-gap match under the preceding rank-six reduction**. It does not exclude odd-start minimal-support configurations, larger support, or general nonsquarefree gaps. The original Erdős 850 problem remains open.
+The right-single-odd-prime pattern is completely excluded under the stated assumptions. Together with PRs 199 and 203, this excludes every even-start, exactly-six-support, squarefree radical-gap match under the preceding rank-six reduction. Odd starts with a squarefree radical gap are already excluded independently by the crossed reciprocity result ([RECIPROCITY.md](../RECIPROCITY.md), Section 1): odd starts have the same residue modulo 8, whereas their radical gap has 2-adic valuation exactly one because the center is even. Consequently **the entire exactly-six-support, squarefree radical-gap (m=1) case is excluded** under the preceding rank-six reduction. Larger support and general nonsquarefree gaps remain open. The original Erdős 850 problem remains open.
 
 The accompanying Lean checks isolate the arithmetic resultants, finite certificates and residue implications; the full preceding structural reduction and cited classical theorem remain written arguments rather than a single kernel-checked theorem.
