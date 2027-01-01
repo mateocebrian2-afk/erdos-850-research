@@ -63,6 +63,21 @@ theorem right_prime_class : ∀ (p : Fin 4) (a b c d : Bool),
 
 theorem split_identity (U V : ℤ) : U*U-V*V = (U-V)*(U+V) := by ring
 
+
+-- Cubic exponent gives 3*C = r^2-r+1 with both odd primes 3 mod 4.
+theorem cubic_mod_four (r C : ℤ) (hr : r % 4 = 3) (hC : C % 4 = 3)
+    (heq : r*r-r+1 = 3*C) : False := by
+  let k := r / 4
+  let j := C / 4
+  have hr' : r = 4*k+3 := by dsimp [k]; omega
+  have hC' : C = 4*j+3 := by dsimp [j]; omega
+  rw [hr', hC'] at heq
+  have hd : (4 : ℤ) ∣ 2 := by
+    refine ⟨4*k*k+5*k-3*j, ?_⟩
+    nlinarith
+  norm_num at hd
+
+#print axioms cubic_mod_four
 #print axioms small_multiple_zero
 #print axioms signed_center_obstruction
 #print axioms two_center_residues
