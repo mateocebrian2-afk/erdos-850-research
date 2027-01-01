@@ -34,9 +34,19 @@ theorem r97_right_impossible (v : ℕ) : (2:Fin 7)^v*97≠1 := by
   · rw [h]; decide
 
 -- The only possible residue of r modulo 5 contradicts one of the conditions.
+theorem b2_mod5_square : ∀ w : Fin 5, (2:Fin 5)*3*3≠w*w+1 := by decide
+theorem b2_mod5_zero : ∀ C : Fin 5, C≠0 → (4:Fin 5)+1≠2*C := by decide
+
 theorem b2_mod5 : ∀ r C w : Fin 5,
     r≠0 → C≠0 → r+1=2*C → 2*r+1≠0 →
-    2*r*r=w*w+1 → r*r≠1 → False := by decide
+    2*r*r=w*w+1 → r*r≠1 → False := by
+  intro r C w hr hC hRC hX hY hdiff
+  fin_cases r
+  · exact hr (by decide)
+  · exact hdiff (by decide)
+  · exact hX (by decide)
+  · exact (b2_mod5_square w) hY
+  · exact (b2_mod5_zero C hC) hRC
 
 theorem b3_resultant_two (r C : ℤ)
     (h : r∣3*C-1) (h' : r∣C+1) : r∣4 := by
@@ -135,6 +145,8 @@ theorem final_C9 : ¬ Nat.Prime 9 := by norm_num
 #print axioms b4_r5_center
 #print axioms two_cycle7
 #print axioms r97_right_impossible
+#print axioms b2_mod5_square
+#print axioms b2_mod5_zero
 #print axioms b2_mod5
 #print axioms b3_resultant_two
 #print axioms b3_resultant_three
