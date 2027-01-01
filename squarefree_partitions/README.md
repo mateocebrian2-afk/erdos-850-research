@@ -96,8 +96,39 @@ Moreover Ljunggren's Theorem 3, pp. 18–19, treats integer \(|x|>1\) and cube e
 
 For the surviving singleton and same-position partitions \(R\equiv7\), hence \(r\equiv7\bmod8\) and \(\ell\equiv3\bmod8\). The two mixed partitions have \(R\equiv3\), hence \(r\equiv3\bmod8\), \(\ell\equiv7\bmod8\). These are now the only residue families, contingent on the classical input.
 
+## 5. Restrict singleton s to one exponent pair
+
+Apply the signed square exclusion in Section 4, so a singleton \(s\) must equal \(H\), and \(r\equiv7\bmod8\), \(\ell\equiv3\bmod8\), \(n\equiv1\bmod4\). Since \(\ell\ne3\), \(n\ge5\), and \(r\ge23\).
+
+Put \(E=3Ct=L\), so
+\[
+ s=2R+E,\quad U=R+E,\quad s^{2k}t=2rU^2+1.
+\]
+We have \(s>2R,\ U<s\). If \(k\ge2\), the left side is at least \(s^4>2rs^2+1\), impossible. Thus \(k=1\), and \(t<2r\) by the displayed center equation and \(U<s\).
+
+If \(d=1\), then \(C=Q>(1-1/r)R^2\), hence \(s>3C>4rR\). From \(U=s-R\) it follows that
+\[
+ 0<2r-t=\frac{4rRs-2rR^2-1}{s^2}<\frac{4rR}{s}<1,
+\]
+contradicting integrality. Thus \(d\ge3\) odd.
+
+For \(d\ge5\), \(C^d=Q<R^2\) gives \(C<R^{2/5}\). With \(t<2r\) this implies
+\[
+ E/R<6r/R^{3/5}\le 6/r^2 < 1/(2r)
+\]
+because \(n\ge5,\ r\ge23\). If \(d=3\) and \(n\ge9\), similarly \(C<R^{2/3}\) and \(E/R<6r/R^{1/3}\le6/r^2<1/(2r)\). In either case,
+\[
+ 0<2t-r=\frac{4rRE+3rE^2+2}{(2R+E)^2}
+ < r(E/R)+\frac{3r}{4}(E/R)^2+\frac{1}{2R^2}<1.
+\]
+For the last inequality the three terms are respectively less than \(1/2,1/4,1/4\). This contradicts integrality. Therefore the only surviving singleton-\(s\) exponent pair is
+\[
+ \boxed{\ell=11,\qquad d=3,\qquad k=1,\quad t<2r}.
+\]
+It also has \(r=3\cdot2^v-1\) because \(d>1\) and the earlier right-endpoint multiplicity result forces \(c=1\). This is an exact, unbounded one-parameter-type residual family, not an exclusion of the entire singleton-\(s\) partition.
+
 ## Remaining partitions
 
-Of the seven unordered partitions, two are completely excluded (singleton 3 and singleton C). The same-position partition is narrowed to the explicit one-sided subcase above. Four other partitions remain: singleton \(s\), singleton \(t\), and the two mixed pairings \(3s\mid Ct\), \(3t\mid Cs\). The latter two require \(r\equiv3\bmod8\), \(n\) odd; then \(d\) is odd and \(\ell\equiv7\bmod8\), because \(C^d\equiv2-\ell\equiv3\bmod8\). None of these conclusions is a full solution of Erdős 850.
+Of the seven unordered partitions, two are completely excluded (singleton 3 and singleton C). The same-position partition is narrowed to the explicit one-sided subcase above. Four other partitions remain, including singleton \(s\) now restricted to \(\ell=11,d=3,k=1\); singleton \(t\), and the two mixed pairings \(3s\mid Ct\), \(3t\mid Cs\). The latter two require \(r\equiv3\bmod8\), \(n\) odd; then \(d\) is odd and \(\ell\equiv7\bmod8\), because \(C^d\equiv2-\ell\equiv3\bmod8\). None of these conclusions is a full solution of Erdős 850.
 
 The Lean file formalizes the finite residue pattern, the small resultant \(13r+4\), and selected arithmetic inequalities. The number-theoretic reductions from the previous PRs are written proofs; they are not all formalized in Lean.
