@@ -85,8 +85,19 @@ Their gcd is 1 (the gcd of \(3^\ell+1,3^m+1\) is 4), and each is greater than 1.
 \]
 for distinct odd primes \(\ell,m\ge3\) (one is at least 5, so \(\ell m-\ell-m\ge\ell+m-1\)). Contradiction. Thus \(a=\ell\) or \(\ell^2\) for an odd prime \(\ell\).
 
+## 5. The exceptional base 3
+
+For \(r=3\), odd \(a\) gives \(v_2(3^a+1)=2\). The odd right part \((3^a+1)/4\) is \(1\bmod4\) by reciprocity. Reduction modulo 16 therefore forces \(a\equiv1\bmod4\).
+
+The Legendre-symbol argument in Section 3 applies prime by prime irrespective of whether \(r=3\). All four other odd primes are \(1\bmod3\). The gap quotient in (1) is therefore \(1\bmod3\), giving the exact orientation
+\[
+ u\ \text{even}\Rightarrow X<Y,\qquad
+ u\ \text{odd}\Rightarrow X>Y.
+\]
+If \(u\) is odd, compare \(3^a\equiv-1\) and \(2^u3\equiv-1\) modulo each right prime; taking quadratic symbols shows that \((2/p)=1\) for both right primes. They are consequently \(1\) or \(7\bmod8\), and cannot consist of one of each: that would force the exponent of the residue-7 prime even at both right endpoints. Hence their product \(BC\equiv1\bmod8\). Now \(BCst=3^{a-1}-2^u\equiv1\bmod8\), since \(u\ge3\), so the two center primes must both be \(7\bmod8\). Also the odd part \((3^a+1)/4\) is \(1\bmod8\) (its prime residues are ±1 and it is already 1 modulo 4). The residues of \(3^a\) modulo 32 at \(a=1,5\bmod8\) are 3 and 19; only 3 is possible. Thus \(8\mid a-1\) in the odd-\(u\) branch.
+
 ## Remaining frontier
 
-The case \(r\ne3\) is reduced to one orientation, a prime odd exponent, a crossed center, and two coprime factors partitioning four distinct primes. The exceptional \(r=3\) still requires its own argument for either a prime or prime-square exponent. Other support patterns, nonsquarefree gaps and arbitrary rank six remain open.
+The case \(r\ne3\) is reduced to one orientation, a prime odd exponent, a crossed center, and two coprime factors partitioning four distinct primes. The exceptional \(r=3\) has the orientation and residue restrictions of Section 5, but remains open for prime or prime-square exponents. Other support patterns, nonsquarefree gaps and arbitrary rank six remain open.
 
 The Lean file checks the general signed divisibility contradiction and finite parity implications. The reciprocity, odd-prime lifting and order arguments are written proofs, not claimed as fully kernel-formalized.
