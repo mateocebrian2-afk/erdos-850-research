@@ -1,0 +1,109 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Rebuilding the dependency graph from source
+Built Split96
+Built Filter96
+Built Gap95
+Built Abc95
+Built Criterion95
+Built Collapse95
+Built Exact95
+Built Multiplier96
+Built RadicalTest95
+Built Kernel96
+Built RiseMultiplier96
+Built Pell96
+Built Scale97
+Built EvenD96
+Built Residue96
+Built ScaleDual97
+Built Inter96
+Built ScaleRecover97
+Built Odd96
+Built Block96
+Built ScaleOdd97
+Built Heavy96
+Built Moves97
+Built ScaleCommon97
+Built Threshold96
+Built Jacobi97
+Built Peel97
+Built Cube96
+Built JacobiSieve97
+Built Force97
+Built JacobiLoss97
+Built Pair97
+Built Example97
+Built PairDirection97
+Built PairFirst97
+Built PairThird97
+Built SplitGap97
+Built Target97
+Built Uniform97
+'Stage97.nine97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.cascade97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.noPair5831' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.survivesJump97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.riseMove97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.forcedDvd97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.modulusEq97' depends on axioms: [propext]
+'Stage97.activeOfOdd97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.relation97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.propagate97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.lossOfDvd97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.residueEscape97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.orderEscape97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.jacobiEscape97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.jacobiTest97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.powerTest97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.evenChange97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.squareSlot97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.pairEscape97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.largeEscape97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.topData97' depends on axioms: [propext, Quot.sound]
+'Stage97.reducedJump97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.jumpGap97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.jumpTop97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.quietPair97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.inertGap97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.centerOdd97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.squareEndFive97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.twoQuiet97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.concentration97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.centerSigns97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.centerDirection97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.firstRise97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.firstSplit97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.thirdDrop97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.thirdBoth97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.companion97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.sepDvd97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.massBalance97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.riseFactorsDvd97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.blockDvd97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.reducedCoprime97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.gapDvd97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.commonStep97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.commonCoprime97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.frozen97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.scaleMissing97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.upperScaleEq97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.crossEq97' depends on axioms: [propext, Quot.sound]
+'Stage97.squareLift97' depends on axioms: [propext, Quot.sound]
+'Stage97.dualLift97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.dualScales97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.oddReduced97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.classify97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.oddScales97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.centerRecover97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.endsRecover97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.reducedTwo97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.splitGap97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.splitStep97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.oneSpotNecessary97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.oddSurvives97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.riseSurvives97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.target97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.locationOfSpot97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.spreadOdd97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage97.uniformEscape97' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 19 new modules, 67 public theorems, standard axioms only.
