@@ -1,0 +1,180 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Rebuilding the dependency graph from source
+Built Split96
+Built Filter96
+Built Separate98
+Built Gap95
+Built Abc95
+Built Criterion95
+Built Collapse95
+Built Exact95
+Built Multiplier96
+Built RadicalTest95
+Built Kernel96
+Built RiseMultiplier96
+Built Scale97
+Built EvenD96
+Built Residue96
+Built Pell96
+Built ScaleDual97
+Built Inter96
+Built Odd96
+Built Block96
+Built ScaleOdd97
+Built Heavy96
+Built ScaleCommon97
+Built Moves97
+Built Threshold96
+Built Peel97
+Built Fibre98
+Built GapDet98
+Built Sync98
+Built Count98
+Built Force97
+Built Cube96
+Built Example98
+Built Pair97
+Built Bound98
+Built SyncPack98
+Built GapCommon98
+Built Exact98
+Built SyncHeight98
+Built GapRatio98
+Built Small98
+Built SyncRecover98
+Built Potential98
+Built GapPower98
+Built PairDirection97
+Built GapExact98
+Built SyncThird98
+Built Dual98
+Built SyncEscape98
+Built Sparse98
+Built PairFirst97
+Built GapReject98
+Built Size98
+Built GapPlus98
+Built GapIndependent98
+Built GapRank98
+Built SplitGap97
+Built GapHalf98
+Built PairPower98
+Built Lift98
+Built RankProduct98
+Built PairSigns98
+Built PairDirection98
+Built PairThree98
+Built PairSeven98
+'Stage98.fibreCount98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.primeWeight98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.allBound98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.split98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.supportedCount98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.blocksReject98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.canonicalBlocks98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.dual98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.certificateEscape98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.certificateIff98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.memAll98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.syncIff98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.jointEscape98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.cardExact98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.finiteFibre98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.rows4374' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.incompatible4374' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.noPair4374' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.localEntry98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.memFibre98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.toCommon98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.fromCommon98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.radPos98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.commonIff98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.detCommon98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.detEnds98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.detProduct98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.detRecover98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.reduce98' depends on axioms: [propext]
+'Stage98.reducedPos98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.gapDet98' depends on axioms: [propext, Quot.sound]
+'Stage98.stepDet98' depends on axioms: [propext, Quot.sound]
+'Stage98.detPositive98' depends on axioms: [propext, Quot.sound]
+'Stage98.detGcd98' depends on axioms: [propext, Quot.sound]
+'Stage98.detLcm98' depends on axioms: [propext, Quot.sound]
+'Stage98.sufficient98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.exactRatio98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.rankHalf98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.twoOdd98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.rankMinor98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.oddMinor98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.noBase98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.twoPrimes98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.plusBound98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.sqDv98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.noBaseLeft98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.squareIndex98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.commBase98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.rankTwo98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.oppositeSupport98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.reconstructRatio98' depends on axioms: [propext, Quot.sound]
+'Stage98.necessary98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.pureSupport98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.squareEnd98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.twoRight98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.detPrimes98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.rankNecessary98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.liftEscape98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.liftExact98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.singleOddEscape98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.signedDirection98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.squareSlot98' depends on axioms: [propext]
+'Stage98.squareSixteen98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.powerConcentrated98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.signedSeven98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.negativeFactor98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.oppositeOfNegative98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.threeStep98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.signed98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.signedThree98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.potentialLe98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.costPotential98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.costWitness98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.rankSix98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.rankAlternative98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.rankFive98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.missingPower98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.differencesBound98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.separateOfMissing98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.smallSeparator98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.arrayBound98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.compress98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.sparseIff98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.dyadicBound98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.subpower98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.upperExact98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.closedPotential98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.sparseBlocks98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.sparseEscape98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.syncBase98' depends on axioms: [propext, Quot.sound]
+'Stage98.syncRow98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.syncExact98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.syncDrop98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.syncRise98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.syncDvd98' depends on axioms: [propext, Quot.sound]
+'Stage98.reducedRows98' depends on axioms: [propext]
+'Stage98.colorTrialIff98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.colorEscape98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.colorMatch98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.colorRejection98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.height98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.uniqueRows98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.comparable98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.dropRows98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.pack98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.spacing98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.weightBound98' depends on axioms: [propext, Quot.sound]
+'Stage98.pieceData98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.pieceBound98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.shortCap98' depends on axioms: [propext, Quot.sound]
+'Stage98.reconstruct98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage98.thirds98' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 34 new modules, 112 public theorems, standard axioms only.

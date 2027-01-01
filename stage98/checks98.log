@@ -1,0 +1,14 @@
+Three positions through 10^6: 0 pass the initial radical bound.
+Two-position control through 10^6
+y=4374 F=210 rows=[[19], [15, 20]] mod 2: [1], mod 3: []
+At k=3 the closed table has 158 entries out of 630 residues.
+The first separating prime power is 3.
+{'cases': 135, 'survivors': 31, 'empty': 125, 'incompatible': 1, 'missing': 21}
+Positive controls: [(2, 8), (6, 48), (14, 224), (30, 960), (75, 1215), (62, 3968), (126, 16128), (254, 65024), (510, 261120)]
+The certificates at k=3 reject exactly 126 of 135 starts.
+The 22 false positives of the previous necessary test are all rejected.
+CRT: 2304 small row systems verified
+colors F=2, 1<=y<=500: 250 pairs verified, 136 with even endpoints, 136 with residual 2
+colors F=4, 1<=y<=500: 121 pairs verified, 66 with even endpoints, 17 with residual 2
+colors F=6, 1<=y<=500: 250 pairs verified, 136 with even endpoints, 136 with residual 2
+PASS
