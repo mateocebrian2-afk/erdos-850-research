@@ -1,0 +1,5 @@
+'Stage73.exclude83or85_73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage73.refinedGap73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage73.frontier73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage73.counts73' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Stage73.twoClosed73' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
