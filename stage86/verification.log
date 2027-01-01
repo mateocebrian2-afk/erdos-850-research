@@ -1,0 +1,110 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Always rebuilt earlier modules: AuxData84, Binom85, Blocks85, Boost85, Bounds23, Close85, Div85, Engine83, Engine84, FieldData83, FieldData84, Gap85, Grid85, Index83, Matrix85, Nodes85, Parametros23, Rank85, Relation85, Sieve83, Sieve84, Small85, SmallGrowth85, SmallPlan85, SmallVar85, Span85, Taylor85.
+Earlier dependencies: 214, reused: 187. Fresh Stage 86 modules: 27.
+Built AuxData84
+Built Bounds23
+Built Engine83
+Built Binom85
+Built FieldData83
+Built FieldData84
+Built Index83
+Built Blocks85
+Built Engine84
+Built Sieve83
+Built Dense86
+Built Nodes85
+Built Dim86
+Built Sieve84
+Built SmallPlan85
+Built Minor86
+Built Parametros23
+Built Boost85
+Built Bezout86
+Built Taylor85
+Built Translate86
+Built SmallVar85
+Built SmallGrowth85
+Built Rank85
+Built Heavy86
+Built Orbit86
+Built Common86
+Built Matrix85
+Built Small85
+Built Span85
+Built Gap85
+Built Div85
+Built Relation85
+Built Close85
+Built Entry86
+Built Grid85
+Built Assemble86
+Built Ratios86
+Built Bases86
+Built Plane86
+Built Ratio86
+Built Params86
+Built Size86
+Built Interp86
+Built BuildPlane86
+Built TwoParams86
+Built Pick86
+Built Short86
+Built Line86
+Built Long86
+Built TwoEntry86
+Built BuildLine86
+Built Close86
+Built Direct86
+'Stage86.assemble86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.powerLayers86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.bezout86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.buildLine86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.buildPlane86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.construction86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.noNarrow86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.cubic86' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage86.common86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.many86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.dense86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.twoDim86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.dim86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.evalSurj86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.ratioDirect86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.direct86' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage86.strict86' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage86.residual86' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage86.sixth86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.cutoff86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.pairChoose86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.entry86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.heavy86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.irrPos86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.sumLine86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.interpolate86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.lineHeight86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.lineLayers86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.long86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.forcedShort86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.Row86.lt' depends on axioms: [propext, Quot.sound]
+'Stage86.cardRow86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.select86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.minor86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.orbit86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.room86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.exponents86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.params86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.pick86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.planeLayers86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.prime86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.signedBases86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.ratios86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.bases86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.sizeCube86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.size86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.evalShift86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.cancelShift86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.irrShift86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.degreeShift86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.twoEntry86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage86.twoParams86' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 27 new Lean modules, 52 public theorem axiom reports, 4 with native_decide, all others standard axioms only.
