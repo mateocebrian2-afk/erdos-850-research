@@ -1,0 +1,101 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Rebuilding the dependency graph from source
+Built Split96
+Built Filter96
+Built Gap95
+Built Abc95
+Built Criterion95
+Built Multiplier96
+Built RadicalTest95
+Built RiseMultiplier96
+Built Kernel96
+Built Residue96
+Built Pell96
+Built EvenD96
+Built Inter96
+Built External96
+Built Odd96
+Built Block96
+Built Index96
+Built Sieve96
+Built Heavy96
+Built Threshold96
+Built Cube96
+Built Target96
+'Stage96.single96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.oddBlock96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.upperVal96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.upperHeavy96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.cubeThreshold96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.cubeMissing96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.firstMissing96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.evenD96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.centerCube96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.centerPrime96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.outerSquare96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.passesOfSupport96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.memPool96' depends on axioms: [propext, Quot.sound]
+'Stage96.normalized96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.matchOfNoEscape96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.heavyVal96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.heavyDown96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.heavyOdd96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.riseOfSquare96' depends on axioms: [propext]
+'Stage96.oddScale96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.oddThreshold96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.rankBound96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.composition96' depends on axioms: [propext]
+'Stage96.index96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.freshPell96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.stormer96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.squarePair96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.distinctClasses96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.reducedClasses96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.table96' depends on axioms: [propext]
+'Stage96.massBlock96' depends on axioms: [propext, Quot.sound]
+'Stage96.residualEq96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.multiplier96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.screenPrime96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.missingPrime96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.missingScreen96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.oddOverlap96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.firstStep96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.screenIntersection96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.localOdd96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.siteEscape96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.witness96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.cosZero96' does not depend on any axioms
+'Stage96.sinZero96' does not depend on any axioms
+'Stage96.cosSucc96' does not depend on any axioms
+'Stage96.sinSucc96' does not depend on any axioms
+'Stage96.cosOne96' depends on axioms: [propext]
+'Stage96.sinOne96' depends on axioms: [propext]
+'Stage96.addition96' depends on axioms: [propext]
+'Stage96.norm96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.pellPowers96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.commonPell96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.residues96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.upperRadMod96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.multiplierResidue96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.residueMissing96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.scaleEq96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.riseCongruences96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.risePrime96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.endpointPrimes96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.stepAvoid96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.firstLower96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.missingSmall96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.screenPowerful96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.missingPowerful96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.missingPrimePower96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.retainedVal96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.testVal96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.parityMissing96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.squareMissing96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.splitSquares96' depends on axioms: [propext]
+'Stage96.target96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.twoModFour96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.evenThreshold96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.reducedMissing96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage96.heavyMissing96' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 18 new modules, 76 public theorems, standard axioms only.
