@@ -1,0 +1,77 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Reproduced Plans81.lean byte for byte.
+306 pairs, 9891 preliminary triples, 652 surviving triples.
+Largest certified bound rounded up = 99999897/100000000 at v=0, b=6, u=791, k=1.
+Maximum b u k and witnesses: (1098, 6, 183, 1)
+First unsuccessful range counts: {1000: 646, 31: 1, 100: 5}
+Cubic k at b=6: [1, 2, 4, 5, 7, 8, 10, 11, 13, 14, 16, 17, 19, 20, 22, 23, 25, 26, 28, 29, 31, 32, 34, 35]
+Reproduced pairs81.csv byte for byte.
+Reproduced triples81.csv byte for byte.
+Earlier dependencies: 117, reused: 117. Fresh Stage 81 modules: 22.
+Built Depth81
+Built Estimate81
+Built Factor81
+Built Grid81
+Built Pair81
+Built Plans81
+Built SmallRoot81
+Built Support81
+Built Translate81
+Built Bezout81
+Built Caps81
+Built Divides81
+Built Fold81
+Built Mass81
+Built Retain81
+Built Lower81
+Built Short81
+Built Triple81
+Built Slope81
+Built Main81
+Built Cubic81
+Built Candidates81
+'Stage81.bezout81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.lengthsList81' depends on axioms: [propext, Quot.sound]
+'Stage81.limitsList81' depends on axioms: [propext, Quot.sound]
+'Stage81.member81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.screened81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.caps81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.sharp81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.sixThreeSharp81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.sharpCounts81' depends on axioms: [propext]
+'Stage81.depth81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.choose81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.normalizedDiv81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.estimate81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.progression81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.factorialPart81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.common81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.fold81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.lengths81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.gridCost81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.finalCost81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.lower81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.cubic81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.sixThree81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.counts81' depends on axioms: [propext]
+'Stage81.mass81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.pairBlocks81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.pairSupport81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.pairSize81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.pair_ne81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.plan400v31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.plan716v31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.plan789v100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.plan856v1000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.weight81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.size81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.subset81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.short81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.slope81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.smallRoot81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.support81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.translate81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.lagrange81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.retain81' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage81.triple81' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 22 new Lean modules, 44 public theorem axiom reports, standard axioms only.
