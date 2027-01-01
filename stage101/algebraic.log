@@ -1,0 +1,11 @@
+J=5 u=4 e=2 excluded at q=7
+J=17 u=8 e=4 excluded at q=7
+J=85 u=8 e=6 excluded at q=13
+J=4369 u=16 e=12 excluded at q=13
+J=21845 u=16 e=14 excluded at q=7
+J=65537 u=32 e=16 excluded at q=7
+J=16843009 u=32 e=24 excluded at q=13
+J=286331153 u=32 e=28 excluded at q=7
+J=1431655765 u=32 e=30 excluded at q=13
+Tested 688 pairs (J,u), 9 after Fermat primes, 0 left.
+PASS
