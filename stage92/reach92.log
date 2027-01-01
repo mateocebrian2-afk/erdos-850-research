@@ -1,0 +1,21 @@
+Exact GMP check of (z+d)^7 <= 7573500^20*b^120
+1 <= b <= 7573500, d in {1,2}, both orientations
+Universal upper bound for k = 45199458080220296575
+p=2  b=1 excluded  multiples=3786750  units=3786749  residues=15146996  direct=0  survivors=0
+p=3  b=1 excluded  multiples=2524500  units=5048999  residues=20195996  direct=0  survivors=0
+p=5  b=1 excluded  multiples=1514700  units=6058799  residues=24235196  direct=0  survivors=0
+p=7  b=1 excluded  multiples=1081928  units=6491571  residues=25966284  direct=0  survivors=0
+p=11  b=1 excluded  multiples=688500  units=6884999  residues=27539996  direct=0  survivors=0
+p=13  b=1 excluded  multiples=582576  units=6990923  residues=27963692  direct=0  survivors=0
+p=17  b=1 excluded  multiples=445500  units=7127999  residues=28511996  direct=0  survivors=0
+p=19  b=1 excluded  multiples=398605  units=7174894  residues=28699576  direct=0  survivors=0
+p=23  b=1 excluded  multiples=329282  units=7244217  residues=28976868  direct=0  survivors=0
+All pairs (p,b) = 68161500
+Excluded by b=1 = 9
+Excluded by p|b = 11352341
+Unit pairs with b>=2 = 56809150
+Signed residues checked = 227236600
+Direct seventh-power comparisons = 0
+All cases including both shifts and orientations = 272646000
+Survivors = 0
+PASS

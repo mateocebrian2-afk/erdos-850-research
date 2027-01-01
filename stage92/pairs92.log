@@ -1,0 +1,10 @@
+Stage92.Reject92 | exact GMP 6.3.0 | 2 threads
+4 <= a <= 38565, 2 <= b < a, cmax=b-1 except (4,3) where cmax=1
+M=7573500^2*(a*b*cmax)^6
+All pairs (a,b) = 743571765
+Excluded by a^21 > M before gcd test = 660983199
+Remaining pairs with gcd(a,b) > 1 = 32369042
+Coprime pairs checked by CRT = 50219524
+CRT cases (two orientations, d=1 or 2) = 200878096
+Cases with positive z and z+d <= M = 0
+PASS

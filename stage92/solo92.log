@@ -1,0 +1,6 @@
+e=4  k=4096..53418  m=524288..1893375  pairs=308789  minus=308789  plus=308789
+e=5  k=38..1879  m=214749..1514700  pairs=29666  minus=29666  plus=29666
+e=6  k=1..121  m=103564..1262250  pairs=2342  minus=2342  plus=2342
+e=7  k=1..12  m=55901..1081928  pairs=144  minus=144  plus=144
+e=8  k=1..1  m=32768..946687  pairs=0  minus=0  plus=0
+PASS  pairs=340941  neighbor tests=681882  survivors=0

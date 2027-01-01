@@ -1,0 +1,62 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Built Grid92
+Built ReachGrid92
+Built GrowthForm90
+Built GrowthLocal90
+Built Nonzero90
+Built GrowthJoin90
+Built Balance90
+Built Table92
+Built GrowthSign90
+Built Growth90
+Built General90
+Built ReachTable92
+Built Band90
+Built Height90
+Built Strip90
+Built Product91
+Built Convex91
+Built Pair91
+Built Mass91
+Built Wide91
+Built Even91
+Built Tail91
+Built Cross91
+Built Cut91
+Built WideCut91
+Built Slope91
+Built Nine91
+Built SixTotal91
+Built Height91
+Built Residues92
+Built Power91
+Built Nine92
+Built Best91
+Built Bound91
+Built Limit91
+Built Rad91
+Built One91
+Built Reduce92
+Built Six92
+Built Cert92
+Built Solo92
+Built Bridge92
+Built Reach92
+Built Strict92
+Built Rise92
+'Stage92.bridge92' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage92.sound92' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage92.nine92' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage92.reachSound92' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage92.reachCheck92' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage92.excessPow92' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage92.reduce92' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage92.avoid92' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage92.rise92' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage92.sixTotal92' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage92.cofactor92' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage92.screen92' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage92.solo92' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage92.strict92' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage92.table92' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+PASS. 14 new modules, 15 public theorems, 7 with compiler trust.
