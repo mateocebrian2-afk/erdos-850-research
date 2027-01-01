@@ -1,0 +1,157 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Always rebuilt earlier modules: Assemble86, AuxData84, Bases86, Bezout86, Binom85, Blocks85, Boost85, Bounds23, Bridge38, BuildLine86, BuildPlane86, Cap41, Close85, Close86, Coeff38, Common39, Common86, Content41, Den39, Dense86, Det38, Dim86, Direct86, Div85, Engine83, Engine84, Entry86, Exact39, FieldData83, FieldData84, Gap85, GenWronskian41, General38, Grid85, Heavy86, Hom39, Hom41, HomWronskian40, Index83, Integral39, Interp86, Inverse41, Large40, Line86, Link39, Link41, Long86, Matrix85, Minor86, Moment38, Nodes38, Nodes85, Normalize39, Normalize41, Odd38, Orbit86, Pair38, Parametros23, Params86, Pick86, Plane86, PrimeIntegral40, Products38, Rank85, Ratio86, Ratios86, Relation85, Residue39, Scale38, Short86, Sieve83, Sieve84, Size86, Small85, SmallGrowth85, SmallPlan85, SmallVar85, Span85, Taylor85, Translate86, TwoEntry86, TwoParams86, Val39, Vand39, Wronskian40.
+Earlier dependencies: 272, reused: 187. Fresh Stage 87 modules: 14.
+Built AuxData84
+Built Engine83
+Built FieldData83
+Built Bounds23
+Built Binom85
+Built FieldData84
+Built Index83
+Built Engine84
+Built Blocks85
+Built Dim86
+Built Nodes85
+Built Dense86
+Built Moment38
+Built Plan87
+Built Sieve83
+Built Sieve84
+Built Minor86
+Built Nodes38
+Built Prime87
+Built SmallPlan85
+Built Bridge38
+Built Bezout86
+Built Parametros23
+Built Products38
+Built Sharp87
+Built Boost85
+Built SmallGrowth85
+Built Coeff38
+Built Translate86
+Built Taylor85
+Built SmallPrime87
+Built Val39
+Built Heavy86
+Built Odd38
+Built Orbit86
+Built Common86
+Built Rank85
+Built Height87
+Built SmallVar85
+Built Scale38
+Built Residue39
+Built Matrix85
+Built Exact39
+Built General38
+Built Small85
+Built Den39
+Built Span85
+Built Det38
+Built Integral39
+Built Pair38
+Built Wronskian40
+Built Vand39
+Built Common39
+Built PrimeIntegral40
+Built Link39
+Built Link41
+Built Normalize39
+Built Gap85
+Built Normalize41
+Built Hom39
+Built Div85
+Built Hom41
+Built HomWronskian40
+Built Relation85
+Built Close85
+Built Entry86
+Built Grid85
+Built Assemble86
+Built Large40
+Built Ratios86
+Built Bases86
+Built Plane86
+Built GenWronskian41
+Built Ratio86
+Built Content41
+Built Params86
+Built Cap41
+Built Size86
+Built Inverse41
+Built Interp86
+Built BuildPlane86
+Built TwoParams86
+Built Pick86
+Built Factor87
+Built Short86
+Built Line86
+Built Budget87
+Built Long86
+Built Forms87
+Built TwoEntry86
+Built BuildLine86
+Built Cubic87
+Built Close86
+Built Direct86
+Built Exclusion87
+Built Lower87
+Built Medium87
+Built Close87
+Built Pairs87
+Verifying all 181 CSV rows against the list in Lean.
+'Stage87.budget87' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.small87' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.one87' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.below87' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.multiple87' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.finish87' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.noCubic87' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage87.height87' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.cubic87' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.growth87' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.large87' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.lowerBranch87' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.exclude87' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage87.G_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.G_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.cubic_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.G_dvd_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.G_dvd_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.rho_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.reduced_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.H_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.H_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.H_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.H_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.normalized87' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.incompatible87' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.heightA87' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.heightB87' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.floor87' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.half87' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.lower87' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.mediumPlan87' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.medium87' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.enhancedGrowth87' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.count87' does not depend on any axioms
+'Stage87.member87' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.residualPairs87' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.plan87' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.Cheby.Upos' does not depend on any axioms
+'Stage87.Cheby.Vpos' does not depend on any axioms
+'Stage87.Cheby.vpBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.Cheby.vpLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.Cheby.smallPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.Cheby.windowPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.Cheby.mainBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.Cheby.logQuot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.Cheby.boundsRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.Cheby.logProd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.Cheby.primorialBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.Cheby.logSmallBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.log_window_lb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.log_window_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage87.log_window_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 14 new Lean modules, 53 public theorem axiom reports, 2 with native_decide, all others standard axioms only.
