@@ -1,0 +1,12 @@
+Checked 389 recursive prime certificates and 127 products.
+  equation survivor (39, 5, 1, 1, 1, 4, 4, 3) centers 79 1249 gcd 1
+ua, vd <= 128. Counts are successive filters on different objects.
+  bases 70307
+  orders 498799
+  valuations 189589
+  supported 8
+  powers 7
+  tuples 29
+  equations 1
+  same center support 0
+PASS
