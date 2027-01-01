@@ -1,0 +1,21 @@
+'Stage83.coverage83' depends on axioms: [propext, Quot.sound]
+A,M,rows
+1,36,32
+1,180,926
+1,360,2308
+1,2520,16204
+1,5040,14662
+1,15120,7914
+1,166320,382
+1,332640,2
+1,665280,0
+5,36,59
+5,180,1678
+5,360,3042
+5,2520,22736
+5,5040,23946
+5,15120,11434
+5,166320,528
+5,332640,6
+5,665280,0
+PASS. All 18 row counts agree with the independent sixth-power enumeration.
