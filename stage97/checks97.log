@@ -1,0 +1,11 @@
+Two positions, upper start through 1000000
+135 upper starts with radical below y
+104 ruled out by the forced divisor reaching y or more
+31 pass this necessary test
+9 actual matching pairs by direct progression search
+[(2, 8), (6, 48), (14, 224), (30, 960), (75, 1215), (62, 3968), (126, 16128), (254, 65024), (510, 261120)]
+y = 5831, divisors [714, 2142, 104958]
+y = 1215, divisors [570, 1140]
+y = 180224, divisors [29370, 58740, 176220, 721797120]
+y = 4374, divisors [210, 1050]
+PASS
