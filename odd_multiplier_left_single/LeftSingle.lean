@@ -74,6 +74,7 @@ theorem residue_mask (u v : Fin 8) :
     (u=7 ∨ v=7 ∨ u*v=7) →
     (u=1 ∨ v=1 ∨ u*v=1) →
     allowed u v := by
+  unfold allowed
   fin_cases u <;> fin_cases v <;> decide
 
 theorem center25 : (24:ℕ)+1=5^2 := by decide
@@ -103,6 +104,26 @@ theorem all_square_factors {F : Type*} [Field F] (a b : F)
   rw [hx,hy]
   ring
 
+-- The two difference-of-squares factors are coprime under the exact
+-- coprimality hypotheses of Section 4.
+theorem coprime_difference_factors (A B : ℤ)
+    (h : IsCoprime A B) (hodd : IsCoprime (A-B) 2) :
+    IsCoprime (A-B) (A+B) := by
+  obtain ⟨u,v,huv⟩ := h
+  obtain ⟨s,t,hst⟩ := hodd
+  refine ⟨s+t*(u-v),t*(u+v),?_⟩
+  calc
+    (s+t*(u-v))*(A-B)+(t*(u+v))*(A+B) =
+      s*(A-B)+t*(2*(u*A+v*B)) := by ring
+    _ = 1 := by rw [huv]; simpa using hst
+
+theorem two_factor_nonresidues {F : Type*} [Field F] (A B : F)
+    (hB : B=0) (hA : ¬ IsSquare A) :
+    ¬ IsSquare (A-B) ∧ ¬ IsSquare (A+B) := by
+  simpa [hB] using And.intro hA hA
+
+#print axioms coprime_difference_factors
+#print axioms two_factor_nonresidues
 #print axioms square_factor_plus
 #print axioms square_factor_minus
 #print axioms wrong_factor_assignment
