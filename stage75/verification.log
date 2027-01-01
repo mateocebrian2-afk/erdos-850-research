@@ -1,0 +1,139 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Independent exact arithmetic passed for 91 certificates. Data75.lean matches byte for byte.
+Small75.lean matched. 48 interval certificates.
+Panels75.lean matched. 18 interval certificates.
+Stage 74 CSV coverage under Stage75.exclude137 (b=6, 2^a <= p^3)
+ u   charts   order pairs
+ 3       15            70
+ 5       16           104
+ 7       18           128
+ 9       22           136
+11       22           183
+13       23           246
+15       21           198
+PASS. All 137 charts and 1065 order pairs covered using 31 distinct certificates.
+Earlier dependencies: 48, reused: 48. Fresh Stage 75 modules: 26.
+Built Choice75
+Built Collision75
+Built Height75
+Built Poly75
+Built RationalPlan75
+Built Sign75
+Built Size75
+Built Ternary75
+Built Cap75
+Built Plans75
+Built Two75
+Built TwoPlus75
+Built Data75
+Built Sharp75
+Built Cert75
+Built Gap75
+Built Close75
+Built Frontier75
+Built Adaptive75
+Built Binary75
+Built Exponent75
+Built Weighted75
+Built Light75
+Built Panels75
+Built Small75
+Built Result75
+'Stage75.saving75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.adaptiveCore75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.adapt75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.smallC75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.capWindow75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.capInputs75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.capGeneral75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.cap75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.table75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.all75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.choose75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.inverse75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.heightSquare75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.noCollision75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.absorb75' depends on axioms: [propext, Quot.sound]
+'Stage75.transfer75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.exponent75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.mem75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.none75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.exclude137' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.count75' depends on axioms: [propext]
+'Stage75.one75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.gap75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.heightInputs75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.height75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.lightBound75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.lightZero75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.lightEval75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.lightSize75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.lightCore75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.light75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.panel0u3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.panel0u5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.panel0u7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.panel0u9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.panel0u11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.panel0u13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.panel0u15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.block123' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.block126' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.block129' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.block130' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.block133' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.block135' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.block141' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.block150' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.block156' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.block184' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.evalZero75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.padeDiv75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.logPow75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.rationalPlan75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.length75' does not depend on any axioms
+'Stage75.candidates75' depends on axioms: [propext, Quot.sound]
+'Stage75.inputs75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.excludeLarge75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.excludeTwelve75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.restrictSix75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.frontier75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.upperSector75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.feasibleSharp75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.adaptiveCap75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.sharp75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.cap18u3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.cap12u3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.cap6u3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.cap6u5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.cap6u7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.sign75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.evalBound75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.degreeSizeSum75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.coeffSum75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.degreeSize75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.size75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.panel1u3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.panel1u5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.panel1u7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.panel1u9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.panel1u11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.panel1u13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.panel1u15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.panel2u3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.panel2u5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.panel2u7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.panel2u9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.panel2u11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.panel2u13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.panel2u15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.ternary75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.scaledDvd75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.denom75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.scaledDvdPlus75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.denomPlus75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.weightedBound75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.weightedSize75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.weightedCore75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage75.weighted75' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 26 new Lean modules, 97 theorem axiom reports, standard axioms only.
