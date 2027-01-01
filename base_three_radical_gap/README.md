@@ -110,6 +110,12 @@ On the other hand
 \]
 The left side has  \(C\)-adic valuation exactly one by odd-prime lifting, while the last term has valuation at least two. Hence \(v_C(2^{ua}-1)=1\), implying \(C\nmid u\) and \(C^2\nmid2^{C-1}-1\). Thus \(C\) is a Wieferich prime to base 3 but not base 2. This is a necessary arithmetic condition, not an assertion that such primes do not exist.
 
+### Published computational obstruction (not an asymptotic proof)
+
+Dorais and Klyve, [*A Wieferich Prime Search up to 6.7 × 10¹⁵*](https://cs.uwaterloo.ca/journals/JIS/VOL14/Klyve/klyve3.pdf), Journal of Integer Sequences 14 (2011), Article 11.9.2, Section 4.1 and Table 5, report a base-3 search through \(970453984500000\) with no new base-3 Wieferich primes. The two previously known primes, \(11,1006003\), are \(11,19\bmod24\), respectively, not \(1\bmod24\). Consequently any \(C\) in the surviving branch must exceed that **published** search bound. This uses their computational result rather than reproducing the computation here.
+
+As \(B\ge73\) (the two smaller positive numbers greater than 1 that are 1 modulo 24, 25 and 49, are composite), \(d\ge2\) and \(e\ge1\), we have \(3^a+1\ge4\cdot73 C^2>3^{65}+1\), and \(3\cdot2^u+1\ge73 C>3\cdot2^{54}+1\). Thus \(a\ge73\) and \(u\ge55\) under this published computational coverage. These are lower bounds, not a proof of nonexistence.
+
 ## Status
 
 The exceptional base-three case is now excluded for all even \(u\); the remaining case is odd \(u\), with the explicit crossed-center and crossed-right system and residue/Wieferich conditions of Section 2. Neither this nor PR 199 proves the entire rank-six case. Other support patterns and nonsquarefree gaps remain open.
