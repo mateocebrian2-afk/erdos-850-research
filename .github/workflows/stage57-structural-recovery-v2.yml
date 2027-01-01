@@ -22,7 +22,10 @@ jobs:
       - uses: actions/checkout@v4
       - id: plan
         run: |
-          echo "targets=$(MATHLIB_LEAN_PATH=unused python stage57/ci_recover_structure57_v2.py --list-last-targets)" >> "$GITHUB_OUTPUT"
+          if [[ ! -d Residuo15_850 ]]; then unzip -q research-snapshots/2026-12-30-stage29/Residuo15_850_fuentes.zip -d "$PWD"; fi
+          targets=$(MATHLIB_LEAN_PATH=unused python stage57/ci_recover_structure57_v2.py --list-last-targets)
+          test -n "$targets"
+          echo "targets=$targets" >> "$GITHUB_OUTPUT"
   preserve:
     name: Preserve all successful structural shards without recomputation
     runs-on: ubuntu-latest
@@ -31,14 +34,8 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
-          run-id: 53054256040
-          pattern: structural-part-*
-          path: stage57/downloads/structural-shards
-      - uses: actions/download-artifact@v4
-        with:
-          github-token: ${{ github.token }}
-          run-id: 53118047129
-          pattern: recovery-part-*
+          run-id: 53157551270
+          name: prior-structural-artifacts
           path: stage57/downloads/structural-shards
       - name: Confirm 19 original and 5 recovery artifacts exist
         run: |
