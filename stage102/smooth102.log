@@ -1,0 +1,3 @@
+{'cases': 30178, 'prime': 378, 'lattices': 4201, 'max2': 203, 'max3': 126, 'order': 21020, 'large': 4576, 'large_divisor': 16, 'pure': 3}
+candidate triples (X,Y,sign) []
+PASS
