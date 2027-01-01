@@ -61,6 +61,18 @@ theorem center_resultant_height (r D : ℤ)
   have h3 : 0 ≤ (r-11)*r^3 := mul_nonneg (by omega) (pow_nonneg hr0 3)
   nlinarith
 
+
+-- The specialized no-square premise is the signed Ljunggren theorem.
+-- The premise is external; this lemma does not formalize Ljunggren's proof.
+theorem odd_exponent_of_no_square (r C a d : ℕ)
+    (hNoSquare : ∀ z : ℕ, (r+1)*(z*z) ≠ r^a+1)
+    (hQ : (r+1)*C^d = r^a+1) : ¬ Even d := by
+  intro hd
+  obtain ⟨k,hk⟩ := hd
+  apply hNoSquare (C^k)
+  simpa [hk, pow_add] using hQ
+
+#print axioms odd_exponent_of_no_square
 #print axioms residue_rows
 #print axioms singleton_resultant
 #print axioms same_position_resultant
