@@ -1,0 +1,67 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Built Grid92
+Built GrowthForm90
+Built GrowthJoin90
+Built Big93
+Built GrowthLocal90
+Built Balance90
+Built Join93
+Built Taylor93
+Built Nonzero90
+Built Size93
+Built Cap93
+Built Table92
+Built Local93
+Built Height93
+Built GrowthSign90
+Built Growth90
+Built General90
+Built Even91
+Built Band90
+Built Height90
+Built Strip90
+Built Product91
+Built Residues92
+Built Convex91
+Built Pair91
+Built Mass91
+Built Tail91
+Built Wide91
+Built Cross91
+Built Height91
+Built Cut91
+Built WideCut91
+Built SixTotal91
+Built Slope91
+Built Nine91
+Built Nine92
+Built Power91
+Built Best91
+Built Limit91
+Built Rad91
+Built One91
+Built Four93
+Built Reduce92
+Built Six92
+Built Cert92
+Built Solo92
+Built Strict92
+Built Pair93
+Built Solo93
+Built Square93
+'Stage93.cap93' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage93.square93' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage93.four93' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage93.height93' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage93.large93' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage93.join93' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage93.local93' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage93.pair93' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage93.size93' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage93.cofactor93' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage93.screen93' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage93.solo93' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage93.rise93' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage93.above90' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage93.taylor93' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 11 new modules, 15 public theorems, 4 with compiler trust.

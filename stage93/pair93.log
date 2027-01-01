@@ -1,0 +1,5 @@
+5 <= a <= 1024, 2 <= b < a. Pairs = 522750
+Noncoprime = 204812, coprime = 317938
+Signed congruences = 1271752, survivors = 0
+(4,3) gives 23687346207739346946 with 3-adic order 23, excluded.
+PASS
