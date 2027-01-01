@@ -84,6 +84,18 @@ This integer is nonzero: its first term is coprime to \(C\), whereas its second 
 
 Thus the same-position partition can survive only in the orientation \(3C=L,\ st=H\), with \(d\ge5\) odd and \(C<9r\). In this subcase \(c=1\) by PR 197, so \(r=3\cdot2^v-1\); also \(C\equiv1\bmod 2\ell\), giving \(\ell<(9r-1)/2\). Equation (2) is a new resultant to attack this remaining case.
 
+## 4. Independent classical cross-check: signed Nagell–Ljunggren
+
+We checked the **original** W. Ljunggren, *Noen setninger om ubestemte likninger av formen (x^n−1)/(x−1)=y^q*, Norsk Matematisk Tidsskrift **25** (1943), pp. 17–20 ([scan](https://msleziak.com/temp/Ljunggren.pdf#page=1)). Theorem 1 on p. 17 explicitly has \(|x|>1\), not merely \(x>1\); the negative-base case is separately treated on p. 18. Hence for \(r>1\) our quotient
+\[
+ Q=\frac{(-r)^\ell-1}{-r-1}=C^d
+\]
+cannot be a square. Thus \(d\) is odd throughout this branch, so \(\ell\equiv3\bmod4\) and \(n\) odd. This independently excludes **all** \(R\equiv1\bmod8\) rows, not just the same-position case in Section 3: \(R\equiv r\equiv3\) or \(7\bmod8\). The algebraic argument in Section 3 is retained to avoid making its partition exclusion depend on the classical theorem.
+
+Moreover Ljunggren's Theorem 3, pp. 18–19, treats integer \(|x|>1\) and cube exponent when \(n\not\equiv-1\bmod6\), with exceptions only at \(n=3\). Consequently \(3\mid d\) forces \(\ell\equiv5\bmod6\) in our branch \(\ell\ge5\). No reliance on a recent retracted paper is needed. The Lean implication for even \(d\) uses the explicit no-square hypothesis; Ljunggren's proof itself is not kernel-checked.
+
+For the surviving singleton and same-position partitions \(R\equiv7\), hence \(r\equiv7\bmod8\) and \(\ell\equiv3\bmod8\). The two mixed partitions have \(R\equiv3\), hence \(r\equiv3\bmod8\), \(\ell\equiv7\bmod8\). These are now the only residue families, contingent on the classical input.
+
 ## Remaining partitions
 
 Of the seven unordered partitions, two are completely excluded (singleton 3 and singleton C). The same-position partition is narrowed to the explicit one-sided subcase above. Four other partitions remain: singleton \(s\), singleton \(t\), and the two mixed pairings \(3s\mid Ct\), \(3t\mid Cs\). The latter two require \(r\equiv3\bmod8\), \(n\) odd; then \(d\) is odd and \(\ell\equiv7\bmod8\), because \(C^d\equiv2-\ell\equiv3\bmod8\). None of these conclusions is a full solution of Erdős 850.
