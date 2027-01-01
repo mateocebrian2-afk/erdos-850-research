@@ -1,0 +1,18 @@
+Checked 389 recursive prime certificates and 127 products.
+  B=5 c=1 u=4 e=2 v=3 mod 12 forced=[3, 13] rejected at p=7
+  B=17 c=1 u=8 e=4 v=7 mod 28 forced=[3, 5, 29] rejected at p=7
+  B=148954389005381400737 c=1 u=96 e=91 v=555 mod 740 forced=[3, 5, 11, 593] rejected at p=13
+  B=3090340020858535285 c=1 u=96 e=94 v=0 mod 407458110 forced=[3, 7, 311, 887, 1979] rejected at p=13
+  B=99814796756183412865 c=1 u=96 e=89 v=0 mod 586 forced=[3, 587] rejected at p=7
+  B=237351728726429064657 c=1 u=96 e=92 v=3 mod 4 forced=[5] rejected at p=31
+  B=5802500815545 c=1 u=96 e=93 v=2079 mod 2112 forced=[13, 1409] rejected at p=53
+  B=86901285302630722497945 c=1 u=96 e=93 v=13 mod 52 forced=[157] rejected at p=1571
+  B=2031491346519598399834460265 c=1 u=96 e=93 v=9 mod 12 forced=[13] rejected at p=157
+  B=15472746002805 c=1 u=96 e=94 v=42 mod 56 forced=[17, 29] rejected at p=59
+  B=12234625192083972405 c=1 u=96 e=94 v=60 mod 64 forced=[641] rejected at p=1283
+a=1, u <= 128, no other cutoff on the variables
+  triples (B,c,u): 75107
+  after Fermat primes: 549
+  after odd primes <= 2000: 11
+  remaining: 0
+PASS
