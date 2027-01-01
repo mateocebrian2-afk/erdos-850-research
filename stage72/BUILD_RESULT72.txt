@@ -1,0 +1,36 @@
+PolyList72.log:'Stage72.powTruncEval72' depends on axioms: [propext, Classical.choice, Quot.sound]
+--
+RootPoly72.log:'Stage72.rootIdentity72' depends on axioms: [propext,
+RootPoly72.log- Classical.choice,
+RootPoly72.log- Lean.ofReduceBool,
+RootPoly72.log- Lean.trustCompiler,
+RootPoly72.log- Quot.sound]
+RootPoly72.log:'Stage72.coeffBound72' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+--
+AnyRoot72.log:'Stage72.arbitraryCancel72' depends on axioms: [propext, Classical.choice, Quot.sound]
+AnyRoot72.log:'Stage72.principalLower72' depends on axioms: [propext,
+AnyRoot72.log- Classical.choice,
+AnyRoot72.log- Lean.ofReduceBool,
+AnyRoot72.log- Lean.trustCompiler,
+AnyRoot72.log- Quot.sound]
+--
+POrder72.log:'Stage72.orderInitial72' depends on axioms: [propext, Classical.choice, Quot.sound]
+POrder72.log:'Stage72.orderRatio72' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+POrder72.log:'Stage72.chartOrder72' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+--
+QDigits72.log:'Stage72.doubleBinom72' depends on axioms: [propext, Classical.choice, Quot.sound]
+QDigits72.log:'Stage72.qRootDigits72' depends on axioms: [propext, Classical.choice, Quot.sound]
+--
+QOrder72.log:'Stage72.determinantCoprime72' depends on axioms: [propext, Classical.choice, Quot.sound]
+QOrder72.log:'Stage72.qMixed72' depends on axioms: [propext, Classical.choice, Quot.sound]
+QOrder72.log:'Stage72.qOrderRatio72' depends on axioms: [propext, Classical.choice, Quot.sound]
+--
+Pair72.log:'Stage72.commonOrder72' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pair72.log:'Stage72.pairCoverage72' depends on axioms: [propext, Quot.sound]
+Pair72.log:'Stage72.simultaneous72' depends on axioms: [propext,
+Pair72.log- Classical.choice,
+Pair72.log- Lean.ofReduceBool,
+Pair72.log- Lean.trustCompiler,
+Pair72.log- Quot.sound]
+Pair72.log:'Stage72.pairCounts72' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+Pair72.log:'Stage72.forcedBoth72' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]

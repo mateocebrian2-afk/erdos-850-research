@@ -1,0 +1,6 @@
+QOrder72.lean:56:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Stage72.determinantCoprime72' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage72.qMixed72' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage72.qOrderRatio72' depends on axioms: [propext, Classical.choice, Quot.sound]
