@@ -12,20 +12,22 @@ theorem square_mask (x : Fin 5) : x≠0 → x*x=1 ∨ x*x=4 := by
 
 -- X and Y have the same square class, while the two allowed starting
 -- residues have opposite square classes.
+theorem no_mixed_class_five : ∀ c A B : Fin 5,
+    (A=1 ∨ A=4) → (B=1 ∨ B=4) →
+    (1:Fin 5)=c*A → (2:Fin 5)=c*B → False := by decide
+
 theorem equal_allowed_same_class (x y c A B : Fin 5)
     (hx : x=1 ∨ x=2) (hy : y=1 ∨ y=2)
     (hA : A=1 ∨ A=4) (hB : B=1 ∨ B=4)
     (hX : x=c*A) (hY : y=c*B) : x=y := by
   rcases hx with hx | hx <;> rcases hy with hy | hy
   · rw [hx,hy]
-  · exfalso
-    rcases hA with hA | hA <;> rcases hB with hB | hB <;>
-      rw [hx,hA] at hX <;> rw [hy,hB] at hY <;>
-      fin_cases c <;> contradiction
-  · exfalso
-    rcases hA with hA | hA <;> rcases hB with hB | hB <;>
-      rw [hx,hA] at hX <;> rw [hy,hB] at hY <;>
-      fin_cases c <;> contradiction
+  · rw [hx] at hX
+    rw [hy] at hY
+    exact (no_mixed_class_five c A B hA hB hX hY).elim
+  · rw [hx] at hX
+    rw [hy] at hY
+    exact (no_mixed_class_five c B A hB hA hY hX).elim
   · rw [hx,hy]
 
 theorem mod_five_obstruction (x y c U V : Fin 5)
@@ -65,6 +67,7 @@ theorem p5 : Nat.Prime 5 := by norm_num
 
 -- e is the exponent of 2, f the exponent of 3; t is the
 -- product of (exponent+1) over other odd primes.
+set_option maxHeartbeats 1000000 in
 theorem divisor_budget (e f t : ℕ) (he : 2≤e) (ht : 1≤t)
     (h : (e+1)*(f+1)*t ≤ if f=0 then 6 else 7) :
     (f=0 ∧ t=1 ∧ e≤5) ∨ (f=0 ∧ e=2 ∧ t=2) ∨
@@ -78,7 +81,9 @@ theorem divisor_budget (e f t : ℕ) (he : 2≤e) (ht : 1≤t)
   have H3 : f+1 ≤ (e+1)*(f+1) := by
     simpa using Nat.mul_le_mul_right (f+1) (show 1≤e+1 by omega)
   have H4 : t ≤ (e+1)*(f+1)*t := by
-    simpa using Nat.mul_le_mul_right t (show 1≤(e+1)*(f+1) by positivity)
+    simpa using Nat.mul_le_mul_right t (show 1≤(e+1)*(f+1) by
+      have hp := Nat.mul_pos (show 0<e+1 by omega) (show 0<f+1 by omega)
+      omega)
   have he' : e≤6 := by omega
   have hf' : f≤6 := by omega
   have ht' : t≤7 := by omega
@@ -95,6 +100,7 @@ theorem mixed_order_chart {F : Type*} [Field F]
 
 #print axioms avoid_five
 #print axioms square_mask
+#print axioms no_mixed_class_five
 #print axioms equal_allowed_same_class
 #print axioms mod_five_obstruction
 #print axioms right_part_order_obstruction
