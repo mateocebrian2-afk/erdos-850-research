@@ -1,0 +1,5 @@
+18 <= a <= 1024, 2 <= b < a. Pairs = 522633
+Noncoprime = 204772, coprime = 317861
+Signed congruences = 1271444, survivors = 0
+Single excess <= 23. Two or more nontrivial excesses imply a <= 17.
+PASS
