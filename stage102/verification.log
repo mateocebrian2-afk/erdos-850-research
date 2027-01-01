@@ -1,0 +1,174 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Rebuilding the dependency graph from source
+Built Filter96
+Built Approx99
+Built Index99
+Built Split96
+Built Gap95
+Built LogInput100
+Built Abc95
+Built Optimize99
+Built Criterion95
+Built Collapse95
+Built Exact95
+Built Multiplier96
+Built RadicalTest95
+Built RiseMultiplier96
+Built Kernel96
+Built Scale97
+Built EvenD96
+Built Pell96
+Built Residue96
+Built ScaleDual97
+Built Inter96
+Built Odd96
+Built Block96
+Built ScaleOdd97
+Built Heavy96
+Built Threshold96
+Built ScaleCommon97
+Built GapDet98
+Built Cube96
+Built GapCommon98
+Built GapRatio98
+Built Span99
+Built Pair97
+Built GapPower98
+Built GapExact98
+Built SmallBase100
+Built GapReject98
+Built Lift100
+Built Even100
+Built PairDirection97
+Built Stormer100
+Built GapPlus98
+Built PairFirst97
+Built GapIndependent98
+Built GapRank98
+Built FlipElim99
+Built Center99
+Built FlipRoot99
+Built Center102
+Built FlipOrder99
+Built Weight99
+Built GapHalf98
+Built Parity102
+Built Spread99
+Built LiftOne100
+Built BoxNat102
+Built Box102
+Built SplitGap97
+Built Window99
+Built RankProduct98
+Built EqualMass102
+Built RankOdd99
+Built Spread102
+Built DetJacobi99
+Built RankEquiv99
+Built Right102
+Built RankBases99
+Built DetGcd99
+Built Count101
+Built RankNormal99
+Built RankDet99
+Built Shape102
+Built DetSign99
+Built MixedOdd102
+Built OldPrime102
+Built EvenSquare102
+Built DetPowers99
+Built DetNormal99
+Built EvenPower102
+Built OddSquare102
+Built Root102
+Built FlipParity99
+Built DetFive99
+Built MixedOddRoots102
+Built PlusRoot102
+Built DetSquare99
+Built PowerPair102
+Built FlipSmall99
+Built Orbit99
+Built Cross99
+Built Bounds100
+Built Candidates100
+Built Period100
+Built Fermat100
+Built FlipGrowth100
+Built Height100
+Built FlipFinite100
+Built FlipFactor100
+Built FlipOne100
+Built Unit100
+Built Opposite100
+Built MixedEven102
+Built Assemble102
+Built Main102
+Built Generator102
+'Stage102.primePair102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.box102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.boxNat102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.areaMod102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.smoothLte102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.cofactorLift102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.cubeTransfer102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.rightTransfer102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.smoothDet102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.smoothCube102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.smoothRight102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.floor102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.equalMass102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.dyadicDivisor102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.rootOddForm102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.rootOddLarge102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.evenOddPowers102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.evenPower102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.rootForm102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.centerForms102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.evenSquare102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.generator102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.squareOrder102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.matchSquareOrder102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.endpointsFive102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.powersSeven102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.primitiveCenter102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.coprimeRow102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.minimalCenter102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.mersenneMixed102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.mixedRight102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.mixedOdd102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.mixedOddRoots102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.slot102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.noSwap102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.rootMatch102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.oddSquare102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.slotDichotomy102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.oldPrime102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.noOldMinus102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.liftPower102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.twoBase102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.dyadicResidue102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.oddRight102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.paritySplit102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.noOldPlus102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.mixedLeft102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.oddPair102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.unitBox102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.spreadTwo102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.rightBound102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.rightEscape102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.fourShape102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.smallShape102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.squareFive102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.rootSides102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.supportEq102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.twoBases102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.oddSupport102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.singleOdd102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.evenCard102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.shape102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.spreadFour102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.windowCongr102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.windowBound102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage102.windowEscape102' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 21 new modules, 66 public theorems, standard axioms only.
