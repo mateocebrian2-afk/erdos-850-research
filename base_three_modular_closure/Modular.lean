@@ -46,20 +46,20 @@ theorem mod7_orientation : ∀ A U Q W : Fin 7,
     3*Q*W+3*U=A → A=3 ∧ U=1 := by
   intro A U Q W ha hu hr hc hc' hQ hW hg
   rcases ha with ha | ha
-  · subst A
+  · rw [ha] at hr hc hc' hQ hW hg ⊢
     rcases hu with hu | hu | hu
     · exact ⟨rfl,hu⟩
-    · subst U
+    · rw [hu] at hc'
       exact False.elim ((by decide : (6:Fin 7)*2+1≠0) (hc' (by decide)))
-    · subst U
+    · rw [hu] at hc'
       exact False.elim ((by decide : (6:Fin 7)*4+1≠0) (hc' (by decide)))
-  · subst A
+  · rw [ha] at hr hc hc' hQ hW hg ⊢
     rcases hu with hu | hu | hu
-    · subst U
+    · rw [hu] at hc
       exact False.elim ((by decide : (2:Fin 7)*5+1≠0) (hc (by decide)))
-    · subst U
+    · rw [hu] at hr
       exact False.elim ((by decide : (5:Fin 7)+1≠0) (hr (by decide)))
-    · subst U
+    · rw [hu] at hg
       have hqn : Q≠0 := fun h => (by decide : (5:Fin 7)+1≠0) (hQ h)
       have hwn : W≠0 := fun h => (by decide : (2:Fin 7)*5+1≠0) (hW h)
       exact False.elim (mod7_nonzero_gap Q W hqn hwn hg)
