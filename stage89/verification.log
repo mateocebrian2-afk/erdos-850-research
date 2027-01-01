@@ -1,0 +1,161 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Always rebuilt earlier modules: AuxData84, Binaria20, Block1R0_88, Block1R1_88, Block1R2_88, Block1R3_88, Block5R0_88, Block5R1_88, Block5R2_88, Block5R3_88, Bounds23, Budget87, Check88, Close87, Close88, Cubic87, DataProof88, Direct86, Dyadic88, Engine83, Engine84, Engine88, ExData88, ExEval88, Exceptions88, Exclusion87, Factor87, FieldData83, FieldData84, FieldData88, Forms87, Height87, Index83, Inversa19, Late88, Lower87, Medium87, Pairs87, Parametros23, Pass88, Plan87, Prime87, Primitive88, Project88, Reach88, Sharp87, Sieve83, Sieve84, Sieve88, SmallPrime87.
+Earlier dependencies: 315, reused: 265. Fresh Stage 89 modules: 33.
+Built Engine83
+Built ExData88
+Built AuxData84
+Built FieldData83
+Built Bounds23
+Built FieldData84
+Built FieldData88
+Built Binaria20
+Built Index83
+Built DataProof88
+Built Engine84
+Built Engine88
+Built Inversa19
+Built Factor87
+Built ExEval88
+Built Height87
+Built Budget87
+Built Pass88
+Built DirPade89
+Built Forms87
+Built Exceptions88
+Built Plan87
+Built Sieve83
+Built Sieve88
+Built Parametros23
+Built Sieve84
+Built Project88
+Built Block1R3_88
+Built Prime87
+Built Block1R1_88
+Built Block1R2_88
+Built Block5R3_88
+Built Block5R2_88
+Built Block5R1_88
+Built InvBase89
+Built Dyadic88
+Built InvGrid89
+Built InvEntry89
+Built Block1R0_88
+Built Direct86
+Built InvSlots89
+Built InvBases89
+Built InvParams89
+Built Lower87
+Built InvFive89
+Built InvTwoEntry89
+Built InvPlane89
+Built Block5R0_88
+Built DirStrip89
+Built Reach88
+Built InvTwoParams89
+Built Power89
+Built Medium87
+Built InvLine89
+Built SmPlan89
+Built Direct89
+Built SmHeight89
+Built Sharp87
+Built InvClose89
+Built SmScalar89
+Built Threshold89
+Built SmallPrime87
+Built SmVar89
+Built Cubic87
+Built Extract89
+Built Late88
+Built Exclusion87
+Built SmBase89
+Built Large89
+Built Small89
+Built Close87
+Built SmInput89
+Built Pairs87
+Built Primitive88
+Built Check88
+Built Close88
+Built SmProduct89
+Built SmCut89
+Built Wide89
+Built Budget89
+Built Box89
+Built Pairs89
+Built Close89
+Verifying all 2213 CSV pairs by ordered groups in Lean.
+'Stage89.box89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.range89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.budgetLarge89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.rounded89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.finite89' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage89.dirGap89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.dirHeight89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.dirStrip89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.direct89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.extract89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.invPrime89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.invSignedBases89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.invRatios89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.invBases89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.noNarrow89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.invSixth89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.invCutoff89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.invEntry89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.five89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.invSeparation89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.invRelationGcd89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.invRelationScale89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.invPlaneNodes89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.invLineLayers89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.invBuildLine89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.invRoom89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.invExponents89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.invParams89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.invInterpolate89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.invPick89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.invBuildPlane89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.invLong89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.invForcedShort89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.invSlots89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.invTwoEntry89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.invTwoParams89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.large89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.fixed89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.cap89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.largeBox89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.count89' does not depend on any axioms
+'Stage89.distinct89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.member89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.projection89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.power89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.cost89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.fixedCost89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.smBase89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.smCut89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.smLarge89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.smLog89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.smInputs89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.smInput89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.sm1260v9_89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.sm1260v16_89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.sm1400v9_89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.sm1800v9_89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.smProduct6_89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.smProduct12_89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.smProduct18_89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.smProduct30_89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.smProduct60_89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.smBound89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.variableRaw89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.smallBounds89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.smallDegree89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.smallTime89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.small89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.width89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.limits89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.prime89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.wide89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage89.smallWide89' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 33 new Lean modules, 73 public theorem axiom reports, 1 with native_decide, all others standard axioms only.
