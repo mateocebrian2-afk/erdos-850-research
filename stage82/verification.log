@@ -1,0 +1,75 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Reproduced Plans82.lean byte for byte.
+Earlier dependencies: 137, reused: 137. Fresh Stage 82 modules: 25.
+Built Cauchy82
+Built General82
+Built Newton82
+Built Normalized82
+Built Period82
+Built Smooth82
+Built Escape82
+Built Minor82
+Built Signed82
+Built Weights82
+Built Energy82
+Built Firma82
+Built Plus82
+Built Bounds82
+Built Plan82
+Built Techo82
+Built Close82
+Built Plans82
+Built Transfer82
+Built Caps82
+Built Cubic82
+Built Large82
+Built Lifts82
+Built Main82
+Built Order82
+'Stage82.caps82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.dotShift82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.cauchy82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.close82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.gridBound82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.sharp82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.count82' depends on axioms: [propext]
+'Stage82.energy82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.escape82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.cotaRealB82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.firma82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.smallRoot82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.fold82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.powerCeiling82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.largeFrom82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.large82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.progression82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.million82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.screenedLarge82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.twenty82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.minimum82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.binary82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.minor82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.lift82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.entry82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.normalized82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.applyCheck82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.baseResidues82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.periodFilter82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.among82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.orderRigidity82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.period82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.familyPeriod82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.rationalPlan82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.plan606v31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.plan665v100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.plan720v1000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.mod24_82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.plus82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.signed82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.smooth82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.cThree82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.techo82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.noPlan82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.forced82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage82.weights82' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 25 new Lean modules, 46 public theorem axiom reports, standard axioms only.
