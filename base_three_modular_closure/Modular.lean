@@ -38,9 +38,12 @@ theorem mod5_product_contradiction : ∀ (q w : Fin 5),
 set_option maxHeartbeats 2000000 in
 theorem mod7_orientation : ∀ A U Q W : Fin 7,
     (A=3 ∨ A=5) → (U=1 ∨ U=2 ∨ U=4) →
-    (A+1=0 ↔ 3*U+1=0) → (2*A+1=0 ↔ 6*U+1=0) →
-    (Q=0 ↔ A+1=0) → (W=0 ↔ 2*A+1=0) →
-    3*Q*W+3*U=A → A=3 ∧ U=1 := by decide
+    (3*U+1=0 → A+1=0) →
+    (6*U+1=0 → 2*A+1=0) → (2*A+1=0 → 6*U+1=0) →
+    (Q=0 → A+1=0) → (W=0 → 2*A+1=0) →
+    3*Q*W+3*U=A → A=3 ∧ U=1 := by
+  intro A U Q W
+  fin_cases A <;> fin_cases U <;> revert Q W <;> decide
 
 theorem no_a9 : (3:ℕ)^9+1=4*7*19*37 := by decide
 theorem exponent_class_a (a : ℕ) (h8 : a%8=1) (h6 : a%6=1) : a%24=1 := by omega
