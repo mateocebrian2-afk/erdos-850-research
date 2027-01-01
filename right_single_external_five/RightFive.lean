@@ -131,10 +131,8 @@ theorem b2_Z_factors (Z W E : ℤ)
     (h1 : Z-1=2*W) (h2 : Z+1=2*E) : E-1=W := by omega
 
 theorem b2_C_five (C : ℕ) (hC : Nat.Prime C) (h : C∣5) : C=5 := by
-  rcases (Nat.dvd_prime (by norm_num : Nat.Prime 5)).mp h with h | h
-  · rw [h] at hC
-    exact (by norm_num : ¬Nat.Prime 1) hC |>.elim
-  · exact h
+  have h5 : C≤5 := Nat.le_of_dvd (by decide : 0<5) h
+  interval_cases C <;> norm_num at *
 
 #print axioms b2_NR_times_R_not_one
 #print axioms b2_NR_times_NR_not_two
