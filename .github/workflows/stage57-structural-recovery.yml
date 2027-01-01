@@ -1,0 +1,105 @@
+name: Stage 57 recover last structural shard
+on:
+  push:
+    branches:
+      - research/stage57-integral-verification
+    paths:
+      - stage57/ci_recover_structure57.py
+      - .github/workflows/stage57-structural-recovery.yml
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: stage57-recovery-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  recovery:
+    name: Recover original shard 19 part ${{ matrix.part }}
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        part: [0,1,2,3,4,5]
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - name: Official Lean
+        run: |
+          curl -L --fail --retry 4 https://github.com/leanprover/lean4/releases/download/v4.24.0/lean-4.24.0-linux.tar.zst -o /tmp/lean.tar.zst
+          tar --zstd -xf /tmp/lean.tar.zst -C /tmp
+          echo /tmp/lean-4.24.0-linux/bin >> "$GITHUB_PATH"
+      - name: Exact original source and Mathlib
+        run: bash stage57/ci_mathlib57.sh
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 53054256040
+          pattern: structural-part-*
+          path: stage57/downloads/structural-shards
+      - name: Verify completed artifacts and compile only missing targets
+        run: |
+          export MATHLIB_LEAN_PATH="$(cd Residuo15_850 && lake env printenv LEAN_PATH)"
+          python -u stage57/ci_recover_structure57.py 3 --recover ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: recovery-part-${{ matrix.part }}
+          path: stage57/structural_shards/part-recover-${{ matrix.part }}.tar.gz
+          retention-days: 2
+          if-no-files-found: error
+  preserve_finite:
+    name: Preserve already verified finite artifacts
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0,1,2,3,4,5,6,7]
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 53006368507
+          name: finite-${{ matrix.shard }}
+          path: preserved
+      - uses: actions/upload-artifact@v4
+        with:
+          name: finite-${{ matrix.shard }}
+          path: preserved/
+          retention-days: 2
+          if-no-files-found: error
+  structural:
+    needs: recovery
+    name: Original descending structural proof
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - name: Official Lean
+        run: |
+          curl -L --fail --retry 4 https://github.com/leanprover/lean4/releases/download/v4.24.0/lean-4.24.0-linux.tar.zst -o /tmp/lean.tar.zst
+          tar --zstd -xf /tmp/lean.tar.zst -C /tmp
+          echo /tmp/lean-4.24.0-linux/bin >> "$GITHUB_PATH"
+      - name: Exact original source and Mathlib
+        run: bash stage57/ci_mathlib57.sh
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 53054256040
+          pattern: structural-part-*
+          path: stage57/downloads/structural-shards
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: recovery-part-*
+          path: stage57/downloads/structural-shards
+      - name: Verify all hashes and compile exact remaining graph
+        run: |
+          export MATHLIB_LEAN_PATH="$(cd Residuo15_850 && lake env printenv LEAN_PATH)"
+          python -u stage57/ci_recover_structure57.py 3 --recover-combine
+          python stage57/ci_structure_artifact57.py pack
+      - uses: actions/upload-artifact@v4
+        with:
+          name: structure
+          path: stage57/artifacts/structure.tar.gz
+          retention-days: 2
+          if-no-files-found: error
