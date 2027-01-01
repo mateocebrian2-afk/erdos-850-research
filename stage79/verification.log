@@ -1,0 +1,88 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Earlier dependencies: 76, reused: 76. Fresh Stage 79 modules: 29.
+Built Bootstrap79
+Built Budget79
+Built Coeff79
+Built Envelope79
+Built Order79
+Built Sharp79
+Built Spacing79
+Built Variable79
+Built Close79
+Built Compare79
+Built Divisor79
+Built FinalTest79
+Built Index79
+Built Moments79
+Built Rows79
+Built Broad79
+Built Divides79
+Built Ratio79
+Built Size79
+Built Obstruction79
+Built Inputs79
+Built Degree79
+Built Product79
+Built Main79
+Built Box79
+Built Gap79
+Built Unique79
+Built Distance79
+Built Interval79
+'Stage79.bootstrapSharp79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.bootstrap79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.window79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.binaryBox79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.box79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.broad79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.budget79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.close79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.primeLog79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.compare79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.short79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.degree79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.improved79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.uSmall79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.gap79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.distance79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.sumCong79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.liftRow79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.rectDiv79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.divisor79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.envelope79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.finalBound79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.finalTest79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.finalTestTwelve79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.separation79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.cross79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.gapInputs79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.blocks79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.holesCard79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.support79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.retain79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.inputs79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.interval79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.shift79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.power79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.valuations79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.quotient79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.polynomialMoments79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.normalizedMoments79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.moments79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.obstruction79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.exactValuations79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.exactOrder79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.product79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.productTwelve79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.productBroad79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.ratio79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.coeffRatio79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.coeffOdd79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.rows79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.sharp79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.mass79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.rectSize79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.inverseSpacing79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.unique79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage79.variableAll79' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 29 new Lean modules, 56 public theorem axiom reports, standard axioms only.
