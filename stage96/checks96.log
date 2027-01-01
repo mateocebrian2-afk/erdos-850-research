@@ -1,0 +1,10 @@
+16 square classes, 3360 ordered distinct triples
+After modulus 3, 456 triples
+After modulus 5, 60 triples
+After modulus 7, 6 triples
+[(1, 6, 10), (1, 10, 6), (2, 1, 7), (6, 10, 1), (7, 1, 2), (10, 6, 1)]
+After modulus 16, 0 triples
+[]
+359400 equal-parity pairs through y = 1200 passed the gcd identity
+9659 screens, 69853 pairwise intersections passed
+PASS
