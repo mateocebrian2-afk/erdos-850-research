@@ -1,0 +1,84 @@
+Ratios compare rational certificates, rounded upward to 12 places.
+Logarithmic bounds may use exponentiated values in the comparison.
+        Ratio ceiling  Inequality or quantity bounded
+Series estimates and shared hypotheses
+01  0.999999327348  2.71828 < exp(1)
+02  0.999996993868  exp(1) < 2.71829
+03  0.996988390212  2.63 < exp(0.97)
+04  0.979598747396  9 * 10^19 < exp(45.97)
+05  0.999787663337  0.693 < log 2
+06  0.998771153545  log 2 < 0.694
+07  0.999442670837  1.098 < log 3
+08  0.999647214439  log 3 < 1.099
+09  0.996111111112  log 6 < 1.8
+10  0.456904924398  log P0 < 18
+11  0.917716221024  log(3000000) < 15
+12  0.831536549762  log(1000000) < 14
+13  0.000000090610  exp(1) < P0
+14  0.830000033334  0.83 + 1/P0 < 1
+15  0.833333333334  gcd exclusion requires 1/4 < 0.3
+TWO85. Rational bases and dimensions
+16  0.000000006943  T/(MP) < 10^-8
+17  0.995099513387  sigma(X)/(HP) < 2.02 for alpha nonzero
+18  0.990099020783  sigma(X)/(HP) < 1.01 for alpha zero
+19  0.991428571429  sigma(Y)/H < 0.7 for alpha zero
+20  0.998340558324  E/(MP) < 1.46
+21  0.000000000001  rounding slack for R exceeds 1
+22  0.999050949051  N/(h^4 P) < 1.001 * 10^12
+23  0.992010784403  3J/(dP) < 0.097 < 0.10
+24  0.000000036711  600 H^2 < 0.99d
+25  0.820016666667  M(R+1.46 VP)/(d h^2 P) < 3000000
+26  0.000013529412  log(3000000) + 3 log P < 0.17 P
+27  0.000000000001  N > 10^6
+28  0.000400000000  J=N/4 > 100
+29  0.000647980109  WVH/M <= N/(200 PM) < 1
+TWO85. Entry bounds and rank
+30  0.994475148067  b0(1+c0) < 1.81 for alpha nonzero
+31  0.514285719429  x/J < 0.07 for alpha nonzero
+32  0.992207792208  denominator cost/J < 0.077 for alpha nonzero
+33  0.951381215470  b0(1+c0) < 1.81 for alpha zero
+34  0.492000000000  x/J < 0.07 for alpha zero
+35  0.444155844156  denominator cost/J < 0.077 for alpha zero
+36  0.000000743000  e(MA+K)/(dK) < 1
+37  0.877000000000  prefactor exponent/J < 1
+38  0.942386831276  rank/N < 0.27
+39  0.000600000000  (1+log N)/J < 0.10
+THREE85. Dimensions and size of the field
+40  0.978899282141  ceiling L is at least 46
+41  0.000000000001  rounding slack for K exceeds 1
+42  0.000000000001  rounding slack for I exceeds 1
+43  0.795407340822  J/(dP) < 0.03
+44  0.000000000008  3V < 0.99d
+45  0.000105882353  30 log P < 0.17 P
+46  0.000000222223  K/P^8 < 1
+47  0.000072536232  I/K < 1
+48  0.000000000001  2I^2/P^30 < 1
+49  0.026666666667  2WV/P^5 < 1
+50  0.721500721501  E+T < 2dP by the smaller logarithm
+51  0.000000000001  N/P^20 < 1
+52  0.000000000001  J/P > 1
+53  0.000003333334  J > 100
+54  0.000120333334  (log N+1)/J < 0.1
+55  0.001856231885  (4dI+4WVdP)/(dK) < 1/4
+THREE85. Interpolation and extraction of a short relation
+56  0.900000000000  I^2 V/K^2 > 1
+57  0.000000000001  I/rho >= K/(300h)^2 > 2
+58  0.000391304348  VB/(2rho) > 3
+59  0.888888888889  consecutive-gap coefficient below 3
+60  0.000000000001  (2d I B + 3rho(E+T))/(d P^30) < 1
+61  0.919577985643  900h < 1000 L
+THREE85. Entry bounds and rank
+62  0.914971428572  x/J < 0.07
+63  0.000385652043  2W^2 V < 0.99d
+64  0.300000000000  3J/(dP) < 0.3
+65  0.000000000001  d/4 > 1
+66  0.679572500000  e/4 < 1
+67  0.966621158021  rank/N <= (1+1/h)^2/4 < 0.27
+Shared Taylor estimate and determinant comparison
+68  0.822630975501  exp(2.6)^5 = exp(13) < 14^5
+69  0.140000000000  0.07 < 1/2 for the exponential series tail
+70  0.552901023891  3-0.07 > 1.62 for the perturbation
+71  0.500000000000  4 < 1 + (1.62-1.55) J <= exp(0.07 J)
+72  0.976909413855  determinant saving exceeds 0.11 NJ
+73  0.888099467141  factorial and row-choice cost below the saving
+PASS. 73 strict inequalities and 10 identities checked with exact rational arithmetic.

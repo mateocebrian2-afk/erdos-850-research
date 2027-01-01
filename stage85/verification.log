@@ -1,0 +1,107 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Always rebuilt earlier modules: AuxData84, Bounds23, Engine83, Engine84, FieldData83, FieldData84, Index83, Parametros23, Sieve83, Sieve84.
+Earlier dependencies: 197, reused: 187. Fresh Stage 85 modules: 18.
+Built AuxData84
+Built Engine83
+Built FieldData83
+Built Bounds23
+Built Binom85
+Built Index83
+Built FieldData84
+Built Engine84
+Built Sieve83
+Built Blocks85
+Built Sieve84
+Built Nodes85
+Built SmallPlan85
+Built Taylor85
+Built Boost85
+Built Rank85
+Built Parametros23
+Built Matrix85
+Built SmallVar85
+Built SmallGrowth85
+Built Span85
+Built Small85
+Built Gap85
+Built Arith85
+Built Div85
+Built Relation85
+Built Close85
+Built Grid85
+'Stage85.periodLattice85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.inverseHeights85' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage85.inverseLattice85' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage85.axisOrders85' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage85.liftLattice85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.inverseLift85' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage85.shortRelations85' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage85.binom85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.unitMinor85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.blocks85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.triple85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.depth85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.boost85' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage85.incompatible85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.inverseOfConstruction85' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage85.inverseOfMatveev85' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage85.lowOfHeights85' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage85.gcd85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.extraction85' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage85.positive85' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage85.shortMinor85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.planeNodes85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.singular85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.nodePair85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.nodeBlock85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.nodes85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.blockNodes85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.nodesMod85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.blockNodesMod85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.rankCut85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.lowRank85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.relationGcd85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.relationNodes85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.relationScale85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.shortBlock85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.small85' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage85.reuse85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.smallQuadratic85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.smallPlan85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.variableRaw85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.truncMem85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.plane85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.line85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.planeRank85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.lineRank85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.taylorAbs85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage85.taylor85' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 18 new Lean modules, 47 public theorem axiom reports, 12 with native_decide, all others standard axioms only.
