@@ -1,0 +1,102 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Always rebuilt earlier modules: AuxData84, Bounds23, Budget87, Close87, Cubic87, Direct86, Engine83, Engine84, Exclusion87, Factor87, FieldData83, FieldData84, Forms87, Height87, Index83, Lower87, Medium87, Pairs87, Parametros23, Plan87, Prime87, Sharp87, Sieve83, Sieve84, SmallPrime87.
+Earlier dependencies: 286, reused: 261. Fresh Stage 88 modules: 26.
+Built Engine83
+Built ExData88
+Built FieldData83
+Built AuxData84
+Built FieldData84
+Built FieldData88
+Built Bounds23
+Built Index83
+Built Engine84
+Built Engine88
+Built DataProof88
+Built Factor87
+Built Pass88
+Built Height87
+Built ExEval88
+Built Budget87
+Built Plan87
+Built Forms87
+Built Sieve83
+Built Project88
+Built Prime87
+Built Exceptions88
+Built Parametros23
+Built Sieve84
+Built Sieve88
+Built Dyadic88
+Built Sharp87
+Built Block1R1_88
+Built Block1R3_88
+Built Block1R2_88
+Built SmallPrime87
+Built Block5R2_88
+Built Block5R1_88
+Built Direct86
+Built Block5R3_88
+Built Cubic87
+Built Reach88
+Built Lower87
+Built Block1R0_88
+Built Late88
+Built Exclusion87
+Built Medium87
+Built Reverse88
+Built Block5R0_88
+Built Close87
+Built Pairs87
+Built Primitive88
+Built Check88
+Built Short88
+Built Quadratic88
+Built Close88
+'Stage88.block1R0_88' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage88.block1R1_88' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage88.block1R2_88' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage88.block1R3_88' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage88.block5R0_88' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage88.block5R1_88' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage88.block5R2_88' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage88.block5R3_88' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage88.checked88' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage88.force88' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage88.ofChecks88' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage88.exclusion88' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage88.noLower88' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage88.orientation88' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage88.dataValid88' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage88.dyadic88' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage88.dyadicFive88' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage88.shift88' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage88.exEval88' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Stage88.exListed88' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage88.exTestSound88' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage88.exStepSound88' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage88.exAvoid88' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage88.exUnits88' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage88.exceptions88' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage88.lateProduct88' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage88.late88' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage88.passSound88' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage88.primitive88' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage88.reduceGood88' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage88.local88' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage88.projectLift88' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage88.quadratic88' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage88.shiftSound88' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage88.fieldsSound88' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage88.stepSound88' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage88.rowsSound88' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage88.reverse88' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage88.reverseStrong88' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage88.reverseQuartic88' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage88.shortGap88' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage88.product88' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage88.short88' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 26 new Lean modules, 43 public theorem axiom reports, 14 with native_decide, all others standard axioms only.
