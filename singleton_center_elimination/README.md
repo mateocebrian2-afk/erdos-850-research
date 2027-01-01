@@ -119,8 +119,40 @@ This implies \(r^4\le R^{4/5}<(147/2)r\), impossible for \(r\ge23\). Thus \(j\ge
 
 From PR 198 this row has \(L=3C,\ H=st,\ d\ge5\) odd, \(C<9r\), now also \(3\nmid d\). In this row \(h\) is odd. We show \(\gcd(d,r-1)>1\). If the gcd were 1, the congruence \(C^d=Q\equiv1\bmod r\) would force \(C\equiv1\bmod r\) by Fermat and Bézout. Write \(C=1+j_0 r\); the bound \(C<9r\) gives \(1\le j_0\le8\). But \(C\equiv1\bmod2\ell\) and \(\ell\equiv3\bmod8,\ell\ge11\) give \(\ell\mid r\), hence \(\ell=r\) because both are prime. This contradicts \(r\equiv7\bmod8\). Therefore \(d\) and \(r-1\) have a common prime divisor at least 5.
 
+## 6. Eliminate the same-position row by a bounded resultant
+
+This improves Section 5 to a complete exclusion. Retain its \(L=3C,\ H=st,\ C<9r\), and \(r=3\cdot2^v-1,\ v\ge3\), \(n\equiv1\bmod4,\ n\ge5\). Set \(M=2^v\). Since \(2^h>r^n>M^n\), we have \(h>nv\ge2v\), so
+\[
+ 3C=2^h-(3M-1)^n\equiv1-3nM\pmod{M^2}.
+\]
+Here the binomial expansion uses odd \(n\), and no higher term matters modulo \(M^2\). Therefore there are positive integers \(J,K\) with
+\[
+ 3C=1+JM,\qquad 3n+J=KM.
+\]
+The bound \(C<9r<27M\) gives \(1\le J\le80\); \(J\) is odd because \(J\equiv-3n\bmod M\). Also \(C\equiv1\bmod2\ell\) and \(C>1\) imply \(C\ge2\ell+1=4n+3\), so \(n<27M/4\). Consequently
+\[
+ K=(3n+J)/M<81/4+80/8=30.25,\quad 1\le K\le30.
+\]
+
+Now \(JM=3C-1\equiv2\bmod\ell\). Multiply by \(K\), substitute \(KM=3n+J\), and use \(2n=\ell-1\). This yields the **bounded nonzero resultant**
+\[
+ \ell\mid 2J^2-3J-4K.
+\]
+It is odd, since \(J\) is odd, hence nonzero. Its absolute value is at most \(2\cdot80^2+3\cdot80+4\cdot30=13160\). Thus
+\[
+ \ell\le13160,\quad n\le6579,\quad
+ M\le 3n+J\le19817,\quad 3\le v\le14.
+\]
+These bounds are derived, not arbitrary truncations. The remaining finite certificate uses only \(12\cdot40\cdot30=14400\) triples \((v,J,K)\); no primality assumptions are needed in the check. For each triple compute \(M=2^v,\ C=(1+JM)/3,\ n=(KM-J)/3,\ \ell=2n+1\), requiring exact integer division, \(n\ge5\), \(n\equiv1\bmod4\), \(\ell\le13160\), \(C<9r\), \(C\equiv3\bmod8\), and \(C\equiv1\bmod2\ell\). Exactly one triple remains:
+\[
+ (v,J,K,r,C,n,\ell)=(3,25,5,23,67,5,11).
+\]
+But at this triple \(2^h=r^n+3C=6\,436\,544\), strictly between \(2^{22}\) and \(2^{23}\). No such integer \(h\) exists. This eliminates the entire same-position partition, irrespective of how large the original exponents were.
+
+A standalone integer audit and the finite Lean certificate reproduce the bounded enumeration. The arithmetic bound combines elementary binomial truncation and the order condition \(C\equiv1\bmod2\ell\); no new analytic theorem is invoked.
+
 ## Status
 
-Five of the seven unordered partitions are now excluded in this precisely specified branch: singleton 3, singleton C, singleton s, and both mixed pairings. Only singleton t and the same-position partition still need to be excluded. These reductions rely on the previous rank-six and radical-gap hypotheses and on the signed classical theorem; they do not prove the full Erdős problem.
+Six of the seven unordered partitions are now excluded in this precisely specified branch: singleton 3, singleton C, singleton s, both mixed pairings, and the same-position partition. Only singleton t still needs to be excluded. These reductions rely on the previous rank-six and radical-gap hypotheses and on the signed classical theorem; they do not prove the full Erdős problem.
 
 The accompanying Lean proofs isolate the finite modulo-7 certificate, the orientation calculation, integer resultants, and selected inequalities. They do not claim formal verification of Ljunggren’s theorem or the full previous number-theoretic reduction.
