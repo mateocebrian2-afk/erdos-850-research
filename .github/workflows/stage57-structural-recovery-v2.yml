@@ -1,0 +1,118 @@
+name: Stage 57 recover only cancelled part 4
+on:
+  push:
+    branches:
+      - research/stage57-integral-verification
+    paths:
+      - stage57/ci_recover_structure57_v2.py
+      - .github/workflows/stage57-structural-recovery-v2.yml
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: stage57-recovery-v2-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  plan:
+    name: Plan exact remaining targets
+    runs-on: ubuntu-latest
+    outputs:
+      targets: ${{ steps.plan.outputs.targets }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: plan
+        run: |
+          echo "targets=$(MATHLIB_LEAN_PATH=unused python stage57/ci_recover_structure57_v2.py --list-last-targets)" >> "$GITHUB_OUTPUT"
+  preserve:
+    name: Preserve all successful structural shards without recomputation
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 53054256040
+          pattern: structural-part-*
+          path: stage57/downloads/structural-shards
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 53118047129
+          pattern: recovery-part-*
+          path: stage57/downloads/structural-shards
+      - name: Confirm 19 original and 5 recovery artifacts exist
+        run: |
+          for i in $(seq 0 18); do test -s "stage57/downloads/structural-shards/structural-part-$i/part-$i.tar.gz" || exit 1; done
+          for i in 0 1 2 3 5; do test -s "stage57/downloads/structural-shards/recovery-part-$i/part-recover-$i.tar.gz" || exit 1; done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: prior-structural-artifacts
+          path: stage57/downloads/structural-shards/
+          retention-days: 2
+          if-no-files-found: error
+  recovery:
+    needs: [plan, preserve]
+    name: Recover cancelled part 4 target ${{ matrix.target }}
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        target: ${{ fromJSON(needs.plan.outputs.targets) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - name: Official Lean
+        run: |
+          curl -L --fail --retry 4 https://github.com/leanprover/lean4/releases/download/v4.24.0/lean-4.24.0-linux.tar.zst -o /tmp/lean.tar.zst
+          tar --zstd -xf /tmp/lean.tar.zst -C /tmp
+          echo /tmp/lean-4.24.0-linux/bin >> "$GITHUB_PATH"
+      - name: Exact original source and Mathlib
+        run: bash stage57/ci_mathlib57.sh
+      - uses: actions/download-artifact@v4
+        with:
+          name: prior-structural-artifacts
+          path: stage57/downloads/structural-shards
+      - name: Verify preserved objects and compile one exact target
+        run: |
+          export MATHLIB_LEAN_PATH="$(cd Residuo15_850 && lake env printenv LEAN_PATH)"
+          python -u stage57/ci_recover_structure57_v2.py 3 --recover-target ${{ matrix.target }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: recovery-last-${{ matrix.target }}
+          path: stage57/structural_shards/part-recover-last-${{ matrix.target }}.tar.gz
+          retention-days: 2
+          if-no-files-found: error
+  structural:
+    needs: [recovery, preserve]
+    name: Original descending structural proof
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - name: Official Lean
+        run: |
+          curl -L --fail --retry 4 https://github.com/leanprover/lean4/releases/download/v4.24.0/lean-4.24.0-linux.tar.zst -o /tmp/lean.tar.zst
+          tar --zstd -xf /tmp/lean.tar.zst -C /tmp
+          echo /tmp/lean-4.24.0-linux/bin >> "$GITHUB_PATH"
+      - name: Exact original source and Mathlib
+        run: bash stage57/ci_mathlib57.sh
+      - uses: actions/download-artifact@v4
+        with:
+          name: prior-structural-artifacts
+          path: stage57/downloads/structural-shards
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: recovery-last-*
+          path: stage57/downloads/structural-shards
+      - name: Verify all hashes and compile exact remaining graph
+        run: |
+          export MATHLIB_LEAN_PATH="$(cd Residuo15_850 && lake env printenv LEAN_PATH)"
+          python -u stage57/ci_recover_structure57_v2.py 3 --recover-combine
+          python stage57/ci_structure_artifact57.py pack
+      - uses: actions/upload-artifact@v4
+        with:
+          name: structure
+          path: stage57/artifacts/structure.tar.gz
+          retention-days: 2
+          if-no-files-found: error
