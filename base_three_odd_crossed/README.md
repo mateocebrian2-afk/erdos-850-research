@@ -106,6 +106,8 @@ If \(e\ge2\), \(B\) has valuation one in \(3^a+1\) and valuation at least two in
 \]
 gives \(v_B(2^{ua}-1)=1\), so \(B\nmid u\) and \(B\) is not Wieferich to either base 2 or base 3. This complements the high-\(C\) constraint from PR 200. It is not a nonexistence proof for the other parity cases.
 
+If \(d\) is odd in any surviving case, \(d\ge3\), \(e\) is even, and the same lifting argument used in PR 200 gives the stronger condition \(C^3\mid3^{C-1}-1\): a base-3 super-Wieferich prime is required. More precisely \(v_C(3^{C-1}-1)=d\), because the order of 3 modulo \(C\) divides \(2a\) and \(C\nmid a(C-1)\); valuation is unchanged along the corresponding multiples of that order. In particular any prime-square \(a\) case needs such a prime. We do not assume there are no super-Wieferich primes.
+
 ## Status
 
 The \(r=3,\ u\) odd branch remains open if at least one of \(d,e\) is even. All cases with both odd have been excluded, with a cited analytic bound and an exact finite verification. The square-exponent subcase \(a=\ell^2\) now forces \(e\) even. The analytic input is not kernel-formalized; the integer identities, numerical comparisons and finite grid are checked separately in Lean and Python. No general resolution of rank six or Erdős #850 is claimed.
