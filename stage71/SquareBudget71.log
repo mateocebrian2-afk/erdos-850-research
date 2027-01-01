@@ -1,0 +1,3 @@
+'Stage71.halfBudget71' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage71.squareBoth71' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage71.extraDigit71' depends on axioms: [propext, Classical.choice, Quot.sound]

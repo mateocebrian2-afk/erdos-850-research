@@ -1,0 +1,6 @@
+HigherGap71.lean:80:28: warning: unused variable `hm`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Stage71.highSignGap71' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage71.fourthPrimitive71' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage71.eighthOrder71' depends on axioms: [propext, Classical.choice, Quot.sound]

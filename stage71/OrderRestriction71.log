@@ -1,0 +1,15 @@
+OrderRestriction71.lean:9:5: warning: unused variable `hj`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Try this:
+  ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+OrderRestriction71.lean:75:49: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Stage71.powerOrderDiv71' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage71.orderTransfer71' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage71.cOrder71' depends on axioms: [propext, Classical.choice, Quot.sound]

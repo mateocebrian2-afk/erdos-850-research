@@ -1,0 +1,7 @@
+RefinedFrontier71.lean:16:46: warning: unused variable `hp`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Stage71.refinedGap71' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage71.frontier71' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage71.counts71' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Stage71.smallCounts71' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
