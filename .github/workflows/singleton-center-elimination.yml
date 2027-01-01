@@ -23,4 +23,6 @@ jobs:
           cd "$GITHUB_WORKSPACE"
           set -o pipefail
           lean singleton_center_elimination/Eliminate.lean | tee /tmp/singleton.log
-          if grep -q sorryAx /tmp/singleton.log; then exit 1; fi
+          lean singleton_center_elimination/Bounded.lean | tee /tmp/bounded.log
+          if grep -q sorryAx /tmp/singleton.log /tmp/bounded.log; then exit 1; fi
+          python3 singleton_center_elimination/audit.py
