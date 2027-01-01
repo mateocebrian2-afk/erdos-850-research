@@ -1,0 +1,119 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Always rebuilt earlier modules: AuxData84, Binaria20, Bounds23, Close87, Cubic87, Direct86, Engine83, Engine84, Exclusion87, FieldData83, FieldData84, Index83, Inversa19, Lower87, Medium87, Pairs87, Parametros23, Sieve83, Sieve84.
+Earlier dependencies: 346, reused: 327. Fresh Stage 90 modules: 26.
+Built AuxData84
+Built Engine83
+Built Bounds23
+Built FieldData83
+Built FieldData84
+Built Index83
+Built Engine84
+Built Inversa19
+Built Binaria20
+Built Sieve83
+Built GrowthForm90
+Built Cubic87
+Built GrowthJoin90
+Built Sieve84
+Built Balance90
+Built GrowthLocal90
+Built SmBudget90
+Built SmPlans90
+Built SmRoot90
+Built SmSlots90
+Built Wheel90
+Built Parametros23
+Built SmScalar90
+Built SmEstimate90
+Built SmRect90
+Built Direct86
+Built Large90
+Built Exclusion87
+Built Lower87
+Built Medium87
+Built SmTen90
+Built Project90
+Built Close87
+Built GrowthSign90
+Built Growth90
+Built Pairs87
+Built General90
+Built Prime90
+Built SmCore90
+Built SmRatio90
+Built SmCeil90
+Built SmCut90
+Built Box90
+Built Pairs90
+Built Close90
+Verifying all 844 CSV pairs by ordered groups in Lean.
+'Stage90.Balance.sixPowerObstruction' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage90.Balance.tripleGap' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage90.multiplicityFive90' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage90.directTail90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.rounded90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.box90' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage90.finite90' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage90.far90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.twoRegions90' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage90.sixthPower90' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage90.growth90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.join90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.leftForm90' depends on axioms: [propext, Quot.sound]
+'Stage90.centerForm90' depends on axioms: [propext, Quot.sound]
+'Stage90.rightForm90' depends on axioms: [propext, Quot.sound]
+'Stage90.positiveForm90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.boundForm90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.depth90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.cut90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.large90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.count90' does not depend on any axioms
+'Stage90.distinct90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.member90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.mem_pairs90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.projection90' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage90.cube17_90' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage90.floor17_90' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage90.logFloor17_90' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage90.reduceD90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.project90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.directWidth90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.boundedShift90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.ofProject90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.smBudget90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.smCeil90' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage90.smCore90' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage90.smSecond90' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage90.smCut90' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage90.smEstimate90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.sm300v15_90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.sm920v15_90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.sm920v18_90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.sm920v24_90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.sm960v15_90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.sm1000v15_90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.smRatio90' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage90.smFirst90' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage90.smRectGain90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.smRect90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.smRoot90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.smBound90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.smSlots90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.smTen90' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 26 new Lean modules, 53 public theorem axiom reports, 17 with native_decide, all others standard axioms only.

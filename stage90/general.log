@@ -1,0 +1,47 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Built GrowthForm90
+Built Nonzero90
+Built GrowthLocal90
+Built GrowthJoin90
+Built Balance90
+Built GrowthSign90
+Built Growth90
+Built General90
+Built Band90
+Built Height90
+Built Strip90
+'Stage90.Balance.sixPowerObstruction' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage90.Balance.tripleGap' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage90.multiplicityFive90' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage90.upperBand90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.lowerBand90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.far90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.twoRegions90' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage90.sixthPower90' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage90.growth90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.join90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.leftForm90' depends on axioms: [propext, Quot.sound]
+'Stage90.centerForm90' depends on axioms: [propext, Quot.sound]
+'Stage90.rightForm90' depends on axioms: [propext, Quot.sound]
+'Stage90.positiveForm90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.boundForm90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.bandHeight90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.Nonzero.quotientDvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.nonzero90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.subquadratic90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.allHeights90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.oneSided90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage90.strip90' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+PASS. 11 general Lean modules, 22 public theorems, 6 with native_decide.
