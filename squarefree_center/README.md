@@ -96,8 +96,22 @@ The Legendre-symbol argument in Section 3 applies prime by prime irrespective of
 \]
 If \(u\) is odd, compare \(3^a\equiv-1\) and \(2^u3\equiv-1\) modulo each right prime; taking quadratic symbols shows that \((2/p)=1\) for both right primes. They are consequently \(1\) or \(7\bmod8\), and cannot consist of one of each: that would force the exponent of the residue-7 prime even at both right endpoints. Hence their product \(BC\equiv1\bmod8\). Now \(BCst=3^{a-1}-2^u\equiv1\bmod8\), since \(u\ge3\), so the two center primes must both be \(7\bmod8\). Also the odd part \((3^a+1)/4\) is \(1\bmod8\) (its prime residues are ±1 and it is already 1 modulo 4). The residues of \(3^a\) modulo 32 at \(a=1,5\bmod8\) are 3 and 19; only 3 is possible. Thus \(8\mid a-1\) in the odd-\(u\) branch.
 
+## 6. Eliminate the exponent three and constrain the right endpoint
+
+For \(r\ne3\), the forced orientation \(X<Y\) implies at least one of the exponents \(c,d\) in \(r^a+1=2^v3^c C^d\) equals 1. Otherwise squarefree gap forces both corresponding exponents at the right endpoint of \(Y\) to be 1. Then \(Y+2=6C<X+2\), contradicting the orientation.
+
+If \(a=3\), factor \(r^3+1=(r+1)(r^2-r+1)\), with \(r\equiv-1\bmod3\). The second factor has exact 3-adic valuation one (write \(r=-1+3z\), so \(r^2-r+1=3(1-3z+3z^2)\)). Hence \(c\ge2\) and necessarily \(d=1\). But
+\[
+ r^2-r+1=3C,
+\]
+impossible modulo 4: the left side is 3, while \(C\equiv3\bmod4\) makes the right side 1. This eliminates \(a=3\). For \(r=3\) the exponent 3 was already excluded by \(a\equiv1\bmod4\). Thus every surviving chart in this support pattern has \(a\ge5\).
+
+More generally for \(a=\ell>3\), the quotient \((r^\ell+1)/(r+1)=C^d\), by lifting at 3. Modulo 4 this quotient is \(\ell\), so \(d\) is even for \(\ell\equiv1\bmod4\), odd for \(\ell\equiv3\bmod4\). If \(d>1\), necessarily \(c=1\), that is, \(r=3\cdot2^v-1\). Thus the subcase \(c\ge2\) forces \(d=1\) and \(\ell\equiv3\bmod4\), hence \(\ell\ge7\).
+
+Finally the difference-of-squares factors in Section 3 are both greater than one: if \(2^{u/2}-r^{(a-1)/2}=1\), then the odd exponent \((a-1)/2\) must equal 1 (an even exponent gives \(r^n+1=2\bmod8\), and an odd exponent greater than 1 gives a nontrivial odd geometric factor). But \(a=3\) is excluded. Therefore the four distinct primes partition into two nonempty coprime factors; there are only seven unordered partitions to examine, each with still-unbounded parameters.
+
 ## Remaining frontier
 
-The case \(r\ne3\) is reduced to one orientation, a prime odd exponent, a crossed center, and two coprime factors partitioning four distinct primes. The exceptional \(r=3\) has the orientation and residue restrictions of Section 5, but remains open for prime or prime-square exponents. Other support patterns, nonsquarefree gaps and arbitrary rank six remain open.
+The case \(r\ne3\) is reduced to one orientation, a prime odd exponent at least five, a crossed center, and two coprime factors partitioning four distinct primes. The exceptional \(r=3\) has the orientation and residue restrictions of Section 5, but remains open for prime or prime-square exponents. Other support patterns, nonsquarefree gaps and arbitrary rank six remain open.
 
 The Lean file checks the general signed divisibility contradiction and finite parity implications. The reciprocity, odd-prime lifting and order arguments are written proofs, not claimed as fully kernel-formalized.
