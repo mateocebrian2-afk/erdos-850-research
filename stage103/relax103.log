@@ -1,0 +1,16 @@
+position 0 gcd 3219 extra primes [251, 431, 52751341, 503479919]
+  k=1 L^2=400 C*W=8984
+  k=2 L^2=1521 C*W=34608
+  k=8 L^2=23716 C*W=519192
+  k=64 L^2=1507984 C*W=32890348
+position 1 gcd 592696 extra primes [23, 47, 14887, 2033807]
+  k=1 L^2=841 C*W=8096
+  k=2 L^2=3364 C*W=28928
+  k=8 L^2=53824 C*W=411216
+  k=64 L^2=3433609 C*W=25662096
+position 2 gcd 160265 extra primes [59, 1997, 7081657776409]
+  k=1 L^2=400 C*W=4272
+  k=2 L^2=1521 C*W=15240
+  k=8 L^2=23716 C*W=232394
+  k=64 L^2=1507984 C*W=14573688
+PASS. Forward inclusion holds, reverse inclusion fails in all three positions.

@@ -1,0 +1,109 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Rebuilding the dependency graph from source
+Built Filter96
+Built Approx99
+Built CubeFactors103
+Built Split96
+Built Index99
+Built Gap95
+Built Abc95
+Built Optimize99
+Built Criterion95
+Built Collapse95
+Built SquareFactors103
+Built Exact95
+Built Multiplier96
+Built RadicalTest95
+Built RiseMultiplier96
+Built Kernel96
+Built Scale97
+Built Residue96
+Built Pell96
+Built ScaleDual97
+Built Inter96
+Built Odd96
+Built Block96
+Built ScaleOdd97
+Built Heavy96
+Built ScaleCommon97
+Built GapDet98
+Built GapCommon98
+Built GapRatio98
+Built Span99
+Built GapPower98
+Built GapExact98
+Built GapReject98
+Built GapPlus98
+Built GapIndependent98
+Built GapRank98
+Built Center99
+Built Remainder103
+Built Minus103
+Built Weight99
+Built CubeGap103
+Built Spread99
+Built Window99
+Built BoxNat102
+Built Curvature103
+Built Box102
+Built NoCube103
+Built EqualMass102
+Built RightLoss103
+Built Spread102
+Built SpanBand103
+Built Convex103
+Built Right102
+Built Slopes103
+Built Mixed103
+Built Uniform103
+Built Jumps103
+Built Growth103
+Built Pair103
+Built Local103
+'Stage103.convex103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.cubeFactors103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.cubeOne103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.cubeGap103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.squareGap103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.curvatureProduct103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.curvature103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.tripleJump103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.rightFree103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.noBand103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.outside103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.bandEscape103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.upperLimit103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.witness103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.highJump103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.lowJump103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.jumps103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.band103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.upperRightRank103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.localEscape103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.absoluteBand103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.upperJump103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.minus103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.shiftQuot103' depends on axioms: [propext]
+'Stage103.minusBand103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.leftBand103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.reduction103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.mixed103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.mixedProduct103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.mixedShort103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.noCube103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.pair103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.cubeRemainder103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.nextLoss103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.rightLoss103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.centerLoss103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.rightIntervalEscape103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.splitWidth103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.slopePair103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.slopes103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.spanBand103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.centerBand103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.endpointsLoss103' depends on axioms: [propext, Quot.sound]
+'Stage103.simultaneous103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.squareFactors103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage103.uniformSlopes103' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 17 new modules, 46 public theorems, standard axioms only.
