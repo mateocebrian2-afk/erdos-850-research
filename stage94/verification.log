@@ -1,0 +1,46 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Built PairRise94
+Built Trial94
+Built PairHigh94
+Built Drops94
+Built LocalEven94
+Built TrialSound94
+Built PlaceSix94
+Built Even94
+Built SixTable94
+Built Six94
+Built FastTable94
+Built Five94
+Built FiveRise94
+Built Strict94
+'Stage94.notSquare94' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage94.anotherDrop94' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage94.twoDrops94' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage94.mixed94' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage94.four94' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage94.tableFive94' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Stage94.five94' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage94.fiveRise94' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage94.liftFour94' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage94.pairHigh94' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage94.anotherHigh94' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage94.twoHigh94' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage94.pairHeight94' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage94.pairExcess94' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage94.pairObstruction94' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage94.anotherRise94' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage94.twoRises94' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage94.twoPlace94' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage94.threePlace94' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage94.six94' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage94.sixTable94' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage94.strict94' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage94.simultaneous94' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage94.trialSound94' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage94.screen94' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage94.eliminate94' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 14 new modules, 26 public theorems, 8 with compiler trust.
