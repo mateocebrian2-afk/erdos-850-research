@@ -1,0 +1,104 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Rebuilding Stage 95 with earlier stages on LEAN_PATH
+Built OneWay95
+Built Trial94
+Built Slide95
+Built Forms95
+Built Gap95
+Built Abc95
+Built Collapse95
+Built PairJ95
+Built Criterion95
+Built Exact95
+Built PairGap95
+Built Strip95
+Built RadicalTest95
+Built PairSize95
+Built ScaledGap95
+Built PairConsequence95
+Built JoinPair95
+Built Pairs95
+Built FinStep95
+Built ReverseForm95
+Built ReverseSize95
+Built ReverseLocal95
+Built Reverse95
+Built SoundStep95
+Built Either95
+Built Balance95
+Built Upper95
+'Stage95.radicalGap95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.radicalDenom95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.budget95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.abcPower95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.abcTransfer95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.abcHalf95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.flipMass95' depends on axioms: [propext]
+'Stage95.balance95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.balanceGrowth95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.incompatible95' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage95.localCollapse95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.collapse95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.oneSide95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.criterion95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.belowFive95' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage95.either95' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage95.localExact95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.exactGap95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.checkedStep95' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Stage95.flipF95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.flipJ95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.partPos95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.tailPos95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.corePos95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.quietPos95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.valuationCore95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.localGap95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.jointGap95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.splitGap95' depends on axioms: [propext]
+'Stage95.massGap95' depends on axioms: [propext, Quot.sound]
+'Stage95.denomQuiet95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.denom95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.gapQuiet95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.gap95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.partDiv95' depends on axioms: [propext]
+'Stage95.joinF95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.joinJ95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.oneWayIncreasing95' does not depend on any axioms
+'Stage95.oneWaySupport95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.oneWay95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.twoExtreme95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.chargeCube95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.sixGcd95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.localFive95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.pairMass95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.pairPower95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.pairGap95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.sizeJ95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.sizeScaled95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.sizeF95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.pairs95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.triple95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.spread95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.upperInclusion95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.reverseExists95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.radicalTest95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.reverse95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.globalReverse95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.reversePositive95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.reverseDiv95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.reverseUpper95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.chargePos95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.scaledPower95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.scaledGap95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.finiteStep95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.stripLocal95' depends on axioms: [propext, Quot.sound]
+'Stage95.strip95' depends on axioms: [propext, Quot.sound]
+'Stage95.stripBound95' depends on axioms: [propext, Quot.sound]
+'Stage95.upperDvd95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage95.sandwich95' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 26 new modules, 70 public theorems, 4 with compiler trust.
