@@ -1,0 +1,5 @@
+CRT checks 4520, survivors [(3, 2, 2, 7901862714404765696)]
+Center forced divisor 5277810955, integer square root 2811025207
+E=4, tested 18236 cofactor pairs, neither neighbor works
+E=5, tested 21 cofactor pairs, neither neighbor works
+PASS
