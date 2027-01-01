@@ -1,0 +1,9 @@
+TwoCollision73.lean:54:5: warning: unused variable `hp`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+TwoCollision73.lean:80:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Stage73.baselineTwo73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage73.tailTwo73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage73.noCollision73' depends on axioms: [propext, Classical.choice, Quot.sound]
