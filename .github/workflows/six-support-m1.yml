@@ -1,0 +1,26 @@
+name: Minimal six-prime squarefree gap Lean checks
+on:
+  push:
+    branches: [research/minimal-six-squarefree-gap]
+  pull_request:
+    paths: ['six_support_m1/**', '.github/workflows/six-support-m1.yml']
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Lean 4.24 and Mathlib
+        run: |
+          curl -L --fail -o /tmp/lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.24.0/lean-4.24.0-linux.tar.zst
+          tar --zstd -xf /tmp/lean.tar.zst -C /tmp
+          echo /tmp/lean-4.24.0-linux/bin >> "$GITHUB_PATH"
+          git clone --depth 1 --branch v4.24.0 https://github.com/leanprover-community/mathlib4.git /tmp/mathlib
+      - name: Compile isolated arithmetic checks
+        run: |
+          cd /tmp/mathlib
+          lake exe cache get Mathlib/Tactic.lean Mathlib/Data/Int/Basic.lean
+          export LEAN_PATH="$(lake env printenv LEAN_PATH)"
+          cd "$GITHUB_WORKSPACE"
+          set -o pipefail
+          lean six_support_m1/SixSupport.lean | tee /tmp/six-support.log
+          if grep -q sorryAx /tmp/six-support.log; then exit 1; fi
