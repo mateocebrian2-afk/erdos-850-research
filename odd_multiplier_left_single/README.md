@@ -65,6 +65,23 @@ Consequences:
 
 Here “external” means outside the common radical, not outside the entire gap. No claim is made that every m must have an external prime, or that every rank-six branch is solved. In particular arbitrary even m, the right-single pattern, and larger support remain open.
 
+## 4. Two different external primes, and an exact order at the new right prime
+
+Suppose \(a>b,\ u\) even and \(X<Y\). Put \(j=u/2,\ k=(a-b)/2>0\). The gap unit from Section 3 has the exact coprime decomposition
+\[
+ L=(2^j-r^k)(2^j+r^k).
+\]
+Both factors are positive odd integers. A common prime would divide both \(2^{j+1}\) and \(2r^k\), impossible. Both reduce to \(2^j\) modulo r. If \(r\equiv3\bmod8\) and \(u\equiv2\bmod4\), then j is odd and \((2/r)=-1\), so **both factors are quadratic nonresidues modulo r**. Section 3 shows that every support prime other than r is a residue. Hence each factor contains an external prime having negative Legendre symbol and odd valuation. Since the two factors are coprime, these primes are different.
+
+This strengthens the obstruction: for these congruences, m must have **at least two distinct external primes of odd valuation**, even if m has arbitrarily large repeated support factors. In particular with at most one external prime of odd valuation, \(a>b,X<Y,r\equiv3\bmod8,u\) even force \(4\mid u\). This includes \(r=3\) in the even-u branch.
+
+There is also a useful exact order constraint for the surviving \(r\ne3,a>b\) orientation. Section 2 gives a odd prime and \(\operatorname{ord}_Q(r)=2a\). Since \(0<b<a\), \(\gcd(a,b)=1\) and \(\gcd(2a,a-b)=2\). The right endpoint \(Y+2\) gives \(2^u r^b=-1=r^a\bmod Q\), so
+\[
+ 2^u\equiv r^{a-b}\pmod Q,\qquad
+ \operatorname{ord}_Q(2^u)=a.
+\]
+Thus Q is a primitive-order prime for this power of 2, not a prime divisor of \(2^u-1\). If \(e=\operatorname{ord}_Q(2)\), then \(e/\gcd(e,u)=a\); in particular \(v_a(e)=v_a(u)+1\). This necessary relation holds regardless of external prime content or multiplicities. It does not by itself give a contradiction.
+
 ## Verification
 
 The elementary factorization and residue checks are isolated in Lean. The arguments using prime factorization, earlier rank-six reduction, powers of 2 and 3, and quadratic reciprocity are stated explicitly; the entire theorem is not claimed to be kernel-formalized. The separate audit enumerates all possible modulo-8 center residue pairs and parity masks, including the square-center exceptions, and the final finite charts. Independent human review and priority assessment are pending.
