@@ -151,8 +151,58 @@ But at this triple \(2^h=r^n+3C=6\,436\,544\), strictly between \(2^{22}\) and \
 
 A standalone integer audit and the finite Lean certificate reproduce the bounded enumeration. The arithmetic bound combines elementary binomial truncation and the order condition \(C\equiv1\bmod2\ell\); no new analytic theorem is invoked.
 
+## 7. Eliminate the last singleton-t row
+
+Continue Section 4, with \(L=t,\ H=3Cs,\ k=1,\ j\ge2,\ d\ge5,\ 3\nmid d\), \(n\equiv1\bmod4,\ n\ge5,\ r\ge23\). We have
+\[
+ 2R=3Cs-t,\qquad s=t^{j-1}+6rC,\qquad st^j=2rR^2+1.
+\]
+Substitute the first two equations into the third to obtain the exact identity
+\[
+ (2t-9rC^2)s^2=6rCst+rt^2+2. \tag{3}
+\]
+Hence \(2t>9rC^2\). If \(j\ge3\), then \(s\ge t^2\) and (3) gives
+\[
+ 0<2t-9rC^2 \le 6rC/t+r/t^2+2/t^4<1
+\]
+since \(t>(9/2)rC^2,\ C\ge2\ell+1\ge23\). Each of the three upper terms is less than \(1/3\), a contradiction. Thus **\(j=2\)** and \(s=t+6rC\).
+
+As \(t/s<1\), dividing (3) by \(s^2\) gives \(2t-9rC^2<6rC+r+1\). Together with \(s=t+6rC\) and \(C\ge23\) this yields
+\[
+ (9/2)rC^2<s<5rC^2 .
+\]
+Indeed \(s<(9/2)rC^2+9rC+(r+1)/2<5rC^2\). Using \(R=(3Cs-t)/2\) and \(t<s\) we obtain the key two-sided bound
+\[
+ 6rC^3<R<8rC^3. \tag{4}
+\]
+
+Now \(C^d=Q>(1-1/r)R^2>C^6\), so \(d\ge7\), and \(C^7\le Q<R^2<64r^2C^6\), so \(C<64r^2\). Therefore
+\[
+ r^n=R<8r(64r^2)^3=2^{21}r^7 .
+\]
+For \(n\ge13\) this is impossible, because \(r^6\ge23^6>2^{21}\). Since \(n\equiv1\bmod4\) and \(n\ge5\), only \(n=5,9\) remain.
+
+**Case n=5.** Equation (4) gives \(r^4/8<C^3<r^4/6\). If \(d\ge9\), then \(C^d\ge C^9>r^{12}/512>r^{10}>Q\), since \(r\ge23\). So \(d=7\). But cubing \(C^7=Q>(1-1/r)r^{10}\) yields
+\[
+ C^{21}>(1-1/r)^3r^{30}>r^{28},
+\]
+whereas \(C^3<r^4/6\) gives \(C^{21}<r^{28}/6^7<r^{28}\). Contradiction.
+
+**Case n=9.** Now \(C^3>r^8/8\), so \(d\ge9\) would give \(C^d\ge C^9>r^{24}/512>r^{18}>Q\). Thus \(d=7\). From \(C^{21}=Q^3<r^{54}\) and \(C^{21}>r^{56}/8^7\), we get \(r^2<8^7=2^{21}\). This bounds \(r<1449\), hence \(r=3\cdot2^v-1\) requires \(3\le v\le8\). At each of these six bases, \(Q=(r^{19}+1)/(r+1)\) fails a seventh-power test:
+
+| v | r | auxiliary modulus | Q mod modulus |
+|---:|---:|---:|---:|
+|3|23|29|18|
+|4|47|29|13|
+|5|95|29|10|
+|6|191|43|39|
+|7|383|29|9|
+|8|767|29|15|
+
+Each displayed residue is outside the set of seventh powers in the indicated finite field. The certificate checks the full list (including composite bases, which only strengthens the check). Thus the last singleton-\(t\) row is eliminated.
+
 ## Status
 
-Six of the seven unordered partitions are now excluded in this precisely specified branch: singleton 3, singleton C, singleton s, both mixed pairings, and the same-position partition. Only singleton t still needs to be excluded. These reductions rely on the previous rank-six and radical-gap hypotheses and on the signed classical theorem; they do not prove the full Erdős problem.
+**All seven unordered partitions are now excluded** in this precisely specified branch: singleton 3, singleton C, singleton s, singleton t, both mixed pairings, and the same-position partition. Consequently the entire radical-gap branch with exactly six support primes, an even start congruent to 6 modulo 8, a single odd prime at its left endpoint, and r≠3 is excluded (using the preceding rank-six reduction and the signed Ljunggren theorems). The r=3 branch, right-single-prime orientation, larger support and nonsquarefree gaps are not settled. These reductions rely on the previous rank-six and radical-gap hypotheses and on the signed classical theorem; they do not prove the full Erdős problem.
 
 The accompanying Lean proofs isolate the finite modulo-7 certificate, the orientation calculation, integer resultants, and selected inequalities. They do not claim formal verification of Ljunggren’s theorem or the full previous number-theoretic reduction.
