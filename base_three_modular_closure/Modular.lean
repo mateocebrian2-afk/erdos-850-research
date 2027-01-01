@@ -35,15 +35,34 @@ theorem mod5_product_contradiction : ∀ (q w : Fin 5),
     (q=1 ∨ q=4) → (w=2 ∨ w=3) → q*w≠4 := by decide
 
 -- Modulo 7 uses only the equality of zero positions and the gap.
-set_option maxHeartbeats 2000000 in
+theorem mod7_nonzero_gap : ∀ Q W : Fin 7,
+    Q≠0 → W≠0 → 3*Q*W+3*4≠5 := by decide
+
 theorem mod7_orientation : ∀ A U Q W : Fin 7,
     (A=3 ∨ A=5) → (U=1 ∨ U=2 ∨ U=4) →
     (3*U+1=0 → A+1=0) →
     (6*U+1=0 → 2*A+1=0) → (2*A+1=0 → 6*U+1=0) →
     (Q=0 → A+1=0) → (W=0 → 2*A+1=0) →
     3*Q*W+3*U=A → A=3 ∧ U=1 := by
-  intro A U Q W
-  fin_cases A <;> fin_cases U <;> revert Q W <;> decide
+  intro A U Q W ha hu hr hc hc' hQ hW hg
+  rcases ha with ha | ha
+  · subst A
+    rcases hu with hu | hu | hu
+    · exact ⟨rfl,hu⟩
+    · subst U
+      exact False.elim ((by decide : (6:Fin 7)*2+1≠0) (hc' (by decide)))
+    · subst U
+      exact False.elim ((by decide : (6:Fin 7)*4+1≠0) (hc' (by decide)))
+  · subst A
+    rcases hu with hu | hu | hu
+    · subst U
+      exact False.elim ((by decide : (2:Fin 7)*5+1≠0) (hc (by decide)))
+    · subst U
+      exact False.elim ((by decide : (5:Fin 7)+1≠0) (hr (by decide)))
+    · subst U
+      have hqn : Q≠0 := fun h => (by decide : (5:Fin 7)+1≠0) (hQ h)
+      have hwn : W≠0 := fun h => (by decide : (2:Fin 7)*5+1≠0) (hW h)
+      exact False.elim (mod7_nonzero_gap Q W hqn hwn hg)
 
 theorem no_a9 : (3:ℕ)^9+1=4*7*19*37 := by decide
 theorem exponent_class_a (a : ℕ) (h8 : a%8=1) (h6 : a%6=1) : a%24=1 := by omega
@@ -97,6 +116,7 @@ theorem mod13_impossible_reduced (B C s t : Fin 13) (d e x j : Fin 12)
 #print axioms mod5_center
 #print axioms mod5_odd_right
 #print axioms mod5_product_contradiction
+#print axioms mod7_nonzero_gap
 #print axioms mod7_orientation
 #print axioms no_a9
 #print axioms exponent_class_a
