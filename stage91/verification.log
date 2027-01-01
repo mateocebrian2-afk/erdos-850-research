@@ -1,0 +1,106 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Built GrowthForm90
+Built Nonzero90
+Built GrowthLocal90
+Built GrowthJoin90
+Built Balance90
+Built GrowthSign90
+Built Growth90
+Built General90
+Built Band90
+Built Height90
+Built Strip90
+Built Product91
+Built Convex91
+Built Pair91
+Built Wide91
+Built Mass91
+Built Seven91
+Built Even91
+Built Tail91
+Built Saturation91
+Built Six91
+Built Peaks91
+Built Cross91
+Built Cut91
+Built WideCut91
+Built Slope91
+Built Nine91
+Built SixTotal91
+Built Height91
+Built Power91
+Built Best91
+Built Bound91
+Built Limit91
+'Stage91.slope91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.ceiling91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.improved91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.chord91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.convexDvd91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.convexBoth91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.convex91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.upperBasePos91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.upperBaseVal91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.weightedDvd91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.weighted91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.cancel91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.square91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.common91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.high91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.subTail91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.superTail91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.superMass91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.rise91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.squareGrowth91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.cut91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.joinFour91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.even91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.growth91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.bandHeight91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.subquadratic91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.allHeights91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.charge21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.smallPrime91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.localWeighted91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.massWeighted91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.control91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.nine91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.pair91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.threePairs91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.primeExcess91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.spread91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.overSix91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.overSeven91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.peaks91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.power26Pos91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.powerFour91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.powerFive91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.split91' depends on axioms: [propext]
+'Stage91.upperDvd91' depends on axioms: [propext]
+'Stage91.sandwich91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.gap91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.adjacent91' depends on axioms: [propext]
+'Stage91.endpoints91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.excessProduct91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.mass91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.localSaturation91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.saturation91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.fullControl91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.formDvd7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.seven91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.formDvd6' depends on axioms: [propext]
+'Stage91.six91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.sixTotal91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.short91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.oneSpot91' depends on axioms: [propext]
+'Stage91.tailPartPos91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.tailPos91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.tailPartVal91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.tailWitness91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.tailDvd91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.tailBound91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.tailMass91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.wide91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.wideCut91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage91.thick91' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 22 new modules, 71 public theorems, standard axioms only.
