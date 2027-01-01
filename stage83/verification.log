@@ -1,0 +1,93 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Always rebuilt for the main results: Extremos21, Finitud850, RecoverShift63.
+Earlier dependencies: 89, reused: 86. Fresh Stage 83 modules: 25.
+Built FieldData83
+Built Engine83
+Built DataProof83
+Built Index83
+Built Factor83
+Built Frobenius83
+Built OrderLift83
+Built Gap83
+Built Sieve83
+Built RecoverShift63
+Built Reciprocity83
+Built Square83
+Built Tables83
+Built Pass83
+Built NativeOne83
+Built NativeFive83
+Built Finitud850
+Built Extremos21
+Built Normalize83
+Built Sign83
+Built Reach83
+Built Exclude83
+Built Unique83
+Built Full83
+Built Cube83
+Built Main83
+Built Exact83
+Built Close83
+'Stage83.checked83' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage83.noCubic83' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage83.noPair83' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage83.orderPlus83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.cubeIdentity83' depends on axioms: [propext, Quot.sound]
+'Stage83.cubePeriod83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.cubeExclusion83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.cubeOrderExclusion83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.dataValid83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.notSeventh83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.exact83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.exactLift83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.signedExclusion83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.noSix83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.factor83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.halfReduction83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.notFrob83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.orderObstruction83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.notPrimePower83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.cubicCharacter83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.noSixFull83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.factorGap83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.gap83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.coverage83' depends on axioms: [propext, Quot.sound]
+'Stage83.rowsSound83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.viaEmpty83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.noCubicOfCheck83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.five83' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage83.one83' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage83.reduceField83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.reduceLocal83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.normalized83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.applyCheck83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.dvdLift83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.ordLift83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.cycloVal83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.cycloLift83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.scanSuccess83' depends on axioms: [propext, Quot.sound]
+'Stage83.passSound83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.acceptSound83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.liftDigit83' depends on axioms: [propext, Quot.sound]
+'Stage83.expandSound83' depends on axioms: [propext, Quot.sound]
+'Stage83.stepSound83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.reciprocityPower83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.reciprocity83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.reciprocitySame83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.reciprocityEight83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.oddPlus83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.sign83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.square83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.powTabEq83' depends on axioms: [propext, Quot.sound]
+'Stage83.sizeG83' depends on axioms: [propext]
+'Stage83.base3_83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.base2_83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.x83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.gCast83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.g83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.sixth83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.cross83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.primitivePair83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage83.unique83' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 25 new Lean modules, 61 public theorem axiom reports, 5 with native_decide, all others standard axioms only.
