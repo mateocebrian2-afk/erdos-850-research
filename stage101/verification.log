@@ -1,0 +1,130 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Rebuilding the dependency graph from source
+Built Coprime100
+Built Filter96
+Built Approx99
+Built Split96
+Built Index99
+Built Gap95
+Built Abc95
+Built LogInput100
+Built Optimize99
+Built Criterion95
+Built Collapse95
+Built UpperSquare100
+Built Exact95
+Built Multiplier96
+Built RadicalTest95
+Built Kernel96
+Built RiseMultiplier96
+Built Residue96
+Built Scale97
+Built EvenD96
+Built Pell96
+Built ScaleDual97
+Built Inter96
+Built Odd96
+Built Block96
+Built ScaleOdd97
+Built Heavy96
+Built Threshold96
+Built ScaleCommon97
+Built Cube96
+Built GapDet98
+Built Pair97
+Built GapCommon98
+Built Span99
+Built GapRatio98
+Built GapPower98
+Built GapExact98
+Built PairDirection97
+Built SmallBase100
+Built Lift100
+Built GapReject98
+Built PairFirst97
+Built Even100
+Built EvenIndex100
+Built Stormer100
+Built GapPlus98
+Built SmallExponent101
+Built GapIndependent98
+Built GapRank98
+Built FlipElim99
+Built Center99
+Built FlipRoot99
+Built SplitGap97
+Built Weight99
+Built FlipOrder99
+Built GapHalf98
+Built Spread99
+Built LiftOne100
+Built Window99
+Built RankProduct98
+Built UpperMass100
+Built RankOdd99
+Built UpperSpread100
+Built DetJacobi99
+Built RankEquiv99
+Built RankBases99
+Built DetGcd99
+Built Count101
+Built RankNormal99
+Built RankDet99
+Built DetSign99
+Built DetPowers99
+Built DetNormal99
+Built FlipParity99
+Built DetFive99
+Built DetSquare99
+Built OddRight100
+Built FlipSmall99
+Built Orbit99
+Built Cross99
+Built Bounds100
+Built Candidates100
+Built Period100
+Built FlipGrowth100
+Built Fermat100
+Built Height100
+Built FlipFinite100
+Built FlipFactor100
+Built FlipOne100
+Built Unit100
+Built LongLift101
+Built Opposite100
+Built Direction100
+Built EvenUpper101
+Built Center101
+Built OddShort101
+Built CenterFermat101
+Built Trap101
+Built Forced101
+Built Main101
+Built TwoModuli101
+'Stage101.complement101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage101.center101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage101.smallInverse101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage101.centerNoFermat101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage101.sixPrimes101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage101.inverted101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage101.bridge101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage101.upperEven101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage101.forcedUnit101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage101.dyadicSize101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage101.precision101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage101.boundedUnit101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage101.noRelation101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage101.rankSix101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage101.escape101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage101.oddIndependence101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage101.support101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage101.oddShort101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage101.smallExponent101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage101.smallOddFactor101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage101.transfer101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage101.growth101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage101.wide101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage101.rightDecrease101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage101.independentTest101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage101.simultaneous101' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 11 new modules, 26 public theorems, standard axioms only.
