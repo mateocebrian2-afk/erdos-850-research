@@ -1,0 +1,2 @@
+'Stage72.doubleBinom72' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage72.qRootDigits72' depends on axioms: [propext, Classical.choice, Quot.sound]

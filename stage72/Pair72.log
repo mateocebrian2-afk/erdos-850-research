@@ -1,0 +1,9 @@
+'Stage72.commonOrder72' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage72.pairCoverage72' depends on axioms: [propext, Quot.sound]
+'Stage72.simultaneous72' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage72.pairCounts72' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Stage72.forcedBoth72' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
