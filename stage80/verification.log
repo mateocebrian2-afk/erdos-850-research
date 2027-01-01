@@ -1,0 +1,114 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Reproduced Plans80.lean byte for byte.
+Reproduced FinePlans80.lean byte for byte.
+Reproduced pairs80.csv byte for byte.
+Reproduced triples80.csv byte for byte.
+v=0 maximum cost <= 9476788/10000000 at b=6, u=281, simple
+v=31 maximum cost <= 9971770/10000000 at b=228, u=5, normalized
+v=100 maximum cost <= 9976375/10000000 at b=72, u=15, normalized
+v=1000 maximum cost <= 9985683/10000000 at b=6, u=187, normalized
+364 pairs, 10213 triples. All rational checks passed.
+Earlier dependencies: 98, reused: 98. Fresh Stage 80 modules: 28.
+Built Bounds80
+Built Cost80
+Built Newton80
+Built PairDef80
+Built Ratio80
+Built Root80
+Built Split80
+Built Weights80
+Built Dominant80
+Built Energy80
+Built Pair80
+Built Plan80
+Built Techo80
+Built Close80
+Built FinePlans80
+Built Obstruction80
+Built Plans80
+Built Transfer80
+Built Infinite80
+Built Shift80
+Built Local80
+Built Range80
+Built Caps80
+Built Binary80
+Built Finer80
+Built Candidates80
+Built Outer80
+Built Triples80
+'Stage80.binaryFromShift80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.binary80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.candidateLength80' depends on axioms: [propext, Quot.sound]
+'Stage80.candidateNodup80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.candidateGridMem80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.candidateMem80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.candidateU80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.candidateFamily80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.limits80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.close80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.deep80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.cost80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.pair_ne_sharp80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.pair_ne_general80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.pair_ne80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.budget80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.energy80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.plan940v31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.plan940v1000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.plan1040v31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.plan1040v1000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.plan1080v31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.plan1080v1000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.plan1110v31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.plan1110v1000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.finer80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.large80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.plan80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.growth80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.localCoarse80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.twentySeven80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.residue80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.col80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.obstruction80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.smallDegree80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.outer80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.multiplier80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.pairBlocks80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.pairSupport80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.pairDiv80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.pairSizeExact80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.pairSize80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.rationalPlan80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.plan450v31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.plan864v31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.plan864v1000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.plan900v31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.plan900v1000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.plan970v31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.plan1000v31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.plan1000v1000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.plan1128v31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.plan1128v1000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.plan1170v31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.plan1170v1000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.plan1248v31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.plan1248v1000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.localHeight80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.starting80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.coeff_ne80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.ratioSharp80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.ratio80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.root80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.shiftW80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.shift80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.split80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.tiny80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.techo80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.noPlan80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.forced80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.tripleFamily80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage80.sixThree80' depends on axioms: [propext]
+'Stage80.tripleLength80' depends on axioms: [propext, Quot.sound]
+'Stage80.weights80' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 28 new Lean modules, 74 public theorem axiom reports, standard axioms only.
