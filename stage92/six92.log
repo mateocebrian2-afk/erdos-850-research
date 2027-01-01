@@ -1,0 +1,6 @@
+j-i=-2  heights=121  pairs=1297
+j-i=-1  heights=121  pairs=373
+j-i=+0  heights=121  pairs=27012
+j-i=+1  heights=122  pairs=447
+j-i=+2  heights=121  pairs=1491
+PASS  heights=606  pairs=30620  neighbor tests=61240  survivors=0
