@@ -1,0 +1,157 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Rebuilding the dependency graph from source
+Built Coprime100
+Built Filter96
+Built Approx99
+Built Split96
+Built Index99
+Built Gap95
+Built Abc95
+Built LogInput100
+Built Optimize99
+Built Criterion95
+Built Collapse95
+Built UpperSquare100
+Built Exact95
+Built Multiplier96
+Built RadicalTest95
+Built Kernel96
+Built RiseMultiplier96
+Built Scale97
+Built Pell96
+Built EvenD96
+Built Residue96
+Built ScaleDual97
+Built Inter96
+Built Odd96
+Built Block96
+Built ScaleOdd97
+Built Heavy96
+Built ScaleCommon97
+Built Threshold96
+Built GapDet98
+Built Cube96
+Built GapCommon98
+Built Pair97
+Built GapRatio98
+Built Span99
+Built GapPower98
+Built GapExact98
+Built PairDirection97
+Built GapReject98
+Built SmallBase100
+Built Lift100
+Built PairFirst97
+Built Even100
+Built Stormer100
+Built EvenIndex100
+Built GapPlus98
+Built GapIndependent98
+Built GapRank98
+Built FlipElim99
+Built Center99
+Built FlipRoot99
+Built Weight99
+Built FlipOrder99
+Built GapHalf98
+Built SplitGap97
+Built Spread99
+Built LiftOne100
+Built RankProduct98
+Built Window99
+Built RankOdd99
+Built UpperMass100
+Built UpperSpread100
+Built DetJacobi99
+Built RankEquiv99
+Built UpperWindow100
+Built RankBases99
+Built DetGcd99
+Built RankNormal99
+Built RankDet99
+Built DetSign99
+Built DetPowers99
+Built DetNormal99
+Built FlipParity99
+Built DetFive99
+Built DetSquare99
+Built OddRight100
+Built FlipSmall99
+Built Orbit99
+Built Cross99
+Built Bounds100
+Built Candidates100
+Built Period100
+Built Fermat100
+Built FlipGrowth100
+Built Height100
+Built FlipFinite100
+Built FlipFactor100
+Built FlipOne100
+Built Unit100
+Built Opposite100
+Built Direction100
+Built Align100
+Built Main100
+'Stage100.aligned100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.nearPower100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.detGap100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.candidates100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.ribetCoprime100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.ribetProducts100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.oddStep100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.direction100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.even100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.evenReduction100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.evenIndex100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.fermat100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.mersenneBound100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.mersenneNoComposite100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.smallMersenne100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.sizeEst100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.compositeEst100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.noOne100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.growth100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.height100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.minusPeriod100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.plusPeriod100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.minusIndex100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.plusIndex100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.minusLift100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.plusLift100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.plusVal100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.liftOne100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.logInput100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.endpointRank100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.endpointEscape100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.remaining100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.oddRight100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.valPlus100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.oppositeLeft100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.oppositeRight100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.periodLeft100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.periodRight100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.exactPeriods100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.valOne100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.valPair100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.valMinus100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.smallBase100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.fourDiv100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.stormerReduction100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.stormerIndex100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.noUnitLeft100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.unitIndices100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.upperOriented100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.massCancel100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.upperMass100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.massPow100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.widthPow100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.fractionStep100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.spreadStep100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.optimizeSquare100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.windowStep100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.windowBound100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.upperCap100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.powerBound100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage100.powerEscape100' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 27 new modules, 61 public theorems, standard axioms only.
