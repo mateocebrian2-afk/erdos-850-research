@@ -1,0 +1,7 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'Stage84.chooseShift84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.localWitness84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.barrier84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.evenWitness84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.oddWitness84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage84.arbitraryModulus84' depends on axioms: [propext, Classical.choice, Quot.sound]
