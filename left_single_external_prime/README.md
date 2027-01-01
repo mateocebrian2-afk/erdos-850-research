@@ -7,7 +7,7 @@ Continuation of [PR 206](../odd_multiplier_left_single/README.md). Let \(D=|Y-X|
 \]
 with odd \(a,b\), \(u,v\ge2\), \(r\equiv3\bmod4\). The two centers have exactly the primes s,t. All five primes \(r,P,Q,s,t\) are distinct and odd. The result of PR 206 shows that the center residues are 1 and 7 or both 7 modulo 8, so 3 cannot be in the center.
 
-**Theorem.** In this entire support pattern, for every odd m, a matching pair must have \(r\ne3\) and a prime divisor of \(D\) outside \(R_0\). Moreover, if \(a>1\), this external prime must include **5**. Thus arbitrary odd m supported only on \(R_0\) are completely excluded for the left-single branch. There is no height restriction on starts, exponents, m, or support primes.
+**Theorem.** In this entire support pattern, for every odd m, a matching pair must have \(r\ne3\) and a prime divisor of \(D\) outside \(R_0\). Moreover, **5 is always such an external prime**, including when \(a=1\). Thus arbitrary odd m supported only on \(R_0\) are completely excluded for the left-single branch. There is no height restriction on starts, exponents, m, or support primes.
 
 ## 1. Completely eliminate r=3, without any restriction on the odd multiplier
 
@@ -37,9 +37,33 @@ have the same nonzero quadratic character modulo 5, whereas 1 and 2 have opposit
 
 If \(a>1\), C cannot equal 5, since \(2a=\operatorname{ord}_C(r)\mid C-1\) and \(a\ge3\). None of the other support primes can be 5 either: r is 3 modulo 4, P is 3, and the center residues are 1 or 7 modulo 8. Therefore 5 necessarily divides m and lies outside \(R_0\), on the whole a>1 branch, without any assumption about other factors of m.
 
-## 3. Complete the no-external-prime branch
+## 3. Stronger obstruction: the odd right part at Y cannot be square
 
-Assume every prime of m belongs to \(R_0\), equivalently \(\operatorname{rad}(D)=R_0\). Section 1 excludes r=3. Section 2 then forces \(C=5\) and \(a=1\). By PR 206, absence of an external prime for \(r\ne3\) forces \(X<Y\) and \(a\ge b\). Since b is positive we have \(b=1\). Thus
+This eliminates the need for the no-external-prime assumption in the conclusion of Section 2.
+
+Suppose \(2^u r^b+1=z^2\). The odd integer z is greater than one, and
+\[
+ (z-1)(z+1)=2^u r^b.
+\]
+As in the square-center theorem of PR 206, the two factors have gcd 2, one has 2-adic valuation one, the other \(u-1\); in particular \(u\ge3\). If r occurred in the higher-valuation factor, the other factor would equal 2, forcing z=3 and the higher factor equal to 4, contradiction. Consequently the factors are \(2r^b,2^{u-1}\), giving
+\[
+ r^b=2^{u-2}\pm1.
+\]
+For b odd and greater than one, neither \(r^b-1\) nor \(r^b+1\) is a power of two, because the corresponding odd geometric or alternating geometric sum is greater than one. Therefore \(b=1\). In the surviving \(r\ne3\) branch, u is even, so \(u\ge4\). Because \(r\equiv3\bmod4\), the minus sign is mandatory:
+\[
+ r=2^{u-2}-1.
+\]
+But \(u-2\) is even, so 3 divides r. This contradicts \(r\ne3\).
+
+Thus the odd right part of Y is **not a square**. As \(u\ge3\), it is 1 modulo 8. The support at this endpoint is \(\{3,C\}\). If \(C\equiv5\) or \(7\bmod8\), then the two independent nonidentity residues 3 and C in the order-two group of units modulo 8 could produce 1 only with both exponents even. This would give a square, contradiction. Hence **\(C\equiv1\) or \(3\bmod8\)**, in particular \(C\ne5\). Together with Section 2 and PR 206, this proves that 5 cannot be a support prime anywhere but must divide D. Equivalently:
+\[
+ \boxed{5\mid m,\qquad 5\nmid R_0.}
+\]
+This holds for every odd m, every left-single six-prime match, and all positive exponents, with no bound or assumption on the other prime factors of m. The entire no-external-prime branch is immediately impossible. Even any multiplier coprime to 5 is impossible.
+
+## 4. Independent structural cross-check of the no-external-prime branch
+
+For comparison, here is the original primitive-factor count argument, which independently rules out the no-external-prime branch from Sections 1–2 and PR 206 without using Section 3. Assume every prime of m belongs to \(R_0\), equivalently \(\operatorname{rad}(D)=R_0\). Section 1 excludes r=3. Section 2 then forces \(C=5\) and \(a=1\). By PR 206, absence of an external prime for \(r\ne3\) forces \(X<Y\) and \(a\ge b\). Since b is positive we have \(b=1\). Thus
 \[
  D=2r(2^u-1),\qquad \operatorname{rad}(2^u-1)\in
  \{3\cdot5st,\ 3\cdot5str\}.
@@ -67,4 +91,4 @@ The entire stated no-external-prime pattern is therefore impossible. Equivalentl
 
 ## Verification and dependencies
 
-The proof uses the earlier rank-six support pattern and reciprocity, the non-square center theorem and orientation lemma of PR 206, the classical primitive-divisor theorem, and the residue and finite arithmetic lemmas. Lean checks the exact modular obstruction, the abstract field reduction, the divisor-budget split, and final finite arithmetic. We do not present the entire theorem (especially Zsigmondy and the earlier rank-six reduction) as kernel-formalized. The independent residue audit enumerates all masks modulo 5 and the abstract divisor-budget cases. Human peer review and priority assessment remain pending.
+The stronger result uses the earlier rank-six support pattern and reciprocity, the non-square center theorem of PR 206, the classical primitive-divisor theorem for the base-three elimination, and the elementary factorization and residue lemmas. The orientation lemma and additional primitive-count use in Section 4 are only needed for the independent cross-check. Lean checks the exact modular obstruction, the abstract field reduction, the divisor-budget split, and final finite arithmetic. We do not present the entire theorem (especially Zsigmondy and the earlier rank-six reduction) as kernel-formalized. The independent residue audit enumerates all masks modulo 5 and the abstract divisor-budget cases. Human peer review and priority assessment remain pending.
