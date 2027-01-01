@@ -1,0 +1,2 @@
+E=5   118060 <= k <= 5873449   1073742 <= m <= 7573500
+PASS  upper cofactors=5755390  pairs=20441221  neighbor tests=40882442  survivors=0
