@@ -107,6 +107,41 @@ theorem minus_one_from_odd_exponent {F : Type*} [Field F]
     (hm : (-1:F)≠1) : False := by
   exact odd_power_not_minus_one x c k h1 hm h2
 
+-- Additional b=2 closure: the two square classes modulo 5.
+theorem b2_NR_times_R_not_one : ∀ A B : Fin 5,
+    (A=2 ∨ A=3) → (B=1 ∨ B=4) → A*B≠1 := by decide
+
+theorem b2_NR_times_NR_not_two : ∀ A B : Fin 5,
+    (A=2 ∨ A=3) → (B=2 ∨ B=3) → A*B≠2 := by decide
+
+theorem b2_C_residue (r C k : ℤ)
+    (hr : r=16*k+1) (hC : r+1=2*C) : C%8=1 := by omega
+
+theorem b2_v_two (v : ℕ) (r : Fin 8) (a : ℕ)
+    (hv : 2≤v) (h : (2:Fin 8)^v*r^a=4) : v=2 := by
+  by_contra hn
+  have H : 3≤v := by omega
+  obtain ⟨k,hk⟩ : ∃ k : ℕ, v=3+k := ⟨v-3, by omega⟩
+  rw [hk,pow_add] at h
+  have z : (2:Fin 8)^3=0 := by decide
+  rw [z,zero_mul,zero_mul] at h
+  contradiction
+
+theorem b2_Z_factors (Z W E : ℤ)
+    (h1 : Z-1=2*W) (h2 : Z+1=2*E) : E-1=W := by omega
+
+theorem b2_C_five (C : ℕ) (hC : Nat.Prime C) (h : C∣5) : C=5 := by
+  rcases (Nat.dvd_prime (by norm_num : Nat.Prime 5)).mp h with h | h
+  · rw [h] at hC
+    exact (by norm_num : ¬Nat.Prime 1) hC |>.elim
+  · exact h
+
+#print axioms b2_NR_times_R_not_one
+#print axioms b2_NR_times_NR_not_two
+#print axioms b2_C_residue
+#print axioms b2_v_two
+#print axioms b2_Z_factors
+#print axioms b2_C_five
 #print axioms right_avoid_five
 #print axioms square_mask
 #print axioms right_same_class_table
