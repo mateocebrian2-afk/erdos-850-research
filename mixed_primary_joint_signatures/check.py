@@ -310,6 +310,67 @@ def find_strict(limit=12000):
     print("strict search: structural centers tested",tried,"local survivors",survived,"no strict witness found",flush=True)
     return None
 
+
+def audit_strict1725():
+    """Independent enumeration in multiplicative residues, no log/Smith code."""
+    N=1725;S=((2,431),(3,5,23),(2,863));qset=(127,109,67,73)
+    mask=((0,0),(1,1,1),(1,1));U=set(p for pos in S for p in pos)
+    assert all(prod(p**e for p,e in zip(pos,ex))==N+i-1
+               for i,(pos,ex) in enumerate(zip(S,((2,1),(1,2,1),(1,1)))))
+    def part(q,r):
+        ph=1
+        while (q-1)%(ph*r)==0:ph*=r
+        return (q-1)//ph
+    def proj(p,q,r):return pow(p,part(q,r),q)
+    ks=[(r,i) for r in (2,3) for i in range(3)]
+    imgs={}
+    for r,i in ks:
+        mod=8 if r==2 else 27
+        # The maximum primary depth (support and external) is exactly bounded.
+        for q in set(qset)|(U-set(S[i])):
+            assert mod%((q-1)//part(q,r))==0
+        allowed=set()
+        for z in product(range(mod),repeat=len(S[i])):
+            if r==2 and tuple(x%2 for x in z)!=mask[i]:continue
+            if any(prod(pow(proj(p,q,r),a,q) for p,a in zip(S[i],z))%q!=1
+                   for q in U-set(S[i]) if q>2):continue
+            allowed.add(tuple(prod(pow(proj(p,q,r),a,q) for p,a in zip(S[i],z))%q
+                              for q in qset))
+        imgs[r,i]=allowed
+    # Compute full subgroup directly by repeated multiplication (no orders/logs).
+    def subgroup(ps,q):
+        H={1};queue=[1]
+        for x in queue:
+            for p in ps:
+                a=x*p%q
+                if a not in H:H.add(a);queue.append(a)
+        return H
+    opts=[]
+    for j,q in enumerate(qset):
+        raw=[subgroup(pos,q) for pos in S]
+        # Omitted prime factor components: 7 at 127, 11 at 67;
+        # 109 and 73 have no omitted factors.
+        omitted=7 if q==127 else 11 if q==67 else 1
+        e=(q-1)//omitted
+        raw_proj=[{pow(a,e,q) for a in H} for H in raw]
+        tab=set()
+        for m in range(2,q-1):
+            t=[(m+i-1)*pow(N+i-1,-1,q)%q for i in range(3)]
+            if any(pow(t[i],e,q) not in raw_proj[i] for i in range(3)):continue
+            sig=tuple(proj(t[i],q,r) for r,i in ks)
+            if all(sig[k] in {v[j] for v in imgs[key]} for k,key in enumerate(ks)):
+                tab.add(sig)
+        opts.append(sorted(tab))
+    assert list(map(len,opts))==[6,7,8,10]
+    hits=[0,0,0]
+    for v in product(*opts):
+        p=[all(tuple(t[k] for t in v) in imgs[key] for k,key in enumerate(ks) if key[0]==r)
+           for r in (2,3)]
+        hits[0]+=p[0];hits[1]+=p[1];hits[2]+=all(p)
+    assert hits[0]>0 and hits[1]>0 and hits[2]==0
+    print("INDEPENDENT RANK-SIX 1725", "local counts",list(map(len,opts)),
+          "image sizes",[len(imgs[k]) for k in ks],"primary and joint hits",hits,flush=True)
+
 def audit_cutoffs():
     # The character bound from PR273 applies with d=gcd(L,q-1), for
     # any integer L. It is uniform in the three prescribed labels.
@@ -323,6 +384,7 @@ def audit_cutoffs():
 def main():
     audit()
     audit_cutoffs()
+    audit_strict1725()
     hard=rel.hard;hard.verify_supports()
     s=lift.spf(10000)
     for n in (415,6769,799):
