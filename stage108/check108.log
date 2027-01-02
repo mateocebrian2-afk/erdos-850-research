@@ -1,0 +1,11 @@
+X=8 T=34 y=8575 rank=5 L=1 outside prime=5
+X=9 T=38 y=13688 rank=5 L=39 outside prime=13
+X=12 T=40754 y=34966943 rank=6 L=57 outside prime=5
+X=9 T=4619 y=1662848 rank=6 L=3 outside prime=7
+central cubic 47616
+central square 71424
+cofactor criterion 783
+cofactor criterion with L>1 783
+dependent 188
+dependent outside Y=X^5 2
+PASS
