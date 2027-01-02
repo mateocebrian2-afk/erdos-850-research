@@ -103,6 +103,22 @@ All cases contradict the assumption, establishing (4) for pure powers of 2 too.
 
 **Corollary: without any external prime, every b=1 survivor with odd a≥3 must have \(\gcd(v,a-1)=2\).** Indeed no external primes implies no external 5, so (3) forces \(\tau(g)\le3\), i.e. g=2 or 4. Equation (4) rules out g=4. More generally the lower bounds constrain the number of external primes by the divisor count and dyadic exponent of g.
 
+## 4. In the remaining g=2 case, a pure gap factor cannot be a center prime power
+
+Let \(g=2\), \(Z=2^w r^\eta\), so \(\gcd(w,\eta)=1\) and \(v=2w,\ a=2\eta+1\). Suppose one of \(Z-1,Z+1\) is a power \(p^c\) of a **supporting** prime. Both factors exceed \(2r-1\), as the only possible equality at \(Z-1\) is \(w=\eta=1\) (the forbidden resonance \(a=3,v=2\)). Thus c>1. Also c must be odd: \(Z+1\) is not square by section 3; if \(Z-1\) is square then w=1 and \(\eta=1,2\) by Cohn. These yield respectively the forbidden resonance or \(E=2\), already excluded. Hence \(c\ge3\) odd.
+
+If \(Z-1=p^c\), then \(p^c+1=2^w r^\eta\). Bang–Zsigmondy for orders \(2d\) with \(d>1\) dividing c forces c prime and \(p+1\) a power of 2 (all such primitive primes must be r, distinct from prime divisors of \(p+1\)). The odd-c quotient is odd, so \(p+1=2^w\) exactly. Thus \(p=2^w-1\) is a Mersenne prime and \(w\ge2\). If p were a center prime, \(2r\equiv1\bmod p\) and \(Z\equiv1\bmod p\) give \(2^\eta Z\equiv2^w\equiv1\bmod p\), whence \(2^\eta\equiv1\bmod p\). The order of 2 modulo \(p=2^w-1\) is w (no smaller positive exponent can give 1 by size); contradiction to \(\gcd(w,\eta)=1\).
+
+If \(Z+1=p^c\), the same primitive-divisor argument for \(p^c-1\) forces c prime and \(p-1=2^w\). Thus p is a Fermat prime. If p were center, \(2^\eta Z\equiv2^w\equiv-1\bmod p\) and \(Z\equiv-1\) again imply \(2^\eta\equiv1\bmod p\). The order of 2 modulo this Fermat prime is \(2w\) (w is a power of 2, and \(2^w=-1\)). This contradicts coprimality for w≥2. For w=1, p=3 and \(\eta\) must be even. Then
+\[
+ r^\eta=(3^c-1)/2
+\]
+is a square. The signed Ljunggren square theorem ([original Sats 1](https://msleziak.com/temp/Ljunggren.pdf#page=1)) forces c=5 and \(r^{\eta/2}=11\), contrary to r≥61.
+
+**Thus every pure gap factor supported on a common prime is a left prime.** More precisely its base is Mersenne for \(Z-1\), or Fermat for \(Z+1\), with \(p+1=2^w\) or \(p-1=2^w\) respectively. No supporting center prime can by itself occupy either factor.
+
+In the no-external-prime case both factors together have exactly four distinct support primes. Hence either both are two-prime products, or one is a pure left prime and the other contains the three remaining primes (both centers and the second left prime). In particular when 3 and 5 are both on the left, a pure factor would require \(p=3\) or 5 and \(w=2\), so \(v=4\). For all \(v>4\) in that subcase both gap factors must have exactly two distinct support primes. These are unbounded reductions, not exclusion of the remaining two-factor configurations.
+
 ## Scope
 
 All conclusions are unconditional in m's size. They concern only the specified right-singleton rank-six branch (b=1, odd m). Cited classical results (Bang–Zsigmondy, Størmer/Cohn, Lebesgue) and earlier elementary reductions are written arguments, not claimed fully formalized in Lean. In particular the remaining no-external-prime case with odd a≥3, g=2, and the general external-prime branches are still open. The next target is g=2, where the actual gap splits into two coprime factors, together with the exact valuation comparison at 3 and 5 above.
