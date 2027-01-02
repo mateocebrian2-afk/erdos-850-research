@@ -53,7 +53,23 @@ def screen(mode):
     assert (ct[2],ct[3])==final
     assert len({(z[0],z[1]) for z in data})==unique
     print(mode,"AFTER SIEVE",len(data),dict(ct),"unique",unique,flush=True)
-    return data
+    # A certified central prime p satisfies 2G<=C*K<=(p+1)*K,
+    # and K<T*H<10^17*T^4.  Use only a lower bound for G.
+    rem=[]
+    for z in data:
+        u,c,base,k,L,U,N,F,known=z
+        m=max(3,u-k) if base==2 else u
+        n=max(1,c-k) if base==3 else c
+        G0=2**m*3**n
+        t=(2**u*3**c).bit_length()
+        bad=[p for p,e in known if 2*G0>=(p+1)*10**17*t**4]
+        if bad:
+            print("CENTRAL LIFT EXCLUSION",tuple(z[:4]),"prime",bad[0],flush=True)
+        else:rem.append(z)
+    expected=181 if mode=="medium" else 318
+    assert len(rem)==expected
+    print(mode,"CENTRAL LIFT REMAINING",len(rem),flush=True)
+    return rem
 
 if __name__=="__main__":
     mode=sys.argv[1]
