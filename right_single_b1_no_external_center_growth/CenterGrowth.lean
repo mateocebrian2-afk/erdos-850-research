@@ -147,21 +147,13 @@ theorem m_fifteen_square_identity (P Q B D A C : ℤ) :
     (15*(3^2*B^2)*(5^2*D^2)*P*Q*A^2*C^2) =
        (45*B^2*A^2)*(75*D^2*C^2)*P*Q := by ring
 
-theorem W_minus_P_mod16 (W : Fin 16) (h : W+1=14) :
-    W-1=12 := by
-  fin_cases W <;> decide
+theorem W_minus_P_mod16 : ∀ W : Fin 16, W+1=14 → W-1=12 := by decide
 
-theorem W_plus_Q_mod16 (W : Fin 16) (h : W-1=2) :
-    W+1=4 := by
-  fin_cases W <;> decide
+theorem W_plus_Q_mod16 : ∀ W : Fin 16, W-1=2 → W+1=4 := by decide
 
-theorem W_P_orientation (W : Fin 16) (h : W-1=14) :
-    W+1=0 := by
-  fin_cases W <;> decide
+theorem W_P_orientation : ∀ W : Fin 16, W-1=14 → W+1=0 := by decide
 
-theorem W_Q_orientation (W : Fin 16) (h : W+1=2) :
-    W-1=0 := by
-  fin_cases W <;> decide
+theorem W_Q_orientation : ∀ W : Fin 16, W+1=2 → W-1=0 := by decide
 
 #print axioms pow_period
 #print axioms mersenne_mod5
