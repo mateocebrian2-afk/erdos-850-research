@@ -1,0 +1,34 @@
+name: Odd-order determinant cutoff
+on:
+  push:
+    branches: [research/odd-order-determinant-cutoff]
+    paths: ['odd_order_determinant_cutoff/**','.github/workflows/odd-order-determinant-cutoff.yml']
+  pull_request:
+    paths: ['odd_order_determinant_cutoff/**','.github/workflows/odd-order-determinant-cutoff.yml']
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 -m pip install sympy==1.14.0
+          python3 -u odd_order_determinant_cutoff/check.py
+      - run: |
+          curl -L --fail -o /tmp/lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.36.0/lean-4.36.0-linux.tar.zst
+          tar --zstd -xf /tmp/lean.tar.zst -C /tmp
+          echo /tmp/lean-4.36.0-linux/bin >> "$GITHUB_PATH"
+          git clone --depth 1 --branch v4.36.0 https://github.com/leanprover-community/mathlib4.git /tmp/mathlib
+      - run: |
+          cd /tmp/mathlib
+          lake exe cache get Mathlib/Tactic.lean
+          export LEAN_PATH="$(lake env printenv LEAN_PATH)"
+          cd "$GITHUB_WORKSPACE"
+          set -o pipefail
+          lean odd_order_determinant_cutoff/Cutoff.lean | tee /tmp/log
+          if grep -E 'sorryAx|trustCompiler' /tmp/log; then exit 1; fi
+  certified-factors:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends pari-gp
+      - run: python3 -u odd_order_determinant_cutoff/check.py --gp
