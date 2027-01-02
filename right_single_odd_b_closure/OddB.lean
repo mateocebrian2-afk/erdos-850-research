@@ -224,8 +224,8 @@ theorem mersenne_127 :
 
 
 -- Left singleton: r^a = 1 or 3 modulo5, and (r+1)F = r^a+1.
-theorem left_odd_a_mod5 : ∀ r F : Fin 5, ∀ a : Fin 4,
-    (r.val=1 ∨ r.val=2 ∨ r.val=3) → a.val%2=1 →
+theorem left_odd_a_mod5 : ∀ r F a : Fin 5,
+    (r.val=1 ∨ r.val=2 ∨ r.val=3) → (a.val=1 ∨ a.val=3) →
     (r.val^a.val%5=1 ∨ r.val^a.val%5=3) →
     ((r.val+1)*F.val)%5=(r.val^a.val+1)%5 →
     (r.val=1 → F.val=1) ∧
