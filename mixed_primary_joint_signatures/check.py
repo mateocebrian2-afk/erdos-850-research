@@ -234,8 +234,20 @@ def run_support(N,S,rs,limit):
             first={"mask":mask,"kind":typ,"q":qs,"arc_removed":removed}
     return {"N":N,"r":rs,"masks":len(masks),**co,"first_joint":first}
 
+
+def audit_cutoffs():
+    # The character bound from PR273 applies with d=gcd(L,q-1), for
+    # any integer L. It is uniform in the three prescribed labels.
+    for d,Q in ((6,84386),(10,2567202),(15,34247702),(30,2540368802),(210,336561113095202)):
+        E=2*(d-1)*(d*d-d-1);K=4*d*d-1
+        assert Q>K and (Q-K)**2>E*E*Q
+        assert Q-1>K and (Q-1-K)**2<=E*E*(Q-1)
+        assert 2*(Q-K)>E*E
+    print("mixed truncated character cutoffs: five exact audits",flush=True)
+
 def main():
     audit()
+    audit_cutoffs()
     hard=rel.hard;hard.verify_supports()
     s=lift.spf(10000)
     for n in (415,6769,799):
