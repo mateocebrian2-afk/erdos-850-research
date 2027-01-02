@@ -8,7 +8,7 @@ theorem low_high_residue :
     ∀ x : Fin 4,
       (4*(2*x.val+1)+7)%8=3 ∧ (4*(2*x.val+1)+1)%8=5 := by decide
 
-def good8 (n : ℕ) : Prop := n%8=1 ∨ n%8=7
+abbrev good8 (n : ℕ) : Prop := n%8=1 ∨ n%8=7
 theorem even_root_divisible8 :
     ∀ r : Fin 4, good8 (2*r.val+7) → good8 (2*r.val+1) → r.val=0 := by decide
 
@@ -27,14 +27,14 @@ theorem root_288_forbidden : (288:ℕ)-1=7*41 := by decide
 theorem root_48_center :
     2*(48:ℕ)^2-1=17*271 ∧ Nat.Prime 17 ∧ Nat.Prime 271 := by decide
 theorem root_48_other_half :
-    (48:ℕ)^2/2-1=1151 ∧ Nat.Prime 1151 := by decide
+    (48:ℕ)^2/2-1=1151 ∧ Nat.Prime 1151 := by norm_num
 theorem lower_prime_candidates :
     (17:ℕ)+1=18 ∧ (271:ℕ)+1=272 ∧ 18%8≠0 ∧ 272=16*17 := by decide
 
 -- A rank-one binary cross-Legendre matrix has a unique nonzero
 -- kernel vector on both sides. If the two absolute nonzero masks
 -- can differ on either side, the cross matrix must be zero.
-def inKer (a b c d : ℕ) (x : Fin 4) : Prop :=
+abbrev inKer (a b c d : ℕ) (x : Fin 4) : Prop :=
   (a*(x.val%2)+b*(x.val/2))%2=0 ∧
   (c*(x.val%2)+d*(x.val/2))%2=0
 
