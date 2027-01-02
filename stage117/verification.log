@@ -1,0 +1,134 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Rebuilding Stage 117 with earlier stages on LEAN_PATH
+Built CrtFamily117
+Built DigitAnchor117
+Built Depth117
+Built LinearRank117
+Built ModelFamily117
+Built SupportAnchor117
+Built SplitAnchor117
+Built SupportRank117
+Built Neutral117
+Built ShadowFamily117
+Built CountRank117
+Built SupportLock117
+Built CompareAnchor117
+Built Correct117
+Built ColumnRank117
+Built TableLock117
+Built LiftFamily117
+Built ChoiceAnchor117
+Built ProgressFamily117
+Built Row117
+Built LayerRank117
+Built PrimeRank117
+Built DerivAnchor117
+Built RejectLock117
+Built LocalFamily117
+Built MixLock117
+Built FourAnchor117
+Built StepAnchor117
+Built MainLock117
+Built FinalFamily117
+Built MainRank117
+Built HenselAnchor117
+Built ProjectLock117
+Built JointRank117
+Built ShiftAnchor117
+Built ConcreteFamily117
+Built Advance117
+Built ExactRank117
+Built ExampleLock117
+Built Step117
+Built AttachRank117
+Built Grow117
+Built SurviveRank117
+Built Finite117
+Built Regular117
+Built Decision117
+Built Adjoin117
+Built Minimal117
+Built Mixed117
+Built Main117
+'Stage117.adjoin117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.advance117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.attachRank117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.choiceAnchor117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.columnHitRank117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.rowAnchor117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.exampleFamily117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.correct117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.vanish117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.countRank117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.crtFamily117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.bounded117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.decision117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.depthSpec117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.rateSpec117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.taylorAnchor117' depends on axioms: [propext]
+'Stage117.smallAnchor117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.derivAnchor117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.digitAnchor117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.scaleAnchor117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.positiveRank117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.exactRank117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.exampleLock117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.mainFamily117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.finite117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.fourAnchor117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.grow117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.finiteRoot117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.henselAnchor117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.jointRank117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.layerRank117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.powerFamily117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.baseFamily117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.actualFamily117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.splitRank117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.linearRank117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.projectedFamily117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.main117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.global117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.layerLock117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.excludeLock117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.mainRank117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.minimal117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.mixLock117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.mixed117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.regularTest117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.supportFamily117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.polyFamily117' depends on axioms: [propext]
+'Stage117.reduceFamily117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.supportedOff117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.neutral117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.extend117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.primeRank117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.crtRank117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.sufficientFamily117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.progressionFamily117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.projectLock117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.cancelFull117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.regularLift117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.rejectLock117' depends on axioms: [propext, Quot.sound]
+'Stage117.row117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.rejectFamily117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.layerFamily117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.excludeFamily117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.shiftAnchor117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.powerAnchor117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.compareAnchor117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.four117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.step117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.stepAnchor117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.supportAnchor117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.polyAnchor117' depends on axioms: [propext]
+'Stage117.unitAnchor117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.supportLock117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.centerLock117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.supportRank117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.stableRank117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.surviveRank117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage117.cycleLock117' depends on axioms: [propext]
+'Stage117.cycleCenter117' depends on axioms: [propext]
+'Stage117.tableLock117' depends on axioms: [propext]
+PASS. 50 new modules, 81 public theorems, 0 with compiler trust.
