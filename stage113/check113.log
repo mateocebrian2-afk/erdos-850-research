@@ -1,0 +1,14 @@
+level   1    bit lengths of k,e,f = 150, 116, 111
+level   2    bit lengths of k,e,f = 150, 116, 111
+level   3    bit lengths of k,e,f = 164, 128, 123
+level   6    bit lengths of k,e,f = 294, 236, 222
+level  12    bit lengths of k,e,f = 554, 450, 424
+level  24    bit lengths of k,e,f = 1072, 881, 826
+level  48    bit lengths of k,e,f = 2111, 1743, 1630
+level  96    bit lengths of k,e,f = 4187, 3466, 3240
+all 144 mixed exponent classes checked
+coprime reconstruction tests 610787, exact 2138, partial nontrivial failures 319544
+equality at the strict LH boundary with nonzero error 3592
+first subprogression example p=60521, u=332865, m=5201, D**40 mod 121=89
+subprogression cases with prime p and squarefree m for 0 <= j < 1000: 117
+PASS

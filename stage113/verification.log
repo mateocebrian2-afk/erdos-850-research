@@ -1,0 +1,76 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Rebuilding Stage 113 with earlier stages on LEAN_PATH
+Built DigitProbe113
+Built Join113
+Built CoreSlow113
+Built Model113
+Built PairProbe113
+Built LucasDual113
+Built PowersProbe113
+Built Recover113
+Built LiftSlow113
+Built TransferDual113
+Built Main113
+Built AllProbe113
+Built GapDual113
+Built MainSlow113
+Built Size113
+Built Transfer113
+Built Local113
+Built MainDual113
+Built Height113
+Built FiniteDual113
+Built ExactSlow113
+Built Block113
+Built Finite113
+Built Coupled113
+Built Family113
+Built Contrast113
+'Stage113.allProbe113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.mod13Block113' depends on axioms: [propext, Quot.sound]
+'Stage113.forced13Block113' depends on axioms: [propext, Quot.sound]
+'Stage113.reject113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.products113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.contrast113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.boundSlow113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.two113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.reverse113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.digitProbe113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.exactSlow113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.dropsSlow113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.exclude113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.progression113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.cap113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.finite113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.finiteDual113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.gapDual113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.deepDual113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.close113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.height113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.join113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.liftSlow113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.persist113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.seriesDual113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.exactDual113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.unitDual113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.data113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.main113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.congrDual113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.sixDual113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.mainDual113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.endpointsSlow113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.budget113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.exact113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.partial113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.neutralProbe113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.pairProbe113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.powersProbe113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.recover113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.invert113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.estimate113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.total113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.transfer113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.endpoint113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.swapDual113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage113.transferDual113' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 26 new modules, 47 public theorems, 0 with compiler trust.
