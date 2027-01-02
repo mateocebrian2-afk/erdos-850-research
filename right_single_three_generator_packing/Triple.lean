@@ -72,7 +72,7 @@ theorem cancel_central_order {L o N J v k : ℕ}
     (hL : L∣N*J) (ho : o∣v) (hN : N∣k*v) :
     Nat.lcm L o ∣ k*v*J := by
   apply Nat.lcm_dvd
-  · exact dvd_trans hL (Nat.mul_dvd_mul_right J hN)
+  · exact dvd_trans hL (Nat.mul_dvd_mul_right hN J)
   · exact dvd_trans ho (dvd_trans (dvd_mul_left v k) (dvd_mul_right (k*v) J))
 
 theorem power_dvd_transfer (b n : ℕ) (h : n≤b) :
@@ -189,11 +189,51 @@ theorem a1_v_ratio {m Lc g J v h : ℝ}
   have h1 := mul_lt_mul_of_pos_left hJ
     (show 0<648*(10:ℝ)^36*g*h^3 by positivity)
   have h2 := mul_lt_mul_of_pos_left hv (show 0<m^3 by positivity)
-  have h3 := mul_lt_mul_of_pos_right (lt_trans hC h1)
+  have hC' : m^3*Lc<648*(10:ℝ)^36*g*h^3*(19000000000000*h) := by nlinarith
+  have h3 := mul_lt_mul_of_pos_right hC'
     (show 0<1000000000000*h by positivity)
   have hp : 0<g*h^5 := by positivity
   norm_num
   nlinarith
+
+theorem a1_N_ratio {m v g N h : ℝ} (hm : 0<m) (hg : 0<g)
+    (hh : 0<h) (hN : g*N≤3*v)
+    (hv : m^3*v<13*(10:ℝ)^63*g*h^5) :
+    m^3*N<39*(10:ℝ)^63*h^5 := by
+  have h1 := mul_le_mul_of_nonneg_left hN (show 0≤m^3 by positivity)
+  have h2 := mul_lt_mul_of_pos_left hv (show 0<(3:ℝ) by norm_num)
+  have hp : g*(m^3*N)<g*(39*(10:ℝ)^63*h^5) := by nlinarith
+  exact (mul_lt_mul_left hg).mp hp
+
+theorem a1_exponent_bound {N J rho h x : ℝ}
+    (hN0 : 0<N) (hJ0 : 0<J) (hrho0 : 0<rho) (hh : 0<h)
+    (hN : N<39*(10:ℝ)^63*h^5)
+    (hJ : J<19000000000000*h) (hrho : rho<1100000000000*h)
+    (hx : x≤rho*N+N*J) :
+    x<(10:ℝ)^78*h^6 := by
+  have h1 := mul_lt_mul_of_pos_right hN hrho0
+  have h2 := mul_lt_mul_of_pos_left hrho (show 0<39*(10:ℝ)^63*h^5 by positivity)
+  have h3 := mul_lt_mul_of_pos_right hN hJ0
+  have h4 := mul_lt_mul_of_pos_left hJ (show 0<39*(10:ℝ)^63*h^5 by positivity)
+  have hp : 0<h^6 := by positivity
+  norm_num
+  nlinarith
+
+theorem positive_height_cutoff {H F S y h B D ell : ℝ}
+    (hF : 0<F) (hS : 0<S) (hy : 0<y) (hh : 0<h)
+    (hB : 0<B) (heq : H=D*F^3*S^7*y^7)
+    (hH : H<B*F^3*h^7) (hlog : h≤ell*S*y) (hc : B*ell^7<D) : False := by
+  have hp : h^7≤(ell*S*y)^7 := by gcongr
+  have hm := mul_le_mul_of_nonneg_left hp (show 0≤B*F^3 by positivity)
+  have hpos : 0<F^3*S^7*y^7 := by positivity
+  have hstrict := mul_lt_mul_of_pos_right hc hpos
+  have hk : H<H := calc
+    H < B*F^3*h^7 := hH
+    _ ≤ B*F^3*(ell*S*y)^7 := hm
+    _ = (B*ell^7)*(F^3*S^7*y^7) := by ring
+    _ < D*(F^3*S^7*y^7) := hstrict
+    _ = H := by rw [heq]; ring
+  exact (lt_irrefl H) hk
 
 theorem cutoff_general_constant : (10:ℕ)^90*262^7<10^108 := by norm_num
 theorem cutoff_unequal_constant : (10:ℕ)^89*257^7<10^106 := by norm_num
@@ -221,6 +261,9 @@ theorem odd_exponent_bound {e v : ℕ} (he : 1≤e) (eo : e%2=1)
 #print axioms H_mu
 #print axioms H_unequal
 #print axioms a1_v_ratio
+#print axioms a1_N_ratio
+#print axioms a1_exponent_bound
+#print axioms positive_height_cutoff
 #print axioms cutoff_general_constant
 #print axioms cutoff_unequal_constant
 #print axioms e_bound_constant
