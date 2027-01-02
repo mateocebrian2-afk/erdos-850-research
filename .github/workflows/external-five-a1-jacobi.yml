@@ -1,0 +1,16 @@
+name: External five a1 Jacobi certificate
+on:
+  push:
+    branches: [research/external-five-a1-jacobi]
+  pull_request:
+    paths: ['right_single_a1_jacobi/verify.py','.github/workflows/external-five-a1-jacobi.yml']
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install fpylll==0.6.4 cysignals
+      - run: python -u right_single_a1_jacobi/verify.py
