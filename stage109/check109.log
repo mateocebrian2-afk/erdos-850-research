@@ -1,0 +1,9 @@
+{'support': 48000, 'relaxed square': 64000, 'cofactor criterion': 375, 'cofactor without cubic': 372, 'support without square': 11784, 'dependent without square': 10, 'rank five without square': 10, 'cofactor without cubic, L>1': 98}
+Sample rank-five cases (X,T,y,(A,C,E,B,K,J))
+(8, 26, 6559, (937, 729, 27, 820, 12, 13))
+(9, 8, 2888, (361, 289, 9, 321, 3, 4))
+(16, 118, 240735, (16049, 14161, 119, 15046, 58, 59))
+(27, 8, 78650, (3025, 2809, 9, 2913, 3, 4))
+Rank six 7 9 1518 1 (253, 190, 10, 217, 7, 9)
+Rank six 41 4471 153981280 2 (3849532, 3666221, 4472, 3755641, 4469, 4471)
+Rational steps, representations counted with repetition {'pairs': 483834, 'nonintegral': 306257, 'exceptional steps': 2669}

@@ -1,0 +1,103 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Rebuilding Stage 109 with earlier stages on LEAN_PATH
+Built Base109
+Built BaseOdd109
+Built BoundThree109
+Built KernelThree109
+Built SplitFree109
+Built ExceptionFree109
+Built BlocksThree109
+Built Shape109
+Built FixedOdd109
+Built Rows00Three109
+Built Rows01Three109
+Built Rows02Three109
+Built Rows03Three109
+Built Rows04Three109
+Built Rows05Three109
+Built Rows06Three109
+Built Rows07Three109
+Built Rows08Three109
+Built Rows09Three109
+Built Rows10Three109
+Built Rows11Three109
+Built Rows12Three109
+Built SupportThree109
+Built WalkThree109
+Built Rows13Three109
+Built GapFree109
+Built Scaled109
+Built MainThree109
+Built Link109
+Built BatchThree109
+Built Square109
+Built FixedThree109
+Built Rational109
+Built EvenBound109
+Built CheckedThree109
+Built BoundFree109
+Built OddSingle109
+Built Pair109
+Built CostFree109
+Built EvenSingle109
+Built MainFree109
+Built Fixed109
+'Stage109.common109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.strip109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.nonsquareOdd109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.thinOdd109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.batchesThree109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.blocksThree109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.shortThree109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.liftThree109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.boundFree109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.boundThree109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.checkedThree109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.unchangedThree109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.costFree109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.growth109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.lte109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.size109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.noPure109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.singleEscape109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.exceptionFree109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.fixed109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.newPrime109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.fixedEndpointOdd109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.fixedThree109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.gapFree109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.link109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.newPrimeFree109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.newPrimeProductFree109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.finiteThree109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.impossible109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.singleEven109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.clear109' depends on axioms: [propext, Quot.sound]
+'Stage109.universal109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.pair109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.newPrimePair109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.special109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.rational109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.rows00Three109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.rows01Three109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.rows02Three109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.rows03Three109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.rows04Three109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.rows05Three109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.rows06Three109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.rows07Three109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.rows08Three109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.rows09Three109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.rows10Three109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.rows11Three109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.rows12Three109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.rows13Three109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.scaled109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.exclude109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.shape109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.splitFree109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.square109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.data109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.supportThree109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage109.walkSoundThree109' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 42 new modules, 58 public theorems, 0 with compiler trust.
