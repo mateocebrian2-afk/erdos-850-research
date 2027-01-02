@@ -106,13 +106,14 @@ def scan(limit=2000000):
     # Separate square-right scan with two-prime centers, independent
     # of the other endpoint support.
     sq={}
-    for W in range(4,isqrt(limit+1)+1,2):
+    for W in range(2,isqrt(limit+1)+1):
         S=fact(W);N=W*W-1;D=fact(N)
-        if len(S)!=2 or len(D)!=2:continue
+        if len(D)>2:continue
         key=(tuple(p for p,e in S),tuple(p for p,e in D))
         assert key not in sq
         sq[key]=N
-    print("SQUARE DESCENT SCAN",len(sq),"distinct right/center supports",flush=True)
+    assert support(3**2-1)==[2] and support(9**2-1)==[2,5]
+    print("SQUARE DESCENT SCAN BOTH PARITIES",len(sq),"distinct right/center supports",flush=True)
 if __name__=="__main__":
     audit_budgets();audit_swapped_square();scan()
     print("PASS")
