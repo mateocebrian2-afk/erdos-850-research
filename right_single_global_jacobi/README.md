@@ -122,7 +122,16 @@ The equality uses \(2^v=1\bmod3\) and \(r^a-1=a(r-1)\bmod3^{b+1}\), valid for b�
 \]
 Otherwise \(\nu_3(v)=b-1\). If a=2 mod3 and b≥2, E is coprime to3, hence both center orders are prime to 3, and g=1 also for the r=2 branch under the same earlier hypotheses. This sharpens the equal-valuation branch without assuming a bound on the external-prime count.
 
-## 6. Summary and scope
+## 6. Consequence for bounded N across all residues
+
+Whenever \(b_0\ge2,\ a=2\bmod3,\ C\nmid vE\Delta\), irrespective of C or r residues, 3|v and 3∤E, so both center 2-orders are 3-free and g=1. The previous PR 249/250 bounds \(v<5\cdot10^{11}Rh,\ R<8\cdot10^{13}gN^2h\), with \(h=1+\log(2H)\), now imply
+\[
+ 3^{b_0-1}\le v<4\cdot10^{25}N^2 h^2,\qquad
+ N>\frac{3^{(b_0-1)/2}}{2\cdot10^{13}(120+13b_0)}.
+\]
+We used \(h<120+13b_0\) from PR 250. Thus in these residue branches an unbounded family requires exponentially growing N even with no bound on d/f. In the complementary bounded-N chart any unbounded family must eventually have a=1 mod3. Combining with (2) and (6)–(8), its only possible residues are r=2 mod5, and a=7 mod12 if C=7 mod8 or a=1 mod12 if C=5 mod8. This does not exclude either of those remaining regimes.
+
+## 7. Summary and scope
 
 The whole variable-C chart is now restricted to **six** residue classes modulo 120, with two broad orientations:
 * C=31,79: r=2, a=3 mod4, v=2 mod4, C=1 mod3, with (5).
