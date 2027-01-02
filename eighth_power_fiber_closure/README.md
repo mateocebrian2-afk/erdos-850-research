@@ -75,3 +75,10 @@ The exact Python implementation verifies the input factorizations and primes, co
 Fiber.lean checks nested projection, parent-fiber intersection soundness, the elementary unit-character implication, the concrete final label computations, and the final finite residue contradiction at 409. It does not re-formalize the prior external Størmer uniqueness theorem or the full arbitrary-dimension matrix algorithm.
 
 This is a particularly useful proof-of-method example because the earlier degree-3 Thue approach left thousands of candidate mask edges with expensive equations. It does not prove that degree 8, or any finite higher degree, suffices on every unknown support.
+
+
+### Reproduced final result
+
+[CI 53329926640](https://github.com/mateocebrian2-afk/erdos-850-research/actions/runs/53329926640) passed 504 independent fast valuation/unit bucket audits and 450 brute-force fiber-join audits. It reproduced every degree-4 and degree-8 reduction above, both last masks, and the empty final fiber. All five named Lean theorems use only standard axioms (or none); in particular `no_common_409` was verified by kernel `decide`, with no `sorryAx` or `trustCompiler`. The external Størmer support theorem remains the explicitly cited input.
+
+The Python verification of the full 35.8-million-lift **represented** search ran in a few seconds on the CI runner because it did not materialize the Cartesian product. This is a measurement on this input, not a general complexity claim.
