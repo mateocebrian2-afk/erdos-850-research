@@ -1,0 +1,13 @@
+name: External five full monomial packing audit
+on:
+  push:
+    branches: [research/external-five-full-monomial-packing]
+    paths: ['right_single_full_monomial_packing/verify.py','.github/workflows/external-five-full-monomial-packing-audit.yml']
+  pull_request:
+    paths: ['right_single_full_monomial_packing/verify.py','.github/workflows/external-five-full-monomial-packing-audit.yml']
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 right_single_full_monomial_packing/verify.py
