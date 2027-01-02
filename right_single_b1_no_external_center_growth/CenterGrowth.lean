@@ -192,4 +192,96 @@ theorem W_Q_orientation : ∀ W : Fin 16, W+1=2 → W-1=0 := by decide
 #print axioms W_P_orientation
 #print axioms W_Q_orientation
 
+theorem large_eta_bound (W Z r : ℤ)
+    (hW : 2≤W) (hr : 2*r=W^2+1) (hZ : 8*r^3≤Z) :
+    W^2*(W+1)<Z-1 := by
+  have hex : 8*r^3=(W^2+1)^3 := by
+    calc
+      8*r^3=(2*r)^3 := by ring
+      _=(W^2+1)^3 := by rw[hr]
+  have hWpos : 0<W := by omega
+  have hWsq : 0<W^2 := by positivity
+  have hdiff : W≤W^2 := by
+    have hh := mul_nonneg (show 0≤W by omega) (show 0≤W-1 by omega)
+    nlinarith only [hh]
+  have hpoly : 0<W^4+3*W^2+2-W := by
+    nlinarith only [sq_nonneg (W^2),hdiff,hWsq]
+  have hmul := mul_pos hWsq hpoly
+  nlinarith only [hZ,hex,hmul]
+
+theorem K_minus_dvd (A W K Z : ℤ)
+    (h1 : A^2∣W^2) (h2 : A^2∣Z-1) (hZ:Z=K*(W^2+1)) :
+    A^2∣K-1 := by
+  obtain ⟨x,hx⟩ := h1
+  obtain ⟨y,hy⟩ := h2
+  refine ⟨y-K*x,?_⟩
+  linear_combination hy-hZ-K*hx
+
+theorem K_plus_dvd (B W K Z : ℤ)
+    (h1 : B^2∣W^2) (h2 : B^2∣Z+1) (hZ:Z=K*(W^2+1)) :
+    B^2∣K+1 := by
+  obtain ⟨x,hx⟩ := h1
+  obtain ⟨y,hy⟩ := h2
+  refine ⟨y-K*x,?_⟩
+  linear_combination hy-hZ-K*hx
+
+theorem positive_divisor_bound (A N : ℤ) (hA:0<A) (hN:0<N)
+    (h:A∣N) : A≤N := by
+  obtain ⟨k,hk⟩ := h
+  have hkp : 1≤k := by
+    by_contra! hh
+    have hnon := mul_nonpos_of_nonneg_of_nonpos (le_of_lt hA) (show k≤0 by omega)
+    linarith
+  have hm := mul_le_mul_of_nonneg_left hkp (le_of_lt hA)
+  linarith
+
+theorem eta_one_minus_bound (A W K Z : ℤ)
+    (hA:0<A) (hW:2≤W) (hK:A^2+1≤K) (hZ:Z=K*(W^2+1)) :
+    A^2*(W-1)<Z-1 := by
+  have hp : 0<W^2+1 := by positivity
+  have hm := mul_le_mul_of_nonneg_right hK (le_of_lt hp)
+  have hAw : 0<A^2 := by positivity
+  have hdiff : 0<W^2-W := by
+    have hh := mul_pos (show 0<W by omega) (show 0<W-1 by omega)
+    nlinarith only [hh]
+  have hpos := mul_pos hAw hdiff
+  nlinarith only [hm,hpos,hZ,sq_nonneg W,hAw]
+
+theorem eta_one_plus_bound (B W K Z : ℤ)
+    (hB:5≤B) (hW:2≤W) (hK:B^2-1≤K) (hZ:Z=K*(W^2+1)) :
+    B^2*(W+1)<Z+1 := by
+  have hp : 0<W^2+1 := by positivity
+  have hm := mul_le_mul_of_nonneg_right hK (le_of_lt hp)
+  have hBsq : 2<B^2 := by nlinarith [sq_nonneg (B-5)]
+  have hBsub : 0≤B^2-1 := by omega
+  have hh := mul_le_mul_of_nonneg_left hW hBsub
+  have hdiff : 0<(B^2-1)*W-B^2 := by nlinarith only [hh,hBsq]
+  have hpos := mul_pos (show 0<W by omega) hdiff
+  nlinarith only [hm,hpos,hZ]
+
+theorem power_strict_exponent (p e a : ℕ) (hp:1<p)
+    (h : p^e<p^a) : e<a := by
+  by_contra! hle
+  obtain ⟨k,hk⟩ : ∃ k:ℕ, e=a+k := ⟨e-a,by omega⟩
+  rw [hk,pow_add] at h
+  have hp1 : 0<p^k := by positivity
+  have hh := Nat.mul_le_mul_left (p^a) (show 1≤p^k by omega)
+  simp only [mul_one] at hh
+  omega
+
+theorem equal_left_valuation_impossible (X r L K : ℤ)
+    (hX:X=L) (hr:r-1=K*L) (hL:0<L) (hK:1≤K)
+    (hbig:r-1<X) : False := by
+  have hh := mul_le_mul_of_nonneg_right hK (le_of_lt hL)
+  linarith
+
+#print axioms large_eta_bound
+#print axioms K_minus_dvd
+#print axioms K_plus_dvd
+#print axioms positive_divisor_bound
+#print axioms eta_one_minus_bound
+#print axioms eta_one_plus_bound
+#print axioms power_strict_exponent
+#print axioms equal_left_valuation_impossible
+
 end RightCenterGrowth
