@@ -1,0 +1,83 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Rebuilding Stage 105 with earlier stages on LEAN_PATH
+Built FiveGcd105
+Built Chord105
+Built Both105
+Built Convex105
+Built Inactive105
+Built ParityCube105
+Built ArithmeticFive105
+Built ParitySize105
+Built CenterFive105
+Built Small105
+Built Lift105
+Built Pure105
+Built Cancel105
+Built High105
+Built ParityOne105
+Built FactorLift105
+Built Rows105
+Built Loss105
+Built Together105
+Built Mass105
+Built Exact105
+Built Different105
+Built Local105
+Built Parity105
+Built Main105
+'Stage105.coeffFive105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.factorsFive105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.fourth105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.both105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.productEq105' depends on axioms: [propext]
+'Stage105.reduced105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.cancel105' depends on axioms: [propext]
+'Stage105.modFiveBand105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.centerScaledFive105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.centerFive105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.chord105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.excess105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.convex105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.different105' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Stage105.excessDvd105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.exactTriple105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.factorLift105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.pairExcess105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.fiveGcd105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.high105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.inactiveDiv105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.inactive105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.tailGcd105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.centerLift105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.interpolate105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.allLift105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.quotientLift105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.lossLift105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.centerTest105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.centerCost105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.linearEdges105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.localTest105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.centerExample105' depends on axioms: [propext]
+'Stage105.modLoss105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.copTotal105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.copLoss105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.escape105' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage105.paired105' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage105.exclude105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.twoSites105' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage105.parityCube105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.endpointCenterFour105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.paritySize105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.crossPure105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.pure105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.peak105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.gap105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.split105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.small105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.copRise105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage105.commonQuotient105' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 25 new modules, 51 public theorems, 4 with compiler trust.
