@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exhaust the order-nine chart with min(s,t)<=20,000.
+"""Exhaust all remaining order-nine k=l=1 charts with min(s,t)<=20,000.
 SymPy proposes factorisations; all accepted factors have recursive exact
 Lucas primality witnesses. No probable-prime decision is trusted.
 """
@@ -53,13 +53,15 @@ def main():
                 t=Q//s
                 if t<=s or t%24!=7: continue
                 stats["center_residue"]+=1
-                if r%27!=1 or r%81==1 or r%5 not in (2,4): continue
-                stats["r_residue"]+=1
-                # e=3 and f even imply r-1 over 2^u*27 is a square
+                if r%27!=1 or r%5 not in (2,4): continue
                 z=r-1
-                while z%2==0: z//=2
-                assert z%27==0
-                z//=27
+                u=e=0
+                while z%2==0: z//=2; u+=1
+                while z%3==0: z//=3; e+=1
+                if e<3 or e%2!=1 or u<2: continue
+                print("order-nine residue survivor",s,t,r,eta,u,e,flush=True)
+                stats["r_residue"]+=1
+                # f even implies r-1 over its exact 2- and 3-parts is a square
                 a=isqrt(z)
                 if a*a!=z or a<=10000: continue
                 stats["left_square"]+=1
