@@ -142,4 +142,45 @@ Neither factor W±1 is a pure power of 2: if so \(W=2^k+1\) would require both k
  \{\lambda,\mu\}=\{1,u\},\quad u\ge4.}
 \]
 
-This last configuration remains open. The identities of PR 215 also give \(\nu_3(E)=2b_0-1,\ \nu_5(E)=2d_0-1\), so \(15E\ge2r-1\). No claim of global solution, and no numerical upper bounds on a, v, r or m have been imposed. Selected exact algebraic and modular steps are checked in Lean; the full UFD and classical primitive-divisor inputs are written arguments.
+## 5. Final size/valuation contradiction (no bound)
+
+Put \(A=3^{b_0}, B=5^{d_0}\), so \(W=AB\), \(r=(W^2+1)/2\). The exact structure just proved is
+\[
+ Z-1=A^2 P^\alpha,\qquad Z+1=B^2Q^\gamma,\qquad
+ W-1=2^\lambda P^e,\quad W+1=2^\mu Q^f.
+\]
+We show \(\alpha>e,\gamma>f\). Since the gap is \(D=2r(Z^2-1)\) and r is coprime to \(P,Q\), its valuations at P and Q are respectively \(\alpha,\gamma\). If both are strictly larger than the corresponding valuations e,f of Y, then the valuations of X must equal e,f. This would give \(X/2=P^e Q^f=(r-1)/2^u\), impossible since \(X/2>r-1\). It therefore suffices to prove the strict inequalities.
+
+### \(\eta\ge3\)
+
+Here w≥3 and \(Z=2^w r^\eta\ge8r^3=(W^2+1)^3\). If \(\alpha\le e\), then
+\[
+ Z-1=A^2P^\alpha\le A^2(W-1)<W^3,
+\]
+contradiction. If \(\gamma\le f\), then
+\[
+ Z+1=B^2Q^\gamma\le B^2(W+1)\le W^2(W+1)< (W^2+1)^3,
+\]
+also contradiction. Thus both strict inequalities hold.
+
+### \(\eta=1\)
+
+This is the only other possibility since η is positive odd. Now \(Z=2^w r=K(W^2+1)\) with \(K=2^{w-1}\).
+As \(A^2\mid Z-1\) and \(A^2\mid W^2\), we have \(A^2\mid K-1\), hence \(K\ge A^2+1\) since \(K>1\).
+Similarly \(B^2\mid Z+1\) gives \(B^2\mid K+1\), hence \(K\ge B^2-1\).
+These give
+\[
+ \begin{aligned}
+ Z-1 &\ge (A^2+1)(W^2+1)-1>A^2(W-1),\\
+ Z+1 &\ge (B^2-1)(W^2+1)+1>B^2(W+1).
+ \end{aligned}
+\]
+For the last strict inequality the difference is
+\(W((B^2-1)W-B^2)>0\) because \(B\ge5,\ W\ge15\).
+Using \(P^e\le W-1\) and \(Q^f\le W+1\) again proves \(\alpha>e,\gamma>f\).
+
+In both cases the valuation contradiction at the left endpoint completes the exclusion.
+
+**Theorem 3: No odd-m, rank-six, right-singleton b=1 match can have its gap supported entirely on the common radical.** By the previous reductions (left singleton PR 207, right singleton b≠1 PR 209, b=1 with even a or a=1 PR 214/215, odd starts excluded by reciprocity), this closes **every rank-six odd-m configuration without external gap primes**, conditional on the preceding structural reduction to these patterns. It follows that any such rank-six odd-m match necessarily has at least one external prime divisor of its gap. The case with external primes, even m, and larger support are not excluded; this is not a solution of the full Erdős problem.
+
+The identities of PR 215 also give \(\nu_3(E)=2b_0-1,\ \nu_5(E)=2d_0-1\), so \(15E\ge2r-1\). No claim of global solution, and no numerical upper bounds on a, v, r or m have been imposed. Selected exact algebraic and modular steps are checked in Lean; the full UFD and classical primitive-divisor inputs are written arguments.
