@@ -15,7 +15,8 @@ theorem product_mask {G ι : Type*} [CommGroup G] (s : Finset ι)
   induction s using Finset.induction_on with
   | empty => simp
   | insert a s ha ih =>
-    simp only [Finset.prod_insert ha, single_zpow_mask, ih, mul_zpow]
+    simp only [Finset.prod_insert ha]
+    rw [ih, single_zpow_mask, mul_zpow]
     ac_rfl
 
 theorem cleared_power_coset {R : Type*} [CommRing R] (a b c d w : R)
