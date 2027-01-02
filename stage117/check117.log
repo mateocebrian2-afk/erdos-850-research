@@ -1,0 +1,13 @@
+PASS base 5^6, 529 comparisons, only [(0, 0)]
+PASS base 6710887^6, 529 comparisons, only [(0, 0)]
+PASS base 33554435^3, 3174 comparisons, only [(0, 0)]
+PASS W=1, b=51, rooted exponent 204, single exponent 89382, mixed exponents 89382 and 204
+PASS W=47, b=51, rooted exponent 204, single exponent 96180, mixed exponents 89382 and 204
+PASS W=139, b=51, rooted exponent 204, single exponent 98095, mixed exponents 89382 and 204
+PASS W=6533, b=51, rooted exponent 204, single exponent 104894, mixed exponents 89382 and 204
+PASS three separate-projection targets through depth 10 at (97, 47)
+PASS three separate-projection targets through depth 10 at (97, 139)
+PASS 61 Lucas certificates
+PASS coverLock117 with u=161338459158897076289943674088965927683607787942321440767665, v=161338459127560673855637127640319328369863982514457453870769
+PASS three separate-projection targets through depth 10 at (97, 47, 7, 13, 19)
+PASS three separate-projection targets through depth 10 at (97, 139, 7, 13, 19)
