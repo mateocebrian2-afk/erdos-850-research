@@ -62,7 +62,7 @@ Use the two logarithmic forms of PR 242, replacing 5 by C. Set \(H=\log(2^v r^a)
  0<\Gamma_2=(c-ae)\log3+(d-af)\log C-(v+au)\log2<a/(r-1),
  \quad \Lambda_1=3^cC^d/(2^v r^a)-1=-e^{-H}.
 \]
-In the real rational case of [Bugeaud–Mignotte–Siksek, Theorem 9.4](https://annals.math.princeton.edu/wp-content/uploads/annals-v163-n3-p05.pdf), the height product gives lower-bound constants \(3\cdot10^{11}\log C\) and \(3\cdot10^{13}\log C\log r\), respectively, times h (these exceed \(1.4\cdot30^{t+3}t^{4.5}\) times the relevant product of logs). Exactly as in PR 242, for r−1≥a use \(e^{\Gamma_2}-1<2a/(r-1)\) and for r−1<a the direct bound r≤2a. This yields
+In the real rational case of [Bugeaud–Mignotte–Siksek, Theorem 9.4, printed p. 989](https://annals.math.princeton.edu/wp-content/uploads/annals-v163-n3-p05.pdf#page=21), the height product gives lower-bound constants \(3\cdot10^{11}\log C\) and \(3\cdot10^{13}\log C\log r\), respectively, times h (these exceed \(1.4\cdot30^{t+3}t^{4.5}\) times the relevant product of logs). Exactly as in PR 242, for r−1≥a use \(e^{\Gamma_2}-1<2a/(r-1)\) and for r−1<a the direct bound r≤2a. This yields
 \[
  \log r<4\cdot10^{11}(\log C)h,\qquad
  H<3\cdot10^{13}(\log C)(\log r)h<1.2\cdot10^{25}(\log C)^2h^2. \tag{3}
@@ -98,3 +98,9 @@ If v≤120, C divides \(2^v-1=(2^{v/2}-1)(2^{v/2}+1)\). Exact trial division of 
 ## Scope
 
 The two completed finite runs establish that the remaining chart has C>10000, v>120, gcd(a,v)=1 and v not a power of2. In addition d is odd and f positive even, e odd, with the residue-dependent squareclass of r−1 and the Wieferich split above. Matveev, the earlier rank-six reduction and PR 220's parity descent are explicit inputs. The finite computations are exact independently of the LLL basis-search implementation. Selected new arithmetic/character transfers are separately checked in Lean. No claim of a full solution of odd rank six, even multipliers, higher support ranks, or #850 is made.
+
+## Verification record
+
+- Exact C≤10000 run: 498,815 four-log tests passed; exact v≤120 run: 5,832 further four-log tests passed. No final hits.
+- [Lean run 53289024441](https://github.com/mateocebrian2-afk/erdos-850-research/actions/runs/53289024441) passed all 15 named lemmas; standard axioms only, no sorryAx or trustCompiler. The written proofs and published Matveev/Pell inputs are not themselves fully formalized.
+- Separate AI-assisted replay of the preceding PR 242 terminal enumeration agreed with its counts and also obtained zero hits when the small-prime sieve was omitted (275,808 distinct candidate powers). This corroborates the terminal scan only, not the preceding lattice cutoffs. The correct printed pinpoint of Theorem 9.4 is p. 989, rather than p. 985 in PR 242. The digests of the lattice runs summarize candidate/scale pairs; certificates are reproducible by the script and not a stored list of lattice witnesses. Independent human review is still pending.
