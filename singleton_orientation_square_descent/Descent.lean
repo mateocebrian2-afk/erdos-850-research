@@ -39,8 +39,7 @@ theorem even_order (o a b : ℕ) (ha : o∣2*a) (hna : ¬o∣a)
     (hb : o∣b) : b%2=0 := by
   by_cases ho : o%2=0
   · obtain ⟨j,hj⟩:=hb
-    rw [hj,Nat.mul_mod,ho,zero_mul]
-    decide
+    rw [hj,Nat.mul_mod,ho,zero_mul] <;> decide
   · have hoo : o%2=1 := by omega
     obtain ⟨k,hk⟩:=ha
     have hm := congrArg (fun z : ℕ => z%2) hk
