@@ -25,12 +25,12 @@ theorem unassigned_product {q0 q1 z D : ℤ} (h0 : q0∣F z)
 -- The odd-part gcd argument in the note supplies the first hypothesis.
 theorem modulus_floor {M N Q : ℝ} (hM : 2≤M) (hN : M+1≤N)
     (h : (N^2-1)*M*(M-1)<2*Q) : M^4<4*Q := by
-  have hp : 0≤M*(M-1) := by positivity
+  have hp : 0≤M*(M-1) := mul_nonneg (by linarith) (by linarith)
   have hn : M^2≤N^2-1 := by
-    have hs : 0≤(N-M-1)*(N+M+1) := by positivity
+    have hs : 0≤(N-M-1)*(N+M+1) := mul_nonneg (by linarith) (by linarith)
     nlinarith
   have hm : M^2/2≤M*(M-1) := by
-    have hx : 0≤M*(M-2) := by positivity
+    have hx : 0≤M*(M-2) := mul_nonneg (by linarith) (by linarith)
     nlinarith
   have h1 := mul_le_mul_of_nonneg_right hn hp
   have h2 := mul_le_mul_of_nonneg_left hm (show 0≤M^2 by positivity)
@@ -59,6 +59,7 @@ theorem certified_zero {z q : ℤ} (hq : 0<q) (hd : q∣z) (ha : |z|<q) :
   rcases hd with ⟨k,hk⟩
   by_contra hn
   have hk0 : k≠0 := by intro h0; subst k; simp at hk; exact hn hk
+  have hkpos : 0<|k| := abs_pos.mpr hk0
   have hk1 : 1≤|k| := by omega
   have hprod := mul_le_mul_of_nonneg_left hk1 hq.le
   rw [hk,abs_mul,abs_of_pos hq] at ha
