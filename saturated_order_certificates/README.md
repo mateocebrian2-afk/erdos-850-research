@@ -49,3 +49,43 @@ A separate deterministic sample of centers around 10^22 attempts to produce full
 Lean checks elementary row operations, nonzero-pivot cancellation and the soundness of the short coordinate certificate (two-coordinate illustration). It does not re-formalize the external Thue or Størmer theorem or the entire matrix algorithm. The actual program independently checks its modular identities and the proof of general matrix elimination is given above.
 
 The complementary future target is to combine these completed order lattices with exact exponent/size constraints on configurations whose projected kernels remain nontrivial, rather than assuming a generic rank distribution proves uniform injectivity.
+
+
+## 5. Verified strict gains and an explicit large support certificate
+
+[CI 53323966544](https://github.com/mateocebrian2-afk/erdos-850-research/actions/runs/53323966544) passed all 200 brute-force projection audits, the exact group/row checks, and all six Lean lemmas (standard axioms only).
+
+| Rank method, same six degrees | Exclusions among 9,998 centers |
+|---|---:|
+| Ambient one-digit | 7,392 |
+| Relative one-digit | 8,327 |
+| Complete primary saturation | 8,713 |
+
+The relative step adds 935 exclusions to this rank component; full saturation adds another 386, for a total of 1,321 beyond the ambient comparison. These are method gains, not newly scanned centers in that already searched interval.
+
+At N=40, ell=2, the center bases (2,5) and outside moduli (3,13,41) give H=3, rows (4,4),(2,2),(6,2). Modulo 8 the certificates (0,5,7) and (0,5,1) yield (4,0) and (0,4); the normalized one-digit rank is only one. The right position is also full, so the pairwise-power obstruction applies.
+
+**Large explicitly certified center:** N = 10000000000000000697592. Its three factorizations are
+```
+ N-1 = 29 * 3169 * 1555247 * 69964927853
+ N   = 2^3 * 3 * 21839 * 19079017659538747
+ N+1 = 163 * 907 * 67640235117457273
+```
+The factorizations and all factors' primality were checked by the recursive full-factorization Lucas criterion in check.py. Among 38 high sample inputs with verified factors (the sample stopped at its first saturation-only example), ambient/relative/saturated exclusions numbered 36/36/37 respectively.
+
+For this N none of the six degrees certifies the ordered supports by either one-digit rank variant. At ell=2 the center and right position attain full saturated rank with H=5. For the center: base order (2,3,21839,19079017659538747), modulus-prime order (29,163,907,3169,1555247,69964927853,67640235117457273), scaled logarithm matrix and row certificate are
+```
+ B = [[8,8,8,24], [16,16,0,16], [16,16,0,16],
+      [14,4,21,29], [0,0,0,0], [8,24,16,0], [0,8,8,0]]
+ C = [[16,29,0,16,0,0,22], [22,7,0,0,0,0,30],
+      [26,13,0,0,0,0,4], [30,1,0,16,0,0,0]]
+```
+For the right position: bases (163,907,67640235117457273), modulus primes (3,29,3169,21839,1555247,69964927853,19079017659538747),
+```
+ B = [[0,0,0], [24,24,24], [15,1,30], [16,16,0],
+      [16,16,0], [16,16,8], [0,0,0]]
+ C = [[0,7,8,0,0,21,0], [0,31,24,0,0,1,0], [0,4,0,0,0,30,0]]
+```
+In both cases C B = 16 I mod 32. We independently recomputed all fourteen group-data rows and both products in a separate exact BigInt implementation. Thus all changes at the center and right position would be even. The pairwise Størmer obstruction rules out any other center with these supports, above **or below**, without a spectral assumption or height cutoff. This is one individual exclusion (not a range certificate, and not a solution of #850).
+
+The projected-kernel dimensions from saturation also give the same support-cardinality bound as THUE_RANK with potentially smaller dimensions: at most min_(i<j) ell^(d_i+d_j) possible centers. This follows by injectivity of the pair of projections, not a statistical assumption about the rank.
