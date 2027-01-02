@@ -91,7 +91,7 @@ theorem weighted_coefficient (x y b bp t h Q : ℝ)
     (hx : 0≤x) (hy : 0≤y) (hb : 0≤b) (hbp : 0≤bp)
     (hQ : 0≤Q) (hxt : x≤t) (hyh : y≤h)
     (hbQ : b*Q≤t) (hbpQ : bp*Q≤h) :
-    |x*bp-y*b|*Q≤t*h := by
+    |x*bp-y*b| * Q≤t*h := by
   have ht : 0≤t := le_trans hx hxt
   have hh : 0≤h := le_trans hy hyh
   have hp : x*bp*Q≤t*h := by
@@ -105,7 +105,7 @@ theorem weighted_coefficient (x y b bp t h Q : ℝ)
   have hp0 : 0≤x*bp*Q := by positivity
   have hn0 : 0≤y*b*Q := by positivity
   calc
-    |x*bp-y*b|*Q = |(x*bp-y*b)*Q| := by rw [abs_mul,abs_of_nonneg hQ]
+    |x*bp-y*b| * Q = |(x*bp-y*b)*Q| := by rw [abs_mul,abs_of_nonneg hQ]
     _ ≤ t*h := by
       rw [sub_mul,abs_le]
       constructor <;> linarith
