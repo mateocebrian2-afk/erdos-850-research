@@ -46,7 +46,10 @@ theorem r4_a_mod12 (a : ℕ) (h4 : a%4=1)
 
 theorem progression_classes : ∀ C : Fin 360,
     C.val%8=5 → C.val%9=1 → (C.val%5=2 ∨ C.val%5=3) →
-    C.val=37 ∨ C.val=253 := by decide
+    C.val=37 ∨ C.val=253 := by
+  intro C h8 h9 h5
+  have hx := C.isLt
+  omega
 
 theorem fixed_factors : (2:ℕ)^36-1=3^3*5*7*13*19*37*73*109 := by norm_num
 
