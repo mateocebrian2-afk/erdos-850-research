@@ -138,3 +138,7 @@ Combining all previous results and (10), an unbounded family in the right-single
 * when d=1, C non-Wieferich and \(e=1+\nu_3(v)\); when d≥3, C Wieferich, with higher odd valuation if d<f.
 
 The effective bound combines a real logarithm estimate, a genuinely 2-adic estimate, exact center resultant and multiplicative orders. It is not a finite modular test extrapolated to arbitrary height. Both analytic estimates are explicit published inputs, not proved in Lean. The next structural objective is the unbounded 3-primary order / common-order regime. The broader even-m case, larger support ranks and #850 itself remain open.
+
+## Verification record
+
+[Lean run 53293777714](https://github.com/mateocebrian2-afk/erdos-850-research/actions/runs/53293777714) passed all 13 named arithmetic lemmas (exact common-divisor transfer, explicit Yu-constant arithmetic, resultant comparison and height-cutoff lemmas). No sorryAx or trustCompiler; standard axioms only. The analytic Matveev/Yu estimates remain external published inputs; the full order argument is a written proof. Bounds (9)–(11) have not been exhausted computationally and have not received human peer review.
