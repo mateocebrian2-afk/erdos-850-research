@@ -57,3 +57,60 @@ The Python implementation compares joint image membership against independent br
 Lean verifies the exact single-pivot solvability criterion, the elementary fact that incompatible common targets cannot be realized by one vector, and the linear-combination/prefix necessity rules. No spectral inequality or GRH is used. The full linear system is checked by explicit modular arithmetic in the program, not claimed to be formalized in its entirety.
 
 There is still a gap from these finite relative tests to global #850: some joint images may remain nonempty, and even all finite compatible log signatures are not sufficient to exhibit the actual ordered support triples. This note provides a strictly stronger and mathematically controlled way to attack those surviving masks without indiscriminately lifting every exponent in each coordinate.
+
+
+## 5. Verified strict gains, including joint closure of a large support
+
+[CI 53334759250](https://github.com/mateocebrian2-afk/erdos-850-research/actions/runs/53334759250) passed 105 direct finite-image audits and five named Lean lemmas (standard axioms only).
+
+| Center N | Initial parity masks | individually excluded | jointly excluded | remaining |
+|---|---:|---:|---:|---:|
+| 7014144371276872831 | 7 | 0 | 1 | 6 |
+| 415 | 1 | 0 | 0 | 1 |
+| 799 | 1 | 1 | 0 | 0 |
+| 6769 | 4 | 3 | 0 | 1 |
+| 10000000000000000297649 | 7 | 4 | 3 | 0 |
+
+All these are method comparisons on previously considered supports. The high center in the last row was previously excluded via cubic masks in PR 270; we have now independently closed it using **only the 2-primary component and parity**. Its three exponent-mask classes not excluded by any one of the tested primes were rejected by their joint images. For the first such mask, the deletion audit leaves the five primes (17,401,137,13,29), each with two separately possible target signatures; joint prefix counts are 2,4,8,16,0. This is a true height-independent complete fixed-support closure, not a new exclusion interval or a proof for arbitrary supports.
+
+For the other high center, N=7014144371276872831, the purely 2-primary variant excludes one of the seven parity masks although **none of the seven fails any individual external-prime test in the selected scan**. (The stronger 2+5 proof in PR 274 already closes this center.) The original 24-prime joint contradiction for that mask shrinks to just two primes, 241 and 193, with four and eight separate signatures respectively. Their common image contains no compatible pair. We give an independent transparent modular explanation below.
+
+### Concrete two-prime incompatibility for the first hard-center mask
+
+Use the ordered supports of PR 272. The mask in question is
+```
+ left   (0,0,0,0,0,0,1,1,1,1)
+ center (0,0)
+ right  (1,0,1,1,0,1,0,1,1,1)
+```
+The 2-primary logarithm rows on the left bases (2,3,5,7,11,13,17,19,204751,3531757) at q=241 and q=193 are respectively
+```
+ a = (14,6,10,1,9,15,15,5,13,8) mod16
+ b = (34,20,1,40,55,13,31,17,57,36) mod64.
+```
+The generators are 111 and 125 in their respective Sylow groups. The supporting primes 41 and 493710450572033 give the respective rows
+```
+ s = (6,1,2,1,5,1,7,7,5,7) mod8
+ t = (202,1,121,74,51,165,213,49,125,151) mod256.
+```
+Both s·z and t·z vanish modulo their moduli for the actual left exponent changes z. Direct subtraction modulo 4 gives
+```
+ a+b-s-t = (0,0,0,2,0,2,2,2,0,2) mod4.
+```
+The prescribed left parity mask therefore implies the **coupled relation** a·z+b·z=2 mod4.
+
+Here are all individually admissible signature triples at the two external primes, computed both by the exact joint-system program and independently by direct Sylow subgroup image generation in JS/BigInt:
+```
+ q=241: (11,0,2), (7,0,6), (7,0,14), (11,0,10).
+ q=193: (21,0,28), (57,48,8), (57,8,32), (45,24,28),
+        (9,56,0), (13,40,12), (53,16,12), (9,32,40).
+```
+Every first coordinate at 241 is 3 modulo 4 and every first coordinate at 193 is 1 modulo 4. Their sum is therefore 0 modulo 4, contradicting the necessary value 2. Thus not one of the 32 pairings can come from the same left exponent vector, despite both single-prime lists being nonempty. The independently generated joint image confirms that every incompatibility in this two-prime example already occurs at the left position.
+
+## 6. General bounds on branch growth
+
+For a fixed selected primary prime r and maximum required depth J (at least the mask depth and support depth), an affine position lattice modulo r^J has exactly r^(sum_j(J-s_j)) elements, where s_j are the transformed divisibility depths after incorporating the mask (take s_j=0 for unrestricted coordinates). Every sequence of external primary signatures is an image of these finitely many exponent vectors, so the number of jointly realizable sequences is bounded by the product of those three lattice cardinalities. In particular it need not grow as the product of the independent signature-list sizes as more primes of bounded depth are added.
+
+There is also a short-row witness principle for a **fixed** proposed signature assignment: after scaling every equation to modulus r^J, regard its coefficients together with its right-hand side as an augmented row over Z/r^J. The submodule spanned by augmented rows in n variables has at most n+1 generators (by the same local-ring diagonalization). A subset of the original rows can be chosen to generate it: choose a basis of the module modulo multiplication by r from the original rows, and lift; nilpotence of r and iteration of M=T+r M show these rows generate the whole module. Every solution of that subset thus solves every row. An inconsistent assignment has an inconsistent subset of at most n+1 rows (counting any support/mask rows already included). This does **not** bound the number of primes needed to cover all choices of local signatures, but it explains why searching for small joint certificates is worthwhile.
+
+The procedure is uniform in the unknown partner's height and in a supplied ordered support. It still leaves open masks on some of the diagnostics and does not provide a uniform exclusion of every possible support.
