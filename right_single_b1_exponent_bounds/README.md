@@ -122,6 +122,33 @@ Neither 3511 (7 modulo 8) nor 1093 can serve. The latter's exact order for 2 is 
 
 Also 5 cannot be external in this family: if 5 is external, the center must contain 3 (the previous argument requires 3 or 5) and Y+1 is a square, while Y+1 modulo 5 is a nonresidue. Thus **every match in this exponent family requires 5 in the support and a new Wieferich prime in the center that divides m.**
 
+## 6. Close the equal-exponent branch with at most two distinct multiplier primes below the published Wieferich search bound
+
+Assume a=b=1 and \(\omega(m)\le2\). The divisor budget in (6) gives \(\tau(v)\le8\); since \(4\mid v\), either v is a power of 2 (excluded for every m in PR 211, section 2.1), or \(v=4\ell\) or \(8\ell\) for an odd prime \(\ell\). For \(8\ell\) with \(\ell\ne3\), the seven nontrivial divisors of v all have primitive primes, contradicting \(\omega(mBS)\le6\). If v=24 instead,
+\[
+ 2^{24}-1=3^2\cdot5\cdot7\cdot13\cdot17\cdot241.
+\]
+Of these six primes exactly four are in BS, including 3. Thus m contains the two omitted primes and 3 itself, contradicting \(\omega(m)\le2\).
+
+For \(v=4\ell,\ell>5\), section 5 forces \(m\) to be divisible by a new Wieferich prime; the peer-reviewed Dorais–Klyve bound alone rules this out for \(m\le10^9\). The larger PrimeGrid computation gives the stronger bound referred to above. For v=12, m=3 was excluded by PR 211. It remains to rule out v=20 without any bound on m.
+
+### Exact v=20 obstruction
+
+Here \(2^{20}-1=3\cdot5^2\cdot11\cdot31\cdot41=1048575\). The four-prime support BS contains 3 and omits exactly one of the other four primes.
+
+* If 5 is omitted, m=25; 5 is external. As in section 4, Y+1 must be nonsquare modulo 5 and 3 cannot be at the center. The pair 11,41 cannot generate 7 modulo 8, the pair 11,31 forces Y+1 to be a square, and the pair 31,41 forces \(Y+1\equiv1\bmod5\), also impossible for external 5.
+* If 5 is supporting, \(m=5q\) for one of \(q=11,31,41\). All center primes except 5 have gap valuation one, while 5 has valuation two. If 3 is at the center, the only possible companion is 5: residue 7 (31) would force both exponents of 3 even, and residues 3 or 1 cannot generate 7 with 3. In the 3,5 pair X+1 has odd exponents and Y+1 even exponents, so \(X+1=3\cdot5^d\), \(Y+1=25\cdot3^{2h}\), \(d\ge3\) odd. Indeed \(d=1\) gives 15, and if \(d\ge3\) the Y exponent at 5 must be two. Via \(X+1=2^{20}(Y+1)+1048575\), division by 75 gives
+\[
+ 5^{d-2}=2^{20}3^{2h-1}+13981,
+\]
+ impossible modulo 5 (right side 3 or 4).
+* Thus 3 is left. If 5 is at the center with 11, the same valuation argument forces \(X+1=11\cdot5^d,\ Y+1=25\cdot11^{2h}\), \(d\ge3\). Dividing by 275 yields \(5^{d-2}=2^{20}11^{2h-1}+3813\), impossible modulo 5. If 5 is at the center with 31, X+1 has the exponent of 5 positive even and that of 31 odd; Y+1 has both even. Therefore \(X+1=31\cdot5^{2k}\), \(Y+1=25\cdot31^{2h}\), with \(k\ge2\) since \(775<2^{20}-1\). Dividing by 775 yields \(5^{2k-2}=2^{20}31^{2h-1}+1353\), again impossible modulo 5. The pair 5,41 cannot generate 7 modulo 8.
+* Finally, 3 and 5 are both on the left. The only possible center pair is 31,41: 11,41 does not generate 7, and 11,31 forces both exponents at 11 even against its gap valuation one. Here \(X+1=31\cdot41^j\), \(Y+1=31^{2h}\cdot41\), since j=1 would make X+1 too small and the gap valuation at 41 is one. But \(Y+1\equiv2\bmod3\), hence \(2r=Y+2\equiv0\bmod3\), contrary to r distinct from 3.
+
+This completes the proof for v=20.
+
+**Combined theorem:** under the stated rank-six reductions, the right-singleton \(b=1\) branch has no solution with odd \(m\le10^9\) and at most two distinct prime divisors. For \(a\ge2\) there is no restriction on the number of multiplier primes in this range. For \(a=b=1\), the proof of the bound uses the externally published Wieferich computation for \(v=4\ell\), \(\ell>5\); other cases are elementary. Larger m, or a=b=1 with at least three distinct multiplier primes, remain open.
+
 ## Scope
 
 All reductions concern only the odd-m, six-support, right-singleton b=1 branch. The equal-exponent branch with composite m and multiple possible odd-prime divisors of v remains open; a≥2 beyond the certified multiplier range also remains open. Larger support and other branches are untouched. Selected elementary steps are checked in Lean; the written structural proofs and external cited results are not all kernel-formalized.
