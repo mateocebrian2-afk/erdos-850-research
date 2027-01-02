@@ -1,0 +1,13 @@
+name: External five a1 padic gap audit
+on:
+  push:
+    branches: [research/external-five-a1-padic-gap]
+    paths: ['right_single_a1_padic_gap/verify.py','.github/workflows/external-five-a1-padic-gap-audit.yml']
+  pull_request:
+    paths: ['right_single_a1_padic_gap/verify.py','.github/workflows/external-five-a1-padic-gap-audit.yml']
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 right_single_a1_padic_gap/verify.py
