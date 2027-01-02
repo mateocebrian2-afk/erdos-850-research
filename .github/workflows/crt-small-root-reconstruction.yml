@@ -1,0 +1,28 @@
+name: CRT small root reconstruction
+on:
+  push:
+    branches: [research/crt-small-root-reconstruction]
+    paths: ['crt_small_root_reconstruction/**','.github/workflows/crt-small-root-reconstruction.yml']
+  pull_request:
+    paths: ['crt_small_root_reconstruction/**','.github/workflows/crt-small-root-reconstruction.yml']
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 -m pip install sympy==1.14.0
+          python3 crt_small_root_reconstruction/check.py
+      - run: |
+          curl -L --fail -o /tmp/lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.36.0/lean-4.36.0-linux.tar.zst
+          tar --zstd -xf /tmp/lean.tar.zst -C /tmp
+          echo /tmp/lean-4.36.0-linux/bin >> "$GITHUB_PATH"
+          git clone --depth 1 --branch v4.36.0 https://github.com/leanprover-community/mathlib4.git /tmp/mathlib
+      - run: |
+          cd /tmp/mathlib
+          lake exe cache get Mathlib/Tactic.lean
+          export LEAN_PATH="$(lake env printenv LEAN_PATH)"
+          cd "$GITHUB_WORKSPACE"
+          set -o pipefail
+          lean crt_small_root_reconstruction/CRT.lean | tee /tmp/log
+          if grep -E 'sorryAx|trustCompiler' /tmp/log; then exit 1; fi
