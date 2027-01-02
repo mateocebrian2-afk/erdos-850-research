@@ -1,0 +1,91 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Rebuilding Stage 107 with earlier stages on LEAN_PATH
+Built PellIndex107
+Built OrderSymbol107
+Built PeriodFixed107
+Built LocalHermite107
+Built FifthSymbol107
+Built BoundHermite107
+Built GapFixed107
+Built SizeSymbol107
+Built MinusPell107
+Built CommonFixed107
+Built PairSymbol107
+Built ResonanceHermite107
+Built ObstructionFixed107
+Built PlusPowers107
+Built RowsSymbol107
+Built SquareHermite107
+Built Center107
+Built CompositeFixed107
+Built LiftCenter107
+Built PowerFixed107
+Built HeightHermite107
+Built OddCenter107
+Built SupportFixed107
+Built LiftsHermite107
+Built StepPrime107
+Built ExternalFixed107
+Built Symbol107
+Built RankSymbol107
+Built CentralSymbol107
+Built Five107
+Built SeparateSymbol107
+Built MinorSymbol107
+Built Threshold107
+Built JoinSymbol107
+Built FiveSymbol107
+Built Main107
+'Stage107.boundHermite107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.central107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.dependentCenter107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.multipleCenter107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.centerRankSymbol107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.quarticFixed107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.compositeFixed107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.thirdStepFixed107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.externalFixed107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.fifthSymbol107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.five107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.fiveSymbol107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.rootGapFixed107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.squareHermite107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.joinSymbol107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.liftCenter107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.liftsHermite107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.localHermite107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.normalizedHermite107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.main107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.minorSymbol107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.minusPell107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.productFixed107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.obstructionFixed107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.oddCenter107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.orderSymbol107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.noExponentSymbol107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.endpointExponentSymbol107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.pairSymbol107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.modPell107' depends on axioms: [propext]
+'Stage107.oddPell107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.evenPell107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.dividesPell107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.growsPell107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.minPeriodFixed107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.commonPeriodFixed107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.evenIndex107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.commonStep107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.sameBaseStep107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.noTwoFixed107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.thirdFixed107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.rankSymbol107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.nonzeroHermite107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.rowsSymbol107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.separateSymbol107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.boundSymbol107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.integralHermite107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.privatePrime107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.sideFixed107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.supportFixed107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.independentSymbol107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage107.threshold107' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 36 new modules, 52 public theorems, 0 with compiler trust.

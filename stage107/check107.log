@@ -1,0 +1,5 @@
+Noninitial negative Pell solutions with a new prime: 8192
+Common-base triples (q,a,b): 316800 square cases: 1080
+Hermite rows, including the odd-part gcd identity: 368640
+CRT family of nonmatches with six independent factors: J=6350011651180853727+15478106954403843750*h, h>=0
+PASS
