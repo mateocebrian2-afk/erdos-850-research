@@ -104,12 +104,16 @@ def mask_bits(N,i,ps,z,q,s,L):
             bits|=1<<m
     return bits
 
-PRIMES=[p for p in range(2,200) if all(p%d for d in range(2,int(p**.5)+1))]
+MOD_LIMIT=256
+def prime_list(limit):
+    s=spf(limit)
+    return [p for p in range(2,limit) if s[p]==p]
+PRIMES=prime_list(200)
 def moduli(union,L):
     out=[]
     for q in PRIMES:
         s=1
-        while q**(s+1)<=256:s+=1
+        while q**(s+1)<=MOD_LIMIT:s+=1
         phi=(q-1)*q**(s-1)
         if q in union:
             if s==1:continue
@@ -215,6 +219,7 @@ def tests():
     print("independent local bitset audits",cases)
 
 def main():
+    global PRIMES,MOD_LIMIT,DEGREES
     tests()
     s=spf(10001)
     count0=count1=count2=0;surv=[];examples={}
@@ -245,6 +250,12 @@ def main():
             print("HIGH joint certificate",N,S,r)
             if r[0]=="lift":break
     print("high sample rank survivors tried/certified",hcount,hcert)
+    MOD_LIMIT=4096
+    PRIMES=prime_list(2000)
+    DEGREES=((2,5),(3,4),(5,3),(7,2),(11,2),(13,2),(17,1),(19,1),(23,1))
+    for N in surv:
+        S=[support(v,s) for v in (N-1,N,N+1)]
+        print("focused residual",N,certificate(N,S))
     print("PASS")
 if __name__=="__main__":
     main()
