@@ -100,7 +100,7 @@ since Y=1+3m gives \(Y^2+Y+1=3(1+3m+3m^2)\). The valuation of T−1 must therefo
 \[
  \boxed{C=5\bmod8,\ r=4\bmod5\implies 3\nmid G.} \tag{7}
 \]
-If b0≥2 then 3|v, and gcd(a,v)=1 gives 3∤a. From (7), 3∤a−1, hence a=2 mod3. In particular a>1, and \(E=|v+1-a|\) is not divisible by3. In the C∤EΔ regime, PR 250 proves \(g=\gcd(\operatorname{ord}_s(2),\operatorname{ord}_t(2))\) is a power of3 dividing E. It follows
+If b0≥2 then 3|v, and gcd(a,v)=1 gives 3∤a. From (7), 3∤a−1, hence a=2 mod3. In particular a>1, and \(E=|v+1-a|\) is not divisible by3. In the C∤EΔ regime, PR 250 proves \(g=\gcd(\operatorname{ord}_s(2),\operatorname{ord}_t(2))\) is a power of3 dividing E. In fact **both** orders (not merely their gcd) are prime to 3, since each divides E. Because s,t=1 mod3, this in particular makes 2 a cubic residue modulo each center prime (indeed a (3^{\nu_3(p-1)})-th power in the unit group at either p=s or p=t). It follows
 \[
  \boxed{C=5,\ r=4,\ b_0\ge2,\ C\nmid E\Delta\implies g=1.} \tag{8}
 \]
@@ -120,7 +120,7 @@ The equality uses \(2^v=1\bmod3\) and \(r^a-1=a(r-1)\bmod3^{b+1}\), valid for b�
 \[
  \nu_3(v)\ge b\quad\Longleftrightarrow\quad a=2\bmod3.
 \]
-Otherwise \(\nu_3(v)=b-1\). If a=2 mod3 and b≥2, E is coprime to3, hence g=1 also for the r=2 branch under the same earlier hypotheses. This sharpens the equal-valuation branch without assuming a bound on the external-prime count.
+Otherwise \(\nu_3(v)=b-1\). If a=2 mod3 and b≥2, E is coprime to3, hence both center orders are prime to 3, and g=1 also for the r=2 branch under the same earlier hypotheses. This sharpens the equal-valuation branch without assuming a bound on the external-prime count.
 
 ## 6. Summary and scope
 
