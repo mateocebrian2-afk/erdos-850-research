@@ -73,7 +73,9 @@ theorem alternating_lower (A S : ℕ) (hA : A≥3)
   have hx : (A+1)*(A^(A-2)*(A-1))=A^(A-2)*((A+1)*(A-1)) := by ring
   rw [hx] at hm
   have hy : A^(A-2)*((A+1)*(A-1))+A^(A-2)=A^(A-2)*A^2 := by
-    rw [←Nat.mul_add,hprod]
+    calc
+      _ = A^(A-2)*((A+1)*(A-1)+1) := by ring
+      _ = _ := by rw [hprod]
   omega
 
 -- Concrete primitive orders and exceptional values; the classical
