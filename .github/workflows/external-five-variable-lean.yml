@@ -1,0 +1,27 @@
+name: External five variable prime Lean
+on:
+  push:
+    branches: [research/external-five-variable-prime]
+    paths: ['right_single_external_five_variable/Bounds.lean','.github/workflows/external-five-variable-lean.yml']
+  pull_request:
+    paths: ['right_single_external_five_variable/Bounds.lean','.github/workflows/external-five-variable-lean.yml']
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Lean 4.24 and Mathlib
+        run: |
+          curl -L --fail -o /tmp/lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.24.0/lean-4.24.0-linux.tar.zst
+          tar --zstd -xf /tmp/lean.tar.zst -C /tmp
+          echo /tmp/lean-4.24.0-linux/bin >> "$GITHUB_PATH"
+          git clone --depth 1 --branch v4.24.0 https://github.com/leanprover-community/mathlib4.git /tmp/mathlib
+      - name: Compile isolated arithmetic checks
+        run: |
+          cd /tmp/mathlib
+          lake exe cache get Mathlib/Tactic.lean Mathlib/Analysis/SpecialFunctions/Log/Basic.lean
+          export LEAN_PATH="$(lake env printenv LEAN_PATH)"
+          cd "$GITHUB_WORKSPACE"
+          set -o pipefail
+          lean right_single_external_five_variable/Bounds.lean | tee /tmp/log
+          if grep -q sorryAx /tmp/log; then exit 1; fi
