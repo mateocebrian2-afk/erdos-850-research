@@ -68,10 +68,40 @@ and monotonicity of exp(T/2)/T^4 for T>=144 prove T<144, hence X<2^216 (log2>2/3
 
 The code enumerates every smaller X below this proven cutoff, in each of the five loss scenarios. It computes the actual overlap exponents m,n for that scenario, and iterates the same justified determinant valuation bound as PR282 using this overlap rather than assuming X divides Y. Retain only X mod5 in {2,4} and (L−1)^2<=X−1. The five lists contain respectively 803,849,896,853,928 scenario rows (4329 total). The deterministic prime sieve through 200000 retains respectively 55,57,58,55,59 rows, or 284 scenario rows from just 66 distinct smaller X. A separate JavaScript computation reproduces these exact counts.
 
-The optional PARI stage certifies every accepted prime using isprime, verifies the factorization product and pairwise coprimality (including stripped factors), and excludes only a certified forbidden divisor, wrong support count or an extra nontrivial cofactor. Unresolved factorization/timeouts are retained. The final assertion requires zero surviving scenario rows before the bounded-decrease subcases can be declared closed.
+The optional PARI stage certifies every accepted prime using isprime, verifies the factorization product and pairwise coprimality (including stripped factors), and excludes only a certified forbidden divisor, wrong support count or an extra nontrivial cofactor. Unresolved factorization/timeouts are retained. The final assertion requires zero surviving scenario rows before the bounded-decrease subcases can be declared closed. The [certified run 53346920977](https://github.com/mateocebrian2-afk/erdos-850-research/actions/runs/53346920977) passed both jobs: 87 scenario rows have the wrong U support count and 197 contain a forbidden certified U divisor, leaving zero. Thus all five bounded decreases are excluded.
 
-If the final certified sieve is empty, both absolute differences must satisfy |u−v|>=7 and |c−d|>=6. To see the extra direction: if the 3-exponent *increases* by at most 4 while the 2-exponent drops by a>=7, then Y>X would require 2^a<3^4<2^7, impossible. Similarly an increase of the 2-exponent by at most 5 cannot compensate a drop of the 3-exponent by at least 6. These arithmetic implications are Lean-checked.
+The certified sieve is empty, so both absolute differences must satisfy |u−v|>=7 and |c−d|>=6. To see the extra direction: if the 3-exponent *increases* by at most 4 while the 2-exponent drops by a>=7, then Y>X would require 2^a<3^4<2^7, impossible. Similarly an increase of the 2-exponent by at most 5 cannot compensate a drop of the 3-exponent by at least 6. These arithmetic implications are Lean-checked.
 
 ## 4. Verification scope
 
-`python3 crossed_gap_determinants/check.py` reproduces the exact constants, 1000 synthetic joint-lift product audits and the finite prime sieve. Add `--gp` for the certified residual factor checks. `Gap.lean` checks the elementary quotient obstruction, weighted determinants, the joint fifth-power inequality and numerical transfer constants. The external Matveev estimate, LTE on signed integers and connection to the original rank-six chart are mathematical arguments, not claimed to be fully formalized in Lean. The finite bounded-decrease claim is contingent on the certified-factor job; arbitrary crossed decreases still remain.
+`python3 crossed_gap_determinants/check.py` reproduces the exact constants, 1000 synthetic joint-lift product audits and the finite prime sieve. Add `--gp` for the certified residual factor checks. `Gap.lean` checks the elementary quotient obstruction, weighted determinants, the joint fifth-power inequality and numerical transfer constants. The external Matveev estimate, LTE on signed integers and connection to the original rank-six chart are mathematical arguments, not claimed to be fully formalized in Lean. The initial bounded-decrease claim is certified by run 53346920977; arbitrary crossed decreases still remain.
+
+## 5. Wider interval certificates (follow-up to PR283)
+
+For any fixed maximum loss B>=1, the overlap estimate implies exp(T/2)<B*8*10^17*T^4. A sufficient exact cutoff t is an even integer with 8^(t/2)>B*8*10^17*t^4*3^(t/2); monotonicity gives T<t and X<2^(3t/2).
+
+Two larger intervals are implemented:
+- Medium: B=3^20 and t=172, hence X<2^258. Since 2^31<=B<2^33, this covers every odd 2-exponent drop through 31 and every even 3-exponent drop through 20.
+- Wide: B=3^40 and t=218, hence X<2^327. Since 2^63<=B<2^65, this covers every odd 2-exponent drop through 63 and every even 3-exponent drop through 40.
+
+Rather than loop over every individual drop, use the conservative overlap exponents m0=max(3,u−max2), n0=c for a 2-drop, or m0=u, n0=max(1,c−max3) for a 3-drop. These lower exponents are bounded by the true gcd exponents in every allowed scenario. Accordingly the same determinant proof applies modulo 2^m0*3^n0, and the iterative bound remains valid. Each retained row covers the entire allowed interval for the corresponding smaller X and drop direction.
+
+Exact JS and Python counts (before/after prime sieve):
+| Interval | 2-drop rows | 3-drop rows | distinct remaining X |
+|---|---:|---:|---:|
+| Medium | 2332 → 135 | 1644 → 96 | 146 |
+| Wide | 4362 → 252 | 2891 → 157 | 285 |
+
+Run `python3 crossed_gap_determinants/wide.py medium --gp` and `python3 crossed_gap_determinants/wide.py wide --gp` independently. Only a passing certified-factor job establishes the corresponding exclusion. If the wider interval is certified, the same directional reasoning gives |u−v|>=65 and |c−d|>=42. For the medium interval these numbers are 33 and 22.
+
+## 6. Preserve common valuations, not merely the radical
+
+Set i=min(a,a'), j=min(b,b'), k=min(r,r'), l=min(s,s'), and V=i+j+k+l>=4. By the same coprimality argument the gap is divisible by G*A^i*B^j*D^k*E^l. All four primes are at least G/(2TH) by the signed lift and weighted determinant bounds. Thus
+```
+ gap >= G*(G/(2TH))^V.
+```
+Whenever log G > log(2TH), we have the exact upper bound
+```
+ V <= (log gap − log G)/(log G − log(2TH)).
+```
+In particular, for an unbounded sequence with H/T tending to 1 and liminf log(G)/T>1/6, this forces V=4 for all sufficiently large members, because the ratio has limsup strictly less than 5. Every common prime would have multiplicity 1 on at least one side; this newly isolates the four minimal-valuation arrangements without assuming comparability. Other overlap ranges remain. `Wide.lean` checks the general product-with-powers inequality as well as both enlarged numerical cutoff certificates.
