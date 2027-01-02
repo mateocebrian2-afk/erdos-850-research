@@ -139,7 +139,9 @@ theorem eight_gap_layers (Z : ℤ) :
 
 theorem sum_square_size (Z r : ℤ) (hr:1≤r) (hZ:2*r≤Z) :
     2*r-1<Z^2+1 := by
-  have hh : 0≤Z*(Z-2*r) := by positivity
+  have hZp : 0≤Z := by linarith
+  have hsub : 0≤Z-2*r := by linarith
+  have hh := mul_nonneg hZp hsub
   nlinarith
 
 theorem pure_dyadic_exception (v a g : ℕ)
