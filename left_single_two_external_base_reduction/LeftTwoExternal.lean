@@ -161,4 +161,24 @@ theorem t_even_nr5 : ∀ t j R : Fin 5,
 #print axioms R_coprime5
 #print axioms t_even_nr5
 
+
+theorem w2_C_impossible :
+    (2^(2*2)-1:ℕ)=15 ∧ 3*5=15 := by decide
+
+theorem minus_q7 : ∀ q : Fin 8, ∀ e : Fin 2,
+    q.val%2=1 → e.val=1 → q.val^e.val%8=7 → q.val=7 := by decide
+
+theorem C3_plus_parities : ∀ a g b k : Fin 2,
+    (3^a.val*3^g.val*7^b.val*5^k.val)%8=1 →
+    (a.val+g.val+b.val)%2=0 ∧ b.val=k.val := by decide
+
+theorem C1_plus_parities : ∀ a b k : Fin 2,
+    (3^a.val*7^b.val*5^k.val)%8=1 →
+    a.val=b.val ∧ b.val=k.val := by decide
+
+#print axioms w2_C_impossible
+#print axioms minus_q7
+#print axioms C3_plus_parities
+#print axioms C1_plus_parities
+
 end LeftTwoExternal
