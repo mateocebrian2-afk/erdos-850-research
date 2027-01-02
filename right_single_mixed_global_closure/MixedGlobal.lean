@@ -89,7 +89,7 @@ theorem h_mod4_from_s5 : ∀ h : Fin 4,
 
 theorem factor3_pell_transfer (B P C y:ℤ)
     (h1:4*B-1=P) (h2:3*B-2*C*y^2=1) :
-    3*P-1=8*C*y^2 := by linear_combination 3*h1-4*h2
+    3*P-1=8*C*y^2 := by linear_combination 4*h2-3*h1
 
 -- Smooth-factor obstruction: any nontrivial divisor of a smooth
 -- positive integer must itself have one of the specified primes.
