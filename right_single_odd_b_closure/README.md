@@ -246,8 +246,28 @@ In the exact-six-prime support, odd-m counterexample pattern, where X is 6 modul
 
 These are unbounded reductions for arbitrary odd multipliers. Both remaining exponent parameters (b in the left case and a in the right case) can still vary, as can the support primes and external factors. In particular this is not a solution of rank six or of #850.
 
+## 9. Left singleton with exactly one external prime is now impossible
+
+After Section 7, \(a=1\). In fact **\(r\equiv1\bmod5\)** for any odd-m left singleton.
+
+Indeed the allowed \(r^a\bmod5\in\{1,3\}\) now permits only r=1 or 3 modulo5. Suppose \(r\equiv3\bmod5\). The two right halves then satisfy
+\[
+ 2^v3^c C^d=r+1\equiv4\bmod5,\qquad
+ 3^e C^f=2^u r^b+1\equiv4\bmod5 .
+\]
+Since v odd, \(3^c C^d\) is a quadratic nonresidue modulo5, whereas \(3^e C^f\) is a residue. Both of these odd parts are 1 modulo4. The latter is not a square by PR 207 Section 3 (whose nonsquare claim is valid also when u=2, with the audit repair in PR 220).
+
+* If \(C\equiv1\bmod4\), then c,e even. The first character condition forces C to be a nonresidue and d odd; the second then forces f even. Thus the Y odd part is square, contradiction.
+* If \(C\equiv3\bmod4\), then c+d and e+f are even. The first character condition excludes c,d both even, so both odd, and since 3 is a nonresidue it forces C to be a residue modulo5. The second character condition then forces e even, hence f even. Again the Y odd part is square.
+
+Therefore \(r\equiv1\bmod5\) as claimed. By quadratic reciprocity \((5/r)=(r/5)=1\).
+
+PR 207 and PR 220 give that 5 is external. If b>1, we have b>a=1, so [PR 206 Section 3](../odd_multiplier_left_single/README.md) requires an external prime of odd valuation which is a quadratic **nonresidue** modulo r. One such prime is necessarily different from 5, which is a residue. If b=1, then a=b, for which PR 220 Section 6 already excluded the unique-external-prime case. Thus:
+
+**Theorem.** Every rank-six odd-m left-singleton match has at least two distinct external primes in m. In the unequal-exponent branch b>1, one external prime is 5, and another is a quadratic nonresidue modulo r with odd valuation in m. No restriction on the magnitudes or multiplicities of external primes was used.
+
 ## Scope
 
-All odd \(b>1\) are excluded for \(r\equiv1\bmod4\), even with arbitrarily many external gap primes. PR 209 already excluded even b≥4 in this prime-residue branch. Section 5 additionally excludes b=2 for both residues modulo 3 when r=1 mod4; Section 6 excludes r=3 mod4 entirely. Section 7 also eliminates a>1 in the left-singleton branch. Remaining cases include right b=1 with external primes not closed earlier, the left a=1 branch, even m and larger supports.
+All odd \(b>1\) are excluded for \(r\equiv1\bmod4\), even with arbitrarily many external gap primes. PR 209 already excluded even b≥4 in this prime-residue branch. Section 5 additionally excludes b=2 for both residues modulo 3 when r=1 mod4; Section 6 excludes r=3 mod4 entirely. Section 7 also eliminates a>1 in the left-singleton branch. Remaining cases include right b=1 with external primes not closed earlier, the left a=1 branch with at least two external primes, even m and larger supports.
 
 The proof inherits the prior exact-six-support structural reduction, PR 209, classical Bang–Zsigmondy and Ljunggren, and the PR 220 Pell descent. The new modular implications are checked by finite Lean residue tables; the power-commutation contradiction and Pell trace identity are checked algebraically. This is not a kernel formalization of every inherited classical theorem or the overall problem. Independent human review and novelty assessment remain pending.
