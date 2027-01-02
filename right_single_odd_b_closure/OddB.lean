@@ -224,8 +224,8 @@ theorem mersenne_127 :
 
 
 -- Left singleton: r^a = 1 or 3 modulo5, and (r+1)F = r^a+1.
-theorem left_odd_a_mod5 : ∀ r F : Fin 5, ∀ a : Fin 4,
-    (r.val=1 ∨ r.val=2 ∨ r.val=3) → a.val%2=1 →
+theorem left_odd_a_mod5 : ∀ r F a : Fin 5,
+    (r.val=1 ∨ r.val=2 ∨ r.val=3) → (a.val=1 ∨ a.val=3) →
     (r.val^a.val%5=1 ∨ r.val^a.val%5=3) →
     ((r.val+1)*F.val)%5=(r.val^a.val+1)%5 →
     (r.val=1 → F.val=1) ∧
@@ -286,5 +286,17 @@ theorem left_pell_exception : (3*2*4-1:ℕ)=23 ∧ 23%5=3 := by decide
 #print axioms left_cube_r2_impossible
 #print axioms pell_trace_plus
 #print axioms left_pell_exception
+
+
+-- Modulo 4 and the quadratic character modulo 5 depend only on parity.
+theorem left_r_three_forces_square : ∀ C : Fin 20, ∀ c d e f : Fin 2,
+    C.val%2=1 → C.val%5≠0 →
+    (3^c.val*C.val^d.val)%4=1 →
+    (3^e.val*C.val^f.val)%4=1 →
+    ((3^c.val*C.val^d.val)%5=2 ∨ (3^c.val*C.val^d.val)%5=3) →
+    ((3^e.val*C.val^f.val)%5=1 ∨ (3^e.val*C.val^f.val)%5=4) →
+    e.val=0 ∧ f.val=0 := by decide
+
+#print axioms left_r_three_forces_square
 
 end RightOddB
