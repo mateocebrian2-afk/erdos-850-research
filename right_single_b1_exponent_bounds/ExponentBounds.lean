@@ -183,4 +183,31 @@ theorem order_budget (w j n : ℕ) (hw : 2 ≤ w)
 #print axioms residue_3511
 #print axioms order_budget
 
+theorem mersenne24 : (2^24-1 : ℕ)=3^2*5*7*13*17*241 := by decide
+
+theorem mersenne20 : (2^20-1 : ℕ)=3*5^2*11*31*41 := by decide
+
+theorem v20_35_table : ∀ a : Fin 5,
+    (a.val = 2 ∨ a.val=3) →
+    (2^20*a.val+13981 : ℕ)%5≠0 := by decide
+
+theorem v20_11 : (2^20+3813 : ℕ)%5≠0 := by decide
+
+theorem v20_31 : (2^20+1353 : ℕ)%5≠0 := by decide
+
+theorem v20_reduction_constants :
+    (2^20-1 : ℕ)=75*13981 ∧
+    (2^20-1 : ℕ)=275*3813 ∧
+    (2^20-1 : ℕ)=775*1353 := by decide
+
+theorem v20_31_41_mod3 : (31%3 : ℕ)=1 ∧ 41%3=2 := by decide
+
+#print axioms mersenne24
+#print axioms mersenne20
+#print axioms v20_35_table
+#print axioms v20_11
+#print axioms v20_31
+#print axioms v20_reduction_constants
+#print axioms v20_31_41_mod3
+
 end RightBOne
