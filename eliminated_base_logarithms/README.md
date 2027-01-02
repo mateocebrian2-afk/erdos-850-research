@@ -99,3 +99,38 @@ In particular on a hypothetical bounded-ratio infinite sequence without simultan
 ## Verification scope
 
 Run `python3 eliminated_base_logarithms/check.py` for the integer constants, 1000 coefficient-elimination checks, exact local p-adic valuation cap audits on small genuine S-unit pairs and the dominance checks. `Transfer.lean` checks the algebraic coefficient elimination, real product inequalities, constants, crossed mass lemma and conditional radical implication. Matveev, Corvaja–Zannier, LTE and the passage to limits remain external/written mathematical arguments; no claim that these theorems are fully formalized. Neither this chart nor #850 is globally resolved.
+
+## 6. Weighted Matveev upgrade: non-effective finiteness at EVERY bounded height ratio
+
+The coarse three-log estimate above still loses log T. The weighted version of Matveev removes that loss, which is decisive when combined with Corvaja–Zannier.
+
+Use Matveev's original weighted additive estimate, [Matveev (2000), Izvestiya: Mathematics 64, 1217–1269, DOI 10.1070/IM2000v064n06ABEH000314](https://doi.org/10.1070/IM2000v064n06ABEH000314), in the explicit formulation of [Odjoumani–Ziegler, *On prime powers in linear recurrence sequences*, Lemma 1, p.354](https://link.springer.com/content/pdf/10.1007/s40316-021-00163-9.pdf#page=6). For linearly independent logarithms with the last coefficient nonzero, its parameter is B=max(1,max_i |b_i|A_i/A_last). For three positive rational primes with the last prime P, the field degree and real-field parameter are both one, and A_i can be their natural logarithms. Its bound is
+```
+ log|λ| > −C log P log(5B),        C=10^12.
+```
+Indeed the constant C(3,1) of Lemma 1 is <3*27*9*5*16^4*5 using e<3; its C0 is <30, W0=log(1.5eB)<log(5B), and log2*log3<1. The integer product is <10^12 and is checked in Lean. The hypotheses here are essential: the logs of 2,3,P are linearly independent over the rational numbers by unique factorization, and the final coefficient is the nonzero support-prime determinant ±J or ±K. Nonvanishing of J (odd) and K (proportionality obstruction) was proved in PR282 and PR283 respectively. No approximation in an unknown number field or moving-target Roth theorem is assumed.
+
+In the notation of section 1, the **weighted** coefficient bound is
+```
+ B <= th/(log P log Q).
+```
+For example |j*b'−k*b|log2 <= max(j log2*b',k log2*b) <= th/log Q, since j log2<=t, k log2<=h, b<=t/log Q and b'<=h/log Q. Dividing by log P proves the required bound for the coefficient of log2. The same holds for log3. The final coefficient |a*b'−a'*b| is already <=th/(log P log Q). This upper bound exceeds one because t<h and P,Q are factors of W−1. The same calculation works after eliminating the other prime.
+
+Write R=H/T>=1 and r=max(T/log P,T/log Q), both positive with r>0. Because t<=2T and h<=2H, B<=4Rr^2 in either cancellation. The upper bound from section 1 gives log|λ|<−T/2. Applying the weighted theorem to the prime with larger normalized inverse height gives
+```
+ r < 2C log(20Rr^2).
+```
+For every r>0, log r<=r/(8C)+log(8C)−1 by log z<=z−1. Substitution and rearrangement give
+```
+ r < 4C[log(20R)+2log(8C)−2]
+   < 4C(70+log R).
+```
+Thus the stronger effective bound, holding for all four primes and every T>=128, is
+```
+ log P > T/[4*10^12*(70+log(H/T))].
+```
+The weighted product chain and self-cutoff algebra are Lean-checked.
+
+**Theorem (unconditional non-effective finiteness at bounded ratio).** For every fixed R0>=1 there are only finitely many solutions in this chart with H/T<=R0. If infinitely many existed, the previous height bound would force T,H→∞ along a subsequence. The weighted lower bound gives log A >= T/C1 >= H/(R0*C1), with C1=4*10^12*(70+log R0), while the fixed-{2,3} Corvaja–Zannier bound gives log A<=log gcd(U,U')=o(H). Contradiction. The elementary final inequality is formalized in Lean. No effective threshold for the finite exceptional points of Corvaja–Zannier is supplied, so this is not a finite certificate excluding those points.
+
+Equivalently, on any unbounded hypothetical sequence of solutions in this chart the ratio log Y/log X must tend to infinity. In particular any family contained in Y<=X^K for a fixed K is finite. The new weighted estimate supersedes the bounded-ratio asymptotic profiles of section 4 (and the one-sixth near-height exclusion of PR284); those hypothetical profiles cannot occur in an infinite sequence. Only the regime of unbounded height ratios and finite exceptions remain. The effective coefficient estimates and the original local valuation cap continue to hold there. This is a genuine unconditional finiteness statement for a large geometric region, not a proof of rank six or of #850.
