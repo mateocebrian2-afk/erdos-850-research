@@ -1,0 +1,11 @@
+Density of local failures, units 1/1000000: 830979 to 831022
+Central pairs=6373, X does not divide Y=1629, cubic rises=2177, small k=223
+H=128: eligible=9886, even=2113, local=1607, excluded=8279
+H=128, v>31u: eligible=156, local=31, trials=5472, square=156, pairs=113, matches=0
+H=128, all: eligible=10042, survivors=1638, excluded=8404
+H=1024: eligible=627641, even=138728, local=104621, excluded=523020
+H=1024, v>31u: eligible=10285, local=1761, trials=1007915, square=2061, pairs=1241, matches=0
+H=1024, all: eligible=637926, survivors=106382, excluded=531544
+H=4096: eligible=10035526, even=2238137, local=1686558, excluded=8348968
+H=4096, v>31u: eligible=164512, local=27720, trials=23190137, square=8736, pairs=4984, matches=0
+H=4096, all: eligible=10200038, survivors=1714278, excluded=8485760

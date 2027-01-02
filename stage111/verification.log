@@ -1,0 +1,65 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Rebuilding Stage 111 with earlier stages on LEAN_PATH
+Built GapVal111
+Built Balance111
+Built PeriodBudgetOdd111
+Built ExactVal111
+Built SquareGap111
+Built MainBudgetOdd111
+Built SplitGap111
+Built SieveVal111
+Built Cross111
+Built LiftVal111
+Built Ratio111
+Built CubicGap111
+Built Power111
+Built StrictGap111
+Built Cube111
+Built SharpGap111
+Built Effective111
+Built Center111
+Built Even111
+Built Local111
+Built Global111
+'Stage111.balance111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.signs111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.smallCenter111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.cut111' depends on axioms: [propext]
+'Stage111.cross111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.shared111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.peel111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.cube111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.cubicGap111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.cubicThree111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.effective111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.model111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.rankHeight111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.even111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.obstruction111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.exactVal111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.centerVal111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.exponentVal111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.trialVal111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.boundVal111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.global111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.rootVal111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.orientedVal111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.automaticVal111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.local111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.divisorBudgetOdd111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.mainBudgetOdd111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.periodPairOdd111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.periodEndpointOdd111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.expEndpointOdd111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.exponentBudgetOdd111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.power111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.ratio111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.sharpThree111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.sieveVal111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.splitGap111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.splitThree111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.squareGap111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.coprimeGap111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.strictGap111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage111.strictThree111' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 21 new modules, 41 public theorems, 0 with compiler trust.
