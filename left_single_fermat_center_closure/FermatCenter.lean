@@ -103,7 +103,7 @@ theorem pow2_mod7_two (a:ℕ) (ha:a%3=2) :
     2^a%7=4 := by
   have h:a=3*(a/3)+2 := by omega
   calc
-    2^a%7 = (2^(3*(a/3)+2):ℕ)%7 := by rw[h]
+    2^a%7 = (2^(3*(a/3)+2):ℕ)%7 := congrArg (fun z:ℕ => 2^z%7) h
     _ = (8^(a/3)*4)%7 := by rw[pow_add,pow_mul]; norm_num
     _ = 4 := by rw[Nat.mul_mod,pow8_mod7]
 
