@@ -9,8 +9,11 @@ from collections import Counter
 from functools import lru_cache
 from math import gcd
 
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"odd_order_determinant_cutoff"))
-from check import primes, good, possible_prime, gp_factor
+import importlib.util
+spec=importlib.util.spec_from_file_location("prior850check",Path(__file__).resolve().parents[1]/"odd_order_determinant_cutoff"/"check.py")
+prior=importlib.util.module_from_spec(spec)
+spec.loader.exec_module(prior)
+primes,good,possible_prime,gp_factor=prior.primes,prior.good,prior.possible_prime,prior.gp_factor
 
 DROPS=((2,1),(2,3),(2,5),(3,2),(3,4))
 
