@@ -97,4 +97,6 @@ This identifies a specific next mathematical objective: either improve the local
 
 ## 5. Verification
 
-\`check.py\` reproduces the rational logarithm enclosures, every price bound through exponent 40, all the displayed numerical inequalities, the positional price and the feasible relaxation. \`Prices.lean\` checks the finite weighted sum transfer and the terminal numerical implications; the external spectral input (S), polynomial classification and directed loss calculations are not re-proved in Lean. No claim to solve #850 or to extend the existing numerical radical scan is made.
+`check.py` reproduces the rational logarithm enclosures, every price bound through exponent 40, all the displayed numerical inequalities, the positional price and the feasible relaxation. `Prices.lean` checks the finite weighted sum transfer and the terminal numerical implications; the external spectral input (S), polynomial classification and directed loss calculations are not re-proved in Lean. No claim to solve #850 or to extend the existing numerical radical scan is made.
+
+[CI 53315564763](https://github.com/mateocebrian2-afk/erdos-850-research/actions/runs/53315564763) passed the exact rational checker and all eight named Lean theorems with only the three standard axioms (no sorryAx or trustCompiler). The conditional interface (S) remains external.
