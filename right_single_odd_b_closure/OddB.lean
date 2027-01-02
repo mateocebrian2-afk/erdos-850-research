@@ -173,4 +173,53 @@ theorem b2_left_r3_d_even : ∀ C : Fin 20, ∀ c d : Fin 4,
 #print axioms b2_left_r3_C_power
 #print axioms b2_left_r3_d_even
 
+
+-- r=3 mod4: b even and external 5 forces b=2 mod4.
+theorem r_three_even_b : ∀ r : Fin 5, ∀ b : Fin 4,
+    r.val≠0 → b.val%2=0 →
+    (r.val^b.val%5=2 ∨ r.val^b.val%5=4) →
+    (r.val=2 ∨ r.val=3) ∧ b.val=2 := by decide
+
+theorem r_three_e_mod5 : ∀ r : Fin 5, ∀ e : Fin 4,
+    (r.val=2 ∨ r.val=3) →
+    (2*3^e.val+1)%5=r.val →
+    (r.val=2 ∧ e.val=1) ∨ (r.val=3 ∧ e.val=0) := by decide
+
+theorem r_three_left_C_mod5 : ∀ r : Fin 5, ∀ F : Fin 5,
+    (r.val=2 ∨ r.val=3) → (2*F.val+1)%5=r.val →
+    (r.val=2 ∧ F.val=3) ∨ (r.val=3 ∧ F.val=1) := by decide
+
+theorem signed_geometric_residue : ∀ F : Fin 5,
+    (4*F.val)%5=4 → F.val=1 := by decide
+
+theorem r_three_r2_u_e : ∀ u e : Fin 4,
+    (2^(u.val+3)*3^e.val)%5=3 → (u.val+e.val)%2=0 := by decide
+
+theorem r_three_r3_u_e : ∀ u e : Fin 4,
+    (2^(u.val+3)*3^e.val)%5=4 → (u.val+e.val)%2=1 := by decide
+
+theorem r_three_same_C : ∀ C : Fin 8, ∀ c d e : Fin 2,
+    C.val%2=1 →
+    (c.val+d.val)%2=1 →
+    (3^c.val*C.val^d.val)%8=7 →
+    (3^e.val*C.val)%4=3 →
+    C.val=7 ∧ c.val=0 ∧ d.val=1 ∧ e.val=0 := by decide
+
+theorem mersenne_mod5 : ∀ h : Fin 4,
+    h.val%2=1 → ((2^h.val+4)%5=2 ∨ (2^h.val+4)%5=3) →
+    h.val=3 := by decide
+
+theorem mersenne_127 :
+    (2^7-1:ℕ)=127 ∧ (127^2-1:ℕ)=2^8*3^2*7 := by decide
+
+#print axioms r_three_even_b
+#print axioms r_three_e_mod5
+#print axioms r_three_left_C_mod5
+#print axioms signed_geometric_residue
+#print axioms r_three_r2_u_e
+#print axioms r_three_r3_u_e
+#print axioms r_three_same_C
+#print axioms mersenne_mod5
+#print axioms mersenne_127
+
 end RightOddB
