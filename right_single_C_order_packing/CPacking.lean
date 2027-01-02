@@ -143,7 +143,7 @@ theorem b_from_v {b v : ℕ} (hb : 1≤b)
     (hdiv : 3^(b-1)≤v) (hv : v<3^128) : b≤128 := by
   by_contra hn
   have hle : 128≤b-1 := by omega
-  have hp : 3^128≤3^(b-1) := by gcongr
+  have hp : 3^128≤3^(b-1) := by gcongr <;> norm_num
   omega
 
 theorem odd_b_bound {b : ℕ} (h : b≤128) (ho : b%2=1) : b≤127 := by omega
