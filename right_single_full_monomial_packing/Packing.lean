@@ -50,7 +50,7 @@ def mono {m n : ℕ} (s t : ℕ) (x : Fin m × Fin n) : ℕ :=
 theorem rectangle_inject {G : Type*} [Fintype G]
     {s t r m n : ℕ} (hs : s.Prime) (ht : t.Prime) (hst : s≠t)
     (f : Fin m × Fin n → G)
-    (hsize : ∀ x, 0<(mono s t x : ℤ) ∧ 2*(mono s t x : ℤ)<r)
+    (hsize : ∀ (x : Fin m × Fin n), 0<(mono s t x : ℤ) ∧ 2*(mono s t x : ℤ)<r)
     (hmod : ∀ x y, f x=f y →
       ((r:ℤ)∣(mono s t x : ℤ)-(mono s t y : ℤ)) ∨
       ((r:ℤ)∣(mono s t x : ℤ)+(mono s t y : ℤ))) :
