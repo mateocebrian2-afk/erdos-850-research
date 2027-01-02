@@ -1,0 +1,26 @@
+name: Eliminated base logarithms
+on:
+  push:
+    branches: [research/eliminated-base-logarithms]
+    paths: ['eliminated_base_logarithms/**','.github/workflows/eliminated-base-logarithms.yml']
+  pull_request:
+    paths: ['eliminated_base_logarithms/**','.github/workflows/eliminated-base-logarithms.yml']
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u eliminated_base_logarithms/check.py
+      - run: |
+          curl -L --fail -o /tmp/lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.36.0/lean-4.36.0-linux.tar.zst
+          tar --zstd -xf /tmp/lean.tar.zst -C /tmp
+          echo /tmp/lean-4.36.0-linux/bin >> "$GITHUB_PATH"
+          git clone --depth 1 --branch v4.36.0 https://github.com/leanprover-community/mathlib4.git /tmp/mathlib
+      - run: |
+          cd /tmp/mathlib
+          lake exe cache get Mathlib/Tactic.lean
+          export LEAN_PATH="$(lake env printenv LEAN_PATH)"
+          cd "$GITHUB_WORKSPACE"
+          set -o pipefail
+          lean eliminated_base_logarithms/Transfer.lean | tee /tmp/log
+          if grep -E 'sorryAx|trustCompiler' /tmp/log; then exit 1; fi
