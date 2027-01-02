@@ -18,11 +18,11 @@ In both cases c,d are even and f odd. Consequently
 \[
  \boxed{r+1=2R^2,\quad R=2^{(v-1)/2}3^{c/2}C^{d/2}.}
 \]
-As r=7 modulo8, R even and v≥3. Now \(X+1=2r+1=4R^2-1=(2R-1)(2R+1)\). These coprime odd integers exceed one and each is a pure power of a distinct center prime. The earlier nonsquare Y center restriction allows center residues only \(\{1,7\}\) or \(\{7,7\}\) modulo8. If v=3 then \(2R=4\bmod8\) and its neighbors are 3 and 5 modulo8, impossible from those center residues. Hence v≥5, \(2R=0\bmod8\), and we can name the centers so that
+As r=7 modulo8, R even and v≥3. Now \(X+1=2r+1=4R^2-1=(2R-1)(2R+1)\). These coprime odd integers exceed one and each is a pure power of a distinct center prime. The earlier nonsquare Y center restriction allows center residues only \(\{1,7\}\) or \(\{7,7\}\) modulo8. If v=3 then \(2R=4\bmod8\) and its neighbors are 3 and 5 modulo8, impossible from those center residues. Hence v≥5 and \(2R=0\bmod8\), so rename the center primes by \(2R-1=s^i,\ 2R+1=t^j\), where s=7 modulo8 and i odd. We also show t=1 modulo8. Otherwise t=7 modulo8 and j even (the plus neighbor is 1 modulo8); nonsquare Y center then forces k,h both odd. Since both centers are 3 modulo5, the X center character and j even give \((s/5)=-1\); the Y center character and k,h odd give \((t/5)=1\). Hence \(t^j=1\bmod5\) because j even and t a residue modulo5. But \(t^j=2R+1\) would imply 5 divides R, impossible. Therefore
 \[
  \boxed{2R-1=s^i,\quad 2R+1=t^j,\quad s=7\bmod8,\quad t=1\bmod8,\quad i\text{ odd}.}
 \]
-The Y center residue 1 modulo8 requires k even; its nonsquareness forces h odd. Moreover \(Y+1=2\bmod3\) since b odd,u even,r=−1 modulo3. As k even and h odd, t=−1 modulo3. Since \(3\mid R\), \(t^j=2R+1=1\bmod3\) then forces j even.
+The Y center residue 1 modulo8 requires k even; its nonsquareness forces h odd. Moreover \(Y+1=2\bmod3\) since b odd,u even,r=−1 modulo3. As k even and h odd, t=−1 modulo3. Since \(3\mid R\), \(t^j=2R+1=1\bmod3\) then forces j even. Also both centers are 3 modulo5, so t is a nonresidue modulo5 from the Y expression (k even,h odd), and s is a nonresidue modulo5 from the X expression (i odd,j even). Since \(t^j=2R+1\) cannot equal 1 modulo5 (R coprime to 5), we must have j=2 modulo4, \(R=-1\bmod5\), and both s,t are −1 modulo3 and nonresidues modulo5.
 
 **Thus both center primes have opposite exponent parities between X and Y, as does C on the right. Only the supporting prime 3 can ever have equal exponents**, and this requires C=1 modulo8. These statements hold for arbitrary external content.
 
