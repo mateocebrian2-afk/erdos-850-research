@@ -84,31 +84,43 @@ def gp_factor(n,timeout=2):
         run=subprocess.run(["gp","-q","-f"],input=script,text=True,capture_output=True,timeout=timeout,check=True)
         ff=[tuple(map(int,x.split())) for x in run.stdout.splitlines() if x.strip()]
         assert ff and all(p>1 and e>0 and b in (0,1) for p,e,b in ff)
+        assert all(gcd(p,q)==1 for i,(p,_,_) in enumerate(ff) for q,_,_ in ff[i+1:])
         assert __import__('math').prod(p**e for p,e,b in ff)==n
         return ff
     except (subprocess.TimeoutExpired,subprocess.CalledProcessError,ValueError,AssertionError):
         return [(n,1,0)]
 
 def factor_sieve(data):
-    remaining=[];known=[]
+    remaining=[];known=[];reasons=Counter()
     for u,c,X,s,L,U,N,F,G in data:
         fu=gp_factor(U)
-        if any(b and not possible_prime(p,L) for p,e,b in fu):continue
+        assert all(gcd(p,q)==1 for p,e,b in fu for q,_ in F)
+        bad=[p for p,e,b in fu if b and not possible_prime(p,L)]
         ntrue=len(F)+sum(b for p,e,b in fu)
-        if ntrue>2 or (all(b for p,e,b in fu) and ntrue!=2):continue
-        if ntrue==2 and any(not b for p,e,b in fu):continue
+        reason=None
+        if bad:reason="bad U prime"
+        elif ntrue>2 or (all(b for p,e,b in fu) and ntrue!=2):reason="wrong U support count"
+        elif ntrue==2 and any(not b for p,e,b in fu):reason="extra U cofactor"
+        if reason:
+            reasons[reason]+=1;print("EXCLUDED",u,c,reason,"U",F,fu,flush=True);continue
         fn=gp_factor(N)
-        if any(b and not good(p) for p,e,b in fn):continue
+        assert all(gcd(p,q)==1 for p,e,b in fn for q,_ in G)
+        bad=[p for p,e,b in fn if b and not good(p)]
         ntrueN=len(G)+sum(b for p,e,b in fn)
-        if ntrueN>2 or (all(b for p,e,b in fn) and ntrueN!=2):continue
-        if ntrueN==2 and any(not b for p,e,b in fn):continue
+        if bad:reason="bad N prime"
+        elif ntrueN>2 or (all(b for p,e,b in fn) and ntrueN!=2):reason="wrong N support count"
+        elif ntrueN==2 and any(not b for p,e,b in fn):reason="extra N cofactor"
+        if reason:
+            reasons[reason]+=1;print("EXCLUDED",u,c,reason,"N",G,fn,flush=True);continue
         if all(b for p,e,b in fu+fn):
             ab=sorted(F+[(p,e) for p,e,b in fu])
             de=sorted(G+[(p,e) for p,e,b in fn])
             known.append((u,c,ab,de))
         remaining.append((u,c))
+    print("EXCLUSION COUNTS",dict(reasons),flush=True)
     print("CERTIFIED FACTOR SIEVE",len(remaining),remaining,flush=True)
     print("FULLY FACTORED SURVIVORS",known,flush=True)
+    assert not remaining, "unresolved finite candidates: cannot claim closure"
 
 def audit():
     # Crude constants in the log cutoff.
@@ -126,7 +138,7 @@ def audit():
         det=a*e-b*d
         U=pow(A,a,G)*pow(B,b,G)%G
         V=pow(A,d,G)*pow(B,e,G)%G
-        assert pow(A,abs(det),G)==pow(U,e,G)*pow(pow(V,b,G),-1,G)%G or det<0
+        assert pow(A,det,G)==pow(U,e,G)*pow(pow(V,b,G),-1,G)%G
         count+=1
     print("EXACT CONSTANTS AND DETERMINANT AUDITS",count,flush=True)
 if __name__=="__main__":
