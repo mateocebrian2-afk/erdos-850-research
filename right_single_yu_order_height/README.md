@@ -97,7 +97,26 @@ By (6) and \(N\le3^e\), \(F\le3^{3e}\). Thus the entire remaining odd-m rank-six
 \]
 The two earlier bounded cases C|Δ or C|E satisfy this as well. In particular for each fixed valuation \(e=\nu_3(r-1)\), all endpoints, centers and exponents lie in an explicitly finite set, irrespective of how many external gap primes occur.
 
-This does **not** solve the full chart: e is not known to be bounded, and the bound in (10) is huge. It does mean that an unbounded family in the last odd-m rank-six chart would have to have \(e\to\infty\); one cannot escape just by increasing C or the right exponents while keeping e fixed.
+This does **not** solve the full chart: e is not known to be bounded, and the bound in (10) is huge. The next refinement shows that keeping either 3-exponent bounded is already sufficient.
+
+
+## 3.1. In fact fixing the smaller of the two 3-exponents suffices
+
+Write \(b_0=\min(c,e)\). If c≠e, the unequal-valuation argument of PR 245 gives a selected center prime x (s or t) with \(\nu_3(x^\Delta-1)=b_0\). Since x=1 mod3, lifting gives the **exact tradeoff**
+\[
+ \nu_3(x-1)+\nu_3(\Delta)=b_0.
+\]
+We have \(g\mid x-1\) and \(N\mid|\Delta|\) in the C∤EΔ case, and g,N are 3-powers. Therefore
+\[
+ gN\le3^{b_0},\quad N\le3^{b_0-1},\quad F=gN^2\le3^{2b_0-1}. \tag{11}
+\]
+If c=e, simply use \(F\le3^{3e}=3^{3b_0}\). This yields a uniform effective bound \(H<10^{48}3^{6b_0}(1+4b_0)^3\), valid without deciding the relative sizes of c,e; for unequal c,e one can replace the power \(3^{6b_0}\) by \(3^{4b_0-2}\) (and the factor \(1+4b_0\) is still more than enough). The earlier finite cases C|Δ or C|E are covered as well.
+
+Consequently any unbounded family in this chart has **both c,e unbounded**, not just e. In the C∤EΔ case a lower bound complements (11). The left equations give \(3^{b_0}\mid2^v-1\), hence \(3^{b_0-1}\mid v\) by LTE. Combining \(v<5\cdot10^{11}Rh\) and \(R<8\cdot10^{13}Fh\) gives
+\[
+ F>\frac{3^{b_0-1}}{4\cdot10^{25}h^2}.
+\]
+Thus an unbounded family must drive the order parameter F at least exponentially in the smaller 3-exponent, up to the explicitly bounded logarithmic factor; this is a quantitative obstruction, not merely a restriction on the number of cases. If d<f, the earlier identity \(e=1+\nu_3(v)\) applies because c>e, so the 3-primary depth of v must grow in any such unbounded family.
 
 ## 4. Sharper bound for the minimum order-nine case
 
@@ -115,7 +134,7 @@ The C|E or C|Δ cases have smaller H bounds already; when applying the R estimat
 
 Combining all previous results and (10), an unbounded family in the right-singleton external-5 odd-m chart would require all of:
 * C∤v (PR 243), C∤Δ (PR 245), C∤E (here);
-* e→∞; at least one of the common order g and sign-subgroup order N must go to infinity along any sequence with H unbounded (otherwise (9) is uniform);
+* both c,e→∞; at least one of the common order g and sign-subgroup order N must go to infinity along any sequence with H unbounded (otherwise (9) is uniform); the product parameter F satisfies the quantitative restriction in §3.1;
 * when d=1, C non-Wieferich and \(e=1+\nu_3(v)\); when d≥3, C Wieferich, with higher odd valuation if d<f.
 
 The effective bound combines a real logarithm estimate, a genuinely 2-adic estimate, exact center resultant and multiplicative orders. It is not a finite modular test extrapolated to arbitrary height. Both analytic estimates are explicit published inputs, not proved in Lean. The next structural objective is the unbounded 3-primary order / common-order regime. The broader even-m case, larger support ranks and #850 itself remain open.
