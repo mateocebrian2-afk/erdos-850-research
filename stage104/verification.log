@@ -1,0 +1,338 @@
+First run, clean dependency build and intermediate audit before the distinct-primes extension.
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Rebuilding the dependency graph from source
+Built Filter96
+Built Approx99
+Built CubeFactors103
+Built Abc95
+Built Index99
+Built GrowthForm90
+Built Gap95
+Built Split96
+Built Trial94
+Built Optimize99
+Built SquareFactors103
+Built GrowthJoin90
+Built Balance90
+Built Kernel96
+Built GrowthLocal90
+Built Collapse95
+Built Criterion95
+Built Nonzero90
+Built Exact95
+Built Multiplier96
+Built Residue96
+Built Slide95
+Built RadicalTest95
+Built Pell96
+Built RiseMultiplier96
+Built Inter96
+Built Scale97
+Built Odd96
+Built ReverseForm95
+Built Block96
+Built ScaleDual97
+Built ReverseSize95
+Built Heavy96
+Built ScaleOdd97
+Built ReverseLocal95
+Built FinStep95
+Built ScaleCommon97
+Built GapDet98
+Built Lift104
+Built GapCommon98
+Built GapRatio98
+Built Shift104
+Built Three104
+Built Span99
+Built GrowthSign90
+Built GapPower98
+Built GapExact98
+Built Growth90
+Built GapReject98
+Built General90
+Built GapPlus98
+Built Even91
+Built GapIndependent98
+Built GapRank98
+Built Band90
+Built Center99
+Built Remainder103
+Built Height90
+Built Minus103
+Built Weight99
+Built CubeGap103
+Built Spread99
+Built Strip90
+Built Window99
+Built Product91
+Built Curvature103
+Built RightLoss103
+Built NoCube103
+Built Convex91
+Built Pair91
+Built Mass91
+Built SpanBand103
+Built Tail91
+Built Wide91
+Built Convex103
+Built Cross91
+Built Mixed103
+Built Height91
+Built Cut91
+Built Jumps103
+Built SixTotal91
+Built Reverse95
+Built Growth103
+Built WideCut91
+Built Slope91
+Built Nine91
+Built Local103
+Built Nonzero104
+Built Endpoint104
+Built Check104
+Built Even104
+Built Geom104
+Built Power91
+Built Best91
+Built Joint104
+Built Bridge104
+Built Limit91
+Built Rad91
+Built Strict104
+Built One91
+Built Side104
+Built Balance104
+Built Main104
+Built SideCost104
+Built Tenth104
+Built AllCost104
+Built All104
+Built Coupling104
+Built Min104
+Built CenterFour104
+Built PowerBand104
+Built ThreeDrop104
+Built Spread104
+Built MidBand104
+Built Middle104
+Built Translated104
+Built Solo93
+Built TrialSound94
+Built SoundStep95
+Built Either95
+Built Width104
+'Stage104.smallEscape104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.oneRowEscape104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.all104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.crossing104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.costCommon104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.allCost104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.fourth104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.gainDiv104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.compare104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.noBothEndpoints104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.bridgeResidue104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.bridgeBound104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.centralNonzero104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.centerBridge104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.modFourBand104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.centerScaledFour104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.centerFour104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.table104' depends on axioms: [propext]
+'Stage104.twoTenth104' depends on axioms: [propext, Quot.sound]
+'Stage104.coupling104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.edgeSpec104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.stepMultiple104' depends on axioms: [propext, Quot.sound]
+'Stage104.consecutive104' depends on axioms: [propext, Quot.sound]
+'Stage104.evenKernel104' depends on axioms: [propext, Quot.sound]
+'Stage104.evenDiv104' depends on axioms: [propext, Quot.sound]
+'Stage104.evenBound104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.centerGeom104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.centerLossGeom104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.centerEscapeGeom104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.joint104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.jointSquare104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.signedLift104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.coupledLift104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.centerDrop104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.highLift104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.highDrop104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.liftBound104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.forcedEndpoint104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.endpointEscape104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.quantitativeEscape104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.global104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.midBand104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.middleSharp104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.middle104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.min104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.vanishing104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.nonzero104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.tailsBand104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.powerBand104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.shiftDvd104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.shiftProduct104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.shiftBound104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.side104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.sideCost104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.sideCube104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.sideBound104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.sideHeight104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.sideSquare104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.size104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.spreadBound104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.decTen104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.cubicHeight104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.strict104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.strictEscape104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.sideTenth104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.centralCop104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.mixedDiv104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.centerCost104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.centerPowers104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.costEscape104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.capCost104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.threePowers104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.threeDrop104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.bandMatch104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.bandFloor104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.bandCeil104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.low104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.smallStart104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.high104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.absolute104' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage104.width104' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage104.widthEscape104' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+PASS. 28 new modules, 82 public theorems, 3 with compiler trust.
+
+Final run, all 32 Stage 104 modules rebuilt from source using only the 93 earlier modules from the clean build above and Mathlib with its packages.
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Rebuilding Stage 104 with earlier stages on LEAN_PATH
+Built Nonzero104
+Built Endpoint104
+Built Check104
+Built Lift104
+Built Geom104
+Built Even104
+Built Shift104
+Built Three104
+Built Bridge104
+Built Joint104
+Built Side104
+Built Strict104
+Built Balance104
+Built Main104
+Built SideCost104
+Built Tenth104
+Built AllCost104
+Built All104
+Built Coupling104
+Built Min104
+Built OddBand104
+Built CenterFour104
+Built CrossCase104
+Built SamePrime104
+Built PowerBand104
+Built Spread104
+Built ThreeDrop104
+Built MidBand104
+Built Middle104
+Built Translated104
+Built Width104
+Built Distinct104
+'Stage104.smallEscape104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.oneRowEscape104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.all104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.crossing104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.costCommon104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.allCost104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.fourth104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.gainDiv104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.compare104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.noBothEndpoints104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.bridgeResidue104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.bridgeBound104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.centralNonzero104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.centerBridge104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.modFourBand104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.centerScaledFour104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.centerFour104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.table104' depends on axioms: [propext]
+'Stage104.twoTenth104' depends on axioms: [propext, Quot.sound]
+'Stage104.coupling104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.crossCase104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.distinct104' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage104.edgeSpec104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.stepMultiple104' depends on axioms: [propext, Quot.sound]
+'Stage104.consecutive104' depends on axioms: [propext, Quot.sound]
+'Stage104.evenKernel104' depends on axioms: [propext, Quot.sound]
+'Stage104.evenDiv104' depends on axioms: [propext, Quot.sound]
+'Stage104.evenBound104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.centerGeom104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.centerLossGeom104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.centerEscapeGeom104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.joint104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.jointSquare104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.signedLift104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.coupledLift104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.centerDrop104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.highLift104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.highDrop104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.liftBound104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.forcedEndpoint104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.endpointEscape104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.quantitativeEscape104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.global104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.midBand104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.middleSharp104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.middle104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.min104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.vanishing104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.nonzero104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.oddBand104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.tailsBand104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.powerBand104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.samePrime104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.shiftDvd104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.shiftProduct104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.shiftBound104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.side104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.sideCost104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.sideCube104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.sideBound104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.sideHeight104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.sideSquare104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.size104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.spreadBound104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.decTen104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.cubicHeight104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.strict104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.strictEscape104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.sideTenth104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.centralCop104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.mixedDiv104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.centerCost104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.centerPowers104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.costEscape104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.capCost104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.threePowers104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.threeDrop104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.bandMatch104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.bandFloor104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.bandCeil104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.low104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.smallStart104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.high104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage104.absolute104' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage104.width104' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage104.widthEscape104' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+PASS. 32 new modules, 86 public theorems, 4 with compiler trust.

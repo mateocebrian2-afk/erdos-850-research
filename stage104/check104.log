@@ -1,0 +1,6 @@
+568 triples (m,b,k) and 2272 nonzero remainders
+side 0 tested 2268 nontrivial candidates, 12 pass the divisibilities, all with product 2
+side 2 tested 2268 nontrivial candidates, 12 pass the divisibilities, all with product 2
+130816 pairs with 0 < x < y <= 512 checked at exponents 2, 3, 4 and 6
+Cubic zeros with all primes of n in G in this range [(2, 8)]
+PASS
