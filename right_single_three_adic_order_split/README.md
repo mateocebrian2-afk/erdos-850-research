@@ -107,11 +107,11 @@ are all divisors of v, nonexceptional, and mutually distinct. (Order 6 excluded.
 \]
 Thus for every fixed z, the a=1 chart is effectively finite by the earlier fixed-b bound, even if the center order N is unbounded. The excluded earlier finite cases C|v,E,Δ are covered by their own effective heights, whether or not (10) is invoked.
 
-**a>1.** Let \(j=\nu_3(g)\), \(G=\gcd(v,a-1)\ge2\) and \(Z=2^{v/G}r^{(a-1)/G}>2\) even. Then \(\mathcal L=Z^G-1\). By (5), \(3^{\max(j-1,0)}\mid G\): indeed g|3v and g|3(a-1). Also 2|G. Thus for j≥1 the primitive orders 2, and \(3^h,2\cdot3^h\) for \(1\le h\le j-1\), all occur and are nonexceptional. Their number is \(2j-1\). Consequently
+**a>1.** Let \(j=\nu_3(g)\), \(G=\gcd(v,a-1)\ge2\) and \(Z=2^{v/G}r^{(a-1)/G}>2\) even. Then \(\mathcal L=Z^G-1\). By (5), \(3^{\max(j-1,0)}\mid G\): indeed g|3v and g|3(a-1). Also 2|G. Thus for j≥1 the primitive orders 2, and \(3^h,2\cdot3^h\) for \(1\le h\le j-1\), all occur and are nonexceptional. Their number is \(2j-1\). Here \(r\nmid\mathcal L\) because a>1, hence there are at most z+4 odd prime factors. Consequently
 \[
- \boxed{a>1:\quad 2j\le z+6.} \tag{11}
+ \boxed{a>1:\quad 2j\le z+5.} \tag{11}
 \]
-This is also trivial for j=0. If c≠e the stronger g|v,a−1 gives at least \(2j+1\) distinct primitive primes and improves this to \(2j\le z+4\).
+This is also trivial for j=0. If c≠e the stronger g|v,a−1 gives at least \(2j+1\) distinct primitive primes and improves this to \(2j\le z+3\).
 
 Combining with the prior bound in PR 249 in terms of \(F=gN^2\), every fixed pair of upper bounds on z and N suffices for effective finite height in the a>1 chart **even when d/f is unbounded**. We have not proved z or N globally bounded. Nor does an arbitrary number of external primes violate the original problem.
 
@@ -120,6 +120,6 @@ Combining with the prior bound in PR 249 in terms of \(F=gN^2\), every fixed pai
 Together with PR 249, any hypothetical family with unbounded heights must have both c,e→∞ and C∤v,E,Δ. The present results further restrict it:
 * If a=1 then the number z of external primes must go to infinity at least linearly in b=min(c,e).
 * If a>1 and d<f (in particular d=1), then the sign-subgroup order N must go to infinity, at least at the explicit rate in (9). Hence the order-nine chart with d=1,a>1 has an effective absolute height bound (8), independent of e. Any unbounded family in the d=1 order-nine chart must eventually have a=1.
-* If a>1 and N bounded, then d/f must grow without bound, g must grow and hence z must grow without bound. The d/f alternative follows from (7); growth of g follows from PR 249 and N bounded, and (11) then forces z growth. This necessitates d>f with a Wieferich C in the unbounded branch.
+* If a>1 and N bounded, then a and d/f must grow without bound, g must grow and hence z must grow without bound. The d/f alternative follows from (7); growth of g follows from PR 249 and N bounded, and (11) then forces z growth. This necessitates d>f with a Wieferich C in the unbounded branch.
 
 These are structural alternatives and explicit finiteness results, not exhaustive computational solutions within the huge bounds. Classical Yu/Matveev and Bang–Zsigmondy estimates are cited analytic inputs, not proved in Lean. The next target is the a=1 chart and the unbounded 3-primary sign-order regime. The remaining even-m and higher-rank cases are still open.
