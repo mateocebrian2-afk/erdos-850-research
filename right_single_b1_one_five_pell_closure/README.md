@@ -116,9 +116,9 @@ The same technique in the minus form \(Rx^2-Cy^2=1,\ R>1\) uses \(A=2R x_0^2-1\)
  (Ax)^2-(2C x_0y_0y)^2=x^2+4C x_0^2y_0^2>0,\quad
  C((x_0y)^2-(y_0x)^2)=x^2-x_0^2>0.
 \]
-It is congruent to \(-x\bmod x_0\), so x0 divides all positive coordinates. Two coprime coordinates, one even, again force the minimal coordinate to be 1 and contradict Section 1.
+It is congruent to \(-x\bmod x_0\), so x0 divides all positive coordinates. Two coprime coordinates, one even, again force the minimal coordinate to be 1 and contradict Section 1. This is kernel-checked as `minus_coprime_mixed`.
 
-These lemmas give a rank-independent obstruction: if the ratio of corresponding even endpoint halves is a rational square with reduced numerator even and denominator odd, then the opposite endpoint halves cannot have identical squareclass (for the plus-form obstruction the common opposite squareclass must exceed one). To obtain x1,x2, factor the common squarefree part R from the first two halves and divide their coordinate square roots by the gcd; absorb its square into R. The resulting coordinates are coprime and retain the parity difference. The two opposite halves supply the equations with constant ±1.
+These lemmas give a rank-independent obstruction: if the ratio of corresponding even endpoint halves is a rational square with reduced numerator even and denominator odd, then the opposite endpoint halves cannot have identical squareclass, provided the normalized R is greater than one for the minus-form obstruction, or the common opposite squareclass is greater than one for the plus-form obstruction. To obtain x1,x2, factor the common squarefree part R from the first two halves and divide their coordinate square roots by the gcd; absorb its square into R. The resulting coordinates are coprime and retain the parity difference. The two opposite halves supply the equations with constant ±1.
 
 ## 5. New unrestricted left-singleton parity theorem
 
