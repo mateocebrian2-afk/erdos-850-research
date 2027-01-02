@@ -154,3 +154,7 @@ Thus the cofactor v/g is absolutely bounded, not just polynomial in b0. In c≠e
 ## 4. Verification and limitations
 
 The Lean file checks the coefficient-weight inequalities, explicit numerical self-cutoff, the absolute cofactor transfer, primitive fractions on a rational line, elementary root-error bounds and the two-dimensional S-adic product inequality. The published Bugeaud–Laurent, Matveev and Schlickewei theorems are cited inputs, not re-proved in Lean. In particular the entire finiteness conclusion (8) is a written mathematical proof with these standard inputs, not claimed to be a complete kernel formalization. Human peer review remains pending. Earlier bounded branches still need exclusion, and the a>1 unbounded-d/f regime, other remaining odd/even branches and higher support ranks remain to be resolved.
+
+### Reproducible verification
+
+[Lean CI 53312930784](https://github.com/mateocebrian2-afk/erdos-850-research/actions/runs/53312930784) passed all 12 named arithmetic theorems with only the standard axioms (no `sorryAx` or `trustCompiler`). The Subspace Theorem and both logarithmic estimates are explicit external inputs, and the final instantiation and mathematical proof are in the written argument above.
