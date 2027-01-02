@@ -120,7 +120,8 @@ theorem subspace_product {P Q C R err : ℝ}
   calc
     Q/P*C*err = Q/P*(C*err) := by ring
     _ ≤ 2*(C*err) := h3
-    _ < 12/C := by linarith
+    _ < 2*(6/C) := mul_lt_mul_of_pos_left h2 (by norm_num)
+    _ = 12/C := by ring
 
 theorem height_log_bound {L H X : ℝ}
     (hL : 0<L) (hH : H<(10:ℝ)^14*L)
