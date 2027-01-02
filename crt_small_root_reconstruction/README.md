@@ -84,3 +84,14 @@ The implementation supplies exact rational floor to the SymPy 1.14 LLL routine, 
 ## 6. Next bottleneck
 
 The previous relaxation allowed changes at large powers but could not control the actual unique CRT representative. We now have a fixed-size, certified route for checking any partial orientation chart, without enumerating its position assignments, and an orientation-free route in the separated-height branch. The remaining major task is to deduce a tractably enumerable collection of sufficiently large partial moduli directly from the forced high-power products, or prove that their monic cubic/sextic certificates cannot contain a positive integer matching root by exploiting coefficient structure. Merely recovering roots from known moduli does not solve the unknown-prime problem.
+
+
+## 7. A bridge from the forced spectral rises to partial moduli
+
+The conditional PR 264 estimates give \(\log R>.84\log N\) and \(I_2>.90\log N\) at \(\log N\ge100000\). For every prime occurrence with \(e_i-f_i\ge3\), retain the power \(p^{e_i-f_i}\) and put
+\[
+ W=R\prod_{i,p:\ e_i-f_i\ge3}p^{e_i-f_i}.
+\]
+An odd prime can rise in just its one position; 2 can rise at at most one position since one of the larger center's endpoints has valuation one. At a rising prime the exponent of \(W\) is \(1+e_i-f_i\le e_i\); at any other prime it is one. Hence \(W\mid F(N)\) and \(\log W\ge\log R+I_2>1.74\log N\).
+
+Unlike the full least common multiple, this uses **only high-rise information from the larger block** plus its radical. No lower-side powers or position assignments need be supplied. For specified \(D,W\) the center \(M\) is a root of the monic cubic \(F(X+D)\bmod W\). If the height ratio obeys \(M\le N^{.55}\), then \(\log M/\log W<.55/1.74<1/3-1/100\), so the small-root theorem applies with a fixed positive margin. If \(M\le N^{.43}\), then \(M^4<W\), and the fixed 15-dimensional certificate applies directly. This proves a useful conditional partial-information recovery threshold; the high-rise primes and powers must still be found, with no claim that they can yet be generated exhaustively. For a known exact radical gap, \(R=D\) is already given.
