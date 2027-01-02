@@ -96,3 +96,5 @@ The Python generator factors only bounded prefix integers, derives the cross CRT
 Joint.lean checks both block inequalities (for fourth and seventh blocks), the opposite-direction exclusions, gap divisibility, spectral numerical margins, and exact rational cost exponents. The analytic weighted-radical convergence and CRT completeness proofs are given above; the underlying spectral input remains a separate hypothesis.
 
 The adaptation from decreasing-prime high-power prefixes to cross-prefixes is based on the prefix approach of [the four-consecutive preprint, §3](https://hexagonmath.org/pdf/2612.04228v2). This note neither asserts a proof of the spectral theorem nor a solution of #850.
+
+[GitHub Actions 53322582248](https://github.com/mateocebrian2-afk/erdos-850-research/actions/runs/53322582248) passed all 35 nonvacuous exact band comparisons (37,914 predicate occurrences, including 16,229 two-direction occurrences), the three small full-scan regressions, the rational cost table, and all ten named Lean lemmas (standard axioms only). These tests do not verify the spectral premises or solve the unbounded problem.
