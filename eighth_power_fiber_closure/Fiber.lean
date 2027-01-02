@@ -17,7 +17,7 @@ theorem equal_labels_needed {G : Type*} [CommGroup G]
     x^51=u^51 := by
   rw [h, mul_pow, ← pow_mul]
   norm_num
-  rw [hv,mul_one]
+  simp [hv]
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
