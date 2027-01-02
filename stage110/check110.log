@@ -1,0 +1,13 @@
+Center criterion {'tested by size': 34247, 'beyond support criterion': 20003, 'also dependent': 20}
+Examples (X,T,y,W,F,(A,C,E,B,K,J))
+(18, 8, 23273, 9, 2, (1369, 1225, 9, 1293, 3, 4))
+(24, 274, 1890623, 8, 3, (82201, 75625, 275, 78776, 136, 137))
+(24, 298, 2056223, 8, 3, (89401, 82249, 299, 85676, 148, 149))
+(36, 8, 186515, 9, 4, (5329, 5041, 9, 5181, 3, 4))
+(40, 778, 24880479, 8, 5, (637961, 606841, 779, 622012, 388, 389))
+Period, candidates, survivors 4 64 8
+Period, candidates, survivors 12 216 14
+Period, candidates, survivors 60 1750 4
+Period, candidates, survivors 180 108 4
+Period, candidates, survivors 360 32 0
+Nontrivial square solutions tested 19

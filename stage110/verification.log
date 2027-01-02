@@ -1,0 +1,88 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Rebuilding Stage 110 with earlier stages on LEAN_PATH
+Built Isolate110
+Built Height110
+Built EqualThree110
+Built Local110
+Built ShortThree110
+Built Order110
+Built SmallEnd110
+Built TreeOdd110
+Built DescentEnd110
+Built PeriodThree110
+Built PeriodOdd110
+Built LocalOdd110
+Built GcdEnd110
+Built Relation110
+Built SizeThree110
+Built SupportEnd110
+Built MainOdd110
+Built Outer110
+Built Away110
+Built MassThree110
+Built ThinThree110
+Built Single110
+Built MainEnd110
+Built Triple110
+Built MainThree110
+Built Compare110
+Built TwoEnd110
+Built Half110
+Built PairEnd110
+'Stage110.away110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.compare110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.descendEnd110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.normEnd110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.pellDivEnd110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.unequalThree110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.reducedEnd110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.gcdEnd110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.half110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.outside110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.height110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.width110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.isolate110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.strict110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.primary110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.retained110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.squareFiveOdd110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.liftFiveOdd110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.trueLocalOdd110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.obstructionEnd110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.rankEnd110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.outsideThreeEnd110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.oddSieve110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.fixedEndpointOdd110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.halfBoundThree110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.halfThree110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.massThree110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.order110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.growth110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.restDvd110' depends on axioms: [propext]
+'Stage110.restPair110' depends on axioms: [propext]
+'Stage110.restCoprime110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.outer110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.reducedTwoEnd110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.twoPrimesEnd110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.pairEnd110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.certOkOdd110' depends on axioms: [propext]
+'Stage110.powOdd110' depends on axioms: [propext]
+'Stage110.periodicOdd110' depends on axioms: [propext, Quot.sound]
+'Stage110.branchOdd110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.periodThree110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.relation110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.shortThree110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.highThree110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.evenSize110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.single110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.sizeThree110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.supportThree110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.smallEnd110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.unitEnd110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.supportEnd110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.thinThree110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.emptyOdd110' does not depend on any axioms
+'Stage110.triple110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.smallTwoEnd110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage110.normTwoEnd110' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 29 new modules, 56 public theorems, 0 with compiler trust.
