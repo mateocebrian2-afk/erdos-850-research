@@ -1,0 +1,6 @@
+PASS supported residues, 898723 cases including 437692 nonunits
+PASS sharpness in sign groups for 1 to 14 exponents
+PASS progression, 289 admissible indices below 1000, first [2, 6, 10, 11, 12, 13]
+PASS five prime powers, joint test modulo 60 and noncyclicity modulo 15
+PASS reverse lifts at every prime of 660331 through depth 64
+PASS 45 pairs across the 10 prime powers of uDE for u=4046325, failure at 3,4,25
