@@ -1,0 +1,64 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Rebuilding Stage 106 with earlier stages on LEAN_PATH
+Built NonzeroEdges106
+Built SingleEdges106
+Built Parity106
+Built Roots106
+Built FourParity106
+Built BandParity106
+Built Quartic106
+Built NormParity106
+Built FinitePure106
+Built LeftPure106
+Built HeightPure106
+Built Pure106
+Built Positions106
+Built Cross106
+Built Denominator106
+Built GapDrop106
+Built Main106
+Built Step106
+'Stage106.leftBand106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.join106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.bothDrop106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.cross106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.mixedIff106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.dropDvd106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.denominator106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.pivot106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.simultaneous106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.escape106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.lowLeftPure106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.lowBothPure106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.leftFour106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.largeGap106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.gapDrop106' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage106.heightPure106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.leftPure106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.risesSeparate106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.noLoss106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.alternatives106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.noLossResidue106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.goalIff106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.nonzeroEdges106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.leftNorm106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.cubeFactors106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.leftFree106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.up106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.down106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.shared106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.sides106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.purePositions106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.sixthPure106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.pure106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.fourthEdges106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.endpointFour106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.six106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.modulus106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.remainder106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.leftGcdEdges106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.rightCubeEdges106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.leftEdges106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.rightEdges106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage106.step106' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 18 new modules, 43 public theorems, 1 with compiler trust.

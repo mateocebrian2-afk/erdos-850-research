@@ -1,0 +1,4 @@
+Sixth powers. Small left coefficients: 342 paired tests: 13192
+Fourth powers. Endpoint chains: 391424 with center gcd >= 6: 37089
+Three lower divisibilities. Multiplier identities: 191104
+PASS. Auxiliary identities and finite subcases only.
