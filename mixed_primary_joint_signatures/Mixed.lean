@@ -42,6 +42,23 @@ theorem triangle_obstruction (a b c : Bool)
     (h₁ : a ≠ b) (h₂ : b ≠ c) (h₃ : c ≠ a) : False := by
   cases a <;> cases b <;> cases c <;> simp_all
 
+-- The independently enumerated ternary-compatible tuples have only
+-- these three right-position projections. The binary image has four.
+def ternaryRight1725 (j : Fin 3) : List ℕ :=
+  ([[126,76,66,63],[126,76,66,10],[126,76,66,10]] : List (List ℕ)).get j
+def binaryRight1725 (j : Fin 4) : List ℕ :=
+  ([[126,76,66,22],[126,76,66,51],[126,33,66,63],[126,33,66,10]] : List (List ℕ)).get j
+
+theorem no_joint_1725 :
+    ∀ a : Fin 3, ∀ b : Fin 4, ternaryRight1725 a ≠ binaryRight1725 b := by
+  decide
+
+theorem factors_1725 :
+    (1724 : ℕ) = 2^2*431 ∧ (1725 : ℕ) = 3*5^2*23 ∧
+    (1726 : ℕ) = 2*863 := by norm_num
+
+#print axioms no_joint_1725
+#print axioms factors_1725
 #print axioms crt_from_bezout
 #print axioms mixed_obstruction
 #print axioms each_primary_compatible
