@@ -1,0 +1,8 @@
+Mixed generators needed at (M,B,C,t): (30, 6, 7, 12) joint: [1, 2, 3, 4, 5, 6] separate: [1, 2, 4]
+Coset fibers: 18393 strict joint gains: 180
+Curve images: 2046
+Stage 116 external projection at 47 z: [0, 9, 10, 15, 30, 35, 36, 45]
+Stage 116 external projection at 139 z: [47, 53, 84, 90]
+Stage 116 external projection at 6533 z: []
+Trace and height checks: 38880
+PASS
