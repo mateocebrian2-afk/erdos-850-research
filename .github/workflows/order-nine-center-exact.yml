@@ -1,0 +1,16 @@
+name: Order nine center exact prime certificates
+on:
+  push:
+    branches: [research/order-nine-center-trace]
+  pull_request:
+    paths: ['right_single_order_nine_trace/verify.py','.github/workflows/order-nine-center-exact.yml']
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install sympy==1.13.3
+      - run: python -u right_single_order_nine_trace/verify.py
