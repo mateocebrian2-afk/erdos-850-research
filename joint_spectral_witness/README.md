@@ -90,3 +90,5 @@ The next direction is to exploit this actual CRT residue, or a bivariate resulta
 ## 5. Verification boundary
 
 check.py verifies the five-type weights, exact rational spectral bounds at the three endpoint heights, all cubic inequalities, the integral, and the slope growth budget. Witness.lean verifies the polynomial identities, rational moments, convex interpolation and basic common-divisor relations. External spectral/cubic/earlier multiplicity assertions are explicit inputs to the **relaxation** and not claimed to be proved here. No genuine solution, no global nonexistence proof and no new exhaustive finite interval are asserted.
+
+[CI 53318142670](https://github.com/mateocebrian2-afk/erdos-850-research/actions/runs/53318142670) passed all 480 exact rational spectral/cubic row checks, the earlier integral and growth-budget checks, and all ten Lean theorem reports with only standard axioms (no sorryAx or trustCompiler).
