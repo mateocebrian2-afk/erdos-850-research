@@ -126,3 +126,8 @@ The second upper endpoint encompasses the entire previously possible large-gap r
 ## Scope
 
 This continues the large common 3-order strategy on a=1. It gives the exact C-sector bound, new d/f and coprimality restrictions, explicit inhomogeneous 3-adic inequalities, and two reproducible finite exclusions of large gaps. The remaining small-gap c<e situation and the c>e/equal cases with low 3-valuation of u remain open. No full proof of Erdős #850 or of the odd rank-six case is claimed. Lean checks the exact sector and lift identities, arithmetic of the numerical transfer and integer cutoff constants; Gaudron's theorem and the analytic specialization are written external inputs.
+
+### Reproducible verification
+
+- [Lean CI 53311322032](https://github.com/mateocebrian2-afk/erdos-850-research/actions/runs/53311322032): all 14 named theorems passed with standard axioms only, no `sorryAx` or `trustCompiler`.
+- [Exact audit CI 53311153871](https://github.com/mateocebrian2-afk/erdos-850-research/actions/runs/53311153871): all 300 normalized lifts and both CRT certificates passed. At t=208 the 100-digit least residue exceeds the 100-digit bound; at t=900 the 430-digit residue exceeds the 395-digit bound. Full residues are printed by the verifier.
