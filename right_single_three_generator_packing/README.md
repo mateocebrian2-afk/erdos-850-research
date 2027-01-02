@@ -144,3 +144,8 @@ The large constants conceal polynomial, not exponential, growth. This supplies a
 The essential arithmetic is the three-dimensional injective packing and the exact divisibility (1). The latter holds precisely because both endpoint pairs supply powers of the same determinant and v, while the near-maximal sign order N is a 3-power already dividing v (or 3v in the equal case). Ordinary lcm, rather than a heuristic independence assumption, produces the improvement.
 
 The separate Lean file checks the unique factorization of three-prime monomials and finite-group injection, the lcm divisibility, real weight and height inequalities, the explicit odd exponent cutoff, and the a=1 ratio. Published Matveev/Yu bounds and the earlier chart reductions are explicit external inputs. The numerical cutoffs in (3) and (4) are not an exhaustive enumeration, and (5)–(7) leave a=1 unbounded as well as some a>1,d>f charts with exponentially growing a,d/f. No closure of the complete rank-six case or of Erdős #850 is asserted.
+
+### Reproducible verification
+
+- [Lean CI 53309715425](https://github.com/mateocebrian2-afk/erdos-850-research/actions/runs/53309715425): all 20 named theorems passed with standard axioms only; no `sorryAx` or `trustCompiler`.
+- [Exact audit CI 53309750958](https://github.com/mateocebrian2-afk/erdos-850-research/actions/runs/53309750958): 13,860 three-dimensional boxes, 103,192 monomials, 32,452 central-order cancellations and 27,816 extra-factor-3 cancellations, all passed.
