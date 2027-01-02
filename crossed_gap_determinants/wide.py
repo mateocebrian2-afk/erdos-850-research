@@ -1,6 +1,7 @@
 """Wider, conservative overlap screens. Each row covers an interval of drops."""
 import sys
 from collections import Counter
+from math import isqrt
 from check import detmax,primes,good,possible_prime,certify
 
 CONFIG={
@@ -69,7 +70,33 @@ def screen(mode):
     expected=181 if mode=="medium" else 318
     assert len(rem)==expected
     print(mode,"CENTRAL LIFT REMAINING",len(rem),flush=True)
-    return rem
+    # If U<(L−1)^3 then both exponents must be one.  Signed
+    # factors L*x+1 and L*y−1 have 1<=x,y<L and opposite signs.
+    # Solve y−x mod L and the exact quadratic, without factoring.
+    after=[]
+    for z in rem:
+        u,c,base,k,L,*_=z
+        X=2**u*3**c
+        U=X-1
+        if U>=(L-1)**3:
+            after.append(z);continue
+        assert X%L==0
+        Q=X//L
+        possible=[]
+        for d in (Q%L,Q%L-L):
+            xy=(Q-d)//L
+            disc=d*d+4*xy
+            if disc<0:continue
+            r=isqrt(disc)
+            if r*r!=disc or (r-d)%2:continue
+            x=(r-d)//2;y=x+d
+            if 1<=x<L and 1<=y<L and (L*x+1)*(L*y-1)==U:
+                possible.append((x,y))
+        if possible:after.append(z)
+        else:print("QUADRATIC RECONSTRUCTION EXCLUSION",tuple(z[:4]),flush=True)
+    assert len(after)==(101 if mode=="medium" else 178)
+    print(mode,"QUADRATIC RECONSTRUCTION REMAINING",len(after),flush=True)
+    return after
 
 if __name__=="__main__":
     mode=sys.argv[1]
