@@ -80,7 +80,7 @@ theorem mod9_binomial (x : ZMod 9) (n : ℕ) :
   have hz : (6*x)*(6*x)=0 := by
     calc
       (6*x)*(6*x)=(36:ZMod 9)*x*x := by ring
-      _=0 := by norm_num
+      _=0 := by rw [show (36:ZMod 9)=0 by decide,zero_mul,zero_mul]
   rw [squarezero_binomial (6*x) hz n]
   ring
 
@@ -97,9 +97,10 @@ theorem odd_sum_dvd {R : Type*} [CommRing R] (x y : R) (n : ℕ) :
   | succ n ih =>
     obtain ⟨k,hk⟩ := ih
     refine ⟨x^2*k+(y-x)*y^(2*n+1),?_⟩
-    rw [show 2*(n+1)+1=(2*n+1)+2 by omega,pow_add,pow_add]
     calc
-      x^(2*n+1)*x^2+y^(2*n+1)*y^2
+      x^(2*(n+1)+1)+y^(2*(n+1)+1) = x^(2*n+1)*x^2+y^(2*n+1)*y^2 := by
+        rw [show 2*(n+1)+1=(2*n+1)+2 by omega, pow_add x (2*n+1) 2, pow_add y (2*n+1) 2]
+      _
        = x^2*(x^(2*n+1)+y^(2*n+1))+(x+y)*(y-x)*y^(2*n+1) := by ring
       _ = (x+y)*(x^2*k+(y-x)*y^(2*n+1)) := by rw[hk]; ring
 
@@ -129,18 +130,18 @@ theorem power_two_eight_twelve (u : ℕ) (hu:2≤u)
 theorem centre_growth_forced (x y e : ℕ) (hx:x%2=1)
     (hy:y%2=0) (he:e%2=0) (heq:e=min x y) : y<x := by omega
 
-theorem growth_at_three (p : Fin 8) (a b : Fin 2)
-    (hp:p.val=1 ∨ p.val=7)
-    (h:(3^b.val*p.val^a.val:ℕ)%8=7) :
+theorem growth_at_three : ∀ p : Fin 8, ∀ a b : Fin 2,
+    (p.val=1 ∨ p.val=7) →
+    (3^b.val*p.val^a.val:ℕ)%8=7 →
     b.val=0 ∧ p.val=7 ∧ a.val=1 := by decide
 
-theorem growth_at_five (q : Fin 8) (a b : Fin 2)
-    (hq:q.val≠5) (hqodd:q.val%2=1)
-    (h:(5^b.val*q.val^a.val:ℕ)%8=1) :
+theorem growth_at_five : ∀ q : Fin 8, ∀ a b : Fin 2,
+    q.val≠5 → q.val%2=1 →
+    (5^b.val*q.val^a.val:ℕ)%8=1 →
     b.val=0 := by decide
 
-theorem left_q_after_growth (q : Fin 8) (a : Fin 2)
-    (h:(q.val^a.val:ℕ)%8=1) (ha:a.val=1) :
+theorem left_q_after_growth : ∀ q : Fin 8, ∀ a : Fin 2,
+    (q.val^a.val:ℕ)%8=1 → a.val=1 →
     q.val=1 := by decide
 
 theorem m_fifteen_square_identity (P Q B D A C : ℤ) :
