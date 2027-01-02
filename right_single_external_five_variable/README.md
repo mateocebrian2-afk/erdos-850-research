@@ -41,6 +41,20 @@ If C also divided W−1, all prime factors of F would divide W−1, and F would 
 
 Also v is not a power of2. For v=2^k, the factors of 2^v−1 are 3,5 and \(2^{2^j}+1\) (j≥2) whose odd prime divisors have 2-order divisible by8, hence prime 1 modulo8. This is inconsistent with C>5 and C=5 or7 modulo8 dividing 2^v−1.
 
+## 2.1. Exact restrictions at 3
+
+The coprimality gcd(a,v)=1 has a further consequence. If 3 divides a, then 3 does not divide v. Since v is even the elementary lifting formula gives \(\nu_3(2^v-1)=1+\nu_3(v)=1\), whereas \(\nu_3(r^a-1)=e+\nu_3(a)\ge2\). The identity
+\[
+ 3^c C^d=(2^v-1)+2^v(r^a-1)
+\]
+then forces c=1. Hence C=5 modulo8. Moreover d>f must hold, because otherwise \(3^c C^d\le3^e C^f<r-1\), impossible. In particular **C=7 modulo8 forces 3 not dividing a**.
+
+If c>e then 3 does not divide a by the previous result, and the same identity gives \(\nu_3(2^v-1)=e\). If c<e, the valuation is c directly. Thus for c≠e,
+\[
+ \nu_3(v)=\min(c,e)-1.
+\]
+If d<f then c>e by size comparison. In particular d=1 entails 3 not dividing a and \(e=1+\nu_3(v)\) with \(\nu_3(v)\) even. For C=7 modulo8 the unequal parities imply c≠e; the parity of \(\nu_3(v)\) detects which exponent is smaller.
+
 ## 3. A general height bound and the Wieferich split
 
 Use the two logarithmic forms of PR 242, replacing 5 by C. Set \(H=\log(2^v r^a)>1,\ B=2H,\ h=1+\log B\). The same coefficient and nonvanishing estimates hold without bounding C:
@@ -75,12 +89,12 @@ The updates are from \(H<2\cdot10^{14}(\log r)h\) using \(2\cdot10^{14}\cdot264\
 
 For each remaining r, verify the four-log ordinary lattice (bases 2,3,C,r) with B=4*10^18, scale \(10^{100},10^{104}\), or \(10^{108}\), stopping at the first successful certificate. Exact acceptance verifies every lattice basis's inclusion and determinant, plus the squared Gram–Schmidt bounds by exact integer determinants. Any absent certificate is a hard failure. As in PR 242, the exact lower bound on \(|\log(1-e^{-H})|\) then yields \(H<\log S<260\). Thus c,d<520, \(3^c C^d<2^{520}\), and \(r^a<2^{520}\). Store all odd powers of remaining r under this conservative cap; exhaust all (c,d) with the required parity and size, check the exact 2-valuation and whether the odd part is among those powers. The computation does not need to decide primality of the large r survivors, since all are checked as a superset.
 
-The independent preliminary integer scan yielded: 3,339,315 charts; 926,417 after the r sieve; 498,815 after the center sieve; 784,546 candidate odd powers summed over C; 1,172,697 parity-and-size exponent pairs; **zero hits**. The complete certification script verify.py checks those counts and requires all lattice certificates. Only a successful CI run certifies the exhaustive conclusion.
+The [full exact CI run 53288426048](https://github.com/mateocebrian2-afk/erdos-850-research/actions/runs/53288426048) succeeded and yielded: 3,339,315 charts; 926,417 after the r sieve; 498,815 after the center sieve; 784,546 candidate odd powers summed over C; 1,172,697 parity-and-size exponent pairs; **zero hits**. The complete certification script verified all 498,815 four-log certificates at scale 10^100. Digest `755973fb7bad646ae70f7af9f9b2f5a638c5d3254ae1e6f10d13f8ef4489f59a`. This certifies C>10000.
 
 ## 5. All v≤120, regardless of C
 
-If v≤120, C divides \(2^v-1=(2^{v/2}-1)(2^{v/2}+1)\). Exact trial division of these two integer factors for each even v=4,...,120 discovers 15 possible primes C>10000 with allowed C modulo8. Four of them are inconsistent with r=4 mod5 forcing 4|v. The 11 other primes have log C<22 (even the largest of the original 15 is at most 2147483647). For this expanded range use Matveev constants \(4\cdot10^{12}\) and \(4\cdot10^{14}\log r\). They give \(H<2\cdot10^{27}h^2\) and again \(H<10^{33}\). The exact three-log lattice calls at B=2*10^33, 2*10^19, 8*10^18 and respective scales 10^110, 10^70, 10^69 give H<10^19, then H<4*10^18, then r<10^69. Indeed \(4\cdot10^{14}\cdot264\cdot81<10^{19}\) and \(4\cdot10^{14}\cdot168\cdot48<4\cdot10^{18}\). The same four-log and power enumeration as §4 verifies the 11 extra C, using B=8*10^18. This checks all v for those C, not just v≤120. The preliminary audit returned 5,832 candidates and zero solutions, with exact certification in verify_small_v.py.
+If v≤120, C divides \(2^v-1=(2^{v/2}-1)(2^{v/2}+1)\). Exact trial division of these two integer factors for each even v=4,...,120 discovers 15 possible primes C>10000 with allowed C modulo8. Four of them are inconsistent with r=4 mod5 forcing 4|v. The 11 other primes have log C<22 (even the largest of the original 15 is at most 2147483647). For this expanded range use Matveev constants \(4\cdot10^{12}\) and \(4\cdot10^{14}\log r\). They give \(H<2\cdot10^{27}h^2\) and again \(H<10^{33}\). The exact three-log lattice calls at B=2*10^33, 2*10^19, 8*10^18 and respective scales 10^110, 10^70, 10^69 give H<10^19, then H<4*10^18, then r<10^69. Indeed \(4\cdot10^{14}\cdot264\cdot81<10^{19}\) and \(4\cdot10^{14}\cdot168\cdot48<4\cdot10^{18}\). The same four-log and power enumeration as §4 verifies the 11 extra C, using B=8*10^18. This checks all v for those C, not just v≤120. The [exact small-v CI run 53288768884](https://github.com/mateocebrian2-afk/erdos-850-research/actions/runs/53288768884) succeeded: 5,832 further four-log certificates and zero solutions. Thus v>120, independently of C.
 
 ## Scope
 
-Once the two finite runs succeed, the remaining chart has C>10000, v>120, gcd(a,v)=1 and v not a power of2. In addition d is odd and f positive even, e odd, with the residue-dependent squareclass of r−1 and the Wieferich split above. Matveev, the earlier rank-six reduction and PR 220's parity descent are explicit inputs. The finite computations are exact independently of the LLL basis-search implementation. Selected new arithmetic/character transfers are separately checked in Lean. No claim of a full solution of odd rank six, even multipliers, higher support ranks, or #850 is made.
+The two completed finite runs establish that the remaining chart has C>10000, v>120, gcd(a,v)=1 and v not a power of2. In addition d is odd and f positive even, e odd, with the residue-dependent squareclass of r−1 and the Wieferich split above. Matveev, the earlier rank-six reduction and PR 220's parity descent are explicit inputs. The finite computations are exact independently of the LLL basis-search implementation. Selected new arithmetic/character transfers are separately checked in Lean. No claim of a full solution of odd rank six, even multipliers, higher support ranks, or #850 is made.
