@@ -1,0 +1,28 @@
+name: Singleton orientation square descent
+on:
+  push:
+    branches: [research/singleton-orientation-square-descent]
+    paths: ['singleton_orientation_square_descent/**','.github/workflows/singleton-orientation-square-descent.yml']
+  pull_request:
+    paths: ['singleton_orientation_square_descent/**','.github/workflows/singleton-orientation-square-descent.yml']
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 -m pip install sympy==1.14.0
+          python3 -u singleton_orientation_square_descent/check.py
+      - run: |
+          curl -L --fail -o /tmp/lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.36.0/lean-4.36.0-linux.tar.zst
+          tar --zstd -xf /tmp/lean.tar.zst -C /tmp
+          echo /tmp/lean-4.36.0-linux/bin >> "$GITHUB_PATH"
+          git clone --depth 1 --branch v4.36.0 https://github.com/leanprover-community/mathlib4.git /tmp/mathlib
+      - run: |
+          cd /tmp/mathlib
+          lake exe cache get Mathlib/Tactic.lean
+          export LEAN_PATH="$(lake env printenv LEAN_PATH)"
+          cd "$GITHUB_WORKSPACE"
+          set -o pipefail
+          lean singleton_orientation_square_descent/Descent.lean | tee /tmp/log
+          if grep -E 'sorryAx|trustCompiler' /tmp/log; then exit 1; fi
