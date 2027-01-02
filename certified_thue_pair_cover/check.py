@@ -307,8 +307,8 @@ def audits():
             maps=[[rng.randrange(32) for a in range(x)] for x in n]
             records=lazy_filter_pairs(records,maps,order)
             want={z for z in want if maps[0][z[0]]&maps[1][z[1]]&maps[2][z[2]]}
-            got={tuple(z) for (a,b),v in records.items() for c in range(n[k]) if v>>c&1
-                 for z in [[a,b,c] if order==(0,1,2) else [c,a,b]]]}
+            got={(a,b,c) if order==(0,1,2) else (c,a,b)
+                 for (a,b),v in records.items() for c in range(n[k]) if v>>c&1}
             assert got==want
     print("lazy join audits",200)
     # Independent nonmonic/monic PARI representations, deliberately solve
@@ -331,20 +331,23 @@ def main():
     print("residual 415 exact pair solver",check)
     # Moderate method-comparison sample, stopping rather than declaring
     # exclusions from any unsolved mask.
-    bound=100000
-    s=lift.spf(bound+1)
-    rank=local=0;resids=closed=0
-    for N in range(10001,bound+1):
-        S=[lift.support(v,s) for v in (N-1,N,N+1)]
-        flags,_=lift.evaluate(S)
-        if flags[2]:rank+=1;continue
-        if lift.certificate(N,S):local+=1;continue
-        resids+=1
-        check=solve_support(N,S,budget=24,trace=True,max_seconds=25)
-        print("moderate residual",check)
-        if check["status"] in ("closed","local cubic"):closed+=1
-        if resids>=8:break
-    print("moderate examined/rank/local/residual/closed",N-10000,rank,local,resids,closed)
+    if '--quick' not in sys.argv:
+        bound=100000
+        s=lift.spf(bound+1)
+        rank=local=0;resids=closed=0
+        for N in range(10001,bound+1):
+            S=[lift.support(v,s) for v in (N-1,N,N+1)]
+            flags,_=lift.evaluate(S)
+            if flags[2]:rank+=1;continue
+            if lift.certificate(N,S):local+=1;continue
+            resids+=1
+            check=solve_support(N,S,budget=24,trace=True,max_seconds=25)
+            print("moderate residual",check)
+            if check["status"] in ("closed","local cubic"):closed+=1
+            if resids>=8:break
+        print("moderate examined/rank/local/residual/closed",N-10000,rank,local,resids,closed)
+    else:
+        print('moderate full comparison omitted in quick mode; reproduce without --quick')
     # Adversarial high supports: both endpoints have seven prescribed odd
     # primes. This is a finite sample, not a consecutive interval.
     A=prod((3,5,7,11,13,17,19));B=prod((23,29,31,37,41,43,47))
