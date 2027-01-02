@@ -173,6 +173,30 @@ def certificate(N,S):
             if r is None:break
     return None
 
+def cube_coeffs(N,S,z):
+    return [prod(p**((val(N+i-1,p)+r)%3) for p,r in zip(sorted(S[i]),z[i]))
+            for i in range(3)]
+
+def small_thue_witness(N,S,z):
+    """External input: Bennett--Pink--Rabai, 2013, Thm 1.4.
+    Only distinct positive coefficient pairs outside the explicit cubic exceptions."""
+    A=cube_coeffs(N,S,z)
+    exception={(1,2),(1,3),(2,5)}
+    for i in range(3):
+        for j in range(i+1,3):
+            a,b=A[i],A[j]
+            if not (0<abs(b-a)<=3) or tuple(sorted((a,b))) in exception or gcd(a,b)!=1:
+                continue
+            # (1,1) already solves the inequality. By the theorem it is
+            # the unique positive solution; actual entries must equal a,b.
+            if b-a!=j-i:return (i,j,a,b,"wrong gap")
+            M=a-i+1
+            if M<2:return (i,j,a,b,"nonpositive")
+            from sympy import factorint
+            if any(set(map(int,factorint(M+t)))!=S[t+1] for t in (-1,0,1)):
+                return (i,j,a,b,"forced center lacks support")
+    return None
+
 def tests():
     rng=random.Random(850)
     count=0
@@ -255,7 +279,16 @@ def main():
     DEGREES=((2,5),(3,4),(5,3),(7,2),(11,2),(13,2),(17,1),(19,1),(23,1))
     for N in surv:
         S=[support(v,s) for v in (N-1,N,N+1)]
-        print("focused residual",N,certificate(N,S))
+        result=certificate(N,S)
+        print("focused residual",N,result)
+        if result is None:
+            r,stats=filter_level(N,S,3,1)
+            if N==415:
+                expected={((1,2,0),(1,2),(2,0)),((2,2,2),(1,1),(2,2)),((2,2,2),(1,2),(2,0))}
+                assert r is not None and set(r)==expected
+                evidence=[(cube_coeffs(N,S,z),small_thue_witness(N,S,z)) for z in r]
+                assert all(w is not None for A,w in evidence)
+                print("focused cubic Thue certificates",N,evidence)
     print("PASS")
 if __name__=="__main__":
     main()
