@@ -1,0 +1,16 @@
+name: Both-left double Matveev finite certificate
+on:
+  push:
+    branches: [research/both-left-double-matveev]
+  pull_request:
+    paths: ['right_single_both_left_matveev/**', '.github/workflows/both-left-double-matveev.yml']
+jobs:
+  exact-certificate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install fpylll==0.6.4 cysignals
+      - run: python -u right_single_both_left_matveev/verify.py
