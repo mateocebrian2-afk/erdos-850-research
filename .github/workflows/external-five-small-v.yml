@@ -1,0 +1,17 @@
+name: External five small exponent certificate
+on:
+  push:
+    branches: [research/external-five-variable-prime]
+    paths: ['right_single_external_five_variable/verify_small_v.py', '.github/workflows/external-five-small-v.yml']
+  pull_request:
+    paths: ['right_single_external_five_variable/verify_small_v.py', '.github/workflows/external-five-small-v.yml']
+jobs:
+  exact-certificate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install fpylll==0.6.4 cysignals
+      - run: python -u right_single_external_five_variable/verify_small_v.py
