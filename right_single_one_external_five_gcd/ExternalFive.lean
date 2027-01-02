@@ -12,6 +12,7 @@ theorem geom_trunc {R : Type*} [Semiring R] (z : R) (hz : z^3=0)
     (n : ℕ) (hn:3≤n) : geom z n=1+z+z^2 := by
   obtain ⟨k,hk⟩ : ∃ k:ℕ, n=3+k := ⟨n-3,by omega⟩
   subst n
+  clear hn
   induction k with
   | zero => simp [geom,Finset.sum_range_succ]
   | succ k ih =>
@@ -21,19 +22,19 @@ theorem geom_trunc {R : Type*} [Semiring R] (z : R) (hz : z^3=0)
     rw[ih,hp,add_zero]
 
 theorem geom_zero8 (n : ℕ) (hn:3≤n) :
-    geom (0:ZMod 8) n=1 := by rw[geom_trunc _ (by decide) _ hn]; decide
+    geom (0:ZMod 8) n=1 := by rw[geom_trunc _ (by decide) _ hn] <;> decide
 
 theorem geom_two8 (n : ℕ) (hn:3≤n) :
-    geom (2:ZMod 8) n=7 := by rw[geom_trunc _ (by decide) _ hn]; decide
+    geom (2:ZMod 8) n=7 := by rw[geom_trunc _ (by decide) _ hn] <;> decide
 
 theorem geom_neg_two8 (n : ℕ) (hn:3≤n) :
-    geom (-2:ZMod 8) n=3 := by rw[geom_trunc _ (by decide) _ hn]; decide
+    geom (-2:ZMod 8) n=3 := by rw[geom_trunc _ (by decide) _ hn] <;> decide
 
 theorem geom_four8 (n : ℕ) (hn:3≤n) :
-    geom (4:ZMod 8) n=5 := by rw[geom_trunc _ (by decide) _ hn]; decide
+    geom (4:ZMod 8) n=5 := by rw[geom_trunc _ (by decide) _ hn] <;> decide
 
 theorem geom_neg_four8 (n : ℕ) (hn:3≤n) :
-    geom (-4:ZMod 8) n=5 := by rw[geom_trunc _ (by decide) _ hn]; decide
+    geom (-4:ZMod 8) n=5 := by rw[geom_trunc _ (by decide) _ hn] <;> decide
 
 theorem shared_quotient_table : ∀ l p : Fin 8, ∀ e : Fin 2,
     l.val%2=1 → p.val%2=1 → l.val≠1 →
@@ -80,9 +81,14 @@ theorem r_left_four : ∀ r : ZMod 5, ∀ n : Fin 4,
 
 theorem pure_plus_at_v4 (p : ℤ)
     (h:p∣5) (hp:5<p) : False := by
+  obtain ⟨k,hk⟩ := h
   have hp0 : 0<p := by omega
-  have hh := Int.le_of_dvd (by decide : 0<(5:ℤ)) h
-  omega
+  have hkpos : 1≤k := by
+    by_contra! hh
+    have hnon := mul_nonpos_of_nonneg_of_nonpos (le_of_lt hp0) (show k≤0 by omega)
+    linarith
+  have hm := mul_le_mul_of_nonneg_left hkpos (le_of_lt hp0)
+  linarith
 
 theorem quotient_3_5_mersenne : (3^5+1:ℕ)/4=61 := by decide
 
@@ -112,14 +118,10 @@ theorem QR_times_nonresidue : ∀ c s : ZMod 5, ∀ a b : Fin 4,
     (c=1 ∨ c=4) →
     c^a.val*s^b.val=3 → b.val%2=1 := by decide
 
-theorem ordinal_y_center (t j : ℕ) (ht:t%3=2) (hj:j%2=1) :
-    (t:ZMod 3)^(j%2)≠1 := by
-  have h : j%2=1 := hj
-  rw[h,pow_one]
-  intro hf
-  have hh : t%3=1 := by
-    exact (ZMod.natCast_eq_natCast_iff t 1 3).mp hf
-  omega
+theorem ordinal_y_center : ∀ t : ZMod 3, ∀ j : Fin 2,
+    t=2 → j.val=1 → t^j.val≠1 := by decide
+
+theorem nonzero_square3 : ∀ t : ZMod 3, t≠0 → t^2=1 := by decide
 
 theorem center_mod3_conflict (t : ZMod 3) (a b : ℕ)
     (ha:a%2=1) (hb:b%2=1)
@@ -129,9 +131,7 @@ theorem center_mod3_conflict (t : ZMod 3) (a b : ℕ)
     have hpa : a≠0 := by omega
     rw[hz,zero_pow hpa] at h1
     exact (by decide : (0:ZMod 3)≠2) h1
-  have hp : t^2=1 := by
-    revert t
-    decide
+  have hp : t^2=1 := nonzero_square3 t hnon
   obtain ⟨i,hi⟩ : ∃ i:ℕ,a=2*i+1 := ⟨a/2,by omega⟩
   obtain ⟨j,hj⟩ : ∃ j:ℕ,b=2*j+1 := ⟨b/2,by omega⟩
   rw[hi,pow_succ,pow_mul,hp,one_pow,one_mul] at h1
@@ -189,6 +189,7 @@ theorem last_resultant_four : ((6+1-3:ℕ)=4) := by decide
 #print axioms residue1_five
 #print axioms QR_times_nonresidue
 #print axioms ordinal_y_center
+#print axioms nonzero_square3
 #print axioms center_mod3_conflict
 #print axioms large_eta
 #print axioms decreasing_three_forces_odd_w
