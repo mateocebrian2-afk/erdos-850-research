@@ -1,0 +1,13 @@
+name: External five three-generator packing audit
+on:
+  push:
+    branches: [research/external-five-three-generator-packing]
+    paths: ['right_single_three_generator_packing/verify.py','.github/workflows/external-five-three-generator-packing-audit.yml']
+  pull_request:
+    paths: ['right_single_three_generator_packing/verify.py','.github/workflows/external-five-three-generator-packing-audit.yml']
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 right_single_three_generator_packing/verify.py
