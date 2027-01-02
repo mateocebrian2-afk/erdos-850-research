@@ -109,6 +109,15 @@ theorem reciprocity_terminal (l r : ℤ)
 theorem shifted_det (f g c d : ℤ) :
     (f-1)*d-(g-1)*c=(f*d-g*c)+c-d := by ring
 
+-- Exceptional roots in the even-center extension: only 3 and 9
+-- share a support, and 5 divides just one of their centers.
+theorem even_center_terminal :
+    (3:ℕ)^2-1=8 ∧ (9:ℕ)^2-1=80 ∧ ¬5∣(8:ℕ) ∧ 5∣(80:ℕ) := by decide
+theorem seven_order :
+    (2:ZMod 7)^3=1 ∧ ∀ j : Fin 3, (2:ZMod 7)^j.val≠ -1 := by decide
+
+#print axioms even_center_terminal
+#print axioms seven_order
 #print axioms distinct_order_budget
 #print axioms mersenne_centers_coprime
 #print axioms even_order
