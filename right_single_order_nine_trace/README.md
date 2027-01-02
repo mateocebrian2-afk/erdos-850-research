@@ -27,9 +27,17 @@ All least residues positive. Hence
 \]
 The second condition in particular holds for r=2 mod5 (u odd≥3). These restrictions rule out a near-balanced center pair, independently of height.
 
+## 1.1. The complementary C-adic separation
+
+The previous determinant has \(C\nmid\Delta\). From \(s^\Delta=P/Q^j,\ t^\Delta=Q^i/P\) both center primes have odd order modulo C dividing \(|\Delta|\). As \(st=1\bmod C\), the condition \(C\mid z\) is equivalent to \(s=t=1\bmod C\): equality modulo C gives \(s^2=1\), and odd order rules out −1. Put \(m_C=\min(d,f)\). If \(C\mid z\), both identities and the fact C∤Δ give \(s,t=1\bmod C^{m_C}\) by lifting their 1-residue. Thus \(C^{m_C}\mid z\) and \(\nu_C(L+\eta)\ge m_C\). In the case d<f, the two ratios have *exact* valuation d because k=l=1; hence \(\nu_C(s-1)=\nu_C(t-1)=d\). Their leading C-residues are opposite as Q−1 has valuation f>d, so \(\nu_C(z)=d\) and \(\nu_C(L+\eta)=d\).
+
+In particular for d=1 and C|z, \(\nu_C(L+\eta)=1\) and the earlier 3-adic result gives \(3^{e-1} C\mid L+\eta\), hence \(z^3>(3^{e-1}C-1)r\). Also write \(s=1+\alpha C,\ t=1+\beta C\) with positive integers α,β. Since f≥2, \(st=1\bmod C^2\) implies \(\alpha+\beta\ge C\); then \(\alpha\beta\ge\alpha+\beta-1\ge C-1\), so st≥1+C³ and \(r-1\ge C^3/2\). When f=2, this forces \(2^u3^e\ge C/2\), or \(2^u v\ge C/6\) using \(e=1+\nu_3(v)\).
+
+If d>f and C|z, the simpler lower bound \(s,t\ge C^f+1\) gives \(2^u3^e\ge C^f/2\). If C does not divide z then the two center primes instead represent nontrivial inverse elements of odd order dividing \(\gcd(C-1,\Delta)\). These statements require no assumptions about the distribution of primes of either type.
+
 ## 2. Each order-nine polynomial requires a distinct primitive prime besides r
 
-When \(\min(c,e)=3\) and c≠e (in particular d=1,e=3), for either center prime x we have x=1 mod3 and \(\nu_3(x-1)=1\). Write \(x^3=1+9w\) with \(3\nmid w\), by lifting. The two cyclotomic polynomials satisfy
+If c≠e, put \(b=\min(c,e)-2=\nu_3(x-1)\) for either center prime x. By lifting, \(x^3=1+A\) where \(\nu_3(A)=b+1\). The formulae \(\Phi_9(x)/3=1+A+A^2/3,\ \Phi_{18}(x)=1+A+A^2\) show both quotients have exact difference from 1 of 3-valuation b+1, whereas r=1 modulo \(3^{b+2}\). Thus at least one primitive prime q distinct from r must have \(2\le\nu_3(q-1)\le b+1\). In the minimal case b=1 (in particular d=1,e=3) write \(x^3=1+9w\), \(3\nmid w\), so q has exact valuation 2 as in the following explicit calculation. The two cyclotomic polynomials satisfy
 \[
  \Phi_9(x)=3(1+9w+27w^2),\qquad
  \Phi_{18}(x)=1+9w+81w^2.
@@ -74,6 +82,6 @@ These are unbounded restrictions on the size ratio, obtained without further Mat
 
 If s≤20,000, (1) means that r is among the prime factors of either of the two explicit degree-six integers \(s^6\pm s^3+1\). Exhaust all s=7 mod24 prime in this range. For each candidate r, the center partner is exactly \(t=(2r-1)/s\); require integrality, t>s, t=7 mod24, r mod27=1, r mod5=2 or4, and exact 3-valuation e odd ≥3. Finally require that \((r-1)/(2^u3^e)\) be a square of an integer >10,000 (a necessary condition from f even and C>10,000). We do not reject large t or the square root based on a probable-prime test.
 
-The script uses SymPy to *propose* complete factorizations. Every accepted prime factor p is independently certified recursively by factoring p−1 and exhibiting for each prime q|p−1 a Lucas witness a satisfying \(a^{p-1}=1\bmod p\) and \(\gcd(a^{(p-1)/q}-1,p)=1\). Indeed for every prime divisor h of p, the order of this witness modulo h is divisible by the full q-primary part of p−1. Thus p−1 divides h−1 and h≥p; p must be prime. All products and witnesses are checked by exact integer arithmetic, and any missing factor or witness is a hard failure. A successful zero-hit CI run will certify s>20,000 in this chart. No assertion about this range is made until that run succeeds.
+The script uses SymPy to *propose* complete factorizations. Every accepted prime factor p is independently certified recursively by factoring p−1 and exhibiting for each prime q|p−1 a Lucas witness a satisfying \(a^{p-1}=1\bmod p\) and \(\gcd(a^{(p-1)/q}-1,p)=1\). Indeed for every prime divisor h of p, the order of this witness modulo h is divisible by the full q-primary part of p−1. Thus p−1 divides h−1 and h≥p; p must be prime. All products and witnesses are checked by exact integer arithmetic, and any missing factor or witness is a hard failure. The [exact CI run 53292143617](https://github.com/mateocebrian2-afk/erdos-850-research/actions/runs/53292143617) succeeded for all e odd≥3: 282 smaller primes, 564 polynomials, 1,984 distinct-per-polynomial factor entries, 668 large-r candidates, four divisible center products, two valid center residues, and **zero** r-residue survivors. It verified 2,953 recursive Lucas primality certificates. Digest `f181c57596623c31b849f1f600e8287cb38520263c6091767d6fa0cca37d3521`. Consequently s>20,000 throughout the order-nine chart, not only d=1,e=3.
 
 The analytic and arithmetic facts in this note are conditional on the earlier exact-six, odd-m, C∤Δ, m=2 reductions. The full #850 problem, including the remaining minimal chart above the bounded range, higher center orders, even multipliers and larger ranks, remains open.
