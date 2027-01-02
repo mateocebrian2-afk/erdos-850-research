@@ -13,7 +13,9 @@ theorem right_squareclass : ∀ C : Fin 8, ∀ q c d e f : Fin 2,
     (e.val+q.val*f.val)%2=1 →
     c.val=0 ∧ d.val=0 ∧ f.val=1 ∧
     ((C.val=1 ∧ q.val=1 ∧ e.val=0) ∨
-     (C.val=3 ∧ q.val=0 ∧ e.val=1)) := by decide
+     (C.val=3 ∧ q.val=0 ∧ e.val=1)) := by
+  intro C q c d e f
+  fin_cases C <;> fin_cases q <;> fin_cases c <;> fin_cases d <;> fin_cases e <;> fin_cases f <;> decide
 
 theorem r_mod120 : ∀ r : Fin 120,
     r.val%8=7 → r.val%3=2 → r.val%5=1 → r.val=71 := by decide
@@ -38,7 +40,9 @@ theorem exact_u36 :
 
 theorem no_r_u24 : ∀ r : Fin 242,
     (r.val=3 ∨ r.val=5 ∨ r.val=7 ∨ r.val=13 ∨ r.val=17 ∨ r.val=241) →
-    r.val%120≠71 := by decide
+    r.val%120≠71 := by
+  intro r h
+  rcases h with h|h|h|h|h|h <;> omega
 
 theorem twoR_minus7 :
     (2*4-1:ℕ)=7 ∧ 2*4^2-1=31 ∧ 31%3=1 := by decide
