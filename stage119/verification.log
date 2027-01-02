@@ -1,0 +1,87 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Rebuilding Stage 119 with earlier stages on LEAN_PATH
+Built ModelUnique119
+Built Digits119
+Built FractionDescent119
+Built Conic119
+Built FactUnique119
+Built UnitDescent119
+Built Factor119
+Built Mirror119
+Built PairUnique119
+Built StepDescent119
+Built Radical119
+Built ChoiceUnique119
+Built ValDescent119
+Built OrientUnique119
+Built PositiveDescent119
+Built CongruentUnique119
+Built SeedDescent119
+Built FixedUnique119
+Built RecoverDescent119
+Built ExpUnique119
+Built MainDescent119
+Built MainUnique119
+Built AlternativeDescent119
+Built RecoverUnique119
+Built Sparse119
+Built Main119
+'Stage119.localBothDescent119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.alternativeDescent119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.choiceUnique119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.prodSupportUnique119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.prodSigUnique119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.centralUnique119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.orderUnique119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.agreeUnique119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.pairs119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.param119' depends on axioms: [propext, Quot.sound]
+'Stage119.degPar119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.rootCount119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.gather119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.euler119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.digit119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.sameExpUnique119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.exponentsUnique119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.valuesUnique119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.valFactUnique119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.sigValUnique119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.unequalUnique119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.cosetFactor119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.favorable119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.locateUnique119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.followUnique119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.fixedUnique119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.allUnique119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.fractionDescent119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.clearDescent119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.residualIff119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.main119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.stridePositiveDescent119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.mainDescent119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.mainUnique119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.degMirror119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.mirrorRoot119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.mirror119_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.compatUnique119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.supportUnique119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.totalsUnique119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.orientUnique119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.pairUnique119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.positiveDescent119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.termDescent119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.absolute119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.radicalDegree119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.recoverDescent119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.coeffUnique119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.recoverUnique119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.seedDescent119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.curveDescent119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.product119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.basic119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.exterior119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.stepDescent119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.unitDescent119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.valDescent119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage119.forceDescent119' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 26 new modules, 58 public theorems, 0 with compiler trust.
