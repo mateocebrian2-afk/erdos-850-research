@@ -1,0 +1,30 @@
+name: Finite local coset cutoffs
+on:
+  push:
+    branches: [research/finite-local-coset-cutoffs]
+    paths: ['finite_local_coset_cutoffs/**','.github/workflows/finite-local-coset-cutoffs.yml']
+  pull_request:
+    paths: ['finite_local_coset_cutoffs/**','.github/workflows/finite-local-coset-cutoffs.yml']
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          g++ -O3 -std=c++17 finite_local_coset_cutoffs/scan.cpp -o /tmp/coset-scan
+          /tmp/coset-scan /tmp/bad_primes.tsv
+          python3 -m pip install sympy==1.14.0
+          python3 -u finite_local_coset_cutoffs/check.py /tmp/bad_primes.tsv
+      - run: |
+          curl -L --fail -o /tmp/lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.36.0/lean-4.36.0-linux.tar.zst
+          tar --zstd -xf /tmp/lean.tar.zst -C /tmp
+          echo /tmp/lean-4.36.0-linux/bin >> "$GITHUB_PATH"
+          git clone --depth 1 --branch v4.36.0 https://github.com/leanprover-community/mathlib4.git /tmp/mathlib
+      - run: |
+          cd /tmp/mathlib
+          lake exe cache get Mathlib/Tactic.lean
+          export LEAN_PATH="$(lake env printenv LEAN_PATH)"
+          cd "$GITHUB_WORKSPACE"
+          set -o pipefail
+          lean finite_local_coset_cutoffs/Cutoff.lean | tee /tmp/log
+          if grep -E 'sorryAx|trustCompiler' /tmp/log; then exit 1; fi
