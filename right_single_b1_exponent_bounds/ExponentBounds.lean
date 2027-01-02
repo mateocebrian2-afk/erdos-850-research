@@ -147,17 +147,20 @@ theorem residue_3511 : (3511 : ℕ)%8=7 := by decide
 theorem order_budget (w j n : ℕ) (hw : 2 ≤ w)
     (hj : 1 ≤ j) (hn : 1 ≤ n) (h : (w+1)*j*n ≤ 3) :
     w=2 ∧ j=1 ∧ n=1 := by
-  have h1 := Nat.mul_le_mul_right (w+1) (show 1 ≤ j*n by positivity)
-  have h2 : (w+1)*j*n = j*n*(w+1) := by ring
+  have hjn : 1 ≤ j*n := by
+    simpa using Nat.mul_le_mul hj hn
+  have hwle : w+1 ≤ (w+1)*j*n := by
+    calc
+      w+1 = (w+1)*1 := by simp
+      _ ≤ (w+1)*(j*n) := Nat.mul_le_mul_left (w+1) hjn
+      _ = (w+1)*j*n := by ring
   have hw' : w=2 := by omega
   subst w
-  have h3 := Nat.mul_le_mul_right n hj
-  have h4 := Nat.mul_le_mul_right j hn
-  have h5 : 3*j*n = 3*(j*n) := by ring
+  have h5 : (2+1)*j*n = 3*(j*n) := by ring
   have h6 : j*n ≤ 1 := by omega
-  constructor
-  · rfl
-  · constructor <;> nlinarith only [h3,h4,h6,hj,hn]
+  have hj' : j ≤ j*n := by simpa using Nat.mul_le_mul_left j hn
+  have hn' : n ≤ j*n := by simpa using Nat.mul_le_mul_right n hj
+  omega
 
 #print axioms divisor_difference
 #print axioms divisor_difference_reverse
