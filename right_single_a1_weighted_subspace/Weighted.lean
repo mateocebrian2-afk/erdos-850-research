@@ -21,16 +21,16 @@ theorem real_weights {u v c d e f L2 L3 L R H : ℝ}
     (he : 0≤e) (hf : 0≤f)
     (hH : H=v*L2+R) (hR : u*L2+e*L3+f*L≤R)
     (hLeft : c*L3+d*L≤H) :
-    (v+u)*L2≤H ∧ |c-e|*L3≤H ∧ |d-f|*L≤H := by
+    (v+u)*L2≤H ∧ |c-e| * L3≤H ∧ |d-f| * L≤H := by
   have he3 : e*L3≤H := by nlinarith
   have hc3 : c*L3≤H := by nlinarith
   have hfL : f*L≤H := by nlinarith
   have hdL : d*L≤H := by nlinarith
   refine ⟨by nlinarith,?_,?_⟩
-  · rw [←abs_of_nonneg h3.le,←abs_mul,abs_le]
-    constructor <;> nlinarith [mul_nonneg he h3.le,mul_nonneg hc h3.le]
-  · rw [←abs_of_nonneg hL.le,←abs_mul,abs_le]
-    constructor <;> nlinarith [mul_nonneg hd hL.le,mul_nonneg hf hL.le]
+  · have hce : |(c-e)*L3|≤H := abs_le.mpr ⟨by nlinarith [mul_nonneg he h3.le,mul_nonneg hc h3.le],by nlinarith [mul_nonneg he h3.le,mul_nonneg hc h3.le]⟩
+    simpa [abs_mul,abs_of_nonneg h3.le] using hce
+  · have hdf : |(d-f)*L|≤H := abs_le.mpr ⟨by nlinarith [mul_nonneg hd hL.le,mul_nonneg hf hL.le],by nlinarith [mul_nonneg hd hL.le,mul_nonneg hf hL.le]⟩
+    simpa [abs_mul,abs_of_nonneg hL.le] using hdf
 
 theorem matveev_constant :
     (16:ℚ)/6*3^3*9*5*16^4*(9/2)<10^9 := by norm_num
@@ -51,7 +51,7 @@ theorem ratio_cutoff {Y z ell V R : ℝ}
 
 theorem v_ratio_constant {ell V : ℝ} (he : 0≤ell) (hlog : ell<34)
     (hv : V<1600*(10+ell)^2) : V<4000000 := by
-  have hs : (10+ell)^2≤(44:ℝ)^2 := by gcongr
+  have hs : (10+ell)^2≤(44:ℝ)^2 := by gcongr <;> linarith
   norm_num at hs
   nlinarith
 
@@ -89,7 +89,7 @@ theorem positive_root_error {x theta : ℝ} {p : ℕ}
     have hpow : x^p≤(1:ℝ)^p := by gcongr
     simp only [one_pow] at hpow
     linarith
-  have hxp : x^1≤x^p := by gcongr
+  have hxp : x^1≤x^p := by gcongr <;> linarith
   simp only [pow_one] at hxp
   exact ⟨hx1,by linarith⟩
 
@@ -117,7 +117,10 @@ theorem subspace_product {P Q C R err : ℝ}
     apply (lt_div_iff₀ hC).2
     nlinarith
   have h3 := mul_le_mul_of_nonneg_right h1 (show 0≤C*err by positivity)
-  linarith
+  calc
+    Q/P*C*err = Q/P*(C*err) := by ring
+    _ ≤ 2*(C*err) := h3
+    _ < 12/C := by linarith
 
 theorem height_log_bound {L H X : ℝ}
     (hL : 0<L) (hH : H<(10:ℝ)^14*L)
