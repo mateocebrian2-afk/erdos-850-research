@@ -416,4 +416,173 @@ theorem plus_coprime_mixed (R C : ℤ) (x1 x2 : ℕ) (y1 y2 : ℤ)
 #print axioms minimal_plus_divides
 #print axioms plus_coprime_mixed
 
+theorem minus_pivot_step (R C x0 y0 x y : ℤ)
+    (hC:0<C) (hRp:1<R) (hx0:0<x0) (hy0:0<y0)
+    (h0:R*x0^2-C*y0^2=1)
+    (hx:x0<x) (hy:0<y) (hEq:R*x^2-C*y^2=1) :
+    ∃ z t : ℤ, 0<z ∧ z<x ∧ R*z^2-C*t^2=1 ∧ (x0∣z → x0∣x) := by
+  let A:=2*R*x0^2-1
+  let z:=A*x-2*C*x0*y0*y
+  let t:=A*y-2*R*x0*y0*x
+  have hxp : 0<x := by omega
+  have hRprod : 0<C*y0^2 := by positivity
+  have hAp : 0<A := by dsimp[A]; linarith
+  have hA : A^2-4*R*C*(x0*y0)^2=1 := by
+    dsimp[A]
+    linear_combination 4*R*x0^2*h0
+  have hnorm : R*z^2-C*t^2=(A^2-4*R*C*(x0*y0)^2)*(R*x^2-C*y^2) := by
+    dsimp[z,t]
+    ring
+  have hEq' : R*z^2-C*t^2=1 := by rw[hnorm,hA,hEq]; norm_num
+  have hsq :
+      (A*x)^2-(2*C*x0*y0*y)^2=x^2+4*C*(x0*y0)^2 := by
+    linear_combination x^2*hA+4*C*(x0*y0)^2*hEq
+  have hAx : 0<A*x := by positivity
+  have hBy : 0<2*C*x0*y0*y := by positivity
+  have hpos : 0<x^2+4*C*(x0*y0)^2 := by positivity
+  have hAxgt : 2*C*x0*y0*y<A*x := by
+    by_contra! hle
+    have hh := mul_le_mul hle hle (le_of_lt hAx) (le_of_lt hBy)
+    nlinarith only [hh,hsq,hpos]
+  have hzp : 0<z := by dsimp[z]; linarith
+  have hYsq : C*((x0*y)^2-(y0*x)^2)=x^2-x0^2 := by
+    linear_combination x^2*h0-x0^2*hEq
+  have hxx : 0<x^2-x0^2 := by
+    have hh := mul_pos (show 0<x-x0 by omega) (show 0<x+x0 by omega)
+    nlinarith only [hh]
+  have hYX : 0<y0*x := by positivity
+  have hXY : 0<x0*y := by positivity
+  have hYgt : y0*x<x0*y := by
+    by_contra! hle
+    have hh := mul_le_mul hle hle (le_of_lt hXY) (le_of_lt hYX)
+    have hh' := mul_le_mul_of_nonneg_left hh (le_of_lt hC)
+    nlinarith only [hh',hYsq,hxx]
+  have hcmp := mul_lt_mul_of_pos_left hYgt (show 0<2*C*y0 by positivity)
+  have heq : A*x-2*C*y0*(y0*x)=x := by
+    dsimp[A]
+    linear_combination 2*x*h0
+  have hzlt : z<x := by dsimp[z]; linarith
+  have hzformula : z= -x+x0*(2*R*x0*x-2*C*y0*y) := by dsimp[z,A]; ring
+  have hdiv : x0∣z → x0∣x := by
+    intro hh
+    obtain ⟨k,hk⟩ := hh
+    refine ⟨(2*R*x0*x-2*C*y0*y)-k,?_⟩
+    linear_combination hzformula-hk
+  exact ⟨z,t,hzp,hzlt,hEq',hdiv⟩
+
+theorem minimal_minus_divides (R C x0 y0 : ℤ)
+    (hC:0<C) (hRp:1<R) (hx0:0<x0) (hy0:0<y0)
+    (h0:R*x0^2-C*y0^2=1)
+    (hmin:∀ x y : ℤ, 0<x → R*x^2-C*y^2=1 → x0≤x)
+    (n : ℕ) :
+    ∀ y : ℤ, 0<n → R*(n:ℤ)^2-C*y^2=1 → x0∣(n:ℤ) := by
+  induction n using Nat.strong_induction_on with
+  | h n ih =>
+    intro y hn he
+    have hpmn := hmin n y (by omega) he
+    by_cases hsame:(n:ℤ)=x0
+    · rw[hsame]
+    · have hnx : x0<(n:ℤ) := by omega
+      have hyne : y≠0 := by
+        intro hz
+        have hsq : 1≤(n:ℤ)^2 := by
+          have hp := mul_nonneg (show 0≤(n:ℤ)-1 by omega) (show 0≤(n:ℤ)+1 by omega)
+          nlinarith only [hp]
+        have hp := mul_le_mul_of_nonneg_left hsq (show 0≤R by omega)
+        rw[hz] at he
+        nlinarith only [he,hp,hRp]
+      let y1 := if 0<y then y else -y
+      have hy1 : 0<y1 := by dsimp[y1]; split <;> omega
+      have hEq1 : R*(n:ℤ)^2-C*y1^2=1 := by
+        dsimp[y1]
+        split <;> nlinarith only [he]
+      obtain ⟨z,t,hzp,hzlt,hEqz,hdiv⟩ :=
+        minus_pivot_step R C x0 y0 (n:ℤ) y1 hC hRp hx0 hy0 h0 hnx hy1 hEq1
+      let k:=z.toNat
+      have hcast:(k:ℤ)=z := by dsimp[k]; exact Int.toNat_of_nonneg (le_of_lt hzp)
+      have hklt:k<n := by omega
+      have hkp:0<k := by omega
+      have hd:x0∣(k:ℤ) := ih k hklt t hkp (by rw[hcast]; exact hEqz)
+      exact hdiv (by rwa[hcast] at hd)
+
+theorem minus_coprime_mixed (R C : ℤ) (x1 x2 : ℕ) (y1 y2 : ℤ)
+    (hC:0<C) (hRp:1<R) (hx1:0<x1) (hx2:0<x2) (he:x2%2=0)
+    (hcop:Nat.Coprime x1 x2)
+    (h1:R*(x1:ℤ)^2-C*y1^2=1)
+    (h2:R*(x2:ℤ)^2-C*y2^2=1) : False := by
+  classical
+  let S : ℕ→Prop := fun n => 0<n ∧ ∃ y:ℤ,R*(n:ℤ)^2-C*y^2=1
+  have hEx : ∃ n,S n := ⟨x1,hx1,y1,h1⟩
+  let n:=Nat.find hEx
+  have hspec : S n := Nat.find_spec hEx
+  obtain ⟨hnp,y,hy⟩ := hspec
+  have hmin : ∀ x y:ℤ,0<x → R*x^2-C*y^2=1 → (n:ℤ)≤x := by
+    intro x y hx heq
+    let k:=x.toNat
+    have hcast:(k:ℤ)=x := by dsimp[k]; exact Int.toNat_of_nonneg (le_of_lt hx)
+    have hkp:0<k := by omega
+    have hkS : S k := ⟨hkp,y,by rw[hcast]; exact heq⟩
+    have hnle : n≤k := Nat.find_min' hEx hkS
+    omega
+  have hyne:y≠0 := by
+    intro hz
+    have hsq : 1≤(n:ℤ)^2 := by
+      have hp := mul_nonneg (show 0≤(n:ℤ)-1 by omega) (show 0≤(n:ℤ)+1 by omega)
+      nlinarith only [hp]
+    have hp := mul_le_mul_of_nonneg_left hsq (show 0≤R by omega)
+    rw[hz] at hy
+    nlinarith only [hy,hp,hRp]
+  let y0:=if 0<y then y else -y
+  have hy0:0<y0 := by dsimp[y0]; split <;> omega
+  have h0:R*(n:ℤ)^2-C*y0^2=1 := by
+    dsimp[y0]
+    split <;> nlinarith only [hy]
+  have hd1:(n:ℤ)∣(x1:ℤ) :=
+    minimal_minus_divides R C n y0 hC hRp (by omega) hy0 h0 hmin x1 y1 hx1 h1
+  have hd2:(n:ℤ)∣(x2:ℤ) :=
+    minimal_minus_divides R C n y0 hC hRp (by omega) hy0 h0 hmin x2 y2 hx2 h2
+  have hd1' : n∣x1 := by exact_mod_cast hd1
+  have hd2' : n∣x2 := by exact_mod_cast hd2
+  have hh := Nat.dvd_gcd hd1' hd2'
+  have hgcd : Nat.gcd x1 x2=1 := hcop
+  rw[hgcd] at hh
+  have hn1 : n=1 := Nat.dvd_one.mp hh
+  have hB : R-C*y0^2=1 := by
+    rw[hn1] at h0
+    norm_num at h0
+    exact h0
+  exact minus_no_even_nat R C y0 hC hy0 hB x2 y2 hx2 he h2
+
+theorem left_same_odd_squareclass : ∀ C c d e f : Fin 4,
+    (C.val=1 ∨ C.val=3) →
+    (3^c.val*C.val^d.val:ℕ)%4=1 →
+    (3^e.val*C.val^f.val:ℕ)%4=1 →
+    (c.val%2=1 ∨ d.val%2=1) →
+    (e.val%2=1 ∨ f.val%2=1) →
+    c.val%2=e.val%2 ∧ d.val%2=f.val%2 := by decide
+
+theorem left_equal_mersenne24 :
+    (2^24-1:ℕ)=3^2*5*7*13*17*241 := by decide
+
+theorem left_equal_mersenne12 :
+    (2^12-1:ℕ)=3^2*5*7*13 := by decide
+
+theorem left_equal24_no_r : ∀ p : Fin 242,
+    (p.val=3 ∨ p.val=5 ∨ p.val=7 ∨ p.val=13 ∨ p.val=17 ∨ p.val=241) →
+    p.val%8=7 → p.val%3=2 → False := by
+  intro p h h8 h3
+  rcases h with h|h|h|h|h|h <;> omega
+
+theorem left_center_pair_no_seven : ∀ a b : Fin 2,
+    (1^a.val*3^b.val:ℕ)%8≠7 := by decide
+
+#print axioms minus_pivot_step
+#print axioms minimal_minus_divides
+#print axioms minus_coprime_mixed
+#print axioms left_same_odd_squareclass
+#print axioms left_equal_mersenne24
+#print axioms left_equal_mersenne12
+#print axioms left_equal24_no_r
+#print axioms left_center_pair_no_seven
+
 end RightPellClosure
