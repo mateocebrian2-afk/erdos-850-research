@@ -201,7 +201,8 @@ def walk(opts,keys,cap=6000,max_primes=20):
     for e in opts:
         if not e["opts"]:return "individual",[e["q"]],0
     # Include fixed-label primes; they can constrain later options.
-    cand=sorted(opts,key=lambda e:(len(e["opts"]),-len(e["components"]),e["q"]))
+    cand=sorted((e for e in opts if any(c[5]<c[1] for c in e["components"].values())),
+                key=lambda e:(len(e["opts"]),-len(e["components"]),e["q"]))
     # Keep only useful rows. Every local option table has finite size.
     # The first 24 small tables support cheap pair propagation.
     selected=cand[:24]
