@@ -1,8 +1,33 @@
-# A height-free congruence-family closure for rank six
+# A height-free congruence-family closure, including unrestricted central support
 
 Follow-up to [PR 276](../mixed_primary_joint_signatures/README.md). Instead of certifying one parity mask for one center, we now prove uniqueness for a **whole class of variable prime supports**, with no bound on the center or the primes. This is a partial result for Erdős #850 and relies on the classical Størmer squareclass separation, not a proof of the general conjecture.
 
-## 1. Statement
+## 0. Stronger endpoint-only theorem at a small modulus
+
+The absolute atlas led to a considerably stronger theorem. Let A and B be distinct odd primes different from 5. Suppose
+```
+ A mod 7995 belongs to <2,431>,
+ B mod 7995 belongs to <2,863>,
+ 7995 = 3*5*13*41.
+```
+For **each fixed A,B**, there is at most one positive N divisible by 5 with
+```
+ N-1=2^a A^b,  N+1=2^f B^g,  a,b,f,g>0.
+```
+No assumption at all is made on the support of N. In particular this closes rank-six supports with these endpoints and 5 at the center, but can also apply to higher ranks. The full unit subgroups for A and B have respectively **240 and 120 reduced residue classes** out of phi(7995)=3840; they describe a congruence family of unbounded primes. Reference N=1725 realizes the hypotheses.
+
+**Proof.** Compute the even-power subgroups of (2,431) and (2,863) modulo 7995. They have 60 and 30 residues. The orders of the squared generators are (30,30) and (30,10); direct cycle-product enumeration checks the groups independently of the closure algorithm. For each of the four parity masks, multiply by its odd-power representative, shift to N, and keep only residues with N≡0 mod 5. The left table contains 60 entries; the right contains 30. Intersecting them yields exactly
+```
+ (N mod 7995, left reference parity, right reference parity)
+ (1725, 2, 3), (3630, 2, 3).
+```
+This is an endpoint-only computation; the central support is not queried, and even N≡0 mod 3 was not assumed. The actual endpoint masks transfer through the fixed reference-group representations of A and B exactly as in section 3 below. Since both target masks have the high bit 1, each actual parity mask is uniquely determined by the chosen representation of its variable prime. Hence any two centers with the same A,B and 5 in their own support would have equal endpoint squareclasses and radical of N²−1. By classical Størmer separation the centers coincide.
+
+The small endpoint certificate is also checked in Lean: the two explicit even-power lists contain 1 and are closed under their squared generators; their four parity cosets are covered by the displayed center tables, whose exact intersection has the two entries above. The transfer uniqueness and final Størmer implication are separately formalized. This provides a compact kernel-checked finite terminal certificate without requiring any external spectral or abc assumption. The external Pell theorem remains an explicit premise.
+
+The much larger five-prime atlas below gives a complementary stronger parity determination (all three positions); it is no longer needed for the endpoint-only uniqueness theorem.
+
+## 1. Five-prime statement
 
 Let A,P,B be pairwise distinct odd primes different from 3 and 5, and consider the ordered support pattern
 ```
@@ -63,6 +88,6 @@ Finally suppose two distinct centers had the same actual ordered prime supports 
 
 ## 4. Verification and limitations
 
-Run `python3 symbolic_rank_six_signature_families/check.py`. The two independent finite enumerations, complete parity-coset tests, and all 128 signature cases are reproducible. Lean verifies the finite transfer uniqueness at each of the three positions, the high-bit conditions, their conjunction, elementary parity arithmetic and the implication from the explicitly assumed Størmer separation. The full modular atlas and the external Størmer theorem are not re-proved in Lean. No GRH, abc or spectral estimates are used.
+Run `python3 symbolic_rank_six_signature_families/check.py`. The two independent finite enumerations, complete parity-coset tests, all 128 signature cases and the small endpoint-only atlas are reproducible. Lean verifies the finite transfer uniqueness at each of the three positions, the high-bit conditions, their conjunction, elementary parity arithmetic and the implication from the explicitly assumed Størmer separation. The full modular atlas and the external Størmer theorem are not re-proved in Lean. No GRH, abc or spectral estimates are used.
 
-This closes a residue-defined family, not the entire rank-six case. An arbitrary support triple need not contain 2 at both endpoints or 3 and 5 at the center, nor satisfy the three subgroup membership conditions. A next goal is to construct a systematic atlas cover whose reference groups are chosen according to the actual six support primes, and determine which congruence classes cannot be eliminated by this method.
+This closes residue-defined families, not the entire rank-six case. An arbitrary support triple need not contain 2 at both endpoints or 5 at the center, nor satisfy the two small-modulus subgroup membership conditions. The larger five-prime theorem has stronger support hypotheses. A next goal is to construct a systematic atlas cover whose reference groups are chosen according to the actual six support primes, and determine which congruence classes cannot be eliminated by this method.
