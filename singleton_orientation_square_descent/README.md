@@ -94,9 +94,20 @@ But D,E both 3 mod 4, so quadratic reciprocity requires (D/E)(E/D)=−1, a contr
 
 In the rank-six singleton-right pattern, this rules out **every pair in which the two right singleton endpoints are both squares**, including every high-high pair with f,c,f',c' even, independently of the size and of the external gap primes. It also shows why the assignment swap in a square-root descent cannot just be ignored.
 
+### Even centers with at most two support primes
+
+The same square-right theorem in fact holds for **both parities of the center**. For N even the square root W of N+1 is odd; N=W²−1 has at most two prime factors, including 2. Because gcd(W−1,W+1)=2, the possible odd prime of the middle term can divide only one factor. The other factor is a power of 2. Thus W=2^m+1 or W=2^m−1 for some m>=1. If N has only the prime 2, both factors are powers of 2 and W=3.
+
+We claim that two distinct odd integers W,V>1 of the form 2^m±1 with the same prime support can only be 3 and 9:
+- For two plus signs, apply Bang–Zsigmondy at exponent twice the larger m. The primitive prime divides the larger plus value and is absent from the smaller. The only possible exception is m=3, giving 9; the smaller plus values are 3 and 5, so only 3 has the same support.
+- For two minus signs, the primitive prime divisor at the larger exponent n is absent from the smaller, except n=6. The exceptional value 63 has support {3,7}, not shared by any of the smaller values 3,7,15,31.
+- For opposite signs, let W=2^m+1 and V=2^n−1. Outside m=3 and n=6, the two primitive orders force 2m|n and n|2m, hence n=2m. Then V=W(2^m−1); equality of supports and gcd(W,2^m−1)=1 force 2^m−1=1, giving W=V=3. If m=3, W=9, and the only minus value with support {3} is 3 (by the same minus primitive-order argument, directly checking 63). If n=6, V=63 includes 7, and 7 cannot divide any plus value because ord_7(2)=3 is odd. This exhausts the exceptions.
+
+The possible distinct roots 3 and 9 give centers 8 and 80, whose prime supports are {2} and {2,5}, not equal. Hence no match with even centers and at most two central primes can have both right endpoints square either. This extends the theorem to any parity, and covers the square-right subcase of the even-center rank-six orientation as well.
+
 ## 5. Verification and limits
 
-The independent Python program verifies the finite primitive-order budgets against exact factorizations at test bases/exponents (not as a proof of the unbounded theorem), checks the square-swap terminal residues and reciprocity, and scans odd centers through 2,000,000 for the target 3-prime/2-prime endpoint pattern. The sample has 122,193 ordered support triples at the endpoints and nine repeated pairs; all the centers of these pairs are coprime, with both high-high and opposite orientations represented. An endpoint scan is not used as a proof of global exclusion. A separate square-right scan checks distinct combined right/center support pairs at the same height.
+The independent Python program verifies the finite primitive-order budgets against exact factorizations at test bases/exponents (not as a proof of the unbounded theorem), checks the square-swap terminal residues and reciprocity, and scans odd centers through 2,000,000 for the target 3-prime/2-prime endpoint pattern. The sample has 122,193 ordered support triples at the endpoints and nine repeated pairs; all the centers of these pairs are coprime, with both high-high and opposite orientations represented. An endpoint scan is not used as a proof of global exclusion. A separate square-right scan checks distinct combined right/center support pairs at the same height, now for both parities.
 
 Lean formalizes the cardinality argument for distinct primitive orders, the coprime exceptional centers, the even-order implication from an order dividing a doubled exponent but not the exponent, the mod-8 lower/upper square descent, terminal reciprocity contradiction, and the shifted determinant identity. Bang–Zsigmondy, the published Scott–Styer uniqueness theorem, and quadratic reciprocity are external classical inputs; the full structural proof is in this manuscript, not completely kernel-formalized.
 
