@@ -24,6 +24,8 @@ theorem upper_root_values :
     (5:ℕ)^2-1=24 ∧ (7:ℕ)^2-1=48 ∧ (17:ℕ)^2-1=288 := by decide
 theorem root_24_forbidden : (24:ℕ)^2-1=5^2*23 := by decide
 theorem root_288_forbidden : (288:ℕ)-1=7*41 := by decide
+set_option maxRecDepth 10000 in
+set_option maxHeartbeats 0 in
 theorem root_48_center :
     2*(48:ℕ)^2-1=17*271 ∧ Nat.Prime 17 ∧ Nat.Prime 271 := by decide
 theorem root_48_other_half :
@@ -40,6 +42,12 @@ abbrev inKer (a b c d : ℕ) (x : Fin 4) : Prop :=
 
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 10000 in
+theorem kernel_unique (a b c d : Fin 2) :
+    ∀ u v : Fin 4, ¬ (a=0 ∧ b=0 ∧ c=0 ∧ d=0) →
+      u≠0 → v≠0 → inKer a.val b.val c.val d.val u →
+      inKer a.val b.val c.val d.val v → u=v := by
+  fin_cases a <;> fin_cases b <;> fin_cases c <;> fin_cases d <;> decide
+
 theorem cross_kernel_zero :
     ∀ a b c d : Fin 2, ∀ u u' v v' : Fin 4,
       u≠0 → u'≠0 → v≠0 → v'≠0 →
@@ -48,7 +56,14 @@ theorem cross_kernel_zero :
       inKer a.val b.val c.val d.val v →
       inKer a.val b.val c.val d.val v' →
       (u≠u' ∨ v≠v') → a=0 ∧ b=0 ∧ c=0 ∧ d=0 := by
-  decide
+  intro a b c d u u' v v' hu hu' hv hv' htu htu' hkv hkv' hdiff
+  by_contra hn
+  have ht : ¬(a=0 ∧ c=0 ∧ b=0 ∧ d=0) := by
+    rintro ⟨ha,hc,hb,hd⟩
+    exact hn ⟨ha,hb,hc,hd⟩
+  have hU := kernel_unique a c b d u u' ht hu hu' htu htu'
+  have hV := kernel_unique a b c d v v' hn hv hv' hkv hkv'
+  exact hdiff.elim (fun h => h hU) (fun h => h hV)
 
 -- Mod-5 center restriction when the two singleton values are
 -- respectively square and twice square, and 5 is absent.
@@ -83,6 +98,7 @@ theorem catalan_terminal :
 #print axioms root_48_center
 #print axioms root_48_other_half
 #print axioms lower_prime_candidates
+#print axioms kernel_unique
 #print axioms cross_kernel_zero
 #print axioms right_mod5
 #print axioms right_square_mod5
