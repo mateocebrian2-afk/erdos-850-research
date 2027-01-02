@@ -222,4 +222,69 @@ theorem mersenne_127 :
 #print axioms mersenne_mod5
 #print axioms mersenne_127
 
+
+-- Left singleton: r^a = 1 or 3 modulo5, and (r+1)F = r^a+1.
+theorem left_odd_a_mod5 : ∀ r F : Fin 5, ∀ a : Fin 4,
+    (r.val=1 ∨ r.val=2 ∨ r.val=3) → a.val%2=1 →
+    (r.val^a.val%5=1 ∨ r.val^a.val%5=3) →
+    ((r.val+1)*F.val)%5=(r.val^a.val+1)%5 →
+    (r.val=1 → F.val=1) ∧
+    (r.val=2 → a.val=3 ∧ F.val=3) ∧
+    (r.val=3 → a.val=1 ∧ F.val=1) := by decide
+
+theorem left_r2_impossible : ∀ C : Fin 20, ∀ c d v : Fin 4,
+    C.val%4=3 → (C.val%5=2 ∨ C.val%5=3) →
+    v.val%2=1 →
+    (3^c.val*C.val^d.val)%4=1 →
+    (2^v.val*3^c.val*C.val^d.val)%5=4 → False := by decide
+
+theorem left_r3_impossible : ∀ C : Fin 20, ∀ c d v : Fin 4,
+    C.val%4=1 → C.val%5=1 → v.val%2=1 →
+    (3^c.val*C.val^d.val)%4=1 →
+    (2^v.val*3^c.val*C.val^d.val)%5=4 → False := by decide
+
+theorem left_r1_c_even : ∀ c v : Fin 4,
+    v.val%2=1 → (2^v.val*3^c.val)%5=2 → c.val%2=0 := by decide
+
+theorem left_r1_C_one : ∀ C : Fin 4, ∀ c d : Fin 2,
+    C.val%2=1 → c.val=0 → d.val=1 →
+    (3^c.val*C.val^d.val)%4=1 → C.val=1 := by decide
+
+theorem left_r1_Y_impossible : ∀ C : Fin 20, ∀ e f : Fin 4,
+    C.val%4=1 → C.val%5=1 →
+    (3^e.val*C.val^f.val)%4=1 →
+    (3^e.val*C.val^f.val)%5=2 → False := by decide
+
+-- Signed cyclotomic factor at a=3.
+theorem left_cube_quotient : ∀ r F : Fin 5,
+    (r.val^3%5=1 ∨ r.val^3%5=3) →
+    (3*F.val)%5=(r.val^2+5-r.val+1)%5 →
+    (r.val=1 ∧ F.val=2) ∨ (r.val=2 ∧ F.val=1) := by decide
+
+theorem left_cube_r1_impossible : ∀ c v : Fin 4,
+    c.val%2=0 → v.val%2=1 →
+    (2^v.val*3^c.val*2)%5=2 → False := by decide
+
+theorem left_cube_r2_impossible : ∀ c v : Fin 4,
+    c.val%2=0 → v.val%2=1 →
+    (2^v.val*3^c.val)%5=4 → False := by decide
+
+theorem pell_trace_plus (T U : ℤ) (h:T^2-3*U^2=1) :
+    T^2+3*U^2+4*T*U+1=2*T*(T+2*U) := by
+  linear_combination -h
+
+theorem left_pell_exception : (3*2*4-1:ℕ)=23 ∧ 23%5=3 := by decide
+
+#print axioms left_odd_a_mod5
+#print axioms left_r2_impossible
+#print axioms left_r3_impossible
+#print axioms left_r1_c_even
+#print axioms left_r1_C_one
+#print axioms left_r1_Y_impossible
+#print axioms left_cube_quotient
+#print axioms left_cube_r1_impossible
+#print axioms left_cube_r2_impossible
+#print axioms pell_trace_plus
+#print axioms left_pell_exception
+
 end RightOddB

@@ -1,4 +1,4 @@
-# Rank-six odd multiplier: right singleton forces r = 1 mod 4 and b = 1
+# Rank-six odd multiplier: the valuation-one singleton endpoint has prime exponent one
 
 Continuation of [PR 220](../right_single_b1_one_five_pell_closure/README.md).
 Under the existing exact-six-support, odd-gap-multiplier reduction, take the right singleton pattern
@@ -191,8 +191,63 @@ At C=7, \(r\equiv1\bmod7\) implies \(2^v\equiv1\bmod7\) so v≥4. The X product 
 \]
 This is independent of the number and multiplicities of external gap primes. PR 217 excludes the zero-external case and PR 220 excludes the sole external prime 5 case, but other b=1 external-prime patterns remain open.
 
+## 7. Complementary left-singleton reduction: a=1 is necessary
+
+The same fixed external prime 5 also closes the entire higher-exponent branch with the singleton at the left endpoint. Use [PR 207](../left_single_external_prime/README.md) with the audit repair and parity theorem of [PR 220](../right_single_b1_one_five_pell_closure/README.md):
+\[
+ X=2r^a,\quad Y=2^{u+1}r^b,\quad
+ r^a+1=2^v3^c C^d,\quad 2^u r^b+1=3^e C^f.
+\]
+We have \(r\equiv7\bmod8\), \(r\equiv-1\bmod3\), \(r\ne3\), a,b odd, u even, v odd, u,v≥2. The odd right parts are 1 modulo4. Also 5 is external and the starts avoiding zero modulo5 are 1 or 2, so
+\[
+ 2^u r^b\equiv r^a\bmod5,\quad r^a\bmod5\in\{1,3\},\quad r\bmod5\in\{1,2,3\}.
+\]
+As PR 207 establishes, a is either 1 or an odd prime. Suppose a>1.
+
+### 7.1. a>3
+
+The only new primitive odd prime in \(r^a+1\) is C. In this case 3 has no overlap with the geometric quotient, giving
+\[
+ r+1=2^v3^c,\qquad
+ C^d=\frac{r^a+1}{r+1}.
+\]
+The signed-base Ljunggren theorem for \(-r\) excludes a square quotient for \(r\ge7,a>3\), hence d odd. Since \(r\equiv-1\bmod4\), the alternating geometric quotient is a modulo4, so \(C\equiv a\bmod4\).
+
+* \(r\equiv2\bmod5\). Necessarily a=3 modulo4, \(r^a\equiv3\bmod5\), and \(C^d\equiv4/3=3\bmod5\); thus C a nonresidue and \(C\equiv3\bmod4\). The odd right part \(3^c C^d\equiv1\bmod4\) forces c+d even. But \(r^a+1\equiv4\bmod5\) a residue and \(2^v\) a nonresidue (v odd) force c+d odd. Contradiction.
+* \(r\equiv3\bmod5\). Necessarily a=1 modulo4 and \(r^a\equiv3\bmod5\), giving \(C^d\equiv4/4=1\bmod5\), so C=1 modulo5 and 1 modulo4. The X right odd part requires c even. Yet \(r^a+1\equiv4\bmod5\) is a residue while \(2^v3^cC^d\) has nonresidue character. Contradiction.
+* \(r\equiv1\bmod5\). The quotient gives \(C^d\equiv1\bmod5\), hence C=1 modulo5. From \(r^a+1\equiv2\bmod5\) and v odd, c even. The X odd right part 1 modulo4 and d odd give C=1 modulo4. Therefore the Y odd right part 1 modulo4 gives e even. But \(2^u r^b+1\equiv r^a+1\equiv2\bmod5\), a nonresidue, whereas \(3^e C^f\) is a residue. Contradiction.
+
+### 7.2. a=3
+
+Now LTE gives the identities
+\[
+ r+1=2^v3^{c-1},\qquad r^2-r+1=3 C^d.
+\]
+The allowed \(r^3\bmod5\in\{1,3\}\) restricts r to 1 or 2 modulo5.
+
+If d is even, write \(z=C^{d/2}\) and \(t=(2r-1)/3\), integral since \(r\equiv-1\bmod3\). Then \((2z)^2-3t^2=1\); write \(2z=T_{2k+1},t=U_{2k+1}\) in the positive Pell sequence of Section 4. Besides the previous trace identity,
+\[
+ U_{2k+1}+1=2T_k U_{k+1},\qquad
+ r+1=3T_k U_{k+1}.
+\]
+The first follows from \(T_k^2-3U_k^2=1\) and \(U_{k+1}=T_k+2U_k\); the second follows from \(3t=2r-1\).
+Since \(r+1\) is supported on only 2 and 3, \(T_k\) is also. As in Section 4, for k≥2 we have \(T_k\ge7\), \(3\nmid T_k\), \(4\nmid T_k\), contradiction. For k=0 we get r=2, already excluded; for k=1, \(T_1=2,U_2=4\), so \(r+1=24,r=23\equiv3\bmod5\), not allowed. Hence d odd.
+
+Since \(r^2-r+1\equiv3\bmod4\), \(C\equiv1\bmod4\), so c even. If \(r\equiv2\bmod5\), then \(C^d\equiv1\bmod5\), which is a residue, and \(r^3+1\equiv4\bmod5\), also a residue. But \(2^v\) is a nonresidue and \(3^c\) a residue, contradicting the X identity.
+If \(r\equiv1\bmod5\), then \(C^d\equiv2\bmod5\), a nonresidue, and \(r^3+1\equiv2\bmod5\). The product \(2^v3^c C^d\) has two nonresidue factors and is a residue, again impossible.
+
+Consequently **a=1 is necessary in every rank-six odd-m left-singleton configuration**, with no restrictions on the external prime factors.
+
+## 8. Combined structural reduction
+
+In the exact-six-prime support, odd-m counterexample pattern, where X is 6 modulo8 and Y is 0 modulo8 (no size-order assumption), we now force the singleton endpoint with 2-adic valuation one to have **its odd prime to the first power**. More explicitly:
+* left singleton: \(X=2r\), \(r\equiv7\bmod8\), \(Y=2^{u+1}r^b\) with b odd;
+* right singleton: \(Y+2=2r\), \(r\equiv1\bmod4\), \(X+2=2^{v+1}r^a\).
+
+These are unbounded reductions for arbitrary odd multipliers. Both remaining exponent parameters (b in the left case and a in the right case) can still vary, as can the support primes and external factors. In particular this is not a solution of rank six or of #850.
+
 ## Scope
 
-All odd \(b>1\) are excluded for \(r\equiv1\bmod4\), even with arbitrarily many external gap primes. PR 209 already excluded even b≥4 in this prime-residue branch. Section 5 additionally excludes b=2 for both residues modulo 3 when r=1 mod4; Section 6 excludes r=3 mod4 entirely. Remaining cases include b=1 with external primes not closed earlier, the unequal-exponent left branch, even m and larger supports.
+All odd \(b>1\) are excluded for \(r\equiv1\bmod4\), even with arbitrarily many external gap primes. PR 209 already excluded even b≥4 in this prime-residue branch. Section 5 additionally excludes b=2 for both residues modulo 3 when r=1 mod4; Section 6 excludes r=3 mod4 entirely. Section 7 also eliminates a>1 in the left-singleton branch. Remaining cases include right b=1 with external primes not closed earlier, the left a=1 branch, even m and larger supports.
 
 The proof inherits the prior exact-six-support structural reduction, PR 209, classical Bang–Zsigmondy and Ljunggren, and the PR 220 Pell descent. The new modular implications are checked by finite Lean residue tables; the power-commutation contradiction and Pell trace identity are checked algebraically. This is not a kernel formalization of every inherited classical theorem or the overall problem. Independent human review and novelty assessment remain pending.
