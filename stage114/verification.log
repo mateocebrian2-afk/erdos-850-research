@@ -1,0 +1,119 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Rebuilding Stage 114 with earlier stages on LEAN_PATH
+Built CoreGroup114
+Built GcdReverse114
+Built Image114
+Built CyclicGroup114
+Built SignMix114
+Built ExponentGroup114
+Built DualGroup114
+Built Reduce114
+Built PolyReverse114
+Built MainGroup114
+Built ExcludeMix114
+Built Projection114
+Built RowsReverse114
+Built ScreenGroup114
+Built Layer114
+Built ContrastMix114
+Built CenterReverse114
+Built Linear114
+Built ConcreteMix114
+Built Stop114
+Built LiftMix114
+Built Helly114
+Built PersistMix114
+Built PairReverse114
+Built Depth114
+Built Sparse114
+Built PairsSharp114
+Built LargeReverse114
+Built Positive114
+Built TripleSharp114
+Built BridgeReverse114
+Built Certificate114
+Built DichotomyReverse114
+Built MainReverse114
+Built SecantReverse114
+Built VerticalReverse114
+Built Main114
+'Stage114.bridgeReverse114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.centerReverse114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.certificate114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.singleMix114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.concreteMix114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.noncyclicMix114' depends on axioms: [propext, Quot.sound]
+'Stage114.progressionMix114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.separateMix114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.generatorGroup114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.fiberGroup114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.uniqueGroup114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.projectionGroup114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.descentGroup114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.agreeGroup114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.cyclicGroup114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.primeGroup114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.separatorGroup114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.targetSize114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.poolSize114' depends on axioms: [propext, Quot.sound]
+'Stage114.depth114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.dichotomyReverse114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.activeReverse114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.quotientGroup114' depends on axioms: [propext, Quot.sound]
+'Stage114.dualGroup114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.primeDualGroup114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.endpointMix114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.excludeMix114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.signedGroup114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.positiveGroup114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.gcdReverse114' depends on axioms: [propext, Quot.sound]
+'Stage114.small114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.fromImage114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.intoImage114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.largeReverse114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.baseDvd114' depends on axioms: [propext]
+'Stage114.upper114' depends on axioms: [propext]
+'Stage114.layer114_of_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.glueMix114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.primeMix114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.primitive114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.affine114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.allDepth114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.recover114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.main114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.finite114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.mainGroup114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.powerReverse114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.mainReverse114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.pairReverse114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.factorsSharp114' depends on axioms: [propext]
+'Stage114.centerSharp114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.oddSharp114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.mixSharp114' depends on axioms: [propext]
+'Stage114.pairsSharp114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.persistMix114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.polyReverse114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.bounded114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.positiveSparse114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.normalize114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.project114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.exactScreen114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.unitReverse114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.rowsReverse114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.outerReverse114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.innerReverse114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.imageGroup114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.screenGroup114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.killReverse114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.multMix114' depends on axioms: [propext, Quot.sound]
+'Stage114.totalMix114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.transferMix114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.sparse114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.saturation114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.stop114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.recoverRow114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.tripleSharp114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.excludeSharp114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.cardReverse114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage114.verticalReverse114' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 37 new modules, 79 public theorems, 0 with compiler trust.
