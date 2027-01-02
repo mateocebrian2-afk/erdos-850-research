@@ -1,0 +1,13 @@
+name: External five auxiliary C order packing audit
+on:
+  push:
+    branches: [research/external-five-C-order-packing]
+    paths: ['right_single_C_order_packing/verify.py','.github/workflows/external-five-C-order-packing-audit.yml']
+  pull_request:
+    paths: ['right_single_C_order_packing/verify.py','.github/workflows/external-five-C-order-packing-audit.yml']
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 right_single_C_order_packing/verify.py
