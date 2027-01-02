@@ -2,7 +2,6 @@ name: Order nine center exact prime certificates
 on:
   push:
     branches: [research/order-nine-center-trace]
-    paths: ['right_single_order_nine_trace/verify.py','.github/workflows/order-nine-center-exact.yml']
   pull_request:
     paths: ['right_single_order_nine_trace/verify.py','.github/workflows/order-nine-center-exact.yml']
 jobs:
