@@ -222,18 +222,34 @@ def walk(opts,keys,cap=6000,max_primes=20):
         if len(es)>=max_primes:break
     return "open",[f["q"] for f in es],removed
 
+def reduce_arc(es,keys):
+    es=list(es);i=0
+    assert any(not e["opts"] for e in pair_reduce(es,keys)[0])
+    while i<len(es):
+        trial=es[:i]+es[i+1:]
+        if trial and any(not e["opts"] for e in pair_reduce(trial,keys)[0]):es=trial
+        else:i+=1
+    end,removed=pair_reduce(es,keys)
+    assert any(not e["opts"] for e in end)
+    return {"q":[e["q"] for e in es],"before":[len(e["opts"]) for e in es],
+            "after":[len(e["opts"]) for e in end],"removed":removed}
+
 def run_support(N,S,rs,limit):
     prep=prepare(N,S,rs,limit)
     if prep is None:return {"N":N,"r":rs,"status":"mask cap"}
     masks,st,keys,data=prep
-    co={k:0 for k in ("individual","arc","joint","open")};first=None
+    co={k:0 for k in ("individual","arc","joint","open")};first=None;individual_primes=[]
     for mask in masks:
         opts=mask_options(mask,st,keys,data)
         typ,qs,removed=walk(opts,keys)
         co[typ]+=1
+        if typ=="individual":individual_primes.extend(qs)
+        if typ=="arc":
+            es=[next(e for e in opts if e["q"]==q) for q in qs]
+            print("minimal arc certificate",N,rs,mask,reduce_arc(es,keys),flush=True)
         if typ in ("arc","joint") and first is None:
             first={"mask":mask,"kind":typ,"q":qs,"arc_removed":removed}
-    return {"N":N,"r":rs,"masks":len(masks),**co,"first_joint":first}
+    return {"N":N,"r":rs,"masks":len(masks),**co,"individual_primes":individual_primes,"first_joint":first}
 
 
 
