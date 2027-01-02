@@ -69,6 +69,27 @@ The initial tests use external q<=500, parity mask degree 2, and selected primar
 
 These are alternative proofs for centers previously certified, not new global ranges. In particular three masks of the last center that needed prefix joining in PR275 are now excluded by arc propagation alone. The extra 3-primary equations already exclude all seven masks of each high support individually. The center 415 survives this relaxation, but its original fixed-support case was previously excluded by certified Thue equations in PR271.
 
-## 5. Verification
+## 5. A genuine six-prime mixed-only obstruction
 
-`python3 mixed_primary_joint_signatures/check.py` tests 140 exact single-primary images, 70 mixed CRT common-option systems, five integer character cutoffs, and the support diagnostics. It also searches a bounded set of arithmetic supports for a strict mixed-only interaction and reports either a certificate or a negative search; it does not infer a theorem from the search. Lean verifies CRT construction from Bezout, the strict mixed example, local compatibility, arc soundness, and a triangle counterexample to sufficiency of arc consistency. The analytic character-sum input and completeness of the full Erdős reduction remain outside Lean. 
+The bounded search found N=1725, with exactly six support primes:
+```
+1724=2^2*431,  1725=3*5^2*23,  1726=2*863.
+```
+Consider the parity mask ((0,0),(1,1,1),(1,1)) in the displayed order of bases. At the external primes q=(127,109,67,73), the common-residue option counts are (6,7,8,10), giving 3360 combinations before joint constraints. The 2-primary and 3-primary projected systems are each consistent, **even using projections of these same locally admissible mixed tuples**. Nevertheless they have no common tuple.
+
+For independent verification, avoid discrete logarithms and diagonalization entirely. Enumerate the actual exponent differences modulo 8 and 27 respectively, filtering the support equations and parity at 2. At each external q project a ratio to its primary multiplicative residue by raising it to (q-1)/r^h. For each of the six (r,i) combinations the resulting four-prime image cardinalities are (4,8,4,243,2187,243). Enumerating all residue tuples leaves 1728 combinations compatible with the 2-primary images, just 3 compatible with the 3-primary images, and **zero** compatible with both. Independent JavaScript enumeration agrees with the direct Python multiplicative audit.
+
+For the three ternary-compatible combinations, the right-position binary labels across the four primes are respectively
+```
+(126,76,66,63), (126,76,66,10), (126,76,66,10).
+```
+The entire right-position binary image is
+```
+(126,76,66,22), (126,76,66,51),
+(126,33,66,63), (126,33,66,10).
+```
+These two lists are disjoint, a short terminal certificate checked by Lean. The generation of the two lists is independently checked by exhaustive finite enumeration, not formalized in Lean here. This is stronger than an obstruction in only one primary component or a local test at an individual q. It rules out this particular rank-six parity class, rather than the entire rank-six case or all parity classes at N=1725.
+
+## 6. Verification
+
+`python3 mixed_primary_joint_signatures/check.py` tests 140 exact single-primary images, 70 mixed CRT common-option systems, five integer character cutoffs, the independent 3360-combination rank-six audit, and the support diagnostics. It also searches a bounded set of arithmetic supports for a strict mixed-only interaction and reports either a certificate or a negative search; it does not infer a theorem from the search. Lean verifies CRT construction from Bezout, the strict mixed example, local compatibility, arc soundness, a triangle counterexample to sufficiency of arc consistency, the disjoint terminal certificate at N=1725, and its numerical factorization identities. The analytic character-sum input and completeness of the full Erdős reduction remain outside Lean. 
