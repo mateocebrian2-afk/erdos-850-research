@@ -84,10 +84,24 @@ theorem large_gap_cutoff {b y gamma L : ℝ}
   nlinarith
 
 theorem finite_gamma_start_400 :
-    (3:ℕ)^399>13*10^63*3^207*(120+13*400)^5 := by norm_num
+    (3:ℕ)^399>13*10^63*3^207*(120+13*400)^5 := by
+  have h : 13*(10:ℕ)^63*(120+13*400)^5<3^192 := by norm_num
+  have hm := Nat.mul_lt_mul_of_pos_right h (show 0<(3:ℕ)^207 by positivity)
+  calc
+    13*(10:ℕ)^63*3^207*(120+13*400)^5 =
+      (13*10^63*(120+13*400)^5)*3^207 := by ring
+    _ < 3^192*3^207 := hm
+    _ = 3^399 := by rw [←pow_add]
 
 theorem finite_gamma_start_1100 :
-    (3:ℕ)^1099>13*10^63*3^899*(120+13*1100)^5 := by norm_num
+    (3:ℕ)^1099>13*10^63*3^899*(120+13*1100)^5 := by
+  have h : 13*(10:ℕ)^63*(120+13*1100)^5<3^200 := by norm_num
+  have hm := Nat.mul_lt_mul_of_pos_right h (show 0<(3:ℕ)^899 by positivity)
+  calc
+    13*(10:ℕ)^63*3^899*(120+13*1100)^5 =
+      (13*10^63*(120+13*1100)^5)*3^899 := by ring
+    _ < 3^200*3^899 := hm
+    _ = 3^1099 := by rw [←pow_add]
 
 theorem gamma_growth_constant : (6:ℕ)^5<3*5^5 := by norm_num
 
