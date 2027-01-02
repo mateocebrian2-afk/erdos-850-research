@@ -1,0 +1,6 @@
+Same parity, 6 <= x < y <= 1024. Pairs checked: 259081
+Odd part gcd identities checked: 777243
+Rows with upper support included: 13988, positive cubic excess: 6355
+Shared prime occurrences above 5: 37715, also dividing c: 21
+Fifth-power coefficient triples checked: 992
+PASS. Auxiliary arithmetic tests only. No assumption of a match.
