@@ -59,8 +59,8 @@ theorem certified_zero {z q : ℤ} (hq : 0<q) (hd : q∣z) (ha : |z|<q) :
   rcases hd with ⟨k,hk⟩
   by_contra hn
   have hk0 : k≠0 := by intro h0; subst k; simp at hk; exact hn hk
-  have hkpos : 0<|k| := abs_pos.mpr hk0
-  have hk1 : 1≤|k| := by omega
+  have hkpos : 0 < |k| := abs_pos.mpr hk0
+  have hk1 : 1 ≤ |k| := by omega
   have hprod := mul_le_mul_of_nonneg_left hk1 hq.le
   rw [hk,abs_mul,abs_of_pos hq] at ha
   omega
