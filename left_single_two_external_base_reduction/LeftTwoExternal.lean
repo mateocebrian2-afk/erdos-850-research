@@ -137,4 +137,28 @@ theorem final_u_b_parity : ∀ w eta : Fin 4,
 #print axioms plus_square_transfer
 #print axioms final_u_b_parity
 
+
+-- If both centers were residue 7 modulo8, X has odd/even exponents,
+-- nonsquare Y has odd/odd. Negative characters at 5 force the second
+-- center QR, so its even X power is 1 mod5, contrary to 5∤R.
+theorem both7_character : ∀ s t : Fin 2,
+    s.val=1 → (s.val+t.val)%2=1 → t.val=0 := by decide
+
+theorem qr_even_power_one5 : ∀ t j : Fin 5,
+    (t.val=1 ∨ t.val=4) → j.val%2=0 →
+    t.val^j.val%5=1 := by decide
+
+theorem R_coprime5 : ∀ R : Fin 5,
+    (2*R.val+1)%5=1 → R.val=0 := by decide
+
+theorem t_even_nr5 : ∀ t j R : Fin 5,
+    (t.val=2 ∨ t.val=3) → j.val%2=0 → R.val≠0 →
+    t.val^j.val%5=(2*R.val+1)%5 →
+    j.val=2 ∧ R.val=4 := by decide
+
+#print axioms both7_character
+#print axioms qr_even_power_one5
+#print axioms R_coprime5
+#print axioms t_even_nr5
+
 end LeftTwoExternal
