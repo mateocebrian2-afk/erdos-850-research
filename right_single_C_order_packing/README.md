@@ -141,3 +141,8 @@ Thus in C=2 mod3 the smaller C-exponent grows at most polynomially in b0 even wh
 The key new mechanism is determinant-controlled order modulo C^m, an independent log-weighted packing at that modulus, and the product-of-orders estimate modulo r from PR 257. We preserve the earlier explicit Matveev/Yu inputs, not prove them in Lean. In particular (8) is an **effective finite-height and e-bound**, not a proof of absence of solutions in the remaining finite region. Near-maximal auxiliary order in C=1 mod3 remains a live possibility, as does the very large d/f,a branch when C=2 mod3. Even-m, other unexhausted finite regions and larger ranks remain open. No global resolution of Erdős #850 is asserted.
 
 The accompanying Lean file checks the determinant annihilation in an abelian group, divisibility of the auxiliary order and its bound by the gcd, transfer of packing and real inequalities, effective cutoffs and the explicit odd exponent e≤127 arithmetic. The cyclicity and monomial packing instantiation are in the written argument; the latter reuses the already-formalized injection mechanism of PR 257.
+
+### Reproducible verification
+
+- [Lean CI 53308569739](https://github.com/mateocebrian2-afk/erdos-850-research/actions/runs/53308569739): all 14 named theorems passed with standard axioms only, no `sorryAx` or `trustCompiler`.
+- [Exact audit CI 53308618337](https://github.com/mateocebrian2-afk/erdos-850-research/actions/runs/53308618337): 13,860 rectangles, 21,481 monomials, 32,452 auxiliary-order divisibilities (including 16,191 cases with C=2 mod3), and 9,224 cases with a nontrivial C-kernel correctly excluded. All checks passed.
