@@ -120,6 +120,7 @@ theorem factor_five_gt (x:ℤ) (hx:1≤x) : 1<720*x^4-60*x^2+1 := by
   have hh : 1≤x^2 := by
     have hp := mul_nonneg (show 0≤x-1 by omega) (show 0≤x+1 by omega)
     nlinarith only [hp]
+  have hxpos : 0<x := by omega
   have hp := mul_pos (show 0<60*x^2 by positivity) (show 0<12*x^2-1 by omega)
   nlinarith only [hp]
 
@@ -181,11 +182,13 @@ theorem two_smooth_solutions (P A V S U W N : ℤ)
     (hA:0<A) (hV:0<V) (hS:0<S) (hU:0<U)
     (hW:W=15*A^2) (hW1:W-1=2*P*V^2)
     (hN:N=15*S^2) (hN1:N-1=2*P*U^2) (hgt:W<N)
+    (hAS:Smooth35 A.toNat) (hSS:Smooth35 S.toNat)
     (unique:∀ x1 y1 x2 y2:ℤ,0<x1→0<y1→0<x2→0<y2→
+        Smooth35 x1.toNat → Smooth35 x2.toNat →
         15*x1^2-2*P*y1^2=1 → 15*x2^2-2*P*y2^2=1 → x1=x2) : False := by
   have h1:15*A^2-2*P*V^2=1 := by linarith
   have h2:15*S^2-2*P*U^2=1 := by linarith
-  have hh := unique A V S U hA hV hS hU h1 h2
+  have hh := unique A V S U hA hV hS hU hAS hSS h1 h2
   rw[hh] at hW
   linarith
 
