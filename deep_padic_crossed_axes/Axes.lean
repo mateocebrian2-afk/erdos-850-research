@@ -57,8 +57,8 @@ theorem divisible_small_zero (m z : ℤ)
     intro h
     rw [h,mul_zero] at hk
     exact hn hk
-  have hpos : 0<|k| := abs_pos.mpr hk0
-  have hge : 1≤|k| := by omega
+  have hpos : 0 < |k| := abs_pos.mpr hk0
+  have hge : 1 ≤ |k| := by omega
   rw [hk,abs_mul,abs_of_pos hm] at hs
   have hh := mul_le_mul_of_nonneg_left hge (le_of_lt hm)
   linarith
