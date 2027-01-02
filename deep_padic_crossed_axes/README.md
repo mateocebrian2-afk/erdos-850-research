@@ -113,3 +113,19 @@ Thus the entire overlap interval strictly above one third is excluded asymptotic
 ## Verification scope
 
 The p-adic estimate is an external, unconditional theorem with its deep-unit hypotheses explicitly checked; it is not formalized in Lean. The earlier finite/non-effective height ratio argument is not replaced by an effective cutoff here. Run `python3 deep_padic_crossed_axes/check.py` for arithmetic constants, exact signed congruence identities and the smooth-factor modular checks. `Axes.lean` checks the algebraic bounds, signed polynomial identity and the core divisibility/threshold transfers. No global proof is claimed.
+
+## 5. All fixed multiplicity budgets: one extra exponent excluded
+
+The first-order cancellation is not limited to two or three factors. Fix a,b>=1 and k=a+b, use the signed variables from section 3, and write g0=gcd(a,b). Because every prime factor is >=L0−1, each one is <=(W−1)/(L0−1)^(k−1). Consequently |a*x+b*y|<=k*2^k W/L0^k (the generous bound follows from L0−1>L0/2 and W>(L0−1)^k). If
+```
+ (k+1)*ell > T0+η+log(k*2^k)+2,
+```
+the bound log M0>ell−η−2 and the divisibility from section 3 force a*x+b*y=0. Thus x=(b/g0)t0, y=−(a/g0)t0 for a nonzero integer t0. Put z=L0*t0. The polynomial identity becomes
+```
+ W=1−(1+(b/g0)*z)^a (1−(a/g0)*z)^b = z² F_ab(z).
+```
+The polynomial F_ab has integral coefficients, nonzero constant coefficient (a*b²+b*a²)/(2*g0²), and degree k−2. If k=2 then W=z², forbidden because the 3-exponent is odd. If k>=3 then F_ab is a fixed nonconstant polynomial with nonzero constant term. Both |z| and F_ab(z)>0 are 2,3-smooth because their product z²F_ab(z)=W is 2,3-smooth.
+
+For fixed (a,b), this has only finitely many z, effectively bounded. To see the effectivity directly, let D=k−2 and c_D be the nonzero leading coefficient. For sufficiently large |z|, F_ab(z) has the sign of c_D z^D and F_ab(z)/(|c_D| |z|^D) is a positive rational equal to 1+O(1/|z|), nonzero difference from 1 except at the finitely many integer roots of the fixed nonzero lower-degree remainder. Write |z|=2^h3^i and F_ab(z)=2^j3^l. Then the ratio is 2^(j−Dh)3^(l−Di)/|c_D| with all variable coefficients O(log |z|). Matveev's real theorem in at most three fixed rational bases gives a lower bound of the form (log |z|)^(-C_ab) for the nonzero difference; that is incompatible with O(1/|z|) above a computable threshold. All coefficient, sign and finite-root bounds can be chosen effectively from F_ab. This does not claim that those effective bounded lists have been exhausted.
+
+Consequently, for any fixed integer k>=2, on an unbounded hypothetical sequence with liminf log G/T>1/(k+1), the sum of the two smaller exponents in each pair is eventually AT MOST k−1. Indeed the signed factor lower bound first gives sum<=k, and if infinitely often sum=k, pass to one of the finitely many fixed positive pairs (a,b); the displayed strict overlap threshold then forces the polynomial cancellation and bounded W, a contradiction. This uses the axis estimate η=o(T) and log J,log K=o(T), not any unproved equidistribution. Section 4 is the first two cases of this general budget improvement. For each k the statement removes a complete multiplicity layer; if the smaller exponent sums stay below k, it does not exclude that family.
