@@ -25,6 +25,7 @@ jobs:
           cd "$GITHUB_WORKSPACE"
           set -o pipefail
           lean crossed_gap_determinants/Gap.lean | tee /tmp/log
+          lean crossed_gap_determinants/Wide.lean | tee -a /tmp/log
           if grep -E 'sorryAx|trustCompiler' /tmp/log; then exit 1; fi
   certified-factors:
     runs-on: ubuntu-latest
@@ -32,3 +33,13 @@ jobs:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends pari-gp
       - run: python3 -u crossed_gap_determinants/check.py --gp
+  extended-factors:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [medium, wide]
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends pari-gp
+      - run: python3 -u crossed_gap_determinants/wide.py ${{ matrix.mode }} --gp
