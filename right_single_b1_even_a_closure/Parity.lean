@@ -187,7 +187,9 @@ theorem r241_center : (2*241-1 : ℕ)=13*37 ∧
 
 theorem r241_only : ∀ r : Fin 242,
     (r.val=3 ∨ r.val=5 ∨ r.val=7 ∨ r.val=13 ∨ r.val=17 ∨ r.val=241) →
-    r.val≥61 → r.val=241 := by decide
+    r.val≥61 → r.val=241 := by
+  intro r h hr
+  rcases h with h | h | h | h | h | h <;> omega
 
 theorem layer_odd_3 : ∀ p : Fin 8, ∀ e : Fin 2,
     (p.val=1 ∨ p.val=3 ∨ p.val=5 ∨ p.val=7) →
