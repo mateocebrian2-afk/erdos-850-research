@@ -94,3 +94,18 @@ If minus is a pure \(q^\ell\), in fact \(\ell=1\). Otherwise \(\ell\) odd>1, and
  }
 \]
 Both centers have differing endpoint exponents, the X right odd part is square, and \(r=2R^2-1\) with \(R\) as in Section 1. No bound on w,η,r or q is used. The residual two-base-factor case and the right-singleton two-external case remain open. The written proof uses classical Bang–Zsigmondy, Lebesgue and prior structural reductions; new arithmetic and parity implications have Lean checks.
+
+## 6. Remove w=2 and give the remaining parity charts
+
+At C, \(r=-1\bmod C\), and \(Z^2-1\) divisible by C implies \(2^{2w}=1\bmod C\). If w=2 this gives \(C\mid15\), impossible because 3 supports the other right prime and 5 is external. Thus
+\[
+ \boxed{w\ge6,\quad u\ge12.}
+\]
+In the remaining case w=2 modulo4, \(\eta\) odd, both center primes 1 or 7 modulo8, the external q lies in minus with odd gap exponent and only C (if C=1 modulo8) or t (residue1) can accompany it. Indeed 3,s are in plus; if C=3 modulo8, the even w kills the 2-part of the order of 2 modulo C, so \(2^w=1\bmod C\) from \(2^{2w}=1\), and hence \(Z=-1\bmod C\). The residue 7 modulo8 of minus thus forces \(q\equiv7\bmod8\).
+
+Let \(\alpha,\gamma,\beta,\delta,k_5\) denote the gap valuations at 3,C,s,t,5 respectively, taking an exponent as zero when discussing a base factor not containing its prime. With w≥6, plus is 1 modulo8.
+
+* **C=3 modulo8.** Both right primes and s lie in plus. Modulo8 of plus gives \(\alpha+\gamma+\beta\) even and \(k_5+\beta\) even. The two right exponents cannot both decrease (both would give odd minima and make the Y right part smaller). If \(\beta\) even, s decreases, t grows with its even X exponent as gap valuation; both right gap valuations must be even, and \(k_5\) even. Plus would be square. Hence \(\beta,k_5\) odd, s grows, and exactly one right prime decreases while the other grows.
+* **C=1 modulo8.** The same residue comparison, with C and t residue1, gives \(\alpha,\beta,k_5\) all of the same parity. If odd, s grows and \(\alpha\) odd with both 3 endpoint exponents even implies \(c=e\) and \(\alpha>c\); C grows. If even, s decreases and t grows with even X exponent. For plus not to be a square, C must lie in plus with odd gap valuation, so C decreases and 3 grows.
+
+These are unbounded residual growth charts, with no assertion of closure of the final g=2 configuration.
