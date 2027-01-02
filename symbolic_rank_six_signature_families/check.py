@@ -128,7 +128,34 @@ def audit_types():
     assert len(good)==16 # 2*4*2 invertible signatures
     print("VARIABLE TYPE AUDIT",len(good),"of 128 types allow parity, always unique",flush=True)
 
+
+def small_endpoint_atlas():
+    """Stronger two-prime family, no center support condition at all."""
+    m=15*13*41
+    assert m==7995
+    ls=[]
+    for ps,sign,order in ((REF[0],-1,(30,30)),(REF[2],1,(30,10))):
+        H=even_group(ps,m)
+        # Independent direct cycle-product enumeration checks the group.
+        for p,o in zip(ps,order):
+            assert pow(p*p,o,m)==1
+            assert all(pow(p*p,k,m)!=1 for k in range(1,o))
+        other={pow(ps[0]*ps[0],i,m)*pow(ps[1]*ps[1],j,m)%m
+               for i,j in product(range(order[0]),range(order[1]))}
+        assert H==other and cosets_distinct(ps,m,H)
+        tab=[]
+        for k,c in enumerate(reps(ps)):
+            tab.extend(((x*c-sign)%m,k) for x in H if (x*c-sign)%5==0)
+        ls.append(sorted(tab))
+        print("SMALL ENDPOINT",ps,"even group",len(H),"candidate entries",len(tab),flush=True)
+    # This intersection uses only N=0 mod 5, not N=0 mod 3,
+    # and no constraint on the support of N itself.
+    pairs=sorted((n,a,b) for n,a in ls[0] for t,b in ls[1] if n==t)
+    assert pairs==[(1725,2,3),(3630,2,3)]
+    print("SMALL FAMILY COMPLETE ENDPOINT ATLAS",pairs,flush=True)
+
 def main():
+    small_endpoint_atlas()
     base,bs=atlas(Q)
     assert base==EXPECTED_BASE and bs==[149688,1347192,149688]
     indep=independent_extend(base)
