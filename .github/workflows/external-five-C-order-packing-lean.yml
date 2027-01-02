@@ -1,0 +1,25 @@
+name: External five auxiliary C order packing Lean
+on:
+  push:
+    branches: [research/external-five-C-order-packing]
+    paths: ['right_single_C_order_packing/CPacking.lean','.github/workflows/external-five-C-order-packing-lean.yml']
+  pull_request:
+    paths: ['right_single_C_order_packing/CPacking.lean','.github/workflows/external-five-C-order-packing-lean.yml']
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          curl -L --fail -o /tmp/lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.24.0/lean-4.24.0-linux.tar.zst
+          tar --zstd -xf /tmp/lean.tar.zst -C /tmp
+          echo /tmp/lean-4.24.0-linux/bin >> "$GITHUB_PATH"
+          git clone --depth 1 --branch v4.24.0 https://github.com/leanprover-community/mathlib4.git /tmp/mathlib
+      - run: |
+          cd /tmp/mathlib
+          lake exe cache get Mathlib/Tactic.lean Mathlib/Data/Nat/Factorization/Basic.lean Mathlib/Analysis/SpecialFunctions/Log/Basic.lean
+          export LEAN_PATH="$(lake env printenv LEAN_PATH)"
+          cd "$GITHUB_WORKSPACE"
+          set -o pipefail
+          lean right_single_C_order_packing/CPacking.lean | tee /tmp/log
+          if grep -q sorryAx /tmp/log; then exit 1; fi
