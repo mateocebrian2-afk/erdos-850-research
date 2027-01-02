@@ -111,4 +111,66 @@ theorem odd_power_conflict {R : Type*} [CommRing R] (z : R) (c d : ℕ)
 #print axioms pell_transform_norm
 #print axioms odd_power_conflict
 
+
+-- b=2: 5 external fixes r^2=4 modulo 5.
+theorem b2_r_mod5 : ∀ r : Fin 5,
+    ((2*r.val^2)%5=3 ∨ (2*r.val^2)%5=4) →
+    r.val=2 ∨ r.val=3 := by decide
+
+theorem b2_a_even : ∀ r : Fin 5, ∀ a v : Fin 4,
+    (r.val=2 ∨ r.val=3) → v.val%2=0 →
+    (2^v.val*r.val^a.val)%5=4 → a.val%2=0 := by decide
+
+theorem b2_quotient_mod5 : ∀ r F : Fin 5,
+    (r.val=2 ∨ r.val=3) → (2*F.val)%5=(r.val+1)%5 →
+    (r.val=2 ∧ F.val=4) ∨ (r.val=3 ∧ F.val=2) := by decide
+
+theorem b2_r2_c_odd : ∀ c d : Fin 4,
+    (3^c.val*4^d.val)%5=3 → c.val%2=1 := by decide
+
+theorem b2_r2_u_even : ∀ u e : Fin 4,
+    e.val%2=1 → (2^(u.val+3)*3^e.val)%5=1 →
+    u.val%2=0 := by decide
+
+theorem b2_r3_c_one_impossible : ∀ C : Fin 40, ∀ c d : Fin 4,
+    C.val%4=1 → (C.val%5=2 ∨ C.val%5=3) →
+    (3^c.val*C.val^d.val)%4=3 →
+    (3^c.val*C.val^d.val)%5=3 →
+    (3^c.val*C.val^d.val)%8=7 → False := by decide
+
+theorem b2_r3_u3_impossible : ∀ e : Fin 4,
+    e.val%2=0 → (4*3^e.val)%5=2 → False := by decide
+
+theorem seven_and_three_parities : ∀ c d : Fin 2,
+    (3^c.val*7^d.val)%8=7 → c.val=0 ∧ d.val=1 := by decide
+
+theorem power97 : (2^24:ℕ)%97=96 := by decide
+theorem inverse97 : (2*7^2:ℕ)%97=1 := by decide
+
+theorem b2_left_e_parities : ∀ e : Fin 4,
+    (3^e.val%5=2 → e.val=3) ∧ (3^e.val%5=4 → e.val=2) := by decide
+
+theorem b2_left_r3_C_power : ∀ F : Fin 5,
+    (4*F.val)%5=2 → F.val=3 := by decide
+
+theorem b2_left_r3_d_even : ∀ C : Fin 20, ∀ c d : Fin 4,
+    C.val%4=1 → (C.val%5=2 ∨ C.val%5=3) →
+    (3^c.val*C.val^d.val)%4=3 →
+    (3^c.val*C.val^d.val)%5=3 →
+    c.val%2=1 ∧ d.val%2=0 := by decide
+
+#print axioms b2_r_mod5
+#print axioms b2_a_even
+#print axioms b2_quotient_mod5
+#print axioms b2_r2_c_odd
+#print axioms b2_r2_u_even
+#print axioms b2_r3_c_one_impossible
+#print axioms b2_r3_u3_impossible
+#print axioms seven_and_three_parities
+#print axioms power97
+#print axioms inverse97
+#print axioms b2_left_e_parities
+#print axioms b2_left_r3_C_power
+#print axioms b2_left_r3_d_even
+
 end RightOddB
