@@ -1,0 +1,134 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Rebuilding Stage 118 with earlier stages on LEAN_PATH
+Built SelectProfile118
+Built Fiber118
+Built Attach118
+Built Quad118
+Built TraceRigid118
+Built StableProfile118
+Built TransferProfile118
+Built Coset118
+Built PowerRigid118
+Built RowProfile118
+Built ResultRigid118
+Built Exact118
+Built JointProfile118
+Built Common118
+Built ValueRigid118
+Built FixedProfile118
+Built MainRigid118
+Built CoherentProfile118
+Built EulerProfile118
+Built CenterRigid118
+Built PeriodicProfile118
+Built PairRigid118
+Built ImageProfile118
+Built Shift118
+Built LinearProfile118
+Built RebuildProfile118
+Built MixRigid118
+Built CurveProfile118
+Built ValueProfile118
+Built Finiteness118
+Built JointRigid118
+Built SeedProfile118
+Built Escape118
+Built ScreenProfile118
+Built Rational118
+Built Dichotomy118
+Built LocalProfile118
+Built Bound118
+Built MainProfile118
+Built Irrational118
+Built Avoid118
+Built Main118
+Built Signed118
+Built Skolem118
+'Stage118.attach118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.avoid118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.exponentBound118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.centerRigid118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.coherentProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.downProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.testIff118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.testGlobal118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.common118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.bounded118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.coprime118' depends on axioms: [propext, Quot.sound]
+'Stage118.meetsOf118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.meetsIff118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.forwardProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.inverseProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.dichotomy118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.conditional118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.escape118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.powerProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.productProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.exact118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.exactSupport118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.exactRegular118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.split118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.mult118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.fiber118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.bigTerm118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.noExact118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.fixedProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.returnProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.exteriorProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.polyProfile118' depends on axioms: [propext]
+'Stage118.imageProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.startProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.irrationalRow118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.jointSelectProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.apartSelectProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.pairBoundRigid118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.differenceProfile118' depends on axioms: [propext]
+'Stage118.preimageProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.linearProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.localProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.curveTransferProfile118' depends on axioms: [propext]
+'Stage118.localCurveProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.survivor118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.main118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.mainProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.obstructionProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.sizeRigid118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.mainRigid118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.pairLimitRigid118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.pairNeRigid118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.pairProductRigid118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.periodicProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.globalProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.powRigid118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.curvePoint118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.congrPow118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.congrMon118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.rebuildProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.neRigid118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.rowSelectProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.screenProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.sufficientProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.seedSelectProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.realizeProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.finiteProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.selectProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.factProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.factorShift118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.shiftLocal118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.signedFailure118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.signedSurvivor118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.skolem118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.stableProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.splitProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.normRigid118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.dvdTraceRigid118' depends on axioms: [propext, Quot.sound]
+'Stage118.strictRigid118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.precisionProfile118' depends on axioms: [propext, Quot.sound]
+'Stage118.transferProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.eventualProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.supportedProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.divisibleProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.reduceProfile118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.polyRigid118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage118.divRigid118' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 44 new modules, 87 public theorems, 0 with compiler trust.
