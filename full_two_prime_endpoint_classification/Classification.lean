@@ -105,7 +105,7 @@ theorem table_factorizations :
       (N-1 == 2^a*A^b) && (N+1 == 2^f*B^g)) = true := by decide
 
 def exceptionalPairs : List (ℕ × ℕ) :=
-  [(19,49),(13,55),(13,97),(55,97),(11,161),(23,485)]
+  [(19,49),(13,55),(13,97),(55,97),(11,161),(23,485),(5,17)]
 
 theorem table_coprime :
     exceptionalPairs.all (fun (N,M) => Nat.gcd N M == 1) = true := by decide
@@ -113,7 +113,7 @@ theorem table_coprime :
 theorem pair_gcd (N M : ℕ) (hm : (N,M) ∈ exceptionalPairs) :
     Nat.gcd N M=1 := by
   simp [exceptionalPairs] at hm
-  rcases hm with h|h|h|h|h|h <;> obtain ⟨hN,hM⟩ := h <;> subst N <;> subst M <;> decide
+  rcases hm with h|h|h|h|h|h|h <;> obtain ⟨hN,hM⟩ := h <;> subst N <;> subst M <;> decide
 
 -- The finite table is enough to exclude a common center prime. The
 -- infinite classification in the written proof is explicit here.
@@ -130,6 +130,10 @@ theorem no_common_prime_from_classification (N M p : ℕ)
   have h1 := Nat.dvd_one.mp hd
   omega
 
+theorem pure_two_endpoint_pairs : (5:ℕ)-1=2^2 ∧ (5:ℕ)+1=2*3 ∧
+    (17:ℕ)-1=2^4 ∧ (17:ℕ)+1=2*3^2 ∧ Nat.gcd 5 17=1 := by decide
+
+#print axioms pure_two_endpoint_pairs
 #print axioms nilpotent_binomial
 #print axioms nilpotent_inverse
 #print axioms unique_half
