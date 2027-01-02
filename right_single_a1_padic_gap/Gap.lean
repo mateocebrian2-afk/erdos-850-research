@@ -9,7 +9,9 @@ theorem sector_factorization (x : ℤ) :
 
 theorem sector_root {K : Type*} [Field K] (x : K)
     (h3 : x^3= -1) (hx : x≠ -1) : x^2-x+1=0 := by
-  have h : (x+1)*(x^2-x+1)=0 := by nlinarith
+  have h : (x+1)*(x^2-x+1)=0 := calc
+    _ = x^3+1 := by ring
+    _ = 0 := by rw [h3]; ring
   rcases mul_eq_zero.mp h with h | h
   · exfalso
     apply hx
@@ -46,16 +48,18 @@ theorem normalized_power {z x : ℤ} (k : ℕ) :
   | succ k ih =>
     obtain ⟨a,ha⟩ := ih
     refine ⟨a+(k:ℤ)*x^2+z*x*a,?_⟩
-    rw [pow_succ,Nat.cast_succ]
-    nlinarith
+    have hp : (1+z*x)^k=1+z*(k:ℤ)*x+z^2*a := by linarith
+    rw [pow_succ,hp,Nat.cast_succ]
+    ring
 
 theorem parity_k (v b k : ℕ) (hv : v%16=4)
     (hb : b%2=1) (heq : v=2*3^(b-1)*k)
     (h3 : 3^(b-1)%8=1) : k%8=2 := by
-  have h : (2*3^(b-1)*k)%16=4 := by rwa [←heq]
-  have h3' : (3^(b-1))%16=1 ∨ (3^(b-1))%16=9 := by omega
-  rw [Nat.mul_mod, Nat.mul_mod 2, Nat.mul_mod] at h
-  omega
+  have h : (3^(b-1)*k)%8=2 := by
+    rw [mul_assoc] at heq
+    omega
+  rw [Nat.mul_mod,h3] at h
+  simpa using h
 
 theorem mod5_power_four (k : ℕ) : (2 : ZMod 5)^(4*k)=1 := by
   rw [pow_mul]
