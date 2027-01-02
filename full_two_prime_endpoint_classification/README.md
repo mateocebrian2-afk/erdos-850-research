@@ -113,9 +113,23 @@ For t=2, B=5. The left order ord_5(3)=4 forces b=2, and 3²+1=2*5. Hence L=19,R=
 
 Sections 2–4 exhaust every possible repeated endpoint support: two left orientations are impossible, all repeated right orientations were classified, and all opposite orientations are covered. No additional exponents or prime sizes are left open in this support pattern.
 
+## 4a. Degenerate endpoints supported only on 2
+
+The same conclusion includes **at most** two prime support primes at each even endpoint. If both endpoints are powers of 2, the only possibility is N=3.
+
+If only the left endpoint is a power of 2, then N−1=2^a, N+1=2^f B^g with B odd prime. The case a=1 gives N=3 and no odd prime at the right endpoint, so a>=2, f=1. Hence
+```
+ 2^(a−1)+1=B^g.
+```
+Writing s=a−1, for s=1 the odd prime is 3 with order 2, and for s=3 the value is 9, again with B=3. For s>1, s≠3, apply Bang–Zsigmondy to 2^(2s)−1; its primitive odd prime divisor lies in 2^s+1, so ord_B(2)=2s. Thus a repeated B can occur only for s=1,3 with B=3, giving centers N=5,17. They are coprime.
+
+If only the right endpoint is a power of 2, write N−1=2^a A^b and N+1=2^f. Here f>=2 and a=1, so A^b+1=2^(f−1). An even b would give A^b+1=2 mod 8 but A^b+1>2. An odd b>1 gives A+1 times an odd factor >1, also impossible. Thus b=1, which fixes N=2A+1 uniquely for each A.
+
+This proves that **every odd center with at most two prime factors at each endpoint** is excluded as a candidate for a three-support collision. No condition on the prime factors of the center is needed.
+
 ## 5. Exact table, central supports, verification
 
-The factorizations of all nine centers are:
+The factorizations of all nine centers with exactly two primes on both endpoints are:
 ```
  N     N−1         N+1
  19    2*3²        2²*5
@@ -128,7 +142,7 @@ The factorizations of all nine centers are:
  23    2*11        2³*3
  485   2²*11²      2*3⁵
 ```
-There are six pairs of distinct centers in the four rows of section 1. Direct integer gcd calculations give 1 in every case. Hence these are **not** collisions of the three ordered supports.
+There are six pairs of distinct centers in the four rows of section 1, plus the single degenerate pair (5,17) when the left endpoint is a power of 2. Direct integer gcd calculations give 1 in every case. Hence these are **not** collisions of the three ordered supports.
 
 The Python program independently verifies all factorizations, primality, relevant multiplicative orders, the exceptional prime cases and gcds. A factor-sieve comparison up to two million centers is an independent regression; a separate JavaScript scan to ten million also found exactly the four groups. Neither scan is used as a proof of completeness.
 
