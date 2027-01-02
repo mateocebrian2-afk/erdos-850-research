@@ -1,0 +1,99 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Rebuilding Stage 115 with earlier stages on LEAN_PATH
+Built LiftModel115
+Built BaseOrder115
+Built Pass115
+Built RootsModel115
+Built StripGap115
+Built RootsWide115
+Built LeftWide115
+Built LeftModel115
+Built MidModel115
+Built RightModel115
+Built MidWide115
+Built RightWide115
+Built EvenOrder115
+Built Aux115
+Built RowOrder115
+Built CrtModel115
+Built CrtWide115
+Built Transmit115
+Built SaturatedOrder115
+Built SizeGap115
+Built MainModel115
+Built MainWide115
+Built Reject115
+Built Square115
+Built UnitsOrder115
+Built DataGap115
+Built Precision115
+Built Independent115
+Built ExactOrder115
+Built PeriodGap115
+Built SameOrder115
+Built MainOrder115
+Built JoinGap115
+Built MainGap115
+Built UnitGap115
+Built Main115
+'Stage115.second115' depends on axioms: [propext]
+'Stage115.common115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.sign115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.lteOrder115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.swapOrder115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.periodOrder115' depends on axioms: [propext]
+'Stage115.crtModel115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.crtWide115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.dataGap115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.evenOrder115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.exactOrder115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.independent115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.shift115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.wideIndependent115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.joinGap115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.leftModel115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.leftWide115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.twoModel115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.matchModel115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.main115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.escape115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.mainGap115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.combineModel115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.mainModel115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.mainOrder115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.combineWide115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.mainWide115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.midModel115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.midWide115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.targetOne115' depends on axioms: [propext]
+'Stage115.pass115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.powerPass115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.periodGap115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.passModel115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.passWide115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.rejected115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.classify115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.primeSign115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.reject115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.rejectModel115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.rejectWide115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.rightModel115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.rightWide115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.rootModel115' depends on axioms: [propext]
+'Stage115.binaryModel115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.rootWide115' depends on axioms: [propext]
+'Stage115.binaryWide115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.rowOrder115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.pairOrder115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.sameOrder115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.saturatedOrder115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.sizeGap115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.square115' depends on axioms: [propext]
+'Stage115.squareMatch115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.stripGap115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.transmit115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.unitGap115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.ratioOrder115' depends on axioms: [propext, Quot.sound]
+'Stage115.unitsOrder115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage115.principalImageOrder115' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 36 new modules, 60 public theorems, 0 with compiler trust.

@@ -1,0 +1,6 @@
+PASS all allowed supports tested modulo 771 for u=16777217
+PASS all allowed supports tested modulo 15 for u=34668545
+PASS 2028 principal subgroups and 3063 lcm identities
+PASS 26061 nontrivial endpoint transfers to the squared modulus
+PASS all three rows modulo (uvDE)^n for u=16777217, v=1, depths 1 through 12
+PASS all three rows modulo (uvDE)^n for u=34668545, v=1, depths 1 through 12
