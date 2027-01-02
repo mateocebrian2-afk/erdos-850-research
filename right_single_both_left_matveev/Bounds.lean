@@ -37,7 +37,7 @@ theorem log_rebase {H y : ℝ} (hy : 1 ≤ y)
   have hmul : 2*H = (2*(10:ℝ)^33)*y^2 := by rw [heq]; ring
   rw [hmul, Real.log_mul (ne_of_gt hp) hy2, Real.log_pow]
   have hl := Real.log_le_sub_one_of_pos hyp
-  norm_num
+  norm_num at h0 ⊢
   linarith
 
 -- The coefficient and lattice size inequalities are independent of log approximation.
