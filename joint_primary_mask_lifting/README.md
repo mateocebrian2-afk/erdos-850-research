@@ -51,3 +51,60 @@ Implementation limits are explicit: if a position or a complete lift would requi
 The exact projection is compared with independently enumerated finite-ring kernels at multiple projection levels. The bitset rule is compared with direct enumeration of actual unit powers, independently of coset labels, at every residue of the test moduli, including powers of 2 and supporting primes. The code then compares the joint certificates on the centers surviving all six degrees of the saturated rank test in PR 269. A high-center test uses only complete prime factorizations accepted by the earlier recursive primality certificates. All interval comparisons at small height are method comparisons, not newly solved ranges.
 
 Mask.lean checks the finite product identity that justifies removing the higher exponent digits, the unit coset implication after clearing denominators, nested projections, and common residue necessity. The diagonalization is independently verified by the matrix identity in the program, and the external pairwise-power obstruction is inherited from THUE_RANK. No external spectral premise is used. The order and local-mask combination is uniform in the proposed partner, but the existence of a support with surviving local masks remains a genuine obstacle.
+
+
+## 5. Verified comparison and final residual via small Thue witnesses
+
+[CI 53326087807](https://github.com/mateocebrian2-afk/erdos-850-research/actions/runs/53326087807) passed 225 exact higher-digit projection audits, 8,820 independent local bitset audits, and seven named Lean theorems (standard axioms only).
+
+| Test | Center supports excluded in 3..10,000 |
+|---|---:|
+| Prior saturated rank, six degrees | 8,713 |
+| Joint local masks at first degree | 1,258 additional |
+| Lifting to higher primary degrees | 26 additional |
+| Residual after these tests | 1 |
+
+The remaining center is N=415, with entries 414=2·3²·23, 415=5·83 and 416=2^5·13. Enlarging the prime limit to 2,000, prime-power limit to 4,096 and degree limits still does **not** make every local mask vanish. This illustrates the local method's limitation. At ell=3, k=1, however, the focused local tests leave exactly three exponent-mask triples, ordered by prime bases (2,3,23), (5,83), (2,13):
+```
+ ((1,2,0),(1,2),(2,0))
+ ((2,2,2),(1,1),(2,2))
+ ((2,2,2),(1,2),(2,0))
+```
+We independently reproduced the three-element result by direct JavaScript BigInt modular enumeration, without the Python bitset implementation. Adding the corresponding exponents of N+i modulo 3 gives the cube-free coefficient triples
+```
+ (276,25,26), (3,172225,2), (3,25,26).
+```
+
+**Uniform small-witness rule.** For a surviving cubic mask pair with distinct coprime coefficients A,B, if 0<|A-B|≤3 and (A,B) is not one of (1,2),(1,3),(2,5) up to order, then (1,1) already solves the binomial Thue inequality |A x³-B y³|≤3. [Bennett–Pink–Rábai, Theorem 1.4](https://publi.math.unideb.hu/paper/1813/download/10_5486_PMD_2013_5754.pdf) implies that this is the unique positive solution. Thus any actual match in that mask pair has its two entries equal to A,B exactly. Check their required difference and the full support of the resulting center; if either fails, the whole mask pair is impossible regardless of partner height. The external theorem's exceptional list is tested explicitly, not ignored.
+
+In the first and third triples, the adjacent center/right coefficients (25,26) force M=25, which lacks prime 83 at the center. In the second, the left/right pair (3,2) has a unique positive small-inequality witness (1,1), whose signed difference is -1 rather than 2. Thus all three residual masks are impossible. Combining the prior saturated ranks, the joint tests, and these two nonexceptional Thue coefficient pairs certifies **all 9,998 support triples** in the comparison. Every support is certified against partners at arbitrary height, not only against the other members of the sample. This interval was already covered by earlier search and is a comparison of proof mechanisms, not a new exclusion range.
+
+## 6. Individual high centers
+
+The high-input sample using certified factorizations found two saturated-rank survivors and excluded both by joint masks (neither needed higher mask digits):
+```
+ N = 10000000000000000297649
+     left:   2^4 * 11 * 19 * 73 * 101 * 4159 * 28813 * 3384637
+     center: 2526784303 * 3957599383583
+     right:  2 * 3 * 5^2 * 7 * 8573 * 1110907444746241
+     cube masks: 1940 -> 324 -> 27 -> 18 -> 12 -> 6 -> 0 (final q=61).
+ N = 10000000000000000892913
+     left:   2^4 * 73181 * 1183157 * 7218372671
+     center: 3 * 11 * 56783 * 5336637779446367
+     right:  2 * 899863 * 5556401363318639
+     parity masks: 1 -> 0 (final q^s=5^3).
+```
+All listed exact products were independently reconstructed and the prime factors were certified recursively in the CI (see the primality procedure imported from PR 269).
+
+For the second N, an independent exact direct enumeration of primary exponent residues gives the parity projections
+```
+ left (2,73181,1183157,7218372671):
+       {(0,0,0,0),(1,0,1,0)}
+ center (3,11,56783,5336637779446367):
+       {(0,0,0,0),(0,0,1,0)}
+ right (2,899863,5556401363318639):
+       {(0,0,0)}
+```
+At least two nonzero masks are required, so the unique triple is (1,0,1,0), (0,0,1,0), (0,0,0). Modulo 5 its required unit square classes from left to right are (nonsquare, square, square): N mod 5 is 3, and the respective representatives are 3,4,4 mod 5. Since q=5 is absent from all supports, M mod 5 must be 2 or 3. Neither gives the required three square classes. This proves the individual exclusion already modulo 5. A second independent BigInt implementation verified the entire parity projection and the empty joint residue set modulo 125.
+
+These are two exact individual exclusions with no spectral input, not a certified interval at 10^22. They illustrate the value of coupling the previously nontrivial projected kernels.
