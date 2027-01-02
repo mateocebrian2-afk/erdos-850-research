@@ -106,6 +106,7 @@ def prepare(N,S,rs,limit,mask_cap=5000):
     masks=[z for z in product(*lists) if sum(any(x%2 for x in v) for v in z)>=2]
     spf=lift.spf(limit+1);data=[]
     keys=[(r,i) for r in rs for i in range(3)]
+    if not masks:return masks,st,keys,data
     for q in lift.prime_list(limit+1):
         if q<5 or q in us:continue
         f=rel.factor(q-1,spf)
@@ -235,6 +236,64 @@ def run_support(N,S,rs,limit):
     return {"N":N,"r":rs,"masks":len(masks),**co,"first_joint":first}
 
 
+
+def fixed(es,keys,cap=30000):
+    states=[()];prefix=[]
+    for e in es:
+        states=extend(states,prefix,e,keys,cap)
+        if states is None:return None
+        if not states:return []
+        prefix.append(e)
+    return states
+
+def projected(es,keys,r):
+    js=[j for j,k in enumerate(keys) if k[0]==r]
+    ks=[keys[j] for j in js]
+    out=[]
+    for e in es:
+        out.append({**e,"opts":sorted({tuple(t[j] for j in js) for t in e["opts"]})})
+    return out,ks
+
+def find_strict(limit=12000):
+    # Find genuine arithmetic examples of joint rejection, with both
+    # primary projections of the SAME local option tables feasible.
+    spf=lift.spf(limit+2);tried=survived=0
+    for N in range(100,limit+1):
+        S=[lift.support(v,spf) for v in (N-1,N,N+1)]
+        prep=prepare(N,S,(2,3),200)
+        if prep is None:continue
+        masks,st,keys,data=prep
+        if not masks:continue
+        tried+=1
+        for mask in masks:
+            opts=mask_options(mask,st,keys,data)
+            if any(not e["opts"] for e in opts):continue
+            survived+=1
+            typ,qs,removed=walk(opts,keys,max_primes=25)
+            if typ not in ("arc","joint"):continue
+            es=[next(e for e in opts if e["q"]==q) for q in qs]
+            if fixed(es,keys)!=[]:continue
+            i=0
+            while i<len(es):
+                sub=es[:i]+es[i+1:]
+                if sub and fixed(sub,keys)==[]:es=sub
+                else:i+=1
+            witnesses=[]
+            for r in (2,3):
+                ep,kp=projected(es,keys,r)
+                sol=fixed(ep,kp)
+                if not sol:break
+                witnesses.append(sol[0])
+            if len(witnesses)==2:
+                detail={"N":N,"S":[sorted(s) for s in S],"mask":mask,
+                        "q":[e["q"] for e in es],"opts":[e["opts"] for e in es],
+                        "separate_witnesses":witnesses}
+                print("STRICT ARITHMETIC MIXED WITNESS",detail,flush=True)
+                return detail
+        if tried>=300:break
+    print("strict search: structural centers tested",tried,"local survivors",survived,"no strict witness found",flush=True)
+    return None
+
 def audit_cutoffs():
     # The character bound from PR273 applies with d=gcd(L,q-1), for
     # any integer L. It is uniform in the three prescribed labels.
@@ -257,6 +316,7 @@ def main():
     for n,S in [(hard.N,[set(s) for s in hard.S]),(10000000000000000297649,lift.high_support(10000000000000000297649))]:
         for rs in ((2,),(2,3),(2,3,5,7)):
             print("high diagnostic",run_support(n,S,rs,500),flush=True)
+    find_strict()
     print("PASS")
 if __name__=="__main__":
     main()
