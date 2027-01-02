@@ -24,7 +24,7 @@ theorem equal_valuation_residue : ∀ (C U : Fin 3),
 
 theorem equal_valuation_quotient : ∀ (C U a : Fin 3),
     ((C.val=1 ∧ U.val=2) ∨ (C.val=2 ∧ U.val=1)) →
-    (C.val+3-U.val*a.val%3)%3=0 ↔ a.val=2 := by decide
+    ((C.val+3-U.val*a.val%3)%3=0 ↔ a.val=2) := by decide
 
 theorem C7_r2_a3 (v a : ℕ) (hv : v%2=0) (h4 : v%4≠0)
     (ha : 1≤a) (h5 : (v+a-1)%4=0) :
