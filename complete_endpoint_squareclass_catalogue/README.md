@@ -71,6 +71,20 @@ which is absurd. Thus the last branch is impossible.
 
 Together sections 2–4 exhaust both orientations and every odd prime A,B, proving the theorem in section 1. Notice that no upper bound on b,g,h,k was used, and the conclusion does not depend on the modular catalogue below.
 
+## 4a. Extension to common central primes congruent to 5 modulo 8
+
+The same argument already extends considerably beyond the central prime 5. Suppose the two proposed centers have a common prime divisor q≡5 mod 8, with the same two-prime endpoints. Assume additionally A≠3. Then no such distinct centers exist.
+
+Indeed the left and right small-valuation orientations give A^b=-1/2 and B^g=1/2 modulo q. Both residues are quadratic nonresidues, by the supplementary laws of quadratic reciprocity: (-1/q)=1 and (2/q)=-1. Thus b and g are odd, and all primitive-order reductions of section 2 apply unchanged. The b=1 branch has only the Ljunggren candidate L=23, R=485, whose gcd is 1; it cannot have a common central prime q.
+
+For g=1 and b>1, A+1=2^t, t odd because A is prime and A>3, and 2^t B^h=A^b+1. At the common central prime q, B=1/2 and A^b+1=1/2. Hence
+```
+ 2^h = 2^(t+1) mod q.
+```
+The multiplicative order of 2 modulo q is even, because 2 is a quadratic nonresidue. Since t+1 is even, the displayed congruence forces h even. Signed Ljunggren again rules out the negative-base square repunit. This excludes every such pattern without specifying the prime q, any modulus for A or B, or the number of central support primes.
+
+The A=3 exception is closed in section 4 when 5 itself is common. For a general common q≡5 mod 8 and A=3 the same reasoning forces h≡3 mod 4, but the final special mod-5 calculation does not automatically transfer; that case is not claimed closed.
+
 ## 5. Complete finite catalogue, useful for other central-support conditions
 
 The original computational goal was to cover all unit residue pairs for absolute endpoint parities. For an odd modulus m divisible by 15, every unit a representing A gives an even-power group H_a=<4,a^2> mod m. The four parity cosets are 2^e a^f H_a for bits e,f. Their shifted endpoint residue tables retain all compatible parity masks of each value of N with N=0 mod 5. For a common residue n, two endpoint masks (x,y) determine the endpoint-product squareclass ((x XOR y)&1, x&2, y&2), accounting for the shared prime 2 exactly. Its injectivity among equal-support centers follows by Størmer separation, as in PR277. A pair with zero possible squareclasses has no center; a pair with exactly one possible squareclass has at most one center.
@@ -94,4 +108,4 @@ Thus over 99.81% of those unit residue pairs are excluded as candidates for two 
 
 Lean checks modular power and parity arithmetic, the odd-divisor-of-a-two-power implication, the primitive-order uniqueness consequences, the finite terminal congruences, and the orientation case split with its branch premises explicit. The original Bang–Zsigmondy and Ljunggren results, and the full manuscript deductions from them, are **not** re-formalized in Lean. The arguments above invoke the classical theorems with their exact exceptional cases and signed-base hypotheses, not a computational conjecture.
 
-This closes all ordered endpoint pairs {2,A},{2,B} when 5 is in the center. It does not cover general rank-six configurations with a different endpoint pattern or centers not divisible by 5. Priority relative to the existing #850 literature and specialist human review are still pending. A next goal is to replace the specific mod-5 condition by a broader common-central-prime condition, or to exploit the same primitive-divisor orientation mechanism when one endpoint contains more than one odd prime.
+This closes all ordered endpoint pairs {2,A},{2,B} when 5 is in the center, and further patterns with a common central prime q≡5 mod 8 when A≠3. It does not cover general rank-six configurations with a different endpoint pattern or arbitrary central support. Priority relative to the existing #850 literature and specialist human review are still pending. A next goal is to discharge the remaining A=3 situation for other q≡5 mod 8, investigate central supports with no such prime, and exploit the same primitive-divisor orientation mechanism when one endpoint contains more than one odd prime.
