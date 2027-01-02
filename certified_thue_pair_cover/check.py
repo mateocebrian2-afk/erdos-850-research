@@ -144,6 +144,69 @@ def exact_support(n,S):
 def matches(M,S):
     return M>=2 and all(exact_support(M+i-1,s) for i,s in enumerate(S))
 
+def lazy_filter_pairs(records,maps,order):
+    """One exact three-way join expressed as pair -> bitset of third masks."""
+    i,j,k=order
+    cache={}
+    out={}
+    for (a,b),possible in records.items():
+        inter=maps[i][a]&maps[j][b]
+        if not inter:continue
+        if inter not in cache:
+            cache[inter]=sum(1<<t for t,c in enumerate(maps[k]) if inter&c)
+        keep=possible&cache[inter]
+        if keep:out[a,b]=keep
+    return out
+
+def lazy_cubic_edges(N,S,focus=True,max_seconds=35):
+    """Avoid full triple materialization: retain consistent third mask bitsets.
+    A cutoff leaves a safe superset of surviving masks, never an exclusion."""
+    union=set.union(*S)
+    ps=[sorted(s) for s in S]
+    lists=[lift.masks_at(s,union,3,1) for s in S]
+    if any(v is None for v in lists):return None,None,None
+    i,j=min(((0,1),(1,2)),key=lambda ij:len(lists[ij[0]])*len(lists[ij[1]]))
+    k=3-i-j
+    if len(lists[i])*len(lists[j])>20000 or len(lists[k])>20000:return None,None,None
+    allthird=(1<<len(lists[k]))-1
+    nonzero=sum(1<<t for t,z in enumerate(lists[k]) if any(z))
+    records={}
+    for a,z in enumerate(lists[i]):
+        for b,w in enumerate(lists[j]):
+            n=int(any(z))+int(any(w))
+            poss=allthird if n==2 else nonzero if n==1 else 0
+            if poss:records[a,b]=poss
+    stats=[(len(records),sum(x.bit_count() for x in records.values()))]
+    start=time.monotonic()
+    oldp,oldlim=lift.PRIMES,lift.MOD_LIMIT
+    if focus:
+        lift.PRIMES=lift.prime_list(2000);lift.MOD_LIMIT=4096
+    try:
+        # Small powers first, then larger powers/primes to avoid large bitsets
+        # while many masks are still live. The list is a set of necessary tests.
+        mods=sorted(lift.moduli(union,3),key=lambda a:a[0]**a[1])
+        for q,s in mods:
+            if not records or time.monotonic()-start>max_seconds:break
+            maps=[[lift.mask_bits(N,a-1,ps[a],z,q,s,3) for z in lists[a]] for a in range(3)]
+            records=lazy_filter_pairs(records,maps,(i,j,k))
+            state=(len(records),sum(x.bit_count() for x in records.values()))
+            if state!=stats[-1]:stats.append(state)
+    finally:
+        lift.PRIMES,lift.MOD_LIMIT=oldp,oldlim
+    coeffs=[[coefficient(N,a,ps[a],z) for z in lists[a]] for a in range(3)]
+    if not records:return set(),None,stats
+    if sum(x.bit_count() for x in records.values())<=50000:
+        edges=set()
+        for (a,b),poss in records.items():
+            while poss:
+                t=(poss&-poss).bit_length()-1;poss&=poss-1
+                ids=[0,0,0];ids[i]=a;ids[j]=b;ids[k]=t
+                A,B,C=[coeffs[v][ids[v]] for v in range(3)]
+                edges.add(((0,A,B),(1,B,C)))
+        return edges,None,stats
+    pairs={(i,coeffs[i][a],coeffs[j][b]) for a,b in records}
+    return None,pairs,stats
+
 def make_edges(N,S,focus=True):
     union=set.union(*S)
     ps=[sorted(s) for s in S]
@@ -159,8 +222,11 @@ def make_edges(N,S,focus=True):
         coeffs={tuple(coefficient(N,i,ps[i],z) for i,z in enumerate(t)) for t in tr}
         edges={((0,a,b),(1,b,c)) for a,b,c in coeffs}
         return edges,None,stats
-    # If complete triples exceed the cap, retain all independent pair
-    # projections from the exact primary kernel, ignoring unavailable local tests.
+    # A complete lazy join can preserve the third mask without materializing triples.
+    edges,pairs,stats=lazy_cubic_edges(N,S,focus)
+    if edges is not None or pairs is not None:return edges,pairs,stats
+    # Otherwise retain all independent pair projections from the exact primary
+    # kernel, ignoring unavailable local tests.
     lists=[lift.masks_at(s,union,3,1) for s in S]
     plans=[]
     for i in (0,1):
@@ -210,7 +276,7 @@ def solve_support(N,S,focus=True,budget=40,max_seconds=100,trace=False):
     out={"N":N,"status":"MATCH" if found else ("closed" if not missing else "incomplete"),
          "projections":original,"tried":len(tried),"done":len(done),"missing":missing,
          "methods":{k:sum(r[1]==k for r in audit) for k in {r[1] for r in audit}},
-         "found":sorted(found)}
+         "found":sorted(found),"local_stats":stats}
     if trace:out["audit"]=audit
     return out
 
@@ -231,6 +297,20 @@ def audits():
                 assert z==want
                 count+=1
     print("minimum weight cover audits",count)
+    for _ in range(200):
+        n=[rng.randrange(1,6) for i in range(3)]
+        order=(0,1,2) if rng.randrange(2) else (1,2,0)
+        i,j,k=order
+        records={(a,b):2**n[k]-1 for a in range(n[i]) for b in range(n[j])}
+        want=set(product(*(range(x) for x in n)))
+        for __ in range(4):
+            maps=[[rng.randrange(32) for a in range(x)] for x in n]
+            records=lazy_filter_pairs(records,maps,order)
+            want={z for z in want if maps[0][z[0]]&maps[1][z[1]]&maps[2][z[2]]}
+            got={tuple(z) for (a,b),v in records.items() for c in range(n[k]) if v>>c&1
+                 for z in [[a,b,c] if order==(0,1,2) else [c,a,b]]]}
+            assert got==want
+    print("lazy join audits",200)
     # Independent nonmonic/monic PARI representations, deliberately solve
     # entries even when the small-witness routine already decides them.
     for A,B in ((1,2),(2,3),(3,2),(25,26),(5,7),(9,2),(172225,2)):
@@ -282,7 +362,7 @@ def main():
         if flags[2] or lift.certificate(N,S):continue
         tried+=1
         check=solve_support(N,S,budget=12,focus=True,trace=True,max_seconds=25)
-        print("HIGH adversarial residual",N,sorted(map(sorted,S)),check)
+        print("HIGH adversarial residual",N,list(map(sorted,S)),check)
         if check["status"] in ("closed","local cubic"):complete+=1
         if tried>=3:break
     print("high residual tried/closed",tried,complete)
