@@ -85,6 +85,58 @@ theorem radical_contradiction (H R C k : ℝ)
     (hH : 0<H) (hC : C≤H/4) (hk : 0≤k)
     (hR : k*R≤H/4) (habc : H≤C+k*R) : False := by linarith
 
+-- Weighted coefficient budget: x and y are already weighted by log 2,
+-- log 3, or log P. The last-base weighting removes the entire height scale.
+theorem weighted_coefficient (x y b bp t h Q : ℝ)
+    (hx : 0≤x) (hy : 0≤y) (hb : 0≤b) (hbp : 0≤bp)
+    (hQ : 0≤Q) (hxt : x≤t) (hyh : y≤h)
+    (hbQ : b*Q≤t) (hbpQ : bp*Q≤h) :
+    |x*bp-y*b|*Q≤t*h := by
+  have ht : 0≤t := le_trans hx hxt
+  have hh : 0≤h := le_trans hy hyh
+  have hp : x*bp*Q≤t*h := by
+    calc
+      x*bp*Q = x*(bp*Q) := by ring
+      _ ≤ t*h := mul_le_mul hxt hbpQ (mul_nonneg hbp hQ) ht
+  have hn : y*b*Q≤t*h := by
+    calc
+      y*b*Q = (b*Q)*y := by ring
+      _ ≤ t*h := mul_le_mul hbQ hyh hy ht
+  have hp0 : 0≤x*bp*Q := by positivity
+  have hn0 : 0≤y*b*Q := by positivity
+  calc
+    |x*bp-y*b|*Q = |(x*bp-y*b)*Q| := by rw [abs_mul,abs_of_nonneg hQ]
+    _ ≤ t*h := by
+      rw [sub_mul,abs_le]
+      constructor <;> linarith
+
+theorem weighted_constant :
+    (3:ℕ)*27*9*5*16^4*5*30<10^12 := by norm_num
+
+-- Scaled tangent inequality log r <= r/(8C) + log(8C) - 1
+-- is supplied as htan. This is the exact final self-cutoff algebra.
+theorem weighted_self_cut (r C L lr k : ℝ)
+    (hr : r≤2*C*(L+2*lr))
+    (htan : 4*C*lr≤r/2+4*C*k) :
+    r≤4*C*(L+2*k) := by nlinarith
+
+theorem bounded_ratio_conflict (T H P C R eps : ℝ)
+    (hT : 0<T) (hH : H≤R*T) (heps : 0≤eps)
+    (hC : 0≤C) (hR : 0≤R) (hp : T≤C*P)
+    (hsmall : P≤eps*H) (hcoeff : C*eps*R<1) : False := by
+  have h1 : C*P≤C*(eps*H) := mul_le_mul_of_nonneg_left hsmall hC
+  have h2 : C*(eps*H)≤C*(eps*(R*T)) := by gcongr
+  have h3 : C*(eps*(R*T))<T := by
+    calc
+      C*(eps*(R*T)) = (C*eps*R)*T := by ring
+      _ < 1*T := mul_lt_mul_of_pos_right hcoeff hT
+      _ = T := by ring
+  linarith
+
+#print axioms weighted_coefficient
+#print axioms weighted_constant
+#print axioms weighted_self_cut
+#print axioms bounded_ratio_conflict
 #print axioms elimination_identity
 #print axioms nonzero_remaining_coefficients
 #print axioms matveev_three_constant
