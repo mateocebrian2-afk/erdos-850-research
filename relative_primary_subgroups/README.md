@@ -86,3 +86,32 @@ The numerical residue identities, difference divisibilities, group power implica
 ## 5. Verification and limitations
 
 The Python program compares the three increasingly restrictive modes on the identical complete ambient survivors of PR 273 at degrees 2 and 4: (i) full support subgroup powers, (ii) exact 2-primary lattice, (iii) selected 2- and 5-primary lattices. It uses exact group logarithm verification and independent small-ring brute-force tests of the affine image formula and CRT composition. The simplified direct modulus-101 argument is verified independently of the general scan. The graded local argument establishes a shorter proof for the difficult support, not a proof for every admissible support. The generalized external bound and affine-lattice theorem indicate where a stronger approach can go beyond the fixed-degree full-unit cutoff.
+
+
+### Explicit left projection certificate
+
+The following independently reconstructed modular matrices certify the left mask projection without relying on search at degree 8. The columns of B follow the left prime order stated above. Its rows follow the supporting prime order
+```
+23, 29, 31, 37, 41, 43, 47, 463, 1867, 14207, 493710450572033
+```
+and are the 2-primary order logs scaled to the common modulus 2^8=256.
+```
+B = [[0,0,128,128,128,0,128,128,128,128],[64,64,128,0,64,128,64,64,64,64],[0,128,0,0,128,128,128,0,128,0],[64,128,192,0,128,192,192,192,128,0],[192,32,64,32,160,32,224,224,160,224],[128,128,128,128,0,0,0,128,128,0],[0,0,128,0,128,128,0,128,128,0],[0,128,128,128,128,128,0,128,128,0],[128,128,128,0,0,128,128,128,128,128],[0,0,128,128,0,128,128,0,0,128],[202,1,121,74,51,165,213,49,125,151]]
+W = [[0,0,1,2,244,0,0,0,0,1,0],[0,254,1,2,0,1,255,0,1,1,128],[0,252,2,8,248,1,254,0,1,1,0],[0,252,2,8,244,1,254,0,1,1,128],[0,252,1,6,252,2,254,0,1,1,128],[0,254,255,6,252,255,0,0,1,0,128],[0,2,0,250,8,0,0,0,0,0,128],[0,0,0,254,8,0,255,0,1,0,128],[0,254,1,2,0,1,254,0,1,1,0]]
+```
+Direct exact multiplication gives W B = 128 C modulo 256: the first six rows of C are the first six coordinate unit vectors, and the final three have a 1 at coordinate 6 and respectively coordinates 7,8,9 (zero-based indices). Thus the first six exponent changes must be even and the last four have equal parity. This independently certifies that nonzero left parity must be (0,0,0,0,0,0,1,1,1,1); the full primary kernel computation also shows that both of the permitted masks do occur in the projected primary relaxation.
+
+More generally if a row c over F_ell vanishes on all free projected kernel columns, then ell^(H-1)c is a row combination of B modulo ell^H: express c V in the diagonalized coordinates, keep the pivot coordinates, and multiply their rows by ell^(H-1-v). This is a directly checkable certificate for a **partial** parity restriction, not only the full-rank case of PR 269.
+
+## 6. Reproduced results and exact gains
+
+[CI 53332637868](https://github.com/mateocebrian2-afk/erdos-850-research/actions/runs/53332637868) passed 120 brute affine-primary image audits, 60 independent two-primary CRT image audits, the direct short certificate, and all eight named Lean lemmas (standard axioms only).
+
+| Initial complete ambient masks | Plain support subgroup (q≤10,000) | Exact 2-primary image (q≤10,000) | Selected 2- and 5-primary images (q≤1,000) |
+|---|---:|---:|---:|
+| Degree 2: 7 | 7 | 7 | 0 at q=101 |
+| Degree 4: 273 | 104 | 25 | 0 at q=101 |
+
+For degree 4, the plain support subgroup reduced all previously ambient-valid masks at primes 193,241,373,433 and 4649. The 2-primary affine image additionally reduced them at primes 73,89,1153 and 3793. In particular q=4649 is larger than the **complete ambient fourth-power cutoff 1153**, demonstrating that the new subgroup constraints genuinely go beyond the old local relaxation. The mixed 2- and 5-primary test at q=101 has respective coset indices (2,20,2) in the degree-2 case, rather than the ambient (2,2,2). All seven parity masks fail. The direct proof in §4 is a simpler independent derivation: it uses the supporting primes 5,11,23 and the explicit left parity certificate; the only possible center residues mod 101 are 1,36,84,87,95 and their left quadratic labels are 0,100,100,100,100. Lean proves the finite no-center statement with kernel decidability, not native compilation.
+
+The affine construction uses complete selected-primary congruences but does not assert exact equality with the subgroup of *actual matching triples*. The CRT argument establishes equality only for the selected exponent-lattice constraints. Surviving masks in a different support triple could still require new prime components or global Diophantine information.
