@@ -1,4 +1,4 @@
-# Right singleton: eliminate every b greater than one for r = 1 mod 4
+# Rank-six odd multiplier: right singleton forces r = 1 mod 4 and b = 1
 
 Continuation of [PR 220](../right_single_b1_one_five_pell_closure/README.md).
 Under the existing exact-six-support, odd-gap-multiplier reduction, take the right singleton pattern
@@ -7,9 +7,9 @@ Under the existing exact-six-support, odd-gap-multiplier reduction, take the rig
  X/2=2^v r^a-1=3^c C^d,\quad
  Y/2=r^b-1=2^u3^e C^f.
 \]
-Assume the singleton prime \(r\equiv1\bmod4\) and \(b>1\). Sections 1–4 treat odd b; Section 5 treats b=2. The conclusion below is independent of the number and multiplicities of external gap primes.
+Sections 1–5 treat \(r\equiv1\bmod4\), \(b>1\); Section 6 eliminates all \(r\equiv3\bmod4\). The conclusion below is independent of the number and multiplicities of external gap primes.
 
-**Theorem.** This entire branch is impossible. In conjunction with [PR 209](../right_single_external_five/README.md), for \(r\equiv1\bmod4\) the only remaining right-singleton exponent is \(b=1\).
+**Theorem.** In conjunction with [PR 209](../right_single_external_five/README.md), the only possible right-singleton pattern has \(r\equiv1\bmod4\), \(b=1\), for every odd multiplier.
 
 ## 1. Inherited reductions, with no restriction on external primes
 
@@ -134,8 +134,65 @@ For h odd, \(3^h-1\equiv2\bmod8\), and \(3^h+1\equiv4\bmod8\). If h>1, the minus
 
 **Strengthened theorem.** Under the rank-six odd-m right-singleton reduction, \(r\equiv1\bmod4\) now forces \(b=1\) without any restriction on external prime divisors. No finite height, exponent, or multiplier cutoffs are used.
 
+## 6. Eliminate the entire r=3 modulo 4 right-singleton branch
+
+PR 209 Section 3 gives \(r\ne3\), \(a,b,v\) even, left primes \(3,C\), \(5\) external, and both left odd parts 3 modulo 4. We remove all such configurations without a bound on external prime content.
+
+Since \(r^b\bmod5\in\{2,4\}\) and b even, the square residue must be 4. Thus \(r\equiv2,3\bmod5\) and \(b\equiv2\bmod4\). If b>2, choose an odd prime \(\ell\mid b\). Bang–Zsigmondy gives distinct primitive odd primes of orders \(\ell,2\ell\) dividing \(r^b-1\). These lie outside r−1, which has an odd prime because \(r\equiv3\bmod4\) and \(r>3\). This would give at least three odd primes in the Y left support, contradiction. Therefore b=2. Now
+\[
+ 3^cC^d=2^v r^a-1\equiv3\bmod5,\qquad
+ r^2-1=2^u3^eC^f.
+\]
+We have \(u=1+\nu_2(r+1)\), and a,v even. In particular whenever \(r\equiv\pm1\bmod C\), we have \(2^v\equiv1\bmod C\), hence v cannot equal 2. In each such case v≥4 and the X product is 7 modulo8.
+
+### 6.1. r=1 modulo 3 and r+1 has an odd factor
+
+Because \(\nu_2(r-1)=1\) and 3 divides r−1, the odd support split is
+\[
+ r-1=2\cdot3^e,\qquad r+1=2^{u-1}C^f .
+\]
+Thus v≥4 by the preliminary observation.
+
+* If \(r\equiv3\bmod5\), then \(3^e=(r-1)/2\equiv1\bmod5\), so 4 divides e. We get \(r+1=2(3^e+1)\), \(u=3\), and \(C^f=(3^e+1)/2\equiv1\bmod4\). Since e even, the Y odd part is 1 modulo4, contradiction.
+* If \(r\equiv2\bmod5\), then \(3^e\equiv3\bmod5\), so e odd. As \(3^e+1\equiv4\bmod8\), u=4 and \(C^f=(3^e+1)/4\). If e=1 this is one, impossible. Otherwise f must be odd: even f would make the signed geometric quotient \(((-3)^e-1)/(-3-1)=(3^e+1)/4\) square, excluded by [Ljunggren's signed-base theorem (1943, pp.17–18)](https://msleziak.com/temp/Ljunggren.pdf) for base −3 and odd e>1. Now \(C^f\equiv1\bmod5\) implies \(C\equiv1\bmod5\). The X product residue modulo5 forces c odd, and its residue 7 modulo8 forces d odd and C=5 modulo8. With e,f odd and u even, both left squareclasses are 3C. The right halves are \(r^2\) and \(2^v r^a\), so the coprime normalized coordinates \(1,\ 2^{v/2}r^{(a-2)/2}\) in the minus Pell equation yield the PR 220 contradiction.
+
+### 6.2. r=-1 modulo 3
+
+Here 3 is in r+1 and r−1 necessarily has an odd prime, namely C. Thus
+\[
+ r-1=2C^f,\qquad r+1=2^{u-1}3^e.
+\]
+Again v≥4, since \(r\equiv1\bmod C\).
+
+**r=2 modulo 5.** We have \(C^f=(r-1)/2\equiv3\bmod5\), so f odd and C is a nonresidue. The other relation \(2^{u-1}3^e\equiv3\bmod5\) implies \(u+e\) even. The X product has nonresidue character, so c+d odd.
+
+If \(C\equiv1\bmod4\), the X left product 3 modulo4 requires c odd, hence d even; this gives 3 modulo8, impossible. If \(C\equiv3\bmod4\), the Y odd product 3 modulo4 and f odd imply e even, hence u even. The X product 7 modulo8 with c+d odd forces c even, d odd and \(C\equiv7\bmod8\) (the c odd/d even alternative gives 3 modulo8). The two left halves have shared squareclass C, and the same mixed-parity Pell contradiction applies.
+
+**r=3 modulo 5.** We have \(C^f=(r-1)/2\equiv1\bmod5\) and \(2^{u-1}3^e\equiv4\bmod5\), hence \(u+e\) odd. If f even, \(r=2C^f+1\equiv3\bmod8\), so u=3, and the Y odd part 3 modulo4 requires e odd. Then u+e is even, contradiction.
+If f odd, \(C\equiv1\bmod5\), so c odd from the X product modulo5. Its residue 7 modulo8 forces d odd and C=5 modulo8. Thus \(C\equiv1\bmod4\) and e odd, and \(r=2C^f+1\equiv3\bmod8\) gives u=3. Again u+e even, impossible.
+
+### 6.3. r+1 is a pure power of 2
+
+Then \(r=2^h-1\) is a Mersenne prime with h an odd prime (r≠3). Because r is 2 or 3 modulo5, necessarily \(h\equiv3\bmod4\) and r=2 modulo5. Set \(j=(h-1)/2\), positive odd. Now \(u=h+1\) is even and
+\[
+ 3^e C^f=(r-1)/2=2^{h-1}-1=(2^j-1)(2^j+1).
+\]
+The case j=1 has only one odd prime, impossible. Otherwise the two coprime factors exceed one. Since j odd the plus factor contains 3, giving
+\[
+ 2^j+1=3^e,\quad 2^j-1=C^f.
+\]
+If e odd then the odd geometric quotient forces e=1, j=1, already excluded. If e even then \(3^{e/2}\pm1\) are powers of 2 differing by 2, hence 2 and 4. This yields e=2, j=3, h=7, r=127, C=7, f=1, u=8.
+
+At C=7, \(r\equiv1\bmod7\) implies \(2^v\equiv1\bmod7\) so v≥4. The X product \(3^c7^d\equiv7\bmod8\) gives c even,d odd; e even,f odd,u even in Y. Thus the left halves have common squareclass 7, while the right halves are \(r^2,\ 2^v r^a\) with even a,v. The normalized integer coordinates \(1,\ 2^{v/2}r^{(a-2)/2}\) are again mixed parity and coprime. PR 220 excludes them.
+
+**Final right-singleton reduction.** All \(r\equiv3\bmod4\) are excluded for every odd m. Combining Sections 1–5 with PR 209, the only possible right-singleton parameters in the rank-six odd-m branch are therefore
+\[
+ \boxed{r\equiv1\bmod4,\qquad b=1.}
+\]
+This is independent of the number and multiplicities of external gap primes. PR 217 excludes the zero-external case and PR 220 excludes the sole external prime 5 case, but other b=1 external-prime patterns remain open.
+
 ## Scope
 
-All odd \(b>1\) are excluded for \(r\equiv1\bmod4\), even with arbitrarily many external gap primes. PR 209 already excluded even b≥4 in this prime-residue branch. Section 5 additionally excludes b=2 for both residues modulo 3. Remaining cases include b=1 with external primes not closed earlier, the right r=3 mod4 branch, the unequal-exponent left branch, even m and larger supports.
+All odd \(b>1\) are excluded for \(r\equiv1\bmod4\), even with arbitrarily many external gap primes. PR 209 already excluded even b≥4 in this prime-residue branch. Section 5 additionally excludes b=2 for both residues modulo 3 when r=1 mod4; Section 6 excludes r=3 mod4 entirely. Remaining cases include b=1 with external primes not closed earlier, the unequal-exponent left branch, even m and larger supports.
 
 The proof inherits the prior exact-six-support structural reduction, PR 209, classical Bang–Zsigmondy and Ljunggren, and the PR 220 Pell descent. The new modular implications are checked by finite Lean residue tables; the power-commutation contradiction and Pell trace identity are checked algebraically. This is not a kernel formalization of every inherited classical theorem or the overall problem. Independent human review and novelty assessment remain pending.
