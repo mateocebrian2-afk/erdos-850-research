@@ -1,0 +1,7 @@
+PASS 181908 ordered nonzero resultant checks
+PASS 196 prime triples in the parameter box 0 <= a,b < 100
+PASS direct local enumeration modulo 47, x = [0, 9, 10, 15, 30, 35, 36, 45]
+PASS direct local enumeration modulo 139, x = [47, 53, 84, 90]
+PASS direct local enumeration modulo 6533, x = []
+PASS 1058 quadratic comparisons, only (0,0) for either endpoint base
+PASS 60 individual row lifts at (P*p)^n, p=47,139 and 1 <= n <= 10

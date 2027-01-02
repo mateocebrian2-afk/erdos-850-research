@@ -1,0 +1,134 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Rebuilding Stage 116 with earlier stages on LEAN_PATH
+Built Center116
+Built ForcePair116
+Built Adjust116
+Built MoveLift116
+Built OddLift116
+Built OmitFamily116
+Built PatchPair116
+Built Rebuild116
+Built PowerGap116
+Built Reflect116
+Built Eliminate116
+Built EdgePair116
+Built CriticalLift116
+Built SignFamily116
+Built SignLift116
+Built Direct116
+Built OuterGap116
+Built LayerLift116
+Built FailPair116
+Built Saturate116
+Built JointFamily116
+Built CapLift116
+Built Recover116
+Built Values116
+Built BoundRows116
+Built UniformLift116
+Built ProgressFamily116
+Built Rigid116
+Built MainLift116
+Built Branch116
+Built Raise116
+Built Anchors116
+Built Packet116
+Built Simple116
+Built Fixed116
+Built Tight116
+Built Propagate116
+Built TotPair116
+Built Joint116
+Built SinglePair116
+Built NeutralPair116
+Built Global116
+Built GluePair116
+Built PassPair116
+Built MainPair116
+Built Main116
+'Stage116.reconstruct116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.adjust116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.anchorsAt116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.rootedDown116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.boundRows116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.branch116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.bounded116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.totientBoundLift116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.indexBoundLift116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.center116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.criticalLift116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.evenPool116' depends on axioms: [propext, Quot.sound]
+'Stage116.direct116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.boundary116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.edgePair116' depends on axioms: [propext]
+'Stage116.cyclePair116' depends on axioms: [propext]
+'Stage116.testPair116' depends on axioms: [propext]
+'Stage116.eliminate116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.limit116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.failPair116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.fixed116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.sixthPair116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.purePair116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.forcePair116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.split116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.global116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.gluePair116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.multiply116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.joint116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.layerFamily116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.jointFamily116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.threeFamily116' depends on axioms: [propext]
+'Stage116.layerLift116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.singleLift116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.main116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.decision116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.mainLift116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.missingLift116' depends on axioms: [propext]
+'Stage116.mainPair116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.screenLift116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.neutralPair116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.oddLift116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.omitFamily116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.excludeFamily116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.outerGap116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.packetSpec116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.outsideSpec116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.passPair116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.patchPair116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.quarticGap116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.unscaleGap116' depends on axioms: [propext]
+'Stage116.powerGap116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.progressionFamily116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.exampleFamily116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.propagate116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.raise116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.cutoff116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.changeLayer116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.rebuild116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.down116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.recover116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.centerDiv116' depends on axioms: [propext, Quot.sound]
+'Stage116.targetReflect116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.blockReflect116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.dvdReflect116' depends on axioms: [propext, Quot.sound]
+'Stage116.reflect116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.rigid116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.saturate116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.smallGcd116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.congrFamily116' depends on axioms: [propext]
+'Stage116.signsFamily116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.signFamily116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.deepLift116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.signLift116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.simple116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.single116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.singlePair116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.tight116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.totPair116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.coverLift116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.uniformLift116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.valueEq116' depends on axioms: [propext]
+'Stage116.valueUnit116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage116.valueLe116' depends on axioms: [propext]
+'Stage116.values116' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 46 new modules, 85 public theorems, 0 with compiler trust.
