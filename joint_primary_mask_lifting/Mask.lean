@@ -17,7 +17,7 @@ theorem product_mask {G ι : Type*} [CommGroup G] (s : Finset ι)
   | insert a s ha ih =>
     simp only [Finset.prod_insert ha]
     rw [ih, single_zpow_mask, mul_zpow]
-    ac_rfl
+    simp only [mul_assoc, mul_left_comm, mul_comm]
 
 theorem cleared_power_coset {R : Type*} [CommRing R] (a b c d w : R)
     (k : ℕ) (hb : b*w=1) (h : a*b^k=c*d^k) : a=c*(d*w)^k := by
