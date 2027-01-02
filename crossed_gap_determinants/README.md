@@ -104,4 +104,37 @@ Whenever log G > log(2TH), we have the exact upper bound
 ```
  V <= (log gap − log G)/(log G − log(2TH)).
 ```
-In particular, for an unbounded sequence with H/T tending to 1 and liminf log(G)/T>1/6, this forces V=4 for all sufficiently large members, because the ratio has limsup strictly less than 5. Every common prime would have multiplicity 1 on at least one side; this newly isolates the four minimal-valuation arrangements without assuming comparability. Other overlap ranges remain. `Wide.lean` checks the general product-with-powers inequality as well as both enlarged numerical cutoff certificates.
+In particular, for an unbounded sequence with H/T tending to 1 and liminf log(G)/T>1/6, this forces V=4 for all sufficiently large members, because the ratio has limsup strictly less than 5. Every common prime would have multiplicity 1 on at least one side; this forces minimum multiplicity one at each of the four primes without assuming comparability. Other overlap ranges remain. `Wide.lean` checks the general product-with-powers inequality as well as both enlarged numerical cutoff certificates.
+
+## 7. Eliminate the positive-overlap near-height regime above one sixth
+
+**Theorem.** In this chart there is no sequence of solutions with T→∞, H/T→1 and liminf log(G)/T>1/6.
+
+Proof. The preceding common valuation budget forces V=4 eventually. In this regime log(G)/T is bounded away from zero. Neither U divides U' nor N divides M eventually: for example U|U' would imply G U|gap, since gcd(G,U)=1, and thus H>=log G+log U, contradicting H/T→1. Likewise N|M implies G N|gap (N is odd and divides 2gap). Because U<U' and N<M, reverse coordinatewise divisibility is also impossible. Therefore, after separately relabelling the two support pairs,
+```
+ U=A B^b, U'=A^a B, N=D E^s, M=D^r E, a,b,r,s>=2.
+```
+Every prime has log at least log G−log(2TH), which is asymptotically strictly greater than T/6. Each exponent sum in these four products is consequently at most 5 for all sufficiently large members, so a,b,r,s are in {2,3,4}. Pass to an infinite subsequence with the exponent patterns fixed. Dividing the two endpoint log identities by T and using H/T→1 gives
+```
+ log A/T → (b−1)/(ab−1), log B/T → (a−1)/(ab−1),
+ log D/T → (s−1)/(rs−1), log E/T → (r−1)/(rs−1).
+```
+For a,b in {2,3,4}, the sum S(a,b)=(a+b−2)/(ab−1) is at least 2/5, and unless a=b=4 it is at least 5/11. The finite rational table is checked in Lean. The divisor GABDE of gap gives
+```
+ liminf log G/T + S(a,b)+S(r,s) <= 1.
+```
+Since 2/5+5/11>5/6 and liminf log G/T>1/6, this forces a=b=r=s=4.
+
+It remains to exclude precisely this fourth-power pattern. Since U<U' and N<M, A>B and D>E. The identity
+```
+ U'N−MU=U'−U=gap=ABDE*((AE)^3−(BD)^3)
+```
+forces AE>BD, hence AE−BD>=1. Since D>E, the difference of cubes is at least (BE)^2. Multiplying gives gap*B*E>=UN. Also (BE)^4<=UN by the explicit fourth-power pattern. Consequently gap^4>=(UN)^3 and H/T has liminf at least 3/2, in contradiction with H/T→1. The exact polynomial inequality is checked in Lean. This closes the whole asymptotic near-height regime with overlap strictly exceeding one sixth; it says nothing about sequences with overlap at most one sixth or height ratios bounded away from one.
+
+## 8. Central-prime screen for broad intervals
+
+For any certified prime p of N, the central signed lift proves 2G<=C K<=(p+1)K and K<TH<10^17 T^4. The conservative overlap G0 in section 5 therefore obeys
+```
+ 2G0 < (p+1)*10^17*bit_length(X)^4.
+```
+This is an exact integer check independent of factoring U or the remaining N cofactor. Applied to the previously listed medium and wide residual rows it removes 50 and 91 rows respectively before PARI, leaving 181 and 318. In particular all four medium residual rows of the earlier run are now eliminated by the certified small central prime 55079 or 601. The full enlarged certificate is rerun with the strengthened screen.
