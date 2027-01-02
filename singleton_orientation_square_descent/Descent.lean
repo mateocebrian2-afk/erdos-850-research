@@ -18,7 +18,7 @@ theorem mersenne_centers_coprime (C : ℕ) (hC : C≥1) :
   have h1 : (2*C-1)*(2*C+1)=2*(2*C^2-1)+1 := by
     have ha : 2*C-1+1=2*C := by omega
     have hb : 2*C^2-1+1=2*C^2 := by
-      have : 1≤C^2 := by positivity
+      have hpos : 0<C^2 := by positivity
       omega
     nlinarith
   let d := Nat.gcd (2*C-1) (2*C^2-1)
@@ -39,7 +39,8 @@ theorem even_order (o a b : ℕ) (ha : o∣2*a) (hna : ¬o∣a)
     (hb : o∣b) : b%2=0 := by
   by_cases ho : o%2=0
   · obtain ⟨j,hj⟩:=hb
-    rw [hj,Nat.mul_mod,ho,zero_mul,zero_mod]
+    rw [hj,Nat.mul_mod,ho,zero_mul]
+    decide
   · have hoo : o%2=1 := by omega
     obtain ⟨k,hk⟩:=ha
     have hm := congrArg (fun z : ℕ => z%2) hk
