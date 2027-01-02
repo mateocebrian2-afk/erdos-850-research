@@ -25,13 +25,13 @@ theorem right_odd (x : ZMod 5) (n : ℕ) (h : x^n=3) : n%2=1 := by
 
 theorem three_mod5_two (n : ℕ) (h : (3:ZMod 5)^n=2) : n%4=3 := by
   rw [pow_period (3:ZMod 5) n 4 (by decide)] at h
-  have hn : n%4<4 := Nat.mod_lt _ (by decide)
-  interval_cases ha : n%4 <;> simp_all <;> norm_num at h
+  have H : ∀ i : Fin 4, (3:ZMod 5)^i.val=2 → i.val=3 := by decide
+  exact H ⟨n%4,Nat.mod_lt _ (by decide)⟩ h
 
 theorem three_mod5_one (n : ℕ) (h : (3:ZMod 5)^n=1) : n%4=0 := by
   rw [pow_period (3:ZMod 5) n 4 (by decide)] at h
-  have hn : n%4<4 := Nat.mod_lt _ (by decide)
-  interval_cases ha : n%4 <;> simp_all <;> norm_num at h
+  have H : ∀ i : Fin 4, (3:ZMod 5)^i.val=1 → i.val=0 := by decide
+  exact H ⟨n%4,Nat.mod_lt _ (by decide)⟩ h
 
 theorem three_mod16 (n : ℕ) (h : n%4=3) : (3:ZMod 16)^n=11 := by
   rw [pow_period (3:ZMod 16) n 4 (by decide),h]
@@ -90,9 +90,9 @@ theorem mod9_terminal (B : ℕ) (b h : ℕ)
   have hbb : b=2+(b-2) := by omega
   have hz : (3:ZMod 9)^b=0 := by
     conv_lhs => rw [hbb,pow_add]
-    norm_num
-  rw [hz,hB,one_pow] at heq
-  norm_num at heq
+    rw [show (3:ZMod 9)^2=0 by decide,zero_mul]
+  rw [hz,hB,one_pow,zero_add,mul_one] at heq
+  exact (by decide : (1:ZMod 9) ≠ 4) heq
 
 -- The only positive-base square-repunit exceptional branch from
 -- Ljunggren has endpoint centers 23 and 485, not both divisible by 5.
