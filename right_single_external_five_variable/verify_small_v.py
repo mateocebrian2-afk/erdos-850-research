@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Exact closure of v <= 120 regardless of C, using the C<=10000 sweep."""
-from verify import check, small, bad
+import runpy
+from pathlib import Path
+module=runpy.run_path(str(Path(__file__).with_name('verify.py')),run_name='external_five_certificates')
+check,small,bad=(module[n] for n in ('check','small','bad'))
 from collections import defaultdict
 
 def factor(n):
