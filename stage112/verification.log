@@ -1,0 +1,59 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Rebuilding Stage 112 with earlier stages on LEAN_PATH
+Built FourThree112
+Built FastThree112
+Built DataOuter112
+Built Rows112
+Built ModelAlt112
+Built SlowThree112
+Built Outer112
+Built TripleOuter112
+Built SupportAlt112
+Built MainThree112
+Built Supports112
+Built LiftOuter112
+Built LiftAlt112
+Built PairOuter112
+Built Step112
+Built DualAlt112
+Built Joint112
+Built PeriodAlt112
+Built Period112
+Built FiniteAlt112
+Built Lift112
+Built Witness112
+Built Main112
+'Stage112.dataOuter112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage112.boostOuter112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage112.dualAlt112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage112.fastThree112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage112.finiteAlt112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage112.fourThree112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage112.crossRow112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage112.digits112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage112.sharp112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage112.project112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage112.liftAlt112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage112.liftOuter112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage112.squareOuter112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage112.main112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage112.globalThree112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage112.modelAlt112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage112.edgeOuter112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage112.middleOuter112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage112.outer112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage112.pairOuter112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage112.residue112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage112.finiteRows112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage112.periodAlt112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage112.row112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage112.slowThree112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage112.gcd112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage112.denom112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage112.supportAlt112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage112.numPrime112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage112.support112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage112.separate112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage112.tripleOuter112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage112.witness112' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 23 new modules, 33 public theorems, 0 with compiler trust.
