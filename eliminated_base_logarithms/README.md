@@ -134,3 +134,22 @@ The weighted product chain and self-cutoff algebra are Lean-checked.
 **Theorem (unconditional non-effective finiteness at bounded ratio).** For every fixed R0>=1 there are only finitely many solutions in this chart with H/T<=R0. If infinitely many existed, the previous height bound would force T,H→∞ along a subsequence. The weighted lower bound gives log A >= T/C1 >= H/(R0*C1), with C1=4*10^12*(70+log R0), while the fixed-{2,3} Corvaja–Zannier bound gives log A<=log gcd(U,U')=o(H). Contradiction. The elementary final inequality is formalized in Lean. No effective threshold for the finite exceptional points of Corvaja–Zannier is supplied, so this is not a finite certificate excluding those points.
 
 Equivalently, on any unbounded hypothetical sequence of solutions in this chart the ratio log Y/log X must tend to infinity. In particular any family contained in Y<=X^K for a fixed K is finite. The new weighted estimate supersedes the bounded-ratio asymptotic profiles of section 4 (and the one-sixth near-height exclusion of PR284); those hypothetical profiles cannot occur in an infinite sequence. Only the regime of unbounded height ratios and finite exceptions remain. The effective coefficient estimates and the original local valuation cap continue to hold there. This is a genuine unconditional finiteness statement for a large geometric region, not a proof of rank six or of #850.
+
+## 7. Effective ceiling for the remaining unbounded height ratio
+
+One can also use weighted Matveev directly on the larger half-endpoint:
+```
+ λ' = v log2 + d log3 − a' log A − b' log B
+    = log(1+1/(Y−1)).
+```
+Here choose the larger of log A and log B as last height Lmax; its coefficient is nonzero and the four prime logarithms are rationally independent. Each weighted numerator |coefficient|*A_i is <=H, by the positive product identities for Y and Y−1. Thus the parameter B<=H/Lmax. The n=4 version of Lemma 1 gives log|λ'|>−10^14 log A log B log(5H/Lmax): the constant times C0 is bounded by 81*11*6*20^5*6*35<10^14, again using e<3. Since |λ'|<2/Y, H>128 implies H/2<10^14*T^2*log(5H/Lmax).
+
+Section 6 proves Lmax>T/[4*10^12(70+log R)], R=H/T. Hence
+```
+ H < 2*10^14*T^2*(37+2log R).
+```
+The estimate follows from log(2*10^13)<32, log70<5, and log(70+x)<=log70+x for x>=0. In particular with the already established R<10^17 T^2 and log(10^17)<40, we obtain the effective global ceiling
+```
+ H < 6*10^15*T^2*log T  (T>=128).
+```
+The constant inequalities use 8^32>2*10^13*3^32 and 8^40>10^17*3^40. Thus the only possible unbounded family lies between a ratio tending to infinity and this explicit quadratic-logarithmic height bound. It remains to rule out such ratios and to handle the finite exceptional sets; this is not yet a full solution.
