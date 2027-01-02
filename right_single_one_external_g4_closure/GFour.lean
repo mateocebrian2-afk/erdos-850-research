@@ -62,7 +62,9 @@ theorem split_plus_center : ∀ Q : Fin 8, ∀ a b : Fin 2,
     (Q.val=1 ∨ Q.val=3) →
     (5^b.val*Q.val^a.val)%8=1 →
     (a.val=1 ∨ b.val=1) →
-    Q.val=1 ∧ a.val=1 ∧ b.val=0 := by decide
+    Q.val=1 ∧ a.val=1 ∧ b.val=0 := by
+  intro Q a b
+  fin_cases Q <;> fin_cases a <;> fin_cases b <;> decide
 
 theorem powers_three_five_not_seven : ∀ a b : Fin 2,
     (3^a.val*5^b.val)%8=1 → a.val=0 ∧ b.val=0 := by decide
@@ -95,6 +97,8 @@ theorem v8_three_five :
 
 theorem cubic_dominates (r : ℤ) (hr:1<r) :
     (r-1)*(2*r-1)<2*r^3-1 := by
+  have hrp : 0<r := by omega
+  have hrm : 0<r-1 := by omega
   have hp : 0<2*r^2*(r-1) := by positivity
   nlinarith only [hp,hr]
 
@@ -111,6 +115,8 @@ theorem square_factor_dominates (r : ℤ) (hr:1<r) :
 
 theorem eta_one_minus (A W : ℤ) (hA:1≤A) (hW:1<W) :
     A^2*(W+1)<(A^2+1)*(W^2+1)-1 := by
+  have hWp : 0<W := by omega
+  have hWm : 0<W-1 := by omega
   have hp : 0<W*(W-1) := by positivity
   have hm := mul_nonneg (show 0≤A^2 by positivity) (le_of_lt hp)
   have hpos : 0<W^2 := by positivity
