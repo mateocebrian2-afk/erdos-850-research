@@ -35,6 +35,20 @@ theorem mask_coupling {α : Type*} (A B C : α → Prop) (x : α)
     (ha : A x) (hb : B x) (hc : C x) :
     ∃ z, A z ∧ B z ∧ C z := ⟨x,ha,hb,hc⟩
 
+-- The uniqueness hypothesis is the external binomial Thue theorem for
+-- a specified nonexceptional coefficient pair with an existing (1,1) witness.
+theorem unique_small_thue_gap {A B x y delta : ℤ}
+    (hu : ∀ u v : ℤ, 0<u → 0<v → |B*v^3-A*u^3|≤3 → u=1 ∧ v=1)
+    (hx : 0<x) (hy : 0<y) (hd : |delta|≤3)
+    (he : B*y^3-A*x^3=delta) : B-A=delta := by
+  have hs : |B*y^3-A*x^3|≤3 := by rw [he]; exact hd
+  obtain ⟨hxx,hyy⟩ := hu x y hx hy hs
+  simpa [hxx,hyy] using he
+
+theorem cubic_witness_wrong_gap : ¬ ((2:ℤ)-3=2) := by norm_num
+
+#print axioms unique_small_thue_gap
+#print axioms cubic_witness_wrong_gap
 #print axioms single_zpow_mask
 #print axioms product_mask
 #print axioms cleared_power_coset
