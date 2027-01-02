@@ -122,4 +122,11 @@ Together with PR 249, any hypothetical family with unbounded heights must have b
 * If a>1 and d<f (in particular d=1), then the sign-subgroup order N must go to infinity, at least at the explicit rate in (9). Hence the order-nine chart with d=1,a>1 has an effective absolute height bound (8), independent of e. Any unbounded family in the d=1 order-nine chart must eventually have a=1.
 * If a>1 and N bounded, then a and d/f must grow without bound, g must grow and hence z must grow without bound. The d/f alternative follows from (7); growth of g follows from PR 249 and N bounded, and (11) then forces z growth. This necessitates d>f with a Wieferich C in the unbounded branch.
 
+More quantitatively, let \(b=\min(c,e)\) and use the lower bound \(gN^2>3^{b-1}/(4\cdot10^{25}h^2)\) of PR 249. For a>1, (5) and (3) imply
+\[
+ a-1>\frac{3^{b-1}}{1.2\cdot10^{26}N^2h^2},\qquad
+ \frac df>\frac{3^{b-1}}{1.2\cdot10^{26}N^2h^2}-2\cdot10^{12}h.
+\]
+Thus for bounded N, in any unbounded a>1 family both a and d/f must grow exponentially in b up to polynomial factors (\(h<120+13b\)). This is stronger than mere unboundedness and distinguishes a concrete higher-Wieferich/large-left-exponent regime from the a=1 regime.
+
 These are structural alternatives and explicit finiteness results, not exhaustive computational solutions within the huge bounds. Classical Yu/Matveev and Bang–Zsigmondy estimates are cited analytic inputs, not proved in Lean. The next target is the a=1 chart and the unbounded 3-primary sign-order regime. The remaining even-m and higher-rank cases are still open.
