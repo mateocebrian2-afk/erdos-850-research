@@ -111,7 +111,7 @@ As before, setting \(H=10^{62}a^2(1+\log a)^4y^4,\ y\ge1\), would imply \(h<151(
 \[
  \boxed{C=2\bmod3:\quad H<10^{62}a^2(1+\log a)^4.} \tag{9}
 \]
-The earlier bounded exceptional cases and b0≤1 are finite independently; their previous bounds need not all be numerically below this sharper (9), which is asserted in the high-b0 unbounded chart. Therefore with C=2 mod3, fixed a yields finiteness even if d/f and N were allowed to grow arbitrarily.
+The earlier bounded exceptional cases have H<10^34, and for b0≤1 the previous bound H<10^48·3^6·5^3<10^62 also lies below (9). Thus (9) covers the entire C=2 mod3 chart. Fixed a yields finiteness even if d/f and N were allowed to grow arbitrarily.
 
 More quantitatively, by (5) with \(gD_L=1\), if b0→∞ then
 \[
