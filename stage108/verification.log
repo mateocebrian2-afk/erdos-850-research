@@ -1,0 +1,132 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Rebuilding Stage 108 with earlier stages on LEAN_PATH
+Built Block108
+Built OrderOdd108
+Built LiftThree108
+Built CongruenceSmallK108
+Built IdentityEdge108
+Built ShapeSmallK108
+Built OddBase108
+Built RankOdd108
+Built GrowthOdd108
+Built SplitOdd108
+Built SupportEdge108
+Built HeightThree108
+Built Isolate108
+Built IsolateStrip108
+Built MainSmallK108
+Built BudgetOdd108
+Built ResidueOdd108
+Built LiftEdge108
+Built Order4Three108
+Built Order5Three108
+Built Order6Three108
+Built Order10Three108
+Built Order7Three108
+Built RowsStrip108
+Built Order8Three108
+Built FixedSmallK108
+Built Order9Three108
+Built SmallThree108
+Built MainOdd108
+Built PairEdge108
+Built Start108
+Built BootstrapThree108
+Built ReducedEdge108
+Built RisesOdd108
+Built ExponentThree108
+Built CompressEdge108
+Built EscapeEdge108
+Built RankEdge108
+Built BridgeStrip108
+Built FullStrip108
+Built Seed108
+Built Bridge108
+Built Large108
+Built Rank108
+Built Main108
+Built Cofactor108
+Built Cost108
+'Stage108.splitRelation108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.blockPower108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.blocks108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.bootstrapThree108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.bridge108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.bridgeStrip108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.rankStrip108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.harmonicOdd108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.scaledProduct108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.residual108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.compressEdge108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.congruenceSmallK108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.smallCompareSmallK108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.cost108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.newPrimeCost108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.smallEdge108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.escapeEdge108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.exponentThree108' depends on axioms: [propext, Quot.sound]
+'Stage108.cancelThree108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.centralExponentThree108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.fixedSmallK108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.fullStrip108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.sizeOdd108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.sidesOdd108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.certificateThree108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.residueThree108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.heightThree108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.identityEdge108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.normalizeEdge108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.isolate108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.isolateStrip108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.large108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.centerDiv108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.nineRank108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.rowLiftEdge108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.liftCenterEdge108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.equationThree108' depends on axioms: [propext, Quot.sound]
+'Stage108.liftThree108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.iterateThree108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.sides108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.outside108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.newPrime108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.newPrimeProduct108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.exceptionalOdd108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.fullOdd108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.fullSmallK108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.oddBase108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.noOddPower108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.oddRank108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.order10Three108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.order4Three108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.order5Three108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.order6Three108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.order7Three108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.order8Three108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.order9Three108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.residueOdd108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.powerOdd108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.centralPowerOdd108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.pairEdge108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.squareRank108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.splitCenter108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.centerCriterion108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.rankEdge108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.fullRankEdge108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.rankOdd108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.nonzeroEdge108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.barrierEdge108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.smoothEdge108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.modulusOdd108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.risesOdd108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.rowStrip108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.bothStrip108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.seed108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.shapeSmallK108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.allHeightThree108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.splitOdd108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.firstLift108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.secondLift108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.divisorEdge108' depends on axioms: [propext]
+'Stage108.divisorCenterEdge108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stage108.excessEdge108' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 47 new modules, 82 public theorems, 0 with compiler trust.
