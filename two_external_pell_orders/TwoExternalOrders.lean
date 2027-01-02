@@ -11,7 +11,11 @@ theorem left_plus_normalization (C A U r B Z L : ℤ)
     C*A^2-Z=1 ∧ C*U^2-Z*L^2=1 := by
   constructor
   · exact h1
-  · have hh:r*Z^2=Z*L^2 := by rw[hdiv,hZ]; ring
+  · have hh:r*Z^2=Z*L^2 := by
+      calc
+        r*Z^2 = r*(B*L)^2 := by rw[←hdiv]
+        _ = (r*B^2)*L^2 := by ring
+        _ = Z*L^2 := by rw[←hZ]
     linarith
 
 theorem left_parity_pell (C A U r B Z L : ℤ)
