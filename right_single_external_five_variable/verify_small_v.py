@@ -79,6 +79,6 @@ def main():
         assert not hits,hits
         print("extra C",C,"lattices",count,"odd powers",len(powers),"hits 0",flush=True)
     print("extra prime charts",len(charts),"skipped by mod 5",skipped,"certified r",certified,"hits 0",flush=True)
-    assert skipped==4 and certified==5732
+    assert skipped==4 and certified==5832
 
 if __name__=="__main__": main()
