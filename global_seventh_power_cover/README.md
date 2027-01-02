@@ -63,3 +63,18 @@ Run python3 global_seventh_power_cover/check.py. The independent direct oracle c
 Cover.lean verifies the arithmetic truncation, spectral numerical margin, both prefix bounds, selected-power divisibility, and rational exponent balance. The external spectral theorem, unique factorization/CRT argument and analytic counting estimate are established or identified separately in this note, not claimed to be fully formalized.
 
 For an actual global resolution we still need either a proof ruling out every such candidate uniformly (or a manageable effective final cutoff together with a certified scan), and verification of the external spectral input. In particular the threshold log N≥100000 and any enormous effective global height bound cannot be treated as computationally checked by these sample bands.
+
+
+### Reproduced CI results
+
+[GitHub Actions 53321469050](https://github.com/mateocebrian2-afk/erdos-850-research/actions/runs/53321469050) passed: 31 exhaustive band comparisons (4,526 candidate occurrences), 999 independent partner audits, and all eight named Lean lemmas (only standard axioms).
+
+| X | Prefixes | CRT assignments | Distinct centers satisfying the production predicate |
+|---:|---:|---:|---:|
+| 2^20 | 5 | 33 | 37 |
+| 2^30 | 15 | 111 | 523 |
+| 2^40 | 51 | 435 | 4,080 |
+| 2^50 | 177 | 1,653 | 46,296 |
+| 2^60 | 607 | 5,943 | 384,816 |
+
+These are exact necessary-predicate generator counts, not counts of matching triples. No band in the table attains the prerequisite spectral height, and no new exclusion is inferred from it.
